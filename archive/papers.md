@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-11-29 | Do We Still Need Reinforcement Learning When We Can Read the World Model? | 待翻译 | [arXiv 2611.34656v1](https://arxiv.org/abs/2611.34656v1) |
+| 2026-11-29 | ZeroHero: Training Small Language Agents from Scratch | 待翻译 | [arXiv 2611.34635v1](https://arxiv.org/abs/2611.34635v1) |
+| 2026-11-29 | From Models to Services: Systematizing Security Assurance for Model-as-a-Service | 待翻译 | [arXiv 2611.34623v1](https://arxiv.org/abs/2611.34623v1) |
+| 2026-11-29 | Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries | 待翻译 | [arXiv 2611.34612v1](https://arxiv.org/abs/2611.34612v1) |
+| 2026-11-29 | SEAM: A Self-Evolving and Adaptive Probing Framework for Automatic MLLM Hallucination Evaluation | 待翻译 | [arXiv 2611.34598v1](https://arxiv.org/abs/2611.34598v1) |
+| 2026-11-29 | Sage-Med: Scaling Medical Multimodal Intelligence | 待翻译 | [arXiv 2611.34575v1](https://arxiv.org/abs/2611.34575v1) |
+| 2026-11-29 | EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages | 待翻译 | [arXiv 2611.34539v1](https://arxiv.org/abs/2611.34539v1) |
+| 2026-11-29 | PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment | 待翻译 | [arXiv 2611.34521v1](https://arxiv.org/abs/2611.34521v1) |
+| 2026-11-29 | Decoder-as-a-Probe: Verbalizing and Steering Visual Representations in LVLMs | 待翻译 | [arXiv 2611.34515v1](https://arxiv.org/abs/2611.34515v1) |
+| 2026-11-29 | Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs | 待翻译 | [arXiv 2611.34505v1](https://arxiv.org/abs/2611.34505v1) |
 | 2026-11-28 | The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy? | 语言知识基准：语言模型知道早期识字的基础吗？ | [arXiv 2611.34823v1](https://arxiv.org/abs/2611.34823v1) |
 | 2026-11-28 | VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models | VulnSafe：测量大型语言模型中的漏洞感知关系安全性 | [arXiv 2611.34819v1](https://arxiv.org/abs/2611.34819v1) |
 | 2026-11-28 | PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank | PersonaFactory：使用合成角色库增强风格用户提示 | [arXiv 2611.34785v1](https://arxiv.org/abs/2611.34785v1) |

@@ -103,7 +103,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:41:59.424237+00:00",
-    "last_complete_end": "2026-11-28T09:51:14.932488+00:00"
+    "last_complete_end": "2026-11-29T09:54:15.643952+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -608,6 +608,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-11-29": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -83504,6 +83513,455 @@
         "2611.33153v1"
       ]
     },
+    "2611.34505": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-11-29T09:54:15.643952+00:00",
+      "paper": {
+        "abstract": "A watermark lets the provider of a language model recognise the text its model wrote, which matters more as generated text becomes hard to tell from human writing: provenance underpins academic integrity, the fight against misinformation and new regulation. Providers have started to watermark the text of their models, and to explain how their watermarks work. Explaining a watermark, however, also tells an attacker how to break it, and there are two ways to do so: reword the text to erase the mark, or learn the mark and copy it onto text the model never wrote. Each attack has been studied on its own. We study an attacker that reads the published design to choose between them: it erases the watermarks that are hard to learn and forges the ones that survive rewording. Against it, every existing watermark we compare fails. We propose KeyedLex, which reads its secret key from the grammar of the previous sentence, which rewording changes little, and whose detector does not need to recover the key exactly. It outperforms every watermark we compare on both models we test, losing about half of its signal where the best alternative loses two thirds, at no extra cost in text quality over the best-known watermarks.",
+        "authors": [
+          "Jon Carmona",
+          "Jon Irureta",
+          "Jon Imaz",
+          "Aizea Lojo",
+          "Juan Martínez-Romo",
+          "Lourdes Araujo"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.CR"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2611.34505v1",
+        "published": "2026-11-25T14:56:55+00:00",
+        "title": "Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs",
+        "updated": "2026-11-25T14:56:55+00:00",
+        "version_id": "2611.34505v1"
+      },
+      "rule_hits": [
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2611.34505v1"
+      ]
+    },
+    "2611.34515": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-11-29T09:54:15.643952+00:00",
+      "paper": {
+        "abstract": "It is commonly accepted that high-level concepts are represented linearly in the representation space of large neural networks. For Large Vision Language Models (LVLMs), finding those interpretable directions in visual representations is important for interpretability. To find them, the classical approach is to train a linear classifier on the representations, but it needs a large amount of labels and only recovers what can be read from the representations, not what the model actually uses. In this paper we start from the following insight: The LLM Decoder of an LVLM is also a classifier whose classes are the possible next tokens. So we use its first-order Taylor expansion as a linear classifier. Hence, we introduce Decoder-as-a-Probe (DaP), which significantly outperforms classical probing and steering baselines especially when training data is sparse. (1) It verbalizes what an LVLM perceives in a given image. (2) It can surgically change the perception of the LVLM about specific attributes (e.g. change only the color, the clothes worn or the action done). Due to its simplicity and data efficiency, we believe DaP can serve as a plug-and-play tool for LVLM research, such as interpretability, hallucination mitigation or instruction tuning.",
+        "authors": [
+          "Adhemar de Senneville",
+          "Xavier Bou",
+          "Jérémy Anger",
+          "Rafael Grompone",
+          "Gabriele Facciolo"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2611.34515v1",
+        "published": "2026-11-25T15:04:57+00:00",
+        "title": "Decoder-as-a-Probe: Verbalizing and Steering Visual Representations in LVLMs",
+        "updated": "2026-11-25T15:04:57+00:00",
+        "version_id": "2611.34515v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_safety",
+        "llm_multimodal",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2611.34515v1"
+      ]
+    },
+    "2611.34521": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-11-29T09:54:15.643952+00:00",
+      "paper": {
+        "abstract": "Video large language models incur substantial inference costs from long visual token sequences. Existing video token compression methods mitigate these costs by exploiting spatial redundancy within frames and temporal redundancy across frames. However, many approaches impose predefined processing orders or fixed allocation ratios for spatial and temporal compression, limiting their ability to adapt to the varying balance of spatiotemporal redundancy across videos. To address this limitation, we propose PURA, a training-free method that prunes visual tokens through unified spatiotemporal redundancy assessment. For each token, PURA constructs spatial and temporal reference candidates and selects the reference with the lowest representation error across the two dimensions. The representation error is combined with token importance to determine each token's removal cost. To avoid the time overhead of removing the lowest-cost token one by one, we introduce Coordinated Pruning, which iteratively groups mutually compatible low-cost removals into batches for simultaneous execution and updates the pruning state after each batch until the target budget is reached. Extensive experiments on three video large language models and five video understanding benchmarks demonstrate that PURA achieves a favorable trade-off between task performance and inference efficiency.",
+        "authors": [
+          "Yuyao Sun",
+          "Hongli Yuan",
+          "Shuang Li",
+          "Tao Deng",
+          "Deqing Wang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2611.34521v1",
+        "published": "2026-11-25T15:08:53+00:00",
+        "title": "PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment",
+        "updated": "2026-11-25T15:08:53+00:00",
+        "version_id": "2611.34521v1"
+      },
+      "rule_hits": [
+        "llm_efficiency",
+        "llm_eval",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2611.34521v1"
+      ]
+    },
+    "2611.34539": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-11-29T09:54:15.643952+00:00",
+      "paper": {
+        "abstract": "Objectives: Patient portal messages provide invaluable information about communication dynamics between patients and healthcare providers, but extracting it manually is labor-intensive. We developed and evaluated EPPC-CARE, an automated framework for identifying communication behaviors together with the supporting text for each classification. Materials and Methods: From 867 messages, we obtained 5,516 reference standard annotations. Each annotation is a triplet of communication-related text (span), a broader communication category (Code), and a specific subcategory (Sub-code). We evaluated EPPC-CARE's identified triplets across six open-weight large language models (LLMs) against supervised fine-tuning and communication-based models such as EPPC-OASIS. We also compared EPPC-CARE with human expert annotations on 100 messages. Results: EPPC-CARE improved performance over EPPC-OASIS across all six models. EPPC-CARE's Triplet F1 improved by 2.90 percentage points on average, with a best score of 64.4%. On the human expert evaluation subset, EPPC-CARE and the human expert showed comparable agreement with the reference standard, with differences favoring EPPC-CARE. Discussion: These findings suggest that identifying triplet components (span, code, subcode) sequentially can improve performance across model families while preserving the supporting text behind each identification. EPPC-CARE links the communication code and subcode with the source text (span), supporting human verification of automated annotations in clinical informatics. EPPC-CARE may therefore make larger-scale studies of patient-provider communication more feasible and provide a foundation for human-in-the-loop annotation workflows. Conclusion: EPPC-CARE offers a more reliable and reviewable approach for automated characterization of communication behaviors in secure patient-provider messaging.",
+        "authors": [
+          "Samah Fodeh",
+          "Sreeraj Ramachandran",
+          "Ganesh Puthiaraju",
+          "Sarah Schellhorn"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2611.34539v1",
+        "published": "2026-11-25T15:21:01+00:00",
+        "title": "EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages",
+        "updated": "2026-11-25T15:21:01+00:00",
+        "version_id": "2611.34539v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_eval",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2611.34539v1"
+      ]
+    },
+    "2611.34575": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-11-29T09:54:15.643952+00:00",
+      "paper": {
+        "abstract": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a range of medical tasks, while scaling model size primarily improves text capabilities rather than multimodal perception, and enabling reasoning modes fails to close this visual gap. To investigate how medical multimodal intelligence scales in practice, we introduce Sage-Med-Preview, a 35B-parameter medical multimodal model with 3B activated parameters, built by combining stage-specific curation over 322.7 million candidate records with a progressive training curriculum spanning medical pretraining, staged supervised fine-tuning, and adaptive reinforcement learning. Across this curriculum, progressive supervised refinement and adaptive reinforcement learning yield consistent stage-wise gains, substantially advancing both specialized visual understanding and medical language capabilities. Evaluated against 77 competing models across 238 clinical tasks spanning 61 public and 13 private multi-center benchmarks in more than 40 modalities, Sage-Med-Preview achieves an average score of 58.26% on the 31 public multimodal benchmarks. It outperforms the state-of-the-art open-source medical model Hulu-Med-235B-A22B at 50.99% and the general scientific model Intern-S2-Preview at 52.24%, and approaches the advanced proprietary model GPT-6.2-Sol across multiple tasks such as comprehensive multimodal understanding, report generation, and visual grounding. Although substantial challenges remain in complex medical reasoning and multi-step clinical workflows, this report provides empirical evidence, actionable data and training recipes, and a rigorous benchmark toward scalable clinical multimodal intelligence.",
+        "authors": [
+          "Sage-Med Team",
+          ":",
+          "Ming Hu",
+          "Cheng Tang",
+          "Wei Li",
+          "Rongbin Li",
+          "Feilong Tang",
+          "Junru Hu",
+          "Hongze Zhu",
+          "Qiujuan Yan",
+          "Huanze Tang",
+          "Shaocong Wei",
+          "Siyuan Yan",
+          "Min Cen",
+          "Zhongxing Xu",
+          "Zhonghua Wang",
+          "Lie Ju",
+          "Zhen Yu",
+          "Wenjie Li",
+          "Shiyan Su",
+          "Jing Hao",
+          "Jingyong Liang",
+          "Diping Song",
+          "Fang Yan",
+          "Chenglong Ma",
+          "Junzhi Ning",
+          "Haochen Xue",
+          "Zanting Ye",
+          "Chenrun Wang",
+          "Jinjie Wei",
+          "Yi Xin",
+          "Jianghan Shen",
+          "Siqi Luo",
+          "Jiyao Liu",
+          "Huidong Xie",
+          "Jun Zhao",
+          "Rulin Zhou",
+          "Longquan Jiang",
+          "Ziyan Huang",
+          "Ying Chen",
+          "Hanxiao Zhang",
+          "Junyang Wu",
+          "Mouxiao Bian",
+          "Jiashi Lin",
+          "Chenyu Wang",
+          "Qi Qin",
+          "Jie Huang",
+          "Yiling Zhou",
+          "Jiawei Chen",
+          "Kefan Wang",
+          "Jingjing Hua",
+          "Yaoyu Liu",
+          "Huihui Xu",
+          "Tianbin Li",
+          "Jin Ye",
+          "Ziyang Chen",
+          "Shujian Gao",
+          "Zilin Lu",
+          "Jiangtao Yan",
+          "Changkai Ji",
+          "Wenhao Tang",
+          "Xinyi Zeng",
+          "Yuxing Chen",
+          "Hongwei Yang",
+          "Rongzhao Zhang",
+          "Jinru Ding",
+          "Yingcheng Wu",
+          "Zhenfei Yin",
+          "Jinzhe Li",
+          "Lu Lu",
+          "Yun Zhong",
+          "Zhishan Lin",
+          "Bingli Wang",
+          "Xiaohan Ren",
+          "Jianmin Qian",
+          "Penghao Zhao",
+          "Zhongbo Tian",
+          "Zhenbang Zhou",
+          "Peiling Dai",
+          "Mengjing Zhao",
+          "Jingyu Zheng",
+          "Pinan Liu",
+          "Shiwei Li",
+          "Victoria Mar",
+          "Cristina Vico-Alonso",
+          "Qiang Wu",
+          "Xianming Liu",
+          "Lingtong Huang",
+          "Dili Song",
+          "Minghui Zhang",
+          "Wenlong Zhang",
+          "Qipeng Guo",
+          "Yuqiang Li",
+          "Nanqing Dong",
+          "Yun Gu",
+          "Qi Duan",
+          "Hongliang Ren",
+          "Hongming Shan",
+          "Yin Xie",
+          "Xiang An",
+          "Benyou Wang",
+          "Yueming Su",
+          "Yefeng Zheng",
+          "Zongyuan Ge",
+          "Chun-Mei Feng",
+          "Jie Xu",
+          "Yu Qiao",
+          "Junjun He",
+          "Yirong Chen"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2611.34575v1",
+        "published": "2026-11-25T15:39:45+00:00",
+        "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+        "updated": "2026-11-25T15:39:45+00:00",
+        "version_id": "2611.34575v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_eval",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2611.34575v1"
+      ]
+    },
+    "2611.34598": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-11-29T09:54:15.643952+00:00",
+      "paper": {
+        "abstract": "The severe susceptibility of multimodal large language models (MLLMs) to hallucinations poses a critical threat to their reliability, making a rigorous evaluation framework indispensable. However, existing evaluation pipelines largely rely on predefined test items, suffering from high construction costs, rapid obsolescence as MLLMs evolve, and ineffectiveness in probing model-specific weaknesses. To address these limitations, we propose SEAM, a self-evolving and adaptive probing framework for automatic MLLM hallucination evaluation. Specifically, SEAM introduces a composable Hallucination Probe Construction Library comprising ten hallucination-probing skills, three elicitation wrappers, and five question formats. Building on this library, SEAM establishes a dual-loop framework. In the inner loop (adaptive probing), skill-guided visual analysis, question composition, and hierarchical quality verification are coordinated with verifier and target-response feedback to refine test items and uncover model-specific hallucinations. In the outer loop (skill evolution), a skill updater distills historical probing trajectories into localized, reusable rule updates, which undergo held-out validation and are frozen before testing. Driven by these innovative structural designs, SEAM establishes an automated and self-evolving evaluation paradigm. Experiments across four target MLLMs and ten hallucination types demonstrate that SEAM substantially outperforms representative static benchmarks, achieving an 89.2\\% relative improvement in mean valid hallucination discovery rate across 12 matched comparisons.",
+        "authors": [
+          "Shiyu Zhang",
+          "Zengyi Wo",
+          "Yuming Liao",
+          "Ran He",
+          "Caifeng Shan",
+          "Yanbo Fan"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2611.34598v1",
+        "published": "2026-11-25T15:57:12+00:00",
+        "title": "SEAM: A Self-Evolving and Adaptive Probing Framework for Automatic MLLM Hallucination Evaluation",
+        "updated": "2026-11-25T15:57:12+00:00",
+        "version_id": "2611.34598v1"
+      },
+      "rule_hits": [
+        "llm_safety",
+        "llm_multimodal",
+        "llm_eval",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2611.34598v1"
+      ]
+    },
+    "2611.34612": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-11-29T09:54:15.643952+00:00",
+      "paper": {
+        "abstract": "Recent work on Weight-Space Programming uses LLMs to edit neural weights with forward passes only, conflating LLM scripting with the underlying algebra of forward-only editing. We show that for core structured editing regimes, an LLM optimizer is unnecessary, and introduce Forward Weight-Space Programming (FWSP): a deterministic pipeline combining probing, localization, stratified operators (O1-O4), automatic blind routing (83.3% vs. 33.3% for a 27B LLM with the same tool library), and paired verification with zero additional per-token computation. For reasoning LLMs, we propose Protected FisherGate, a closed-form covariance-whitened readout edit orthogonal to normal-reasoning states: on DeepSeek-R1-0528-8B, a single frozen math-calibrated patch achieves 84.2% HumanEval pass@1 (1K budget; 75.4 +/- 9.4% across 3/5 Stage-4-passing subsets), beating 512-token-reserved budget forcing by +14.6 pp (-23.4% tokens) while transferring across HF-to-vLLM backends on full GSM8K and MATH-500. Across five modalities and thirteen models (50K to 27B dense and FP8 MoE), we further prove and verify two operator boundaries, subspace entanglement and frozen representation span, where FWSP-localized LoRA bridges forward-only and gradient adaptation.",
+        "authors": [
+          "Lin Yao"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2611.34612v1",
+        "published": "2026-11-25T16:01:05+00:00",
+        "title": "Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries",
+        "updated": "2026-11-25T16:01:05+00:00",
+        "version_id": "2611.34612v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_efficiency",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2611.34612v1"
+      ]
+    },
+    "2611.34623": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-11-29T09:54:15.643952+00:00",
+      "paper": {
+        "abstract": "Large language models are mainly delivered as cloud services, in which the assets of different principals are coupled within a single service pipeline, while the related security research is scattered across several fields with differing threat models. This paper systematizes this research from a service perspective. We decompose Model-as-a-Service (MaaS) into a five-layer stack and five trust boundaries, define six adversary classes and six security goals, use them to code 120 studies, and evaluate 50 defenses under a unified set of criteria. The results show that 44.2% of the studies concentrate on behavioral integrity, while service integrity, availability and cost, and accountability together account for only 13.3%. Defenses are evaluated on production services at less than half the rate of attacks, and none of the cryptographic or hardware mechanisms that protect against the provider can be adopted unilaterally by customers. Finally, we propose a research agenda by comparison with current standards and regulations.",
+        "authors": [
+          "Jianming Zhou",
+          "Yang Luo",
+          "Guangpu Chen",
+          "Zhaoyu Chen",
+          "Yifeng Gao",
+          "Qingni Shen",
+          "Zhonghai Wu"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2611.34623v1",
+        "published": "2026-11-25T16:11:04+00:00",
+        "title": "From Models to Services: Systematizing Security Assurance for Model-as-a-Service",
+        "updated": "2026-11-25T16:11:04+00:00",
+        "version_id": "2611.34623v1"
+      },
+      "rule_hits": [
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2611.34623v1"
+      ]
+    },
+    "2611.34635": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-11-29T09:54:15.643952+00:00",
+      "paper": {
+        "abstract": "Large pretrained language models provide capable policies for interactive tasks, but how much model capacity is necessary for a specialized language agent? We introduce ZeroHero, a framework for training small language agents (SLAs) from scratch. In each environment, a large language model acts as the expert, and we collect its successful trajectories. We pretrain each SLA, which has fewer than 50 million parameters, to predict the expert's responses given the interaction history. We then post-train the agent on its own interactions using proximal policy optimization (PPO). During post-training, reasoning alignment supplements environment rewards with expert supervision on the language the agent generates alongside its actions. We evaluate the agents in three multistep environments where acting requires both understanding and generating language. In Crafter, agents interpret textual observations and generate reasoning before acting. In WebShop, they translate shopping instructions into search queries. In Alfworld-Dialogue, they ask clarifying questions and use the answers to guide household actions. The agents approach expert performance on WebShop and surpass their respective demonstration experts on Crafter training rollouts and held-out Alfworld-Dialogue tasks. An interactive demo is available at https://zoyav.github.io/-ZoyaV-zerohero-demo.",
+        "authors": [
+          "Nikita Sorokin",
+          "Zoya Volovikova",
+          "Alexey Skrynnik",
+          "Aleksandr Panov"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2611.34635v1",
+        "published": "2026-11-25T16:20:13+00:00",
+        "title": "ZeroHero: Training Small Language Agents from Scratch",
+        "updated": "2026-11-25T16:20:13+00:00",
+        "version_id": "2611.34635v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_agent",
+        "llm_safety",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2611.34635v1"
+      ]
+    },
+    "2611.34656": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-11-29T09:54:15.643952+00:00",
+      "paper": {
+        "abstract": "Reinforcement learning has achieved remarkable success in sequential decision-making, but learning effective policies often requires substantial interaction experience. Model-based reinforcement learning alleviates this dependence by leveraging world models, which are typically used to support planning or policy optimization. In this paper, we investigate an alternative paradigm in which autonomous LLM-based coding agents directly synthesize control policies by reasoning over readable world models. By examining environment source code, these agents translate environmental knowledge into executable decision rules and iteratively refine their policies using online feedback or offline data, without task-specific RL training. Experiments across diverse decision-making benchmarks show that synthesized policies match or outperform conventional RL methods while requiring substantially less experience. Further analyses reveal interpretable decision rules and how they evolve through feedback-driven refinement. Comparisons with policies generated without source code access and experiments under challenging conditions further demonstrate the benefits of readable world models. These findings suggest that direct policy synthesis can reduce reliance on trial and error, challenging the necessity of task-specific RL training.",
+        "authors": [
+          "Mingchao Zhang",
+          "Miduo Cui",
+          "Kangze He",
+          "Yuanjun Li",
+          "Dapeng Li",
+          "Ce Zhang",
+          "Chuanchen Luo",
+          "Xue Yan",
+          "Mingzhe Xing",
+          "Zhumin Chen",
+          "Hangyu Mao",
+          "Bin Zhang",
+          "Zhiwei Xu"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.MA"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2611.34656v1",
+        "published": "2026-11-25T16:29:37+00:00",
+        "title": "Do We Still Need Reinforcement Learning When We Can Read the World Model?",
+        "updated": "2026-11-25T16:29:37+00:00",
+        "version_id": "2611.34656v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_agent",
+        "llm_eval",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2611.34656v1"
+      ]
+    },
     "2611.34667": {
       "attempts": {
         "selection": 1,
@@ -86359,10 +86817,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "6503a95a9da1882f825679ee6caef18ec828924649f92acbd5d22a49162bbad5",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-11-29",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261129T095415Z-3798116c",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-11-29T09:54:00+00:00",
+          "seen": 159,
+          "start": "2026-11-22T09:54:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-11-29T09:54:15.643952+00:00",
       "window": {
         "end": "2026-11-29T09:54:15.643952+00:00",
