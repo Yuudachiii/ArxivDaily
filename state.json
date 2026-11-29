@@ -84224,11 +84224,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-11-29T09:54:15.643952+00:00",
-        "run_id": "20261129T095415Z-3798116c",
-        "stage": "translation"
+      "title_zh": "ZeroHero：从头开始训练小语言代理",
+      "translation": {
+        "abstract_zh": "大型预训练语言模型为交互式任务提供了有效的策略，但专门的语言代理需要多少模型容量？我们介绍 ZeroHero，一个从头开始训练小语言代理 (SLA) 的框架。在每个环境中，大型语言模型都充当专家，我们收集其成功轨迹。我们对每个 SLA（其参数少于 5000 万个）进行预训练，以根据交互历史预测专家的响应。然后，我们使用近端策略优化（PPO）对代理自身的交互进行后训练。在训练后，推理对齐通过专家对代理生成的语言及其行为的监督来补充环境奖励。我们在三个多步骤环境中评估智能体，其中行动需要理解和生成语言。在 Crafter 中，智能体在行动之前解释文本观察并生成推理。在网上商店中，他们将购物指令翻译成搜索查询。在空中世界对话中，他们提出澄清问题并利用答案来指导家庭行动。特工们在 WebShop 上的表现接近专家，并在 Crafter 培训和 Alfworld 对话任务方面超越了各自的演示专家。交互式演示位于 https://zoyav.github.io/-ZoyaV-zerohero-demo。",
+        "title_zh": "ZeroHero：从头开始训练小语言代理"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2611.34635v1"
       ]
