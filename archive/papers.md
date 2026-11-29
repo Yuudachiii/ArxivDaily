@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-11-29 | Do We Still Need Reinforcement Learning When We Can Read the World Model? | 当我们能读懂世界模型时，我们还需要强化学习吗？ | [arXiv 2611.34656v1](https://arxiv.org/abs/2611.34656v1) |
 | 2026-11-29 | ZeroHero: Training Small Language Agents from Scratch | ZeroHero：从头开始训练小语言代理 | [arXiv 2611.34635v1](https://arxiv.org/abs/2611.34635v1) |
-| 2026-11-29 | From Models to Services: Systematizing Security Assurance for Model-as-a-Service | 待翻译 | [arXiv 2611.34623v1](https://arxiv.org/abs/2611.34623v1) |
+| 2026-11-29 | From Models to Services: Systematizing Security Assurance for Model-as-a-Service | 从模型到服务：模型即服务的系统化安全保障 | [arXiv 2611.34623v1](https://arxiv.org/abs/2611.34623v1) |
 | 2026-11-29 | Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries | 待翻译 | [arXiv 2611.34612v1](https://arxiv.org/abs/2611.34612v1) |
 | 2026-11-29 | SEAM: A Self-Evolving and Adaptive Probing Framework for Automatic MLLM Hallucination Evaluation | 待翻译 | [arXiv 2611.34598v1](https://arxiv.org/abs/2611.34598v1) |
 | 2026-11-29 | Sage-Med: Scaling Medical Multimodal Intelligence | 待翻译 | [arXiv 2611.34575v1](https://arxiv.org/abs/2611.34575v1) |
