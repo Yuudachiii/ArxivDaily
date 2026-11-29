@@ -10612,8 +10612,15 @@
       "content_hash": "19c7edf3e8b3a9419e395f526cd862e3ee9ad68923d2b915cc6a262709719ba3",
       "created_at": "2026-11-29T09:54:15.643952+00:00",
       "day": "2026-11-29",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "71720384",
+        "status": "confirmed"
+      },
       "digest_id": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "empty": false,
+      "finished_at": "2026-11-29T09:56:54.384843+00:00",
       "items": [
         {
           "modules": [
@@ -11152,7 +11159,7 @@
       },
       "run_id": "20261129T095415Z-3798116c",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -84085,7 +84092,6 @@
       ]
     },
     "2611.34505": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -84113,7 +84119,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -84141,7 +84147,6 @@
         "updated": "2026-11-25T14:56:55+00:00",
         "version_id": "2611.34505v1"
       },
-      "pending_digest": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -84157,7 +84162,7 @@
       "rule_hits": [
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "了解设计，选择攻击：法学硕士的句子键控水印",
       "translation": {
         "abstract_zh": "水印可以让语言模型的提供者识别其模型编写的文本，这更重要，因为生成的文本很难与人类书写区分开来：出处支撑着学术诚信、打击错误信息和新监管。提供商已开始在其模型的文本上添加水印，并解释其水印的工作原理。然而，解释水印也告诉攻击者如何破解它，有两种方法可以做到这一点：重写文本以删除该标记，或者学习该标记并将其复制到模型从未编写过的文本上。每个攻击都经过单独研究。我们研究了一个攻击者，该攻击者阅读已发布的设计并在它们之间进行选择：它删除了难以学习的水印，并伪造了能够在改写后幸存下来的水印。与它相比，我们比较的每个现有水印都失败了。我们提出了 KeyedLex，它从前一句话的语法中读取其秘密密钥，其改写变化很小，并且其检测器不需要准确地恢复密钥。它优于我们在测试的两个模型上比较的每个水印，丢失了大约一半的信号，而最佳替代方案丢失了三分之二，并且与最著名的水印相比，文本质量没有额外的成本。",
@@ -84170,7 +84175,6 @@
       ]
     },
     "2611.34515": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -84198,7 +84202,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -84224,7 +84228,6 @@
         "updated": "2026-11-25T15:04:57+00:00",
         "version_id": "2611.34515v1"
       },
-      "pending_digest": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -84246,7 +84249,7 @@
         "llm_multimodal",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "解码器作为探针：LVLM 中的语言化和引导视觉表示",
       "translation": {
         "abstract_zh": "人们普遍认为，高级概念在大型神经网络的表示空间中是线性表示的。对于大视觉语言模型 (LVLM)，在视觉表示中找到那些可解释的方向对于可解释性非常重要。为了找到它们，经典的方法是在表示上训练线性分类器，但它需要大量标签，并且只能恢复可以从表示中读取的内容，而不是模型实际使用的内容。在本文中，我们从以下见解开始：LVLM 的 LLM 解码器也是一个分类器，其类别是可能的下一个标记。所以我们用它的一阶泰勒展开作为线性分类器。因此，我们引入了解码器作为探针（DaP），它的性能显着优于经典的探测和引导基线，尤其是在训练数据稀疏的情况下。 (1) 它用语言表达了 LVLM 在给定图像中感知到的内容。 (2) 它可以通过外科手术改变 LVLM 对特定属性的看法（例如仅改变颜色、穿的衣服或所做的动作）。由于其简单性和数据效率，我们相信 DaP 可以作为 LVLM 研究的即插即用工具，例如可解释性、幻觉缓解或指令调整。",
@@ -84259,7 +84262,6 @@
       ]
     },
     "2611.34521": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -84287,7 +84289,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -84314,7 +84316,6 @@
         "updated": "2026-11-25T15:08:53+00:00",
         "version_id": "2611.34521v1"
       },
-      "pending_digest": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -84334,7 +84335,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "PURA：通过统一时空冗余评估进行视频令牌修剪",
       "translation": {
         "abstract_zh": "视频大语言模型会因长视觉标记序列而产生大量推理成本。现有的视频令牌压缩方法通过利用帧内的空间冗余和帧间的时间冗余来减轻这些成本。然而，许多方法对空间和时间压缩强加预定义的处理顺序或固定的分配比，限制了它们适应视频间时空冗余的变化平衡的能力。为了解决这个限制，我们提出了 PURA，一种无需训练的方法，通过统一的时空冗余评估来修剪视觉标记。对于每个标记，PURA 构建空间和时间参考候选，并选择在两个维度上具有最低表示误差的参考。表示误差与令牌重要性相结合来确定每个令牌的移除成本。为了避免逐一删除成本最低的令牌的时间开销，我们引入了协调剪枝，它将相互兼容的低成本删除迭代分组为批次以同时执行，并在每批后更新剪枝状态，直到达到目标预算。对三个视频大语言模型和五个视频理解基准的大量实验表明，PURA 在任务性能和推理效率之间实现了有利的权衡。",
@@ -84347,7 +84348,6 @@
       ]
     },
     "2611.34539": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -84375,7 +84375,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -84401,7 +84401,6 @@
         "updated": "2026-11-25T15:21:01+00:00",
         "version_id": "2611.34539v1"
       },
-      "pending_digest": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -84421,7 +84420,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "EPPC-CARE：安全患者-提供者消息中通信行为的分阶段分层注释",
       "translation": {
         "abstract_zh": "目标：患者门户消息提供了有关患者和医疗保健提供者之间的沟通动态的宝贵信息，但手动提取这些信息是劳动密集型的。我们开发并评估了 EPPC-CARE，这是一个用于识别通信行为以及每个分类的支持文本的自动化框架。材料和方法：从 867 条消息中，我们获得了 5,516 个参考标准注释。每个注释都是与通信相关的文本（跨度）、更广泛的通信类别（代码）和特定子类别（子代码）的三元组。我们针对 EPPC-OASIS 等监督微调和基于通信的模型，评估了 EPPC-CARE 在六个开放权重大语言模型 (LLM) 中识别的三元组。我们还将 EPPC-CARE 与人类专家对 100 条消息的注释进行了比较。结果：EPPC-CARE 的所有六种模型的性能均优于 EPPC-OASIS。 EPPC-CARE的Triplet F1平均提高了2.90个百分点，最好成绩为64.4%。在人类专家评估子集上，EPPC-CARE 和人类专家与参考标准表现出相当的一致性，但差异有利于 EPPC-CARE。讨论：这些发现表明，顺序识别三元组组件（跨度、代码、子代码）可以提高模型系列的性能，同时保留每个识别背后的支持文本。 EPPC-CARE 将通信代码和子代码与源文本（跨度）链接起来，支持临床信息学中自动注释的人工验证。因此，EPPC-CARE 可能会使更大规模的患者与提供者沟通研究变得更加可行，并为人机交互注释工作流程奠定基础。结论：EPPC-CARE 提供了一种更可靠且可审查的方法，用于自动表征安全的患者-提供者消息传递中的通信行为。",
@@ -84434,7 +84433,6 @@
       ]
     },
     "2611.34575": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -84462,7 +84460,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -84593,7 +84591,6 @@
         "updated": "2026-11-25T15:39:45+00:00",
         "version_id": "2611.34575v1"
       },
-      "pending_digest": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -84615,7 +84612,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "Sage-Med：扩展医疗多模式智能",
       "translation": {
         "abstract_zh": "为医学多模式大语言模型（MLLM）建立有效的缩放法则仍然是一个持久且根本的挑战。我们的系统评估表明，现有的医学 MLLM 在一系列医疗任务中往往表现不佳，而缩放模型大小主要提高文本能力而不是多模态感知，并且启用推理模式无法缩小这种视觉差距。为了研究医疗多模态智能在实践中如何扩展，我们引入了 Sage-Med-Preview，这是一种具有 3B 个激活参数的 35B 参数医疗多模态模型，该模型是通过将超过 3.227 亿条候选记录的特定阶段管理与涵盖医疗预训练、分阶段监督微调和自适应强化学习的渐进式培训课程相结合而构建的。在整个课程中，渐进式监督细化和适应性强化学习产生了一致的阶段性收益，大大提高了专业视觉理解和医学语言能力。 Sage-Med-Preview 针对涵盖 61 个公共和 13 个私人多中心基准、40 多种模式的 238 项临床任务的 77 个竞争模型进行了评估，在 31 个公共多模式基准上获得了 58.26% 的平均分数。它的性能优于最先进的开源医学模型 Hulu-Med-235B-A22B（50.99%）和通用科学模型 Intern-S2-Preview（52.24%），并且在综合多模态理解、报告生成和视觉基础等多个任务上接近先进的专有模型 GPT-6.2-Sol。尽管复杂的医学推理和多步骤临床工作流程仍然存在重大挑战，但本报告提供了经验证据、可操作的数据和培训方案，以及可扩展的临床多模式智能的严格基准。",
@@ -84628,7 +84625,6 @@
       ]
     },
     "2611.34598": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -84656,7 +84652,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -84683,7 +84679,6 @@
         "updated": "2026-11-25T15:57:12+00:00",
         "version_id": "2611.34598v1"
       },
-      "pending_digest": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -84705,7 +84700,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "SEAM：用于自动 MLLM 幻觉评估的自我进化和自适应探测框架",
       "translation": {
         "abstract_zh": "多模态大语言模型（MLLM）对幻觉的严重敏感性对其可靠性构成了严重威胁，因此严格的评估框架必不可少。然而，现有的评估流程很大程度上依赖于预定义的测试项目，存在建设成本高、随着 MLLM 发展而快速过时以及探测模型特定弱点的效率低下等问题。为了解决这些限制，我们提出了 SEAM，这是一种用于自动 MLLM 幻觉评估的自我进化和自适应探测框架。具体来说，SEAM 引入了一个可组合的幻觉探测构建库，其中包含十种幻觉探测技能、三个启发包装器和五种问题格式。在此库的基础上，SEAM 建立了一个双循环框架。在内循环（自适应探测）中，技能引导的视觉分析、问题构成和分层质量验证与验证者和目标响应反馈相协调，以细化测试项目并发现特定于模型的幻觉。在外循环（技能进化）中，技能更新器将历史探测轨迹提炼为本地化、可重用的规则更新，这些规则更新经过保留验证并在测试前冻结。在这些创新结构设计的驱动下，SEAM 建立了自动化、自我进化的评估范式。针对 4 个目标 MLLM 和 10 种幻觉类型的实验表明，SEAM 的性能显着优于代表性静态基准，在 12 次匹配比较中，平均有效幻觉发现率相对提高了 89.2%。",
@@ -84718,7 +84713,6 @@
       ]
     },
     "2611.34612": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -84746,7 +84740,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -84768,7 +84762,6 @@
         "updated": "2026-11-25T16:01:05+00:00",
         "version_id": "2611.34612v1"
       },
-      "pending_digest": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -84788,7 +84781,7 @@
         "llm_efficiency",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "我们真的需要法学硕士来进行权重空间编程吗？确定性仅前向范式及其能力边界",
       "translation": {
         "abstract_zh": "最近关于权重空间编程的工作使用 LLM 来编辑仅前向传递的神经权重，将 LLM 脚本与仅前向编辑的基础代数混为一谈。我们证明，对于核心结构化编辑机制，LLM 优化器是不必要的，并引入前向权重空间编程 (FWSP)：结合探测、本地化、分层运算符 (O1-O4)、自动盲路由（使用相同工具库的 27B LLM 为 83.3% 与 33.3%）的确定性管道，以及零额外每个令牌计算的配对验证。对于推理 LLM，我们提出了 Protected FisherGate，这是一种与正常推理状态正交的封闭形式协方差白化读数编辑：在 DeepSeek-R1-0528-8B 上，单个冻结数学校准补丁实现了 84.2% HumanEval pass@1（1K 预算；在 3/5 Stage-4-passing 子集中为 75.4 +/- 9.4%），击败了在完整的 GSM8K 和 MATH-500 上跨 HF 到 vLLM 后端传输时，512 个代币预留预算强制增加 +14.6 个百分点（-23.4% 代币）。在五种模式和十三种模型（50K 到 27B 密集和 FP8 MoE）中，我们进一步证明和验证了两个算子边界、子空间纠缠和冻结表示跨度，其中 FWSP 本地化 LoRA 桥接了仅前向和梯度适应。",
@@ -84801,7 +84794,6 @@
       ]
     },
     "2611.34623": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -84829,7 +84821,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -84858,7 +84850,6 @@
         "updated": "2026-11-25T16:11:04+00:00",
         "version_id": "2611.34623v1"
       },
-      "pending_digest": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -84874,7 +84865,7 @@
       "rule_hits": [
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "从模型到服务：模型即服务的系统化安全保障",
       "translation": {
         "abstract_zh": "大型语言模型主要以云服务的形式提供，其中不同主体的资产耦合在单个服务管道中，而相关的安全研究分散在具有不同威胁模型的多个领域。本文从服务角度系统化了这项研究。我们将模型即服务 (MaaS) 分解为五层堆栈和五个信任边界，定义六个对手类别和六个安全目标，使用它们编码 120 项研究，并在一组统一的标准下评估 50 种防御措施。结果显示，44.2%的研究集中在行为完整性，而服务完整性、可用性和成本以及问责制合计只占13.3%。对生产服务进行防御评估的速度低于攻击率的一半，并且客户不能单方面采用任何针对提供商的加密或硬件机制。最后，我们通过与现行标准和法规的比较提出了研究议程。",
@@ -84887,7 +84878,6 @@
       ]
     },
     "2611.34635": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -84915,7 +84905,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -84940,7 +84930,6 @@
         "updated": "2026-11-25T16:20:13+00:00",
         "version_id": "2611.34635v1"
       },
-      "pending_digest": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -84964,7 +84953,7 @@
         "llm_safety",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "ZeroHero：从头开始训练小语言代理",
       "translation": {
         "abstract_zh": "大型预训练语言模型为交互式任务提供了有效的策略，但专门的语言代理需要多少模型容量？我们介绍 ZeroHero，一个从头开始训练小语言代理 (SLA) 的框架。在每个环境中，大型语言模型都充当专家，我们收集其成功轨迹。我们对每个 SLA（其参数少于 5000 万个）进行预训练，以根据交互历史预测专家的响应。然后，我们使用近端策略优化（PPO）对代理自身的交互进行后训练。在训练后，推理对齐通过专家对代理生成的语言及其行为的监督来补充环境奖励。我们在三个多步骤环境中评估智能体，其中行动需要理解和生成语言。在 Crafter 中，智能体在行动之前解释文本观察并生成推理。在网上商店中，他们将购物指令翻译成搜索查询。在空中世界对话中，他们提出澄清问题并利用答案来指导家庭行动。特工们在 WebShop 上的表现接近专家，并在 Crafter 培训和 Alfworld 对话任务方面超越了各自的演示专家。交互式演示位于 https://zoyav.github.io/-ZoyaV-zerohero-demo。",
@@ -84977,7 +84966,6 @@
       ]
     },
     "2611.34656": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -85005,7 +84993,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -85041,7 +85029,6 @@
         "updated": "2026-11-25T16:29:37+00:00",
         "version_id": "2611.34656v1"
       },
-      "pending_digest": "20261129T095415Z-3798116c-19c7edf3e8b3",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -85063,7 +85050,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "当我们能读懂世界模型时，我们还需要强化学习吗？",
       "translation": {
         "abstract_zh": "强化学习在顺序决策方面取得了显着的成功，但学习有效的策略往往需要大量的交互经验。基于模型的强化学习通过利用世界模型来减轻这种依赖性，世界模型通常用于支持规划或策略优化。在本文中，我们研究了一种替代范式，其中基于 LLM 的自主编码代理通过对可读世界模型进行推理来直接合成控制策略。通过检查环境源代码，这些代理将环境知识转化为可执行的决策规则，并使用在线反馈或离线数据迭代地完善其策略，而无需针对特定任务的强化学习训练。跨不同决策基准的实验表明，综合策略与传统的强化学习方法相匹配或优于传统的强化学习方法，同时需要的经验要少得多。进一步的分析揭示了可解释的决策规则以及它们如何通过反馈驱动的改进而演变。与无需访问源代码而生成的策略以及在具有挑战性的条件下进行的实验的比较进一步证明了可读世界模型的好处。这些发现表明，直接策略综合可以减少对试错的依赖，挑战特定任务强化学习训练的必要性。",
