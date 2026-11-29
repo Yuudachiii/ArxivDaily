@@ -84160,7 +84160,8 @@
     },
     "2611.34635": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "6503a95a9da1882f825679ee6caef18ec828924649f92acbd5d22a49162bbad5",
       "decision": {
@@ -84223,6 +84224,11 @@
         "llm_core"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-11-29T09:54:15.643952+00:00",
+        "run_id": "20261129T095415Z-3798116c",
+        "stage": "translation"
+      },
       "versions": [
         "2611.34635v1"
       ]
