@@ -12,7 +12,7 @@
 | 2026-11-29 | Sage-Med: Scaling Medical Multimodal Intelligence | Sage-Med：扩展医疗多模式智能 | [arXiv 2611.34575v1](https://arxiv.org/abs/2611.34575v1) |
 | 2026-11-29 | EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages | EPPC-CARE：安全患者-提供者消息中通信行为的分阶段分层注释 | [arXiv 2611.34539v1](https://arxiv.org/abs/2611.34539v1) |
 | 2026-11-29 | PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment | PURA：通过统一时空冗余评估进行视频令牌修剪 | [arXiv 2611.34521v1](https://arxiv.org/abs/2611.34521v1) |
-| 2026-11-29 | Decoder-as-a-Probe: Verbalizing and Steering Visual Representations in LVLMs | 待翻译 | [arXiv 2611.34515v1](https://arxiv.org/abs/2611.34515v1) |
+| 2026-11-29 | Decoder-as-a-Probe: Verbalizing and Steering Visual Representations in LVLMs | 解码器作为探针：LVLM 中的语言化和引导视觉表示 | [arXiv 2611.34515v1](https://arxiv.org/abs/2611.34515v1) |
 | 2026-11-29 | Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs | 待翻译 | [arXiv 2611.34505v1](https://arxiv.org/abs/2611.34505v1) |
 | 2026-11-28 | The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy? | 语言知识基准：语言模型知道早期识字的基础吗？ | [arXiv 2611.34823v1](https://arxiv.org/abs/2611.34823v1) |
 | 2026-11-28 | VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models | VulnSafe：测量大型语言模型中的漏洞感知关系安全性 | [arXiv 2611.34819v1](https://arxiv.org/abs/2611.34819v1) |
