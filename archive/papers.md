@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-11-29 | Do We Still Need Reinforcement Learning When We Can Read the World Model? | 待翻译 | [arXiv 2611.34656v1](https://arxiv.org/abs/2611.34656v1) |
+| 2026-11-29 | Do We Still Need Reinforcement Learning When We Can Read the World Model? | 当我们能读懂世界模型时，我们还需要强化学习吗？ | [arXiv 2611.34656v1](https://arxiv.org/abs/2611.34656v1) |
 | 2026-11-29 | ZeroHero: Training Small Language Agents from Scratch | 待翻译 | [arXiv 2611.34635v1](https://arxiv.org/abs/2611.34635v1) |
 | 2026-11-29 | From Models to Services: Systematizing Security Assurance for Model-as-a-Service | 待翻译 | [arXiv 2611.34623v1](https://arxiv.org/abs/2611.34623v1) |
 | 2026-11-29 | Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries | 待翻译 | [arXiv 2611.34612v1](https://arxiv.org/abs/2611.34612v1) |
