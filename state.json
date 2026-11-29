@@ -80975,7 +80975,9 @@
       ]
     },
     "2611.34700": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-29T09:54:18.385745+00:00",
@@ -81006,6 +81008,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-11-29T09:54:18.385745+00:00",
+        "run_id": "20261129T095418Z-456824a9",
+        "stage": "selection"
+      },
       "versions": [
         "2611.34700v1"
       ]
