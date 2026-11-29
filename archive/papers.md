@@ -8,7 +8,7 @@
 | 2026-11-29 | ZeroHero: Training Small Language Agents from Scratch | ZeroHero：从头开始训练小语言代理 | [arXiv 2611.34635v1](https://arxiv.org/abs/2611.34635v1) |
 | 2026-11-29 | From Models to Services: Systematizing Security Assurance for Model-as-a-Service | 从模型到服务：模型即服务的系统化安全保障 | [arXiv 2611.34623v1](https://arxiv.org/abs/2611.34623v1) |
 | 2026-11-29 | Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries | 我们真的需要法学硕士来进行权重空间编程吗？确定性仅前向范式及其能力边界 | [arXiv 2611.34612v1](https://arxiv.org/abs/2611.34612v1) |
-| 2026-11-29 | SEAM: A Self-Evolving and Adaptive Probing Framework for Automatic MLLM Hallucination Evaluation | 待翻译 | [arXiv 2611.34598v1](https://arxiv.org/abs/2611.34598v1) |
+| 2026-11-29 | SEAM: A Self-Evolving and Adaptive Probing Framework for Automatic MLLM Hallucination Evaluation | SEAM：用于自动 MLLM 幻觉评估的自我进化和自适应探测框架 | [arXiv 2611.34598v1](https://arxiv.org/abs/2611.34598v1) |
 | 2026-11-29 | Sage-Med: Scaling Medical Multimodal Intelligence | 待翻译 | [arXiv 2611.34575v1](https://arxiv.org/abs/2611.34575v1) |
 | 2026-11-29 | EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages | 待翻译 | [arXiv 2611.34539v1](https://arxiv.org/abs/2611.34539v1) |
 | 2026-11-29 | PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment | 待翻译 | [arXiv 2611.34521v1](https://arxiv.org/abs/2611.34521v1) |
