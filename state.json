@@ -86776,7 +86776,9 @@
       ]
     },
     "2611.37839": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T11:09:58.218900+00:00",
@@ -86804,6 +86806,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-11-30T11:09:58.218900+00:00",
+        "run_id": "20261130T110958Z-fa1e80fa",
+        "stage": "selection"
+      },
       "versions": [
         "2611.37839v1"
       ]
