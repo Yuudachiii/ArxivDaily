@@ -83412,11 +83412,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-11-30T11:09:57.867010+00:00",
-        "run_id": "20261130T110957Z-a9deb2e6",
-        "stage": "translation"
+      "title_zh": "监控激活以实现网络滥用的实时检测",
+      "translation": {
+        "abstract_zh": "一个帮助防御者保护系统的大型语言模型（LLM）也可能辅助试图入侵系统的用户。为了防止LLM被有害地滥用，可以使用监控器来识别用户何时开始滥用LLM，以及LLM何时开始提供有害的帮助。然而，使用第二个LLM来检查智能代理交互的每一步，会增加显著的推理成本和延迟，这常常使其不切实际。我们推出了Iris Cyber Probe（ICP），这是一个小型循环分类器，它在每个token处读取部署模型的激活信息。我们在Beam-501B-A23B上训练ICP，使用了超过一百万个带标签的智能代理行为片段，这些数据源自自动红队测试和供应商，其中标签标识有害的用户请求和模型帮助。ICP在有害测试片段上的检测率为93.1%，而经过校准以标记最多5%的良性验证片段时，Kimi K3文本监控器的检测率为72.7%。为了实际的实时使用，我们将ICP集成到vLLM和SGLang中。使用SGLang，我们测量当探针在一个额外的 GPU 上运行时，在 64 个并发用户下，输出吞吐量仅减少 0.6%。",
+        "title_zh": "监控激活以实现网络滥用的实时检测"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2611.37857v1"
       ]
