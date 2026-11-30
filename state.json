@@ -103,6 +103,10 @@
     "20261129T095418Z-456824a9-a45f3efe2750": {
       "attempts": 1,
       "created_at": "2026-11-29T09:54:18.385745+00:00"
+    },
+    "20261130T110957Z-a9deb2e6-2da3cb4826f4": {
+      "attempts": 0,
+      "created_at": "2026-11-30T11:09:57.867010+00:00"
     }
   },
   "collection": {
@@ -9930,6 +9934,437 @@
       "run_id": "20261129T095418Z-456824a9",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261130T110957Z-a9deb2e6-2da3cb4826f4": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/11/30/20261130T110957Z-a9deb2e6-2da3cb4826f4.md",
+      "chain_root": "20261130T110957Z-a9deb2e6-2da3cb4826f4",
+      "chain_roots": [
+        "20261130T110957Z-a9deb2e6-2da3cb4826f4"
+      ],
+      "content_hash": "2da3cb4826f4da73a76e7caab1628508ef52cca25bec4e3154b9309ed0aed8df",
+      "created_at": "2026-11-30T11:09:57.867010+00:00",
+      "day": "2026-11-30",
+      "digest_id": "20261130T110957Z-a9deb2e6-2da3cb4826f4",
+      "empty": false,
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set. To facilitate belief updates, it pairs each hypothesis with a test action that would settle it and the outcome expected if it holds, and updates hypothesis weights by comparing these predictions against subsequent observations. To systematically test planning under heterogeneous uncertainty, we introduce DUET-Bench, a benchmark built on BEHAVIOR-1K with eight household task families, where the initial configuration, the goal interpretation, or an external process is uncertain. On DUET-Bench, BeliefAct achieves the highest overall success rate of 86.7%, the fewest rounds at 61.4 versus 65.3-71.7 for baselines, and the lowest interaction cost of 169.7 m. Under a tighter 60-round budget, it completes 75.0% of episodes versus 65.0-67.5% for all four baselines. Qualitative analysis finds that on dynamic tasks, round savings emerge after the robot first observes an external change, highlighting the role of evidence-driven belief revision. It also transfers to two-agent Communicative Watch-and-Help, maintaining 100% completion with the fewest steps and shortest travel distance.",
+            "authors": [
+              "Anqi Li",
+              "Yijia Weng",
+              "Yang You",
+              "Yining Hong",
+              "Leonidas Guibas"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.RO"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.37955v1",
+            "published": "2026-11-27T18:59:52+00:00",
+            "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+            "updated": "2026-11-27T18:59:52+00:00",
+            "version_id": "2611.37955v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "家庭中的机器人面临异质的不确定性：未知的物品位置、未说明的排列偏好，以及可能根据不明确的习惯移动物品的室友。这类环境需要基于想象的规划：不仅由观测到的状态驱动，还由对任务相关未知事物的信念驱动。这带来了两个挑战：在开放世界无界的可能性中识别并表示任务相关的未知事物，并根据新的观测对其进行修正。为了解决这些挑战，我们提出了 BeliefAct，一种基于大语言模型的规划框架，它将任务相关的信念表示为带有概率加权答案的自由形式问题，这种表示超越了固定集合的限制。为了便于信念更新，它将每个假设与一个可以验证该假设的测试动作及其成立时的预期结果配对，并通过将这些预测与随后观测到的结果进行比较来更新假设权重。为了系统地在异质性不确定性下进行测试规划时，我们引入了DUET-Bench，这是一个基于BEHAVIOR-1K构建的基准测试，包含八个家庭任务类别，其中初始配置、目标解释或外部过程存在不确定性。在DUET-Bench上，BeliefAct实现了最高的总体成功率86.7%，最少的轮次为61.4，而基线方法为65.3-71.7，且交互成本最低，为169.7米。在更严格的60轮预算下，它完成了75.0%的任务，而四个基线方法的完成率为65.0-67.5%。定性分析发现，在动态任务中，当机器人首次观察到外部变化后，轮次节省开始显现，这突出了证据驱动的信念修正的作用。它还可以迁移到双代理的交流式“观察与帮助”任务，保持100%的完成率，同时使用最少的步骤和最短的行走距离。",
+            "title_zh": "扎根于想象：在不确定动态环境中的信念引导的具身任务规划"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading. PocketRL combines two ideas. First, we project each layer's gradient and optimizer state onto a small basis fitted to the layer's input activations by a QR factorisation, which we call ActGRA, and show that such a basis retains far more of the gradient than the random projections used in prior work. Second, we propose training on 16-bit weights with half an extra byte per weight that carries the rounding error, which prevents small updates from being lost. The same 16-bit weights are used for inference, which saves further memory. Together, these methods reduce memory use for training a 7B model by 84%. This enables us to train a competitive 7B model in less than 8 hours on a single RTX 5090 for just $4.71, less than 9% of the cost of training comparable models. PocketRL also reduces the cost of a 27B training step by more than 77% compared with similar code bases. We open-source our PocketRL code base.",
+            "authors": [
+              "Stephen Chung",
+              "Wenyu Du"
+            ],
+            "categories": [
+              "cs.LG",
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.37942v1",
+            "published": "2026-11-27T18:58:10+00:00",
+            "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+            "updated": "2026-11-27T18:58:10+00:00",
+            "version_id": "2611.37942v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "现在，用可验证奖励（RLVR）进行大语言模型的后期训练已经很常见，但其高内存使用，因此高成本，是 RLVR 研究的重要瓶颈，也是训练前沿模型的一大开销。我们提出了 PocketRL，一个低成本、内存高效的 RLVR 代码库，它可以在单个 RTX 5090 上训练一个 7B 模型，并且仅用四个 RTX 5090 就可以训练一个 27B 模型，无需 CPU 卸载。PocketRL 结合了两个理念。首先，我们通过 QR 分解将每层的梯度和优化器状态投影到一个拟合该层输入激活的小基上，我们称之为 ActGRA，并证明这种基比以往工作中使用的随机投影保留了更多的梯度。第二，我们提出在 16 位权重上进行训练，每个权重额外增加半个字节来保存舍入误差，这可以防止小的更新被丢失。同样的 16 位权重用于推理，从而进一步节省内存。这些方法共同减少了内存使用。通过训练7B模型，效率提高了84%。这使我们能够在单个RTX 5090上，在不到8小时内训练出具有竞争力的7B模型，仅需4.71美元，成本不到训练同类模型的9%。与类似的代码库相比，PocketRL还将27B模型训练步骤的成本降低了77%以上。我们开源了PocketRL代码库。",
+            "title_zh": "PocketRL：在一块 RTX 5090 上使用强化学习训练 7B 语言模型"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness. In this work, we investigate whether model failure modes can be reshaped so that, when defenses fail, they preferentially produce reduced-actionability outputs rather than highly actionable harm. Inspired by honeypots in computer security, we construct responses that are frequently flagged as harmful by automated judges yet provide limited real-world operational value, and treat them as hard negatives in the safety training pipeline. Our findings show that shaping how models fail under attack can improve overall safety by reducing both the real-world impact and the frequency of harmful failures, and serves as a practical complement to ASR-based evaluations. Our code is available at https://github.com/samuelsimko/training_with_honeypots.",
+            "authors": [
+              "Samuel Simko",
+              "Punya Syon Pandey",
+              "Zhijing Jin",
+              "Bernhard Schölkopf"
+            ],
+            "categories": [
+              "cs.CL",
+              "cs.AI",
+              "cs.LG"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.37917v1",
+            "published": "2026-11-27T18:52:43+00:00",
+            "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+            "updated": "2026-11-27T18:52:43+00:00",
+            "version_id": "2611.37917v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_safety",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "大型语言模型（LLM）的自动化红队测试通常依赖攻击成功率（ASR）作为评估现实世界危害的代理指标，隐含假设由评判检测到的违规行为对应可操作的风险。实际上，安全评判并不完美，并且满足自动化危害评判标准的输出在实际操作中的有用性可能差异很大。在本研究中，我们探讨是否可以重新塑造模型失效模式，以便在防御失败时，模型优先产生较低可操作性的输出，而不是高度可操作的危害。受计算机安全中蜜罐的启发，我们构建了那些经常被自动评判器标记为有害但实际操作价值有限的响应，并将其作为安全训练流程中的强负样本。我们的研究结果表明，通过塑造模型在攻击下的失效方式，可以通过减少现实世界影响和有害失效的发生频率来提升整体安全性，并且作为一种实用的补充措施基于 ASR 的评估。我们的代码可在 https://github.com/samuelsimko/training_with_honeypots 获取。",
+            "title_zh": "使用蜜罐进行训练：重塑大语言模型在对抗攻击下的失败方式"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a multi-agent system with chronological clinical memory that coordinates ICU-specific tools and draws on clinical guidelines to support proactive monitoring and free-text interaction with clinicians. In time-gated replay evaluation with 317.5 patient-days (7,742 hourly decision points) from MIMIC-IV, eICU-CRD and NWICU, ICUGuardian achieved the highest F1 for intervention anticipation and deterioration detection among rule-based, machine-learning and five single-agent LLM baselines. Compared with the GPT-5.5 single-agent baseline with basic memory support, Qwen3.5-based ICUGuardian increased intervention recall from 54.1% to 78.7% with 43.9% fewer alerts and reduced question-answering hard failures from 16.9% to 7.6%, alongside consistent improvements over the same-backbone Qwen3.5 baseline. In source-blinded manual review, ICU physicians judged 82.6% of alert times appropriate, typically hours before treatment, and in interactive use rated 93.7% of answers usable and 97.6% free of safety concerns. These results support language-model agents with persistent memory as clinician-supervised assistants for ICU monitoring.",
+            "authors": [
+              "Qian Yang",
+              "Pengcheng Qiu",
+              "Qiaoyu Zheng",
+              "Kai Wang",
+              "Shanhua Tang",
+              "Yue Qiu",
+              "Weidi Xie",
+              "Ya Zhang",
+              "Chaoyi Wu"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.37906v1",
+            "published": "2026-11-27T18:48:28+00:00",
+            "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+            "updated": "2026-11-27T18:48:28+00:00",
+            "version_id": "2611.37906v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_safety",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "重症监护室（ICU）监测需要持续整合不断变化的患者记录，但传统报警系统缺乏全面的上下文解释和针对患者的适应性，导致重复警报，并仍然使临床医生承担反复审查的负担。我们开发了ICUGuardian，一种由大语言模型驱动的纵向临床智能助理。它是一个具有时间顺序临床记忆的多智能体系统，能够协调ICU专用工具，并参考临床指南以支持主动监测和与临床医生的自由文本互动。在使用来自MIMIC-IV、eICU-CRD和NWICU的317.5个患者日（7,742个小时决策点）的时间门控回放评估中，ICUGuardian在干预预判和病情恶化检测方面，比基于规则、机器学习和五个单智能体大型语言模型基线都取得了最高的F1分数。与具有基础记忆支持的GPT-5.5单智能体基线相比，基于Qwen3.5的ICUGuardian提升了干预召回率从54.1%提升至78.7%，同时警报数量减少了43.9%，问答硬失败率从16.9%降低到7.6%，并且在相同骨干Qwen3.5基线上的表现也有持续改善。在源码盲测的人工评审中，ICU医生判断82.6%的警报时间是合适的，通常在治疗前几个小时；在互动使用中，评估93.7%的答案可用，97.6%无安全问题。这些结果支持具有持久记忆的语言模型代理作为ICU监控中受临床医生监督的助手。",
+            "title_zh": "用于重症监护监测的主动型纵向临床代理"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether English-French translations preserve a pun or wordplay. Pun translation is a hard testbed for creative generation, requiring reconstruction of ambiguity and wordplay, where literal but unfunny outputs can still score highly under current evaluation paradigms. We introduce an annotated English-French pun test collection and a location-based measure to evaluate the preservation of the pun-bearing span, showing that it closely tracks human judgments and cleanly separates literal from successful translations, where standard measures and LLM judges do not. Our results argue for location-aware, task-specific evaluation of creative MT and motivate extending location-based measures and resources to broader forms of wordplay, figurative language, and other language pairs.",
+            "authors": [
+              "Liana Ermakova",
+              "Igor Kuzmin",
+              "Jaap Kamps"
+            ],
+            "categories": [
+              "cs.CL",
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.37881v1",
+            "published": "2026-11-27T18:35:21+00:00",
+            "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
+            "updated": "2026-11-27T18:35:21+00:00",
+            "version_id": "2611.37881v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "现有的机器翻译测量和以评判为对象的LLM设置都侧重于整体流利度和充分性，因此无法评估英法翻译是否保留了双关语或文字游戏。双关翻译是创意生成的严峻试验场，需要重建歧义和文字游戏，在当前评估范式下，字面但不有趣的结果仍可能获得高分。我们引入了带注释的英法双关测试集合和基于位置的测量方法，用于评估含双关语跨度的保存情况，显示该指标紧密追踪人类判断，并清晰区分字面翻译与成功翻译，而标准测量和大型语言模型评判则不然。我们的结果支持对创意机器翻译进行位置感知、任务特定评估，并鼓励将基于位置的测量和资源扩展到更广泛的文字游戏、比喻语言及其他语言对形式。",
+            "title_zh": "双关语在翻译中丢失：基于位置的英语-法语双关语翻译测量与基准"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Memory is essential for event-based vision. Event cameras respond to changes in brightness and objects with little motion relative to the camera can generate few events. Detection thus relies on memory from earlier observations. Prior recurrent detectors address this challenge, but truncate backpropagation through time to approximately one second of events. We lift this limit with a $60\\times$ longer gradient horizon and train decoupled temporal modules on frozen spatial features. To process temporal information, we compare recently proposed state-space models and stateful linear attention variants, which differ in their update rules governing what the model can retain and forget over time, as well as in their state-tracking capabilities. We introduce an event-based shell game to inspect permutation tracking performance, which has been linked to improved reasoning capabilities in large language models. We find that models that perform best in this controlled setting are also the strongest detectors on event recordings, particularly when current evidence is insufficient. Stacking these recurrent blocks with depth-scaled training further improves detection, in line with theoretical guarantees established for state tracking. The resulting detector outperforms existing methods on Gen1 and 1Mpx.",
+            "authors": [
+              "Xiao Xiang",
+              "Johan Lindqvist",
+              "Tim Brockmeyer",
+              "Antonio Orvieto"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.37880v1",
+            "published": "2026-11-27T18:32:25+00:00",
+            "title": "The Role of Recurrent Memory in Event-Based Vision",
+            "updated": "2026-11-27T18:32:25+00:00",
+            "version_id": "2611.37880v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "记忆对于基于事件的视觉是必不可少的。事件相机会对亮度变化做出反应，而相对于相机运动较小的物体可能生成很少的事件。因此，检测依赖于早期观察的记忆。先前的循环检测器解决了这个挑战，但将时间反向传播截断到大约一秒的事件。我们通过实现 $60\times$ 更长的梯度视野来打破这一限制，并在冻结的空间特征上训练解耦的时间模块。为了处理时间信息，我们比较了最近提出的状态空间模型和有状态线性注意变体，这些模型在更新规则上有所不同，从而决定了模型随时间可以保留和忘记的信息，以及它们的状态跟踪能力。我们引入了一个基于事件的壳牌游戏来检查排列跟踪性能，这与大语言模型中推理能力的提升有关。我们发现，在这一受控环境中表现最好的模型也是在事件记录中最强的探测器，尤其是在当前证据不足时。将这些循环块与深度缩放训练叠加进一步提高了检测性能，这与状态跟踪的理论保证一致。由此产生的探测器在 Gen1 和 1Mpx 上优于现有方法。",
+            "title_zh": "循环记忆在基于事件的视觉中的作用"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring when an exam cannot support a query. Multimodal large language models answer coarse visual questions, but end-to-end measurement regression and formula chaining remain unreliable. Tool-augmented agents delegate measurement to specialist cardiac encoders, yet frozen encoders drift and conflict unnoticed, clinical experience is rarely reusable across planners, and stochastic LLM critics miss deterministic execution errors. We present EchoMERIT (Memory-Enhanced Reasoning with Integrated Tool Verification), a closed-loop echocardiography agent framework with three components. An asymmetric deterministic verification harness audits tool outputs, physiological consistency, formulas, units, and evidence citations through bounded self-correction, refuses out-of-scope queries, and supplies process signals for policy learning, all without an auxiliary verifier LLM. Embedded in the harness, attribution-conditioned visual error calibration (Attr-Corr) pairs frozen-encoder gradient attribution maps with raw predictions to correct residual errors without retraining foundation models. A read-only clinical experience memory distills calibration priors and workflow playbooks offline. On a four-scope benchmark we construct from MIMIC-IV-Echo and EchoNet, these modules improve local and frontier planners without weight updates; with verification-guided training, an 8B planner rises from 56.6% to 70.3% concept-grounded Study accuracy, matching frontier configurations, while invalid tool calls drop from 0.56 to 0.01 per query. On EchoNet-Dynamic, Attr-Corr outperforms scalar and shuffled-attribution controls and reduces ejection-fraction error 5.2 times more than LoRA-tuned VLMs. EchoMERIT further generalizes to held-out tasks while reliably refusing unsupported queries.",
+            "authors": [
+              "Xinyue Liang",
+              "Yue Zhou",
+              "Dianye Huang",
+              "Zhongliang Jiang"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.37877v1",
+            "published": "2026-11-27T18:31:14+00:00",
+            "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
+            "updated": "2026-11-27T18:31:14+00:00",
+            "version_id": "2611.37877v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_agent",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "定量超声心动图需要综合多个电影视图，执行指导方程，并在检查无法支持查询时延迟。多模式大型语言模型可以回答粗略的视觉问题，但端到端的测量回归和公式链仍然不可靠。工具增强型智能体将测量任务委派给心脏专用编码器，但冻结的编码器会出现漂移和未被注意的冲突，临床经验很少能在不同计划者间重复使用，而随机LLM评论者会遗漏确定性执行错误。我们提出了EchoMERIT（内存增强推理与集成工具验证），这是一个闭环超声心动图智能体框架，包含三个组成部分。一个非对称的确定性验证利用工具输出、生理一致性、公式、单位和证据引用进行有界自我纠正，拒绝超出范围的查询，并为策略学习提供流程信号，所有这些均无需辅助验证LLM。嵌入于该系统——归因条件视觉误差校准（Attr-Corr）——将冻结编码器的梯度归因图与原始预测相结合，以在无需重新训练基础模型的情况下纠正残余误差。只读的临床经验记忆离线提炼校准先验和工作流程手册。在我们从 MIMIC-IV-Echo 和 EchoNet 构建的四重基准上，这些模块在无需权重更新的情况下提升了局部和前沿规划器的性能；通过验证指导训练，8B 规划器的概念基础研究准确率从 56.6% 提升至 70.3%，匹配前沿配置，同时无效工具调用从每次查询 0.56 次降至 0.01 次。在 EchoNet-Dynamic 上，Attr-Corr 的表现优于标量和打乱归因的对照组，并将射血分数误差减少了 LoRA 调优 VLM 的 5.2 倍。EchoMERIT 进一步能够推广到未包含的任务，同时可靠地拒绝不支持的查询。",
+            "title_zh": "EchoMERIT：统一临床经验、工具校正与心脏超声检查剂的确定性验证"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant inference cost and latency often making this impractical. We introduce Iris Cyber Probe (ICP), a small recurrent classifier that reads the deployed model's activations at every token. We train ICP on top of Beam-501B-A23B using over a million labeled chunks of agentic traces sourced from automated red teaming and vendors where labels identify harmful user requests and model assistance. ICP detects 93.1% of harmful test chunks compared with 72.7% from a Kimi K3 text monitor, when calibrated to flag at most 5% of benign validation traces. For practical real-time use, we integrate ICP into vLLM and SGLang. With SGLang, we measure only a 0.6% reduction in output throughput at 64 concurrent users when the probe runs on one additional GPU.",
+            "authors": [
+              "Carlo Alfano",
+              "Adam Stein",
+              "Neil Gollapudi",
+              "David Renardy",
+              "Nick Fram"
+            ],
+            "categories": [
+              "cs.CR",
+              "cs.AI",
+              "cs.LG"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.37857v1",
+            "published": "2026-11-27T18:12:13+00:00",
+            "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+            "updated": "2026-11-27T18:12:13+00:00",
+            "version_id": "2611.37857v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_safety",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "一个帮助防御者保护系统的大型语言模型（LLM）也可能辅助试图入侵系统的用户。为了防止LLM被有害地滥用，可以使用监控器来识别用户何时开始滥用LLM，以及LLM何时开始提供有害的帮助。然而，使用第二个LLM来检查智能代理交互的每一步，会增加显著的推理成本和延迟，这常常使其不切实际。我们推出了Iris Cyber Probe（ICP），这是一个小型循环分类器，它在每个token处读取部署模型的激活信息。我们在Beam-501B-A23B上训练ICP，使用了超过一百万个带标签的智能代理行为片段，这些数据源自自动红队测试和供应商，其中标签标识有害的用户请求和模型帮助。ICP在有害测试片段上的检测率为93.1%，而经过校准以标记最多5%的良性验证片段时，Kimi K3文本监控器的检测率为72.7%。为了实际的实时使用，我们将ICP集成到vLLM和SGLang中。使用SGLang，我们测量当探针在一个额外的 GPU 上运行时，在 64 个并发用户下，输出吞吐量仅减少 0.6%。",
+            "title_zh": "监控激活以实现网络滥用的实时检测"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "The surprising ability of large language models (LLMs) to work directly on the weights of neural networks, known as weight-space programming, may be a genuine capability, or a limited one that is largely explained by their familiarity with widely used architectures. The evidence so far comes from few experiments on such architectures, and how far the ability generalizes to new networks and tasks remains unclear. We introduce the Weight Engineering Benchmark (WEBench), with 210 tasks in 56 families that cover 10 categories of operations for creating, modifying and analyzing networks. We deliberately focused on small networks so that failures cannot be attributed to scale. Each task family is hardened by varying one design factor at a time, to find where its pass rate declines. Every task has at least 3 instances, in many cases on different networks. We evaluated GPT-6-Astra (Astra) once on each instance in an agentic setup, with up to 90 replies and at most 50 runs of a network. Astra passed 1,218 of 1,461 scored instances (83%). It generalized to networks with rare sine or triangle-wave units and to sequences of a million steps, and it passed all 448 instances in which the weights alone determine the answer. Many of its successes can be explained by techniques that a human can follow and check, such as the Chinese remainder theorem, covariances solved from stored statistics, and exact proofs. Its generalization nevertheless has a clear limit. Astra failed in all 10 categories, and 8 of them contain tasks on which it failed the majority of the instances. Almost all of its failures arise where the weights were learned and the answer depends on real data that it cannot see. In the failures that we analyzed, it had acted on a wrong assumption without a check that could expose it. Task statements, weights and records of all attempts are at https://github.com/StanfordBioinformatics/WEBench.",
+            "authors": [
+              "Ali Sharifi-Zarchi",
+              "Amir Bahmani"
+            ],
+            "categories": [
+              "cs.LG",
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.37841v1",
+            "published": "2026-11-27T18:03:35+00:00",
+            "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
+            "updated": "2026-11-27T18:03:35+00:00",
+            "version_id": "2611.37841v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "大型语言模型（LLM）直接在神经网络权重上工作的惊人能力，被称为权重空间编程，可能是一种真正的能力，也可能是一种有限的能力，其大部分可通过它们对广泛使用的架构的熟悉来解释。目前的证据来自对这些架构的少量实验，而这种能力在新网络和新任务上的泛化程度仍不清楚。我们引入了权重工程基准（WEBench），包含210个任务，分为56个家族，涵盖创建、修改和分析网络的10类操作。我们有意将重点放在小型网络上，以便失败不会归因于规模。每个任务家族通过一次改变一个设计因素来加强，以找出其通过率下降的地方。每个任务至少有3个实例，在许多情况下是在不同的网络上。我们在一个自主设置中对GPT-6-Astra（Astra）对每个实例各评估一次，每个任务最多提供90个回复，对网络最多进行50次运行。Astra在1,461个评分实例中，它通过了1,218个（83%）。它能够推广到具有稀有正弦或三角波单元的网络以及百万步的序列，并且它通过了所有448个仅由权重决定答案的实例。它的许多成功可以通过人类可以遵循和检查的技术来解释，例如中国剩余定理、从存储的统计数据中求解的协方差以及精确的证明。然而，它的泛化能力仍然有明显的限制。Astra在所有10个类别中都失败了，其中8个类别包含它在大多数实例中失败的任务。几乎所有的失败都发生在权重是学习得来的且答案依赖于它无法看到的真实数据的情况。在我们分析的失败中，它基于错误假设行动，而没有进行可以揭示错误的检查。任务说明、权重以及所有尝试的记录可在https://github.com/StanfordBioinformatics/WEBench查阅。",
+            "title_zh": "权重空间编程的泛化性、可解释性与局限性"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Retrieval-augmented generation gives a large language model (LLM) only a few retrieved documents, so outdated or misleading passages can displace useful evidence. Document assessment scores the candidates before generation, and recent systems spend extra LLM calls on repeated judgments or specialized assessor roles. However, it is unclear how much of this work a system with a fixed retriever and answer generator needs. To answer this question, we compare assessment recipes under a matched protocol that fixes the questions, candidate pools, answer generator, and context budget. Across conflicting, entity-ambiguous, and open-domain question answering with five open-weight LLMs, we find that a single assessment pass, such as one relevance judgment for each document, captures the gain of assessment, whereas repeated judgments, extra roles, and answer voting multiply the calls without a reliable further gain. The gain comes chiefly from which documents enter the context and tends to be largest under tight budgets. For new retrieval settings without answer labels, we propose a score-entropy pilot that recommends which recipe to validate first, and on two held-out benchmarks it recommends the most accurate recipe or one nearly tied with it.",
+            "authors": [
+              "Jungseob Lee",
+              "Sugyeong Eo",
+              "Chanjun Park",
+              "Hyeonseok Moon",
+              "Jaehyung Seo"
+            ],
+            "categories": [
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.37839v1",
+            "published": "2026-11-27T18:02:29+00:00",
+            "title": "A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation",
+            "updated": "2026-11-27T18:02:29+00:00",
+            "version_id": "2611.37839v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_rag",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "检索增强生成仅为大型语言模型（LLM）提供少量检索到的文档，因此过时或误导性的段落可能会替代有用的证据。文档评估在生成之前对候选文档进行评分，而最新系统则在重复判断或专门评估者角色上额外调用 LLM。然而，目前尚不清楚，具有固定检索器和答案生成器的系统需要完成多少此类工作。为了回答这个问题，我们在匹配的协议下比较了评估方案，该协议固定了问题、候选池、答案生成器和上下文预算。在涉及五个开放权重 LLM 的冲突问题、实体歧义问题和开放领域问答中，我们发现一次评估过程，例如对每个文档进行一次相关性判断，可以捕捉评估的收益，而重复判断、额外角色和答案投票会增加调用次数，却没有可靠的额外收益。收益主要来自哪些文档进入上下文，并且倾向于在预算紧张的情况下尽可能最大化。对于没有答案标签的新检索设置，我们提出了一种评分熵试点方法，建议首先验证哪种方法，并且在两个保留基准测试中，它要么推荐最准确的方法，要么推荐与之几乎持平的方法。",
+            "title_zh": "一次传递捕捉到检索增强生成中文档评估的收益"
+          }
+        }
+      ],
+      "notification_hash": "b40e92673451246c290a90f3a10fa83a38d0a0098e879e98eb9a2f15a5888aab",
+      "recovery_of": [],
+      "rendered": {
+        "2611.37839": "rendered_inline_translation",
+        "2611.37841": "rendered_inline_translation",
+        "2611.37857": "rendered_inline_translation",
+        "2611.37877": "rendered_inline_translation",
+        "2611.37880": "rendered_inline_translation",
+        "2611.37881": "rendered_inline_translation",
+        "2611.37906": "rendered_inline_translation",
+        "2611.37917": "rendered_inline_translation",
+        "2611.37942": "rendered_inline_translation",
+        "2611.37955": "rendered_inline_translation"
+      },
+      "run_id": "20261130T110957Z-a9deb2e6",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "papers": {
