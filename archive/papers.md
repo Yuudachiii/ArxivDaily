@@ -13,7 +13,7 @@
 | 2026-11-30 | EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents | EchoMERIT：统一临床经验、工具校正与心脏超声检查剂的确定性验证 | [arXiv 2611.37877v1](https://arxiv.org/abs/2611.37877v1) |
 | 2026-11-30 | Monitoring Activations for Real-Time Detection of Cyber Misuse | 监控激活以实现网络滥用的实时检测 | [arXiv 2611.37857v1](https://arxiv.org/abs/2611.37857v1) |
 | 2026-11-30 | Generalization, Explainability and Limitation of Weight-Space Programming | 权重空间编程的泛化性、可解释性与局限性 | [arXiv 2611.37841v1](https://arxiv.org/abs/2611.37841v1) |
-| 2026-11-30 | A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation | 待翻译 | [arXiv 2611.37839v1](https://arxiv.org/abs/2611.37839v1) |
+| 2026-11-30 | A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation | 一次传递捕捉到检索增强生成中文档评估的收益 | [arXiv 2611.37839v1](https://arxiv.org/abs/2611.37839v1) |
 | 2026-11-29 | The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy? | 语言知识基准：语言模型知道早期识字的基础吗？（谷歌备用翻译） | [arXiv 2611.34823v1](https://arxiv.org/abs/2611.34823v1) |
 | 2026-11-29 | VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models | VulnSafe：测量大型语言模型中的漏洞感知关系安全性（谷歌备用翻译） | [arXiv 2611.34819v1](https://arxiv.org/abs/2611.34819v1) |
 | 2026-11-29 | PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank | PersonaFactory：使用合成角色库增强风格用户提示（谷歌备用翻译） | [arXiv 2611.34785v1](https://arxiv.org/abs/2611.34785v1) |
