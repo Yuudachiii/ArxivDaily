@@ -10,7 +10,7 @@
 | 2026-11-30 | A Proactive Longitudinal Clinical Agent for ICU Monitoring | 用于重症监护监测的主动型纵向临床代理 | [arXiv 2611.37906v1](https://arxiv.org/abs/2611.37906v1) |
 | 2026-11-30 | Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation | 双关语在翻译中丢失：基于位置的英语-法语双关语翻译测量与基准 | [arXiv 2611.37881v1](https://arxiv.org/abs/2611.37881v1) |
 | 2026-11-30 | The Role of Recurrent Memory in Event-Based Vision | 循环记忆在基于事件的视觉中的作用 | [arXiv 2611.37880v1](https://arxiv.org/abs/2611.37880v1) |
-| 2026-11-30 | EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents | 待翻译 | [arXiv 2611.37877v1](https://arxiv.org/abs/2611.37877v1) |
+| 2026-11-30 | EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents | EchoMERIT：统一临床经验、工具校正与心脏超声检查剂的确定性验证 | [arXiv 2611.37877v1](https://arxiv.org/abs/2611.37877v1) |
 | 2026-11-30 | Monitoring Activations for Real-Time Detection of Cyber Misuse | 待翻译 | [arXiv 2611.37857v1](https://arxiv.org/abs/2611.37857v1) |
 | 2026-11-30 | Generalization, Explainability and Limitation of Weight-Space Programming | 待翻译 | [arXiv 2611.37841v1](https://arxiv.org/abs/2611.37841v1) |
 | 2026-11-30 | A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation | 待翻译 | [arXiv 2611.37839v1](https://arxiv.org/abs/2611.37839v1) |
