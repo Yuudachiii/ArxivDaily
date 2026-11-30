@@ -8,7 +8,7 @@
 | 2026-11-30 | PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 | PocketRL：在一台 RTX 5090 上使用强化学习训练 7B 语言模型 | [arXiv 2611.37942v1](https://arxiv.org/abs/2611.37942v1) |
 | 2026-11-30 | Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks | 蜜罐训练：重塑法学硕士在对抗性攻击下的失败方式 | [arXiv 2611.37917v1](https://arxiv.org/abs/2611.37917v1) |
 | 2026-11-30 | A Proactive Longitudinal Clinical Agent for ICU Monitoring | 用于 ICU 监测的主动纵向临床代理 | [arXiv 2611.37906v1](https://arxiv.org/abs/2611.37906v1) |
-| 2026-11-30 | Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation | 待翻译 | [arXiv 2611.37881v1](https://arxiv.org/abs/2611.37881v1) |
+| 2026-11-30 | Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation | 翻译中的双关语：基于位置的英法双关语翻译测量和基准 | [arXiv 2611.37881v1](https://arxiv.org/abs/2611.37881v1) |
 | 2026-11-30 | The Role of Recurrent Memory in Event-Based Vision | 待翻译 | [arXiv 2611.37880v1](https://arxiv.org/abs/2611.37880v1) |
 | 2026-11-30 | EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents | 待翻译 | [arXiv 2611.37877v1](https://arxiv.org/abs/2611.37877v1) |
 | 2026-11-30 | Monitoring Activations for Real-Time Detection of Cyber Misuse | 待翻译 | [arXiv 2611.37857v1](https://arxiv.org/abs/2611.37857v1) |
