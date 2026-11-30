@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-11-30 | Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments | 待翻译 | [arXiv 2611.37955v1](https://arxiv.org/abs/2611.37955v1) |
+| 2026-11-30 | Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments | 植根于想象力：不确定、动态环境中信念引导的具体任务规划 | [arXiv 2611.37955v1](https://arxiv.org/abs/2611.37955v1) |
 | 2026-11-30 | PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 | 待翻译 | [arXiv 2611.37942v1](https://arxiv.org/abs/2611.37942v1) |
 | 2026-11-30 | Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks | 待翻译 | [arXiv 2611.37917v1](https://arxiv.org/abs/2611.37917v1) |
 | 2026-11-30 | A Proactive Longitudinal Clinical Agent for ICU Monitoring | 待翻译 | [arXiv 2611.37906v1](https://arxiv.org/abs/2611.37906v1) |
