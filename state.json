@@ -84600,11 +84600,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-01T18:45:12.423290+00:00",
-        "run_id": "20261201T184512Z-76ad11c3",
-        "stage": "translation"
+      "title_zh": "大丽花：一种基于多模态大语言模型的文本到音频生成中精细文本音频对齐的指标",
+      "translation": {
+        "abstract_zh": "文本到音频生成在向现实和多样化音频合成方面取得了快速进展，但可靠的评估仍然是一个未解决的挑战。广泛使用的嵌入相似性指标（例如 CLAPScore）为整体相关性提供了有用的信号，但不太适合用于细粒度语义对齐或组合推理。为了解决这一问题，我们提出了 Dahlia，这是一种基于多模态大语言模型（MLLM）的自动评估指标，它使用基于嵌入的音频-字幕对齐特征来校准 MLLM 分数分布。具体来说，Dahlia 将音频到字幕对齐（A2C-Align）模块与分数分布编码和融合相结合，同时利用基于 MLLM 的推理和基于相似性的跨模态证据。在 XACLE、RELATE 和 Clotho 上，Dahlia 在所有三个基准测试中的 SRCC 指标均优于比较的其他指标。",
+        "title_zh": "大丽花：一种基于多模态大语言模型的文本到音频生成中精细文本音频对齐的指标"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2611.41822v1"
       ]
