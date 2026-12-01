@@ -84664,7 +84664,9 @@
       ]
     },
     "2611.41874": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-01T18:45:12.423290+00:00",
@@ -84691,6 +84693,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-01T18:45:12.423290+00:00",
+        "run_id": "20261201T184512Z-76ad11c3",
+        "stage": "selection"
+      },
       "versions": [
         "2611.41874v1"
       ]
