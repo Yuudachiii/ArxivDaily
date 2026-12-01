@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-02 | SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection | 待翻译 | [arXiv 2611.41910v1](https://arxiv.org/abs/2611.41910v1) |
+| 2026-12-02 | When and Why Muon Wins: A Complexity-Theoretic Separation from SGD | 待翻译 | [arXiv 2611.41906v1](https://arxiv.org/abs/2611.41906v1) |
+| 2026-12-02 | QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers | 待翻译 | [arXiv 2611.41884v1](https://arxiv.org/abs/2611.41884v1) |
+| 2026-12-02 | Seen Is Set in Stone: Do LLM Agents Know When Not to Look? | 待翻译 | [arXiv 2611.41883v1](https://arxiv.org/abs/2611.41883v1) |
+| 2026-12-02 | Vision in the Era of Agents: Toward Recursive Self-Improvement | 待翻译 | [arXiv 2611.41879v1](https://arxiv.org/abs/2611.41879v1) |
+| 2026-12-02 | Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context | 待翻译 | [arXiv 2611.41874v1](https://arxiv.org/abs/2611.41874v1) |
+| 2026-12-02 | Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models | 待翻译 | [arXiv 2611.41871v1](https://arxiv.org/abs/2611.41871v1) |
+| 2026-12-02 | Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer | 待翻译 | [arXiv 2611.41870v1](https://arxiv.org/abs/2611.41870v1) |
+| 2026-12-02 | In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models | 待翻译 | [arXiv 2611.41836v1](https://arxiv.org/abs/2611.41836v1) |
+| 2026-12-02 | Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation | 待翻译 | [arXiv 2611.41822v1](https://arxiv.org/abs/2611.41822v1) |
 | 2026-11-30 | Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments | 扎根于想象：在不确定动态环境中的信念引导的具身任务规划 | [arXiv 2611.37955v1](https://arxiv.org/abs/2611.37955v1) |
 | 2026-11-30 | PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 | PocketRL：在一块 RTX 5090 上使用强化学习训练 7B 语言模型 | [arXiv 2611.37942v1](https://arxiv.org/abs/2611.37942v1) |
 | 2026-11-30 | Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks | 使用蜜罐进行训练：重塑大语言模型在对抗攻击下的失败方式 | [arXiv 2611.37917v1](https://arxiv.org/abs/2611.37917v1) |
