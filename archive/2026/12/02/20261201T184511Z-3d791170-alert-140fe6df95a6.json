@@ -1,0 +1,17 @@
+{
+  "alert": true,
+  "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-google/archive/2026/12/02/20261201T184511Z-3d791170-alert-140fe6df95a6.md",
+  "chain_roots": [
+    "20261201T184511Z-3d791170-alert-140fe6df95a6"
+  ],
+  "content_hash": "140fe6df95a65296850062ca8979bf6d357a306383838c436f38d61208b2a28f",
+  "day": "2026-12-02",
+  "digest_id": "20261201T184511Z-3d791170-alert-140fe6df95a6",
+  "empty": false,
+  "items": [],
+  "notification_hash": "ca1f4db1ae3ebaea1dde0afc9c8eab3016b8d956716f0b62a7d2ed77f1773683",
+  "recovery_of": [],
+  "rendered": {},
+  "run_id": "20261201T184511Z-3d791170",
+  "schema_version": 1
+}
