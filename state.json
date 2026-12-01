@@ -88127,7 +88127,9 @@
       ]
     },
     "2611.41836": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-01T18:45:11.256857+00:00",
@@ -88153,6 +88155,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-01T18:45:11.256857+00:00",
+        "run_id": "20261201T184511Z-3d791170",
+        "stage": "selection"
+      },
       "versions": [
         "2611.41836v1"
       ]
