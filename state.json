@@ -88690,7 +88690,7 @@
         "llm_training",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "presentation_pending",
       "versions": [
         "2611.41906v1"
       ]
