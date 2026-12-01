@@ -11,7 +11,7 @@
 | 2026-12-02 | Vision in the Era of Agents: Toward Recursive Self-Improvement | 代理时代的愿景：迈向递归自我改进 | [arXiv 2611.41879v1](https://arxiv.org/abs/2611.41879v1) |
 | 2026-12-02 | Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context | Millie 2：在手机上以百万令牌上下文流式处理1770亿参数的语言模型 | [arXiv 2611.41874v1](https://arxiv.org/abs/2611.41874v1) |
 | 2026-12-02 | Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models | 仿真之前的感知：基于草图的多体仿真代码生成与视觉语言模型 | [arXiv 2611.41871v1](https://arxiv.org/abs/2611.41871v1) |
-| 2026-12-02 | Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer | 待翻译 | [arXiv 2611.41870v1](https://arxiv.org/abs/2611.41870v1) |
+| 2026-12-02 | Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer | 只训练一次，转移到哪里？更好的对齐并不意味着更好的探针转移 | [arXiv 2611.41870v1](https://arxiv.org/abs/2611.41870v1) |
 | 2026-12-02 | In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models | 待翻译 | [arXiv 2611.41836v1](https://arxiv.org/abs/2611.41836v1) |
 | 2026-12-02 | Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation | 待翻译 | [arXiv 2611.41822v1](https://arxiv.org/abs/2611.41822v1) |
 | 2026-11-30 | Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments | 扎根于想象：在不确定动态环境中的信念引导的具身任务规划 | [arXiv 2611.37955v1](https://arxiv.org/abs/2611.37955v1) |
