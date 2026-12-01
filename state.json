@@ -11666,8 +11666,15 @@
       "content_hash": "140fe6df95a65296850062ca8979bf6d357a306383838c436f38d61208b2a28f",
       "created_at": "2026-12-01T18:45:11.256857+00:00",
       "day": "2026-12-02",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "72354154",
+        "status": "confirmed"
+      },
       "digest_id": "20261201T184511Z-3d791170-alert-140fe6df95a6",
       "empty": false,
+      "finished_at": "2026-12-01T18:58:41.022487+00:00",
       "items": [],
       "notification_hash": "ca1f4db1ae3ebaea1dde0afc9c8eab3016b8d956716f0b62a7d2ed77f1773683",
       "quota_day": "2026-12-02",
@@ -11675,7 +11682,7 @@
       "rendered": {},
       "run_id": "20261201T184511Z-3d791170",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
