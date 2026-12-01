@@ -85197,11 +85197,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-01T18:45:12.423290+00:00",
-        "run_id": "20261201T184512Z-76ad11c3",
-        "stage": "translation"
+      "title_zh": "SelfGuard：用于多模态越狱检测的自监督偏差建模",
+      "translation": {
+        "abstract_zh": "多模态大型语言模型（MLLMs）在视觉-语言推理能力方面表现出色，但仍易受到越狱攻击的影响，这类攻击利用细微的跨模态线索来规避安全机制。检测此类攻击很困难，因为有害数据稀少且快速变化，而基于已知模式训练的检测器往往难以泛化。在本文中，我们将多模态越狱检测视为自监督偏差建模，并仅从良性数据中学习可泛化的偏差信号。我们提出了SelfGuard，一种自监督框架，它对良性多模态规律进行建模，并通过受控的伪有害偏差学习对结构化违规进行评分。SelfGuard 通过针对三种典型特征进行受控变换来合成伪有害样本，这三种特征包括跨模态语义不一致、格式操作和语义毒性。然后，它通过多任务自监督学习来学习互补的偏差统计，包括错位歧视、基于重建的毒性建模以及对比格式建模。在推理阶段，SelfGuard 通过聚合任务特定的偏差分数来进行多视角偏差估计，以识别偏离良性多模态规律的情况。在各种基准测试上的大量实验表明了我们方法的有效性。代码可在 https://github.com/jingchenchen/SelfGuard 获取。",
+        "title_zh": "SelfGuard：用于多模态越狱检测的自监督偏差建模"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2611.41910v1"
       ]

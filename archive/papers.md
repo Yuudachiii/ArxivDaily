@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-02 | SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection | 待翻译 | [arXiv 2611.41910v1](https://arxiv.org/abs/2611.41910v1) |
+| 2026-12-02 | SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection | SelfGuard：用于多模态越狱检测的自监督偏差建模 | [arXiv 2611.41910v1](https://arxiv.org/abs/2611.41910v1) |
 | 2026-12-02 | When and Why Muon Wins: A Complexity-Theoretic Separation from SGD | 待翻译 | [arXiv 2611.41906v1](https://arxiv.org/abs/2611.41906v1) |
 | 2026-12-02 | QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers | 待翻译 | [arXiv 2611.41884v1](https://arxiv.org/abs/2611.41884v1) |
 | 2026-12-02 | Seen Is Set in Stone: Do LLM Agents Know When Not to Look? | 待翻译 | [arXiv 2611.41883v1](https://arxiv.org/abs/2611.41883v1) |
