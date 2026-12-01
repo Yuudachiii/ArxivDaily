@@ -107,6 +107,10 @@
     "20261130T110957Z-a9deb2e6-2da3cb4826f4": {
       "attempts": 1,
       "created_at": "2026-11-30T11:09:57.867010+00:00"
+    },
+    "20261201T184512Z-76ad11c3-f34c8e5acd3c": {
+      "attempts": 0,
+      "created_at": "2026-12-01T18:45:12.423290+00:00"
     }
   },
   "collection": {
@@ -10397,6 +10401,442 @@
       "run_id": "20261130T110957Z-a9deb2e6",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261201T184512Z-76ad11c3-f34c8e5acd3c": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/02/20261201T184512Z-76ad11c3-f34c8e5acd3c.md",
+      "chain_root": "20261201T184512Z-76ad11c3-f34c8e5acd3c",
+      "chain_roots": [
+        "20261201T184512Z-76ad11c3-f34c8e5acd3c"
+      ],
+      "content_hash": "f34c8e5acd3c684f0367812b267368295265f461d4e7a66958948792caa018a3",
+      "created_at": "2026-12-01T18:45:12.423290+00:00",
+      "day": "2026-12-02",
+      "digest_id": "20261201T184512Z-76ad11c3-f34c8e5acd3c",
+      "empty": false,
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.",
+            "authors": [
+              "Chenchen Jing",
+              "Hongli Guo",
+              "Huarong Jia",
+              "Tianwei Bai",
+              "Che Sun",
+              "Yang Liu",
+              "Chunhua Shen"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.41910v1",
+            "published": "2026-11-30T18:59:51+00:00",
+            "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+            "updated": "2026-11-30T18:59:51+00:00",
+            "version_id": "2611.41910v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_safety",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "多模态大型语言模型（MLLMs）在视觉-语言推理能力方面表现出色，但仍易受到越狱攻击的影响，这类攻击利用细微的跨模态线索来规避安全机制。检测此类攻击很困难，因为有害数据稀少且快速变化，而基于已知模式训练的检测器往往难以泛化。在本文中，我们将多模态越狱检测视为自监督偏差建模，并仅从良性数据中学习可泛化的偏差信号。我们提出了SelfGuard，一种自监督框架，它对良性多模态规律进行建模，并通过受控的伪有害偏差学习对结构化违规进行评分。SelfGuard 通过针对三种典型特征进行受控变换来合成伪有害样本，这三种特征包括跨模态语义不一致、格式操作和语义毒性。然后，它通过多任务自监督学习来学习互补的偏差统计，包括错位歧视、基于重建的毒性建模以及对比格式建模。在推理阶段，SelfGuard 通过聚合任务特定的偏差分数来进行多视角偏差估计，以识别偏离良性多模态规律的情况。在各种基准测试上的大量实验表明了我们方法的有效性。代码可在 https://github.com/jingchenchen/SelfGuard 获取。",
+            "title_zh": "SelfGuard：用于多模态越狱检测的自监督偏差建模"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show that a strict complexity separation emerges once the optimization framework aligns with the matrix structure of neural network parameters. Specifically, we study smooth matrix optimization under the operator norm, measure stationarity via the nuclear norm, and bound the covariance of stochastic gradient noise by a positive semidefinite matrix $Σ^2$. Under this formulation, we establish matching upper and lower complexity bounds for Muon without explicit dimension factors. By contrast, we prove matching upper and lower bounds for both vanilla SGD and SGD with momentum (SGDM), showing that Euclidean updates inevitably suffer dimension penalties. In particular, SGD and SGDM incur an order-$m$ slowdown in the deterministic term and an order-$mχ(Σ)$ slowdown in the stochastic term, where $m$ is the smaller matrix dimension and $χ(Σ)=m\\|Σ\\|_F^2/\\|Σ\\|_*^2\\in[1,m]$ characterizes the spectral concentration of the gradient noise. Consequently, Muon achieves a provable complexity speedup over SGD and SGDM ranging from $Θ(m)$ under isotropic noise to $Θ(m^2)$ under spectrally concentrated noise. Extensive experiments across CNNs and LLMs up to 7B scale confirm that LLM layers exhibit strong spectral noise concentration, where Muon substantially accelerates pretraining, whereas CNN layers remain nearly isotropic, where the performance gap indeed vanishes. Together, we provide a rigorous theoretical and empirical characterization of when and why Muon outperforms SGD.",
+            "authors": [
+              "Hongyi Tao",
+              "Dingzhi Yu",
+              "Difan Zou",
+              "Lijun Zhang"
+            ],
+            "categories": [
+              "cs.LG",
+              "cs.AI",
+              "cs.CL",
+              "math.OC",
+              "stat.ML"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.41906v1",
+            "published": "2026-11-30T18:59:37+00:00",
+            "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+            "updated": "2026-11-30T18:59:37+00:00",
+            "version_id": "2611.41906v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_training",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "矩阵符号优化器（如 Muon）在大型语言模型预训练中显示出强劲的经验性增益，但其优于标准随机梯度下降（SGD）的理论解释仍然难以捉摸。一个根本性的障碍是，在经典的欧几里得平滑性和有限方差假设下，SGD 已经是极小-极大最优的，因此在最坏情况复杂性改善方面没有空间。我们表明，一旦优化框架与神经网络参数的矩阵结构对齐，就会出现严格的复杂性分离。具体来说，我们研究了在算子范数下的平滑矩阵优化，通过核范数衡量平稳性，并用一个半正定矩阵 $Σ^2$ 限制随机梯度噪声的协方差。在此模型下，我们为 Muon 建立了匹配的上界和下界复杂性，无需显式的维度因子。相比之下，我们为普通 SGD 和带动量的 SGD（SGDM）证明了匹配的上界和下界复杂性，显示出欧几里得更新不可避免地会遭受维度上的惩罚。特别是，SGD 和 SGDM 在确定性项下会带来阶$m$的减速，在随机项下则有阶$m χ（Σ）$的减速，其中 $m$ 是较小的矩阵维数，而 $χ（Σ）=m\\|Σ\\|_F^2/\\|Σ\\|_*^2\\in[1，m]$ 用于表征梯度噪声的频谱集中度。因此，Muon 在各向同性噪声下实现了从 $Θ（m）$ 到 频谱集中噪声下 $Θ（m^2）$ 的复杂度，在 SGD 和 SGDM 上实现了可证明的加速。针对 CNN 和 LLM 的广泛实验（最高可达 7B 尺度）证实，LLM 层表现出强烈的频谱噪声集中，其中 Muon 显著加速预训练，而 CNN 层则保持近乎各向同性，性能差距确实消失。我们共同提供了关于 Muon 何时以及为何优于 SGD 的严谨理论和实证特征。",
+            "title_zh": "当穆子获胜以及原因：与SGD的复杂性理论分离"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Metropolitan French. Grounded in the Grand dictionnaire terminologique, it comprises 1,205 sentence pairs covering 241 linguistic markers across 12 thematic categories. We evaluate two widely used classification strategies: zero-shot prompting of large language models (LLMs) and supervised fine-tuning of BERT-family classifiers. Our experiments involve eight LLMs and five encoders fine-tuned using a separate corpus of 938,484 labeled text samples. Under their respective evaluation protocols, Gemini achieves the highest LLM order-robust accuracy (93.53%), while CamemBERT achieves the highest encoder strict pairwise accuracy (72.45%). The two strategies exhibit complementary recognition patterns. Our analyses show that stronger preferences do not necessarily accompany higher accuracy, candidate order substantially affects several LLMs, and source-based classification transfers imperfectly to regional lexical recognition. Moreover, identifying the relevant variants does not guarantee correct regional attribution. These findings motivate dedicated contrastive evaluation of regional linguistic knowledge beyond general multilingual capabilities. The methodology can be adapted to other linguistic varieties. The benchmark, code, and experimental results are publicly available on GitHub, and the benchmark and five fine-tuned classifiers are available on Hugging Face.",
+            "authors": [
+              "Nasma Chaoui",
+              "Richard Khoury"
+            ],
+            "categories": [
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.41884v1",
+            "published": "2026-11-30T18:52:48+00:00",
+            "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+            "updated": "2026-11-30T18:52:48+00:00",
+            "version_id": "2611.41884v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_training",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "识别区域语言变异对于开发能够考虑语言使用多样性的语言技术至关重要。我们介绍了QFrBLiMa，这是一个对比基准，用于评估魁北克法语和大都会法语中语言标记的区域关联的识别情况。该实验基于《大词典》术语，包含1,205对句子，涵盖12个主题类别中的241个语言标记。我们评估了两种广泛使用的分类策略：大型语言模型（LLMs）的零样本提示和BERT家族分类器的监督微调。我们的实验涉及八个LLM和五个编码器，使用938,484个带标签文本样本的独立语料进行微调。在各自的评估协议下，Gemini 实现了最高的 LLM 顺序稳健准确率（93.53%），而 CamemBERT 则实现了最高的编码器严格成对精度（72.45%）。这两种策略表现出互补的识别模式。我们的分析表明，更强的偏好不一定伴随着更高的准确性，候选顺序对几种大型语言模型有显著影响，基于来源的分类在区域词汇识别上的迁移并不完美。此外，识别相关变体并不能保证正确的区域归属。这些发现促使对区域语言知识进行专门的对比评估，而不限于一般的多语言能力。该方法可以适应其他语言变体。基准测试、代码和实验结果在 GitHub 上公开，基准测试和五个微调分类器可在 Hugging Face 上获取。",
+            "title_zh": "QFrBLiMa：魁北克法语区域语言标记基准"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it needs to change. The testbed has 60 audited worlds in three families and an exact solver. DeepSeek Flash rarely reads the trap record; Claude Haiku 5.5, GPT-6 Luna, Claude Sonnet 5.5 and GPT-4o-mini read it in a quarter to three quarters of episodes and lose success. The first three play optimally without the lock, still read the records they need, and after a trap read almost always give up the locked change or attempt it saying it will fail. A one-sentence reminder in the rule removes a third to a half of their trap reads; the same reminder on every record removes most, as much as notes naming what each record locks. These models can work out what a record locks but do so reliably only when reminded at each record. No intervention helps GPT-4o-mini. The effect persists under a reworded rule.",
+            "authors": [
+              "Donghua Zhang"
+            ],
+            "categories": [
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.41883v1",
+            "published": "2026-11-30T18:52:13+00:00",
+            "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+            "updated": "2026-11-30T18:52:13+00:00",
+            "version_id": "2611.41883v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "代理基准假设观察是安全的：读取记录可能花费时间或金钱，但绝不会移除选项。我们测试语言模型代理在这种假设失效时是否会注意到。在我们的测试床中，代理可以读取记录，然后回到过去一次；它所读取的内容保持真实，因此读取可能锁定它需要更改的事实。测试床有三类共60个经过审核的世界和一个精确解算器。DeepSeek Flash 很少读取陷阱记录；Claude Haiku 5.5、GPT-6 Luna、Claude Sonnet 5.5 和 GPT-4o-mini 在四分之一到四分之三的实验中读取陷阱记录并失去成功。前三者在没有锁定的情况下能最优地行动，仍然读取它们需要的记录，并且在读取陷阱后几乎总是放弃被锁定的更改或尝试它时会说它会失败。规则中的一句提醒可以减少三分之一到一半的陷阱读取；每条记录上的相同提醒能去掉大部分，效果可与标注每条记录锁定内容的注释相当。这些模型可以推断出记录锁定了什么，但确实会这样做只有在每次记录时提醒才可靠。没有干预措施能帮助 GPT-4o-mini。即使在重新措辞的规则下，这种效果仍然存在。",
+            "title_zh": "已知即定型：大型语言模型代理知道何时不去查看吗？"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as systems in which one or more models operate within an associated agent harness. We then categorize mechanisms for improving agent capabilities by the depth of experience-driven change in these systems, distinguishing within-task adaptation, self-evolution, and recursive self-improvement (RSI). For each level, we review representative methods across visual understanding, generation, computer use, and embodied interaction, examining their sources of experience, targets of change, and underlying mechanisms. Relevant benchmarks and evaluation protocols are also summarized, providing a reference for evaluating visual agents across diverse tasks and settings. To support further research, resources are available at http://visual-agent-survey.github.io",
+            "authors": [
+              "Dong Chen",
+              "Shuai Ge",
+              "Yu Fu",
+              "Xiangyu Ren",
+              "Zhihao Zhang",
+              "Hao Wang",
+              "Changshuo Wang",
+              "Jiayi Ji",
+              "Henghui Ding",
+              "Shuting He"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.41879v1",
+            "published": "2026-11-30T18:51:01+00:00",
+            "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+            "updated": "2026-11-30T18:51:01+00:00",
+            "version_id": "2611.41879v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_agent",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "大型语言模型（LLM）代理已成为面向目标的问题解决范式，利用推理、规划和工具使用来完成复杂任务。除了基于文本的应用外，这些能力正越来越多地扩展到视觉领域，其中视觉代理将其决策和行动建立在图像、视频和交互反馈上。本文对这些视觉代理的最新进展进行了系统性概述。我们首先将视觉代理概念化为系统，其中一个或多个模型在相关的代理框架内运行。然后，我们按这些系统中经验驱动变化的深度对提高代理能力的机制进行分类，区分任务内适应、自我进化和递归自我改进（RSI）。对于每个层级，我们回顾了视觉理解、生成、计算机使用和具身交互方面的代表性方法，考察了它们的经验来源、变化目标及其基础机制。还总结了相关的基准测试和评估协议，为在各种任务和环境中评估视觉代理提供参考。为了支持进一步的研究，相关资源可在 http://visual-agent-survey.github.io 获取。",
+            "title_zh": "代理时代的愿景：迈向递归自我改进"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about a million-token document. Millie 2 streams model weights by predicting which experts a layer will use and favoring experts whose weights are already in RAM. We propose Residency-Biased Attention (RBA) for streaming attention data. Millie 2 uses an earlier layer's state to score a compact index of the full history, giving a bonus to blocks whose keys and values are already in RAM. The model fetches missing blocks while earlier layers compute. The destination layer then computes attention with the per-token keys and values of its selected blocks. To recover model quality, we keep the compressed weights fixed and train their shared scales under the same expert-selection constraints used on the phone. The resulting model scores close to its parent across reasoning, coding, instruction-following, and agentic benchmarks. We also evaluate browser and Android agents with model inference on the phones. These methods make it practical to run a large language model at long context on a phone even when its compressed weights and attention history together far exceed the phone's RAM.",
+            "authors": [
+              "Ben Krause"
+            ],
+            "categories": [
+              "cs.CL",
+              "cs.LG"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.41874v1",
+            "published": "2026-11-30T18:49:24+00:00",
+            "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+            "updated": "2026-11-30T18:49:24+00:00",
+            "version_id": "2611.41874v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_agent",
+            "llm_efficiency",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "Millie 2 在一部 12 GB 内存的手机上运行一个拥有 1770 亿参数、支持一百万标记上下文的语言模型。在这种长度下，它的压缩权重和注意力数据占用 69.5 GB。在 iPhone 18 Pro 上，它在短上下文下生成速度为 14.1 标记/秒，而在回答关于一百万标记文档的问题时生成速度为 9.9 标记/秒。Millie 2 通过预测某一层将使用哪些专家，并优先考虑权重已存在于 RAM 中的专家来进行模型权重的流式处理。我们提出了用于流式注意力数据的驻留偏置注意力（Residency-Biased Attention, RBA）。Millie 2 使用前一层的状态来评估完整历史的压缩索引，并对关键和值已在 RAM 中的块给予加分。该模型在前一层计算时获取缺失的块。然后目标层使用其所选块的每个标记的键和值计算注意力。为了恢复模型质量，我们保持压缩权重固定，并在训练它们的共享缩放时遵循与使用的专家选择约束相同的条件。手机。生成的模型在推理、编码、遵循指令和代理基准上得分接近其母体模型。我们还评估了在手机上进行模型推理的浏览器和安卓代理。这些方法使得即使模型压缩后的权重和注意力历史总和远超手机的内存，仍能在手机上运行长上下文的大型语言模型成为可能。",
+            "title_zh": "Millie 2：在手机上以百万令牌上下文流式处理1770亿参数的语言模型"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mechanical system compactly. This study investigates whether Vision Language Models (VLMs) can generate physically correct multibody simulation code directly from sketches of mechanical models. In an automated closed-loop benchmark, 23 parameterized mechanical models are rendered as annotated sketches, and every generated simulation model is verified against ground truth by executability, graph isomorphism, and parameter and trajectory agreement. Across 12 open-weight VLMs, a two-stage pipeline that first extracts a code-agnostic intermediate representation of the sketched mechanical model doubles the success rate of simulation code generation compared to direct code generation by the VLM (48.0% vs. 23.9%). With code generation held fixed by a single coder LLM, so that only perception varies, replacing the textual description with a sketch lowers success from 94.8% to 48.0%, and to 78.2% when the textual description accompanies the sketch. An ablation attributes the gain to pre-selecting the element types shown in the sketch. Error classification and robustness tests to scaling and rotation locate the remaining failures in reading the drawing rather than in code generation. The pipeline transfers to hand-drawn sketches. Turning an engineer's sketch directly into a verified dynamic simulation opens a route to automating model creation in computational mechanics.",
+            "authors": [
+              "Tobias Möltner",
+              "Peter Manzl",
+              "Sebastian Weyrer",
+              "Michael Pieber"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.41871v1",
+            "published": "2026-11-30T18:48:37+00:00",
+            "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+            "updated": "2026-11-30T18:48:37+00:00",
+            "version_id": "2611.41871v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_multimodal",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "大型语言模型（LLMs）可以根据文本描述生成多体仿真模型，但对于复杂机械系统，这些描述会变得冗长且容易出错，而草图则可以紧凑地传达相同的机械系统。本研究探讨视觉语言模型（VLMs）是否能够直接从机械模型的草图生成物理上正确的多体仿真代码。在一个自动化闭环基准测试中，23个参数化机械模型被渲染为带注释的草图，每个生成的仿真模型都通过可执行性、图同构以及参数和轨迹一致性与真实结果进行验证。在12个开放权重的VLM中，首先提取草图机械模型的与代码无关的中间表示的两阶段流程，使仿真代码生成的成功率相比于VLM直接生成代码翻了一番（48.0% 对 23.9%）。在由单个编码器LLM固定代码生成的情况下，只有感知会有所不同，将文本描述替换为草图会将成功率从94.8%降至48.0%，而当文本描述与草图一起使用时，成功率为78.2%。消融实验将这一提升归因于预先选择在草图中显示的元素类型。错误分类和对缩放与旋转的鲁棒性测试表明，其余失败是出在读取图纸上，而不是代码生成上。该管线可移植到手绘草图。将工程师的草图直接转化为经过验证的动态仿真，为计算力学中模型创建的自动化开辟了一条途径。",
+            "title_zh": "仿真之前的感知：基于草图的多体仿真代码生成与视觉语言模型"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs), probes mapped via a 600-sentence SQuAD Orthogonal Procrustes rotation retain 95%-99% of matched native above-chance AUROC on input-property tasks (hh-rlhf, XSTest, MATH-500) and fold into a single dot product with zero extra VRAM. Transfer degrades on behavioral sycophancy (where counter-bias drops reflect label disagreement), 4K indirect injection, and adaptive evasion. Two findings stand out. First, a zero-hyperparameter mean-shift (difference-of-means) probe transferred best on all four mechanism tasks and matched or beat source-CV L2-logistic regression. Second, better alignment does not mean better transfer: whitened rotations hurt transfer at $N = 600$, and Ridge, Kernel Ridge, and MLPs beat even Scaled Procrustes in $R^2$ and cosine yet trail in transfer at every $N$ up to 20,000. Multi-source averaging closes 38%-46% of remaining non-ceiling gaps without target labels, and held-out in-domain XSTest calibration yields 4.8% false alarms at 82% unsafe recall.",
+            "authors": [
+              "Engin Deniz Alpman",
+              "Hüseyin Oktay Altun"
+            ],
+            "categories": [
+              "cs.LG",
+              "cs.CL",
+              "cs.CR"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.41870v1",
+            "published": "2026-11-30T18:48:34+00:00",
+            "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+            "updated": "2026-11-30T18:48:34+00:00",
+            "version_id": "2611.41870v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_training",
+            "llm_safety",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "大型语言模型激活上的线性探针在安全性、真实性和提示注入方面是廉价的监控器，但通常在模型发生变化时需要重新训练。我们询问一个只读探针在一个模型上训练后，是否能从未标记的文本传输到另一个模型。在四个模型家族的六个模型中（Qwen、Gemma、Llama 3.1、OLMo 3;30对定向对），通过600句子的SQuAD正交Procrustes旋转映射的探针在输入属性任务（hh-rlhf、XSTest、MATH-500）上保留了匹配的原生高于机会的AUROC的95%-99%，并折叠成单点积，且无额外VRAM。迁移在行为阿谀奉承（反偏偏差下降反映标签不一致）、4K间接注入和自适应规避方面存在退化。有两个发现值得注意。首先，零超参数均值移（均值差）探针在所有四个机制任务中传输效果最佳，并且匹配或击败源CV的L2逻辑回归。其次，更好的比对并不意味着传输更好：旋转白化在 $N = 600$ 时，迁移表现较差，而 Ridge、Kernel Ridge 和 MLP 在 $R^2$ 和余弦上甚至超过了 Scaled Procrustes，但在高达 20,000 的每个 $N$ 上的迁移仍落后。多源平均在没有目标标签的情况下弥补了剩余 38%-46% 的非上限差距，而对未见的同域 XSTest 校准则在 82% 的不安全召回下产生 4.8% 的误警率。",
+            "title_zh": "只训练一次，转移到哪里？更好的对齐并不意味着更好的探针转移"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering the emergent behaviour of AI and human-AI collectives, but existing definitions are poorly suited to the task. As Westra et al. (2024) argue for animals, prevailing definitions presuppose a human norm psychology, including shared intentionality and advanced belief attribution. Applied to AI, this framing restricts the search to norms produced by human-like cognition and misses norm-like processes that arise through different means. We propose a cognition-agnostic, behavioural definition that looks for norms in group-level regularities rather than individual psychological capacities. Following comparative work, a regularity is normative only if it is socially maintained; we operationalise social maintenance as three measurable properties: minimal social interaction (information flow), a stake, and the means to affect that stake. We add a multiple-equilibria criterion, under which different communities under similar conditions can converge on different stable regularities; this captures the arbitrariness characteristic of norms. The definition yields three tests that can be run on any multi-agent system. We apply them to two LLM case studies and argue that current research either seeks human-like psychology in LLMs or loads stakes into agents explicitly, and so cannot reveal the stakes LLMs bring with them. We propose a two-step approach that first detects normative regularities behaviourally and then investigates the mechanisms behind them, including emulated stakes inherited through training.",
+            "authors": [
+              "Stavros Anangou",
+              "Christoph Salge"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.CY",
+              "cs.MA"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.41836v1",
+            "published": "2026-11-30T18:34:57+00:00",
+            "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+            "updated": "2026-11-30T18:34:57+00:00",
+            "version_id": "2611.41836v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "随着大型语言模型（LLM）和其他人工智能系统被整合到各类机构中，它们的个体行为已不足以解释其集体行为，无论是政治机器人是否影响选举，还是定价算法是否默契地勾结。规范是理解和引导人工智能及人机集体中涌现行为的关键因素，但现有定义并不适合这一任务。正如Westra等人（2024）为动物所提出的观点，现有定义预设了人类的规范心理，包括共享意图性和高级信念归因。应用于人工智能，这种框架将规范的搜索限制于由类人认知产生的规范，忽视了通过不同方式产生的类规范过程。我们提出了一个认知不可知的行为定义，即在群体层面的规律中寻找规范，而非个体心理能力。借鉴比较研究的方法，只有当规律被社会维持时，它才是规范性的；我们将其操作化将社会维持定义为三个可测量的属性：最少的社会互动（信息流）、利益以及影响该利益的手段。我们增加了一个多重均衡的标准，在该标准下，在类似条件下的不同社区可以收敛到不同的稳定规律；这捕捉了规范的任意性特征。该定义产生三个可以在任何多智能体系统上执行的测试。我们将它们应用于两个大型语言模型（LLM）的案例研究，并指出当前的研究要么在LLM中寻找类人的心理，要么明确地在智能体中加载利益，因此无法揭示LLM本身带来的利益。我们提出了一种两步方法，首先通过行为检测规范规律，然后调查背后的机制，包括通过训练继承的模拟利益。",
+            "title_zh": "寻求机器规范性：迈向研究大型语言模型中规范性的方法"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Text-to-audio generation has progressed rapidly toward realistic and diverse audio synthesis, yet reliable evaluation remains an open challenge. Widely used embedding-similarity metrics (e.g., CLAPScore) provide a useful signal for overall relevance but are not well-suited to fine-grained semantic alignment or compositional reasoning. To address this, we propose Dahlia, a multimodal large language model (MLLM)-based automatic evaluation metric that calibrates MLLM score distributions using embedding-based audio-caption alignment features. Specifically, Dahlia combines an Audio-to-Caption Alignment (A2C-Align) module with score distribution encoding and blending, leveraging both MLLM-based reasoning and similarity-based cross-modal evidence. Across XACLE, RELATE, and Clotho, Dahlia achieves the best SRCC among the compared metrics on all three benchmarks.",
+            "authors": [
+              "Shuitsu Koyama",
+              "Hiroki Nishimaki",
+              "Koki Seno",
+              "Yusuke Takagi",
+              "Hina Kogure",
+              "Yuiga Wada",
+              "Shunya Nagashima"
+            ],
+            "categories": [
+              "cs.LG"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.41822v1",
+            "published": "2026-11-30T18:28:05+00:00",
+            "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
+            "updated": "2026-11-30T18:28:05+00:00",
+            "version_id": "2611.41822v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_safety",
+            "llm_multimodal",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "文本到音频生成在向现实和多样化音频合成方面取得了快速进展，但可靠的评估仍然是一个未解决的挑战。广泛使用的嵌入相似性指标（例如 CLAPScore）为整体相关性提供了有用的信号，但不太适合用于细粒度语义对齐或组合推理。为了解决这一问题，我们提出了 Dahlia，这是一种基于多模态大语言模型（MLLM）的自动评估指标，它使用基于嵌入的音频-字幕对齐特征来校准 MLLM 分数分布。具体来说，Dahlia 将音频到字幕对齐（A2C-Align）模块与分数分布编码和融合相结合，同时利用基于 MLLM 的推理和基于相似性的跨模态证据。在 XACLE、RELATE 和 Clotho 上，Dahlia 在所有三个基准测试中的 SRCC 指标均优于比较的其他指标。",
+            "title_zh": "大丽花：一种基于多模态大语言模型的文本到音频生成中精细文本音频对齐的指标"
+          }
+        }
+      ],
+      "notification_hash": "d070fefd807fe1cc0dd6eeefe8287189d86fbce32752ca21919545256db52ab0",
+      "recovery_of": [],
+      "rendered": {
+        "2611.41822": "rendered_inline_translation",
+        "2611.41836": "rendered_inline_translation",
+        "2611.41870": "rendered_inline_translation",
+        "2611.41871": "rendered_inline_translation",
+        "2611.41874": "rendered_inline_translation",
+        "2611.41879": "rendered_inline_translation",
+        "2611.41883": "rendered_inline_translation",
+        "2611.41884": "rendered_inline_translation",
+        "2611.41906": "rendered_inline_translation",
+        "2611.41910": "rendered_inline_translation"
+      },
+      "run_id": "20261201T184512Z-76ad11c3",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "papers": {
