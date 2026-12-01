@@ -88559,6 +88559,11 @@
       },
       "events": [],
       "failures": {
+        "title_translation": {
+          "attempts": 1,
+          "error": "translation_request_failed",
+          "last_at": "2026-12-01T18:45:11.256857+00:00"
+        },
         "translation": {
           "attempts": 1,
           "error": "translation_request_failed",
@@ -88602,11 +88607,6 @@
         "llm_core"
       ],
       "stage": "presentation_pending",
-      "stage_started": {
-        "at": "2026-12-01T18:45:11.256857+00:00",
-        "run_id": "20261201T184511Z-3d791170",
-        "stage": "title_translation"
-      },
       "versions": [
         "2611.41883v1"
       ]
