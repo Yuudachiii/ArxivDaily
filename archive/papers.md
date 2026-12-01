@@ -7,7 +7,7 @@
 | 2026-12-02 | SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection | SelfGuard：用于多模态越狱检测的自监督偏差建模 | [arXiv 2611.41910v1](https://arxiv.org/abs/2611.41910v1) |
 | 2026-12-02 | When and Why Muon Wins: A Complexity-Theoretic Separation from SGD | 当穆子获胜以及原因：与SGD的复杂性理论分离 | [arXiv 2611.41906v1](https://arxiv.org/abs/2611.41906v1) |
 | 2026-12-02 | QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers | QFrBLiMa：魁北克法语区域语言标记基准 | [arXiv 2611.41884v1](https://arxiv.org/abs/2611.41884v1) |
-| 2026-12-02 | Seen Is Set in Stone: Do LLM Agents Know When Not to Look? | 待翻译 | [arXiv 2611.41883v1](https://arxiv.org/abs/2611.41883v1) |
+| 2026-12-02 | Seen Is Set in Stone: Do LLM Agents Know When Not to Look? | 已知即定型：大型语言模型代理知道何时不去查看吗？ | [arXiv 2611.41883v1](https://arxiv.org/abs/2611.41883v1) |
 | 2026-12-02 | Vision in the Era of Agents: Toward Recursive Self-Improvement | 待翻译 | [arXiv 2611.41879v1](https://arxiv.org/abs/2611.41879v1) |
 | 2026-12-02 | Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context | 待翻译 | [arXiv 2611.41874v1](https://arxiv.org/abs/2611.41874v1) |
 | 2026-12-02 | Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models | 待翻译 | [arXiv 2611.41871v1](https://arxiv.org/abs/2611.41871v1) |
