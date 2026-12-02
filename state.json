@@ -86453,11 +86453,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-02T23:56:19.018090+00:00",
-        "run_id": "20261202T235619Z-4207dcc7",
-        "stage": "translation"
+      "title_zh": "序列级得分中心化稳定了离策略大语言模型强化学习",
+      "translation": {
+        "abstract_zh": "在语言模型强化学习（RL）策略梯度中， rollout 引擎和训练引擎之间的数值差异会引入漂移。得分中心化（SC）在 token 级别抵消了这种漂移，每一步独立地减去采样器下的期望得分。序列级 RL 方法则通过一个有界的重要性比率对整个响应加权，从而在不进行路由重放的情况下实现专家混合（MoE）训练，但 token 级 SC 会留下显著漂移，因为每个 token 也会改变该序列比率。我们提出了序列级得分中心化（SeqSC），通过减去每个 token 的期望加权得分来抵消序列级 RL 的这种漂移。将事后边界替换为对平均为一的运行比率的可选停止，使得在每个前缀下这些期望权重保持闭式，使中心化对于任何策略和采样器都是精确的。应用于三种序列级 RL 方法（Seq-TIS、GSPO 和 TOPR），SeqSC 训练 Qwen3 模型从 4B 到 30B 且零在量化、有噪声和过时采样器下崩溃。在十五种不匹配设置下，Seq-TIS 的平均评估准确率比 SC 提高了 14.6 个百分点，GSPO 提高了 12.7 个百分点，TOPR 提高了 6.6 个百分点。在没有路由重放的 Qwen3-30B-A3B 上，SeqSC 达到了最高的评估准确率，并且在不增加每步成本的情况下，将达到与 SC 相同效果所需的训练步骤减少了约一半，从而实现快速、稳定的 MoE RL 后训练。",
+        "title_zh": "序列级得分中心化稳定了离策略大语言模型强化学习"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.02448v1"
       ]
