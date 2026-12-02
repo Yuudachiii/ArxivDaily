@@ -86524,11 +86524,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-02T23:56:19.018090+00:00",
-        "run_id": "20261202T235619Z-4207dcc7",
-        "stage": "translation"
+      "title_zh": "仅知道位置是不够的：评估搜索代理中的多模态证据获取",
+      "translation": {
+        "abstract_zh": "主动搜索使智能体能够发现相关来源并获取证据以支持推理、规划和决策。端到端的评估结合了这些能力，使得在发现来源之后的失败难以诊断。因此，我们推出了 InSite-Bench，包括跨越 145 个真实网站的 802 个任务。每个任务指定一个起始 URL 和来源边界，用于研究站点内的证据获取。我们在代表性的大型语言模型（LLM）和智能体框架上测量任务成功率，并检查选定的轨迹以分析获取失败。我们的分析显示，智能体可以到达正确的资源，但可能未能检查答题所需的视图或时刻。这些发现表明，证据选择和观察覆盖是提升搜索智能体的实际目标，并激励研究获取行为与答案质量之间的关系。我们将很快开源评估代码。基准数据集可在https://huggingface.co/datasets/John1208/InSite-Bench.",
+        "title_zh": "仅知道位置是不够的：评估搜索代理中的多模态证据获取"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.02456v1"
       ]

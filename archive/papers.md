@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-03 | Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents | 待翻译 | [arXiv 2612.02456v1](https://arxiv.org/abs/2612.02456v1) |
+| 2026-12-03 | Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents | 仅知道位置是不够的：评估搜索代理中的多模态证据获取 | [arXiv 2612.02456v1](https://arxiv.org/abs/2612.02456v1) |
 | 2026-12-03 | Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning | 待翻译 | [arXiv 2612.02448v1](https://arxiv.org/abs/2612.02448v1) |
 | 2026-12-03 | Evaluating Open-Ended Decision-Making with LLM-as-Environment | 待翻译 | [arXiv 2612.02437v1](https://arxiv.org/abs/2612.02437v1) |
 | 2026-12-03 | Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards | 待翻译 | [arXiv 2612.02434v1](https://arxiv.org/abs/2612.02434v1) |
