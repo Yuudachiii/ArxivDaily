@@ -10,7 +10,7 @@
 | 2026-12-03 | Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards | 基于代码的图像生成：基准测试、基线和改进的奖励 | [arXiv 2612.02434v1](https://arxiv.org/abs/2612.02434v1) |
 | 2026-12-03 | Characterizing Latent Reasoning Dynamics in LLMs | 表征大型语言模型中的潜在推理动态 | [arXiv 2612.02425v1](https://arxiv.org/abs/2612.02425v1) |
 | 2026-12-03 | Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug | 绿色持续集成，吞下的错误：大型语言模型代理清除了警告但保留了错误 | [arXiv 2612.02421v1](https://arxiv.org/abs/2612.02421v1) |
-| 2026-12-03 | TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information | 待翻译 | [arXiv 2612.02419v1](https://arxiv.org/abs/2612.02419v1) |
+| 2026-12-03 | TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information | TextPredOpt：一个用于基于文本信息的LLM预测-优化的测试平台 | [arXiv 2612.02419v1](https://arxiv.org/abs/2612.02419v1) |
 | 2026-12-03 | The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice | 待翻译 | [arXiv 2612.02409v1](https://arxiv.org/abs/2612.02409v1) |
 | 2026-12-03 | Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes | 待翻译 | [arXiv 2612.02380v1](https://arxiv.org/abs/2612.02380v1) |
 | 2026-12-03 | Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs | 待翻译 | [arXiv 2612.02370v1](https://arxiv.org/abs/2612.02370v1) |
