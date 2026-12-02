@@ -7,7 +7,7 @@
 | 2026-12-03 | Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents | 仅知道位置是不够的：评估搜索代理中的多模态证据获取 | [arXiv 2612.02456v1](https://arxiv.org/abs/2612.02456v1) |
 | 2026-12-03 | Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning | 序列级得分中心化稳定了离策略大语言模型强化学习 | [arXiv 2612.02448v1](https://arxiv.org/abs/2612.02448v1) |
 | 2026-12-03 | Evaluating Open-Ended Decision-Making with LLM-as-Environment | 使用大语言模型作为环境评估开放式决策 | [arXiv 2612.02437v1](https://arxiv.org/abs/2612.02437v1) |
-| 2026-12-03 | Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards | 待翻译 | [arXiv 2612.02434v1](https://arxiv.org/abs/2612.02434v1) |
+| 2026-12-03 | Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards | 基于代码的图像生成：基准测试、基线和改进的奖励 | [arXiv 2612.02434v1](https://arxiv.org/abs/2612.02434v1) |
 | 2026-12-03 | Characterizing Latent Reasoning Dynamics in LLMs | 待翻译 | [arXiv 2612.02425v1](https://arxiv.org/abs/2612.02425v1) |
 | 2026-12-03 | Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug | 待翻译 | [arXiv 2612.02421v1](https://arxiv.org/abs/2612.02421v1) |
 | 2026-12-03 | TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information | 待翻译 | [arXiv 2612.02419v1](https://arxiv.org/abs/2612.02419v1) |
