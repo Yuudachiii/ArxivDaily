@@ -85966,7 +85966,9 @@
       ]
     },
     "2612.02419": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-02T23:56:19.018090+00:00",
@@ -85992,6 +85994,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-02T23:56:19.018090+00:00",
+        "run_id": "20261202T235619Z-4207dcc7",
+        "stage": "selection"
+      },
       "versions": [
         "2612.02419v1"
       ]
