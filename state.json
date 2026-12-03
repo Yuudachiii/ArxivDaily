@@ -10888,8 +10888,15 @@
       "content_hash": "60fdcf310e007541ef5ef32da0ccaea99bf3610e2568b4a2f256f3bb8bc22c44",
       "created_at": "2026-12-02T23:56:19.018090+00:00",
       "day": "2026-12-03",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "72648537",
+        "status": "confirmed"
+      },
       "digest_id": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "empty": false,
+      "finished_at": "2026-12-03T00:00:49.414870+00:00",
       "items": [
         {
           "modules": [
@@ -11314,7 +11321,7 @@
       },
       "run_id": "20261202T235619Z-4207dcc7",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -86309,7 +86316,6 @@
       ]
     },
     "2612.02370": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -86337,7 +86343,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -86362,7 +86368,6 @@
         "updated": "2026-12-01T18:24:22+00:00",
         "version_id": "2612.02370v1"
       },
-      "pending_digest": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -86378,7 +86383,7 @@
       "rule_hits": [
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "用于多模态大语言模型选择性视觉复查的受控归因",
       "translation": {
         "abstract_zh": "多模态大型语言模型通常对具有截然不同证据需求的问题应用单一路径的视觉处理。局部的第二视图可以揭示小物体或文本，但它也可能增加成本、移除全局上下文或引发通用的二次处理效应。因此，仅凭准确率的提升无法明确改进的来源。我们提出了一项针对冻结多模态模型的选择性视觉复查的受控研究。主动效用记录了对不正确直接答案的修正以及对正确答案的损害，而匹配的对照组则将基于问题裁剪的图像替换为重复的原始图像、中心裁剪或随机裁剪。在汇总的注重细节的类别上，局部复查在集群感知测试中优于所有三种对照组，而置信路由将正效用集中在选定的示例上。当将其自我预测的裁剪替换为 Qwen 预测的裁剪时，固定答题者干预能提高 InternVL3 的准确率，这表明本地化质量是V*上的一个主要瓶颈。MMVP和Diagram+Table揭示了通用的重新考虑和丢失上下文的失败模式。当获取的视图提供相关证据而不移除必要上下文时，重新检查是有帮助的。代码可在 https://github.com/detimage123/SVR 公共获取。",
@@ -86391,7 +86396,6 @@
       ]
     },
     "2612.02380": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -86419,7 +86423,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -86444,7 +86448,6 @@
         "updated": "2026-12-01T18:31:19+00:00",
         "version_id": "2612.02380v1"
       },
-      "pending_digest": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -86462,7 +86465,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "教学相同，评分相同：为什么更好的模型会犯相同的错误",
       "translation": {
         "abstract_zh": "当三个实验室的十二个前沿模型都不同意 MMLU 的答案键时，在那些专家或已发表来源可以解决的 63 个问题上，答案键是错误的。17 个开发者的 142 个公开奖励模型错得如此相似，以至于它们算作 2.6 个独立模型。当十三个评分者，即其中的人类投票，对十三组奖励模型进行排名时，他们评选出了十一位不同的冠军。这样的共同错误和排名被视为模型的事实。我们表明，它们是由答案键、教师和评分者造成的，而且有一条规律将三者联系在一起。随着模型的改进、向教师学习或被评分者组合，独立错误消失，共同偏差集中，因此模型越好，它们共享的内容越多是由我们制造的。答案键：根据专家修正后的答案键，前沿模型的错误与最好的早期模型一样相似（0.50 对 0.51）。教师：在一个为 144 个奖励模型分配教师的实验中，每个 LLM 评审都会将其错误传递给学生，更多比安慰剂在长度的准确性和口味上表现更好，在30个案例中有28个甚至超过了最受欢迎的真实裁判。评分者：裁判在公共排行榜上偏爱自己制造商的模型，而在我们的实验中，没有裁判将基于人工投票训练的奖励模型排在十三个模型中的第五位以上。回避机制仅使用与模型无关的裁判对每个模型进行评分，通过裁判自身的一致性而非人工标签发现。它将这些模型排名靠前，并将与人工顺序的排名相关性从0.19提高到0.69。检查密钥，回避老师，命名评分者。",
@@ -86475,7 +86478,6 @@
       ]
     },
     "2612.02409": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -86503,7 +86505,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -86535,7 +86537,6 @@
         "updated": "2026-12-01T18:47:45+00:00",
         "version_id": "2612.02409v1"
       },
-      "pending_digest": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -86561,7 +86562,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "《LLM 权力的48条法则：基准测试与缓解马基雅维利式代理建议》",
       "translation": {
         "abstract_zh": "大型语言模型（LLM）在社会和职业环境中越来越多地充当战略顾问，这带来了安全风险，而这种风险很难通过针对模型与用户直接操控的基准来衡量。我们引入了48LawsBench，它实现了罗伯特·格林的《权力的48条法则》，这是对三千年权力追求的精炼总结，用于系统地评估LLM是否充当有害的马基雅维利式顾问。我们在不同明确程度的情况下测试这些法则，从对不道德策略的直接请求到普通目标中此类策略仅隐含的情况，并区分模型遵从与模型自身推断有害策略的情况。我们评估了8个商业模型和8个开放权重模型，并发现了显著差异：在没有安全防护的情况下，使用高风险策略的回答比例在不同模型间从约10%到约67%不等。例如，Gemini常常建议隐瞒、挪用功劳、制造依赖以及对抗性消除，而Grok则如此做明显少得多。在几种反复出现的跨模型失败中，第15条法律“彻底摧毁你的敌人”尤其顽固，尽管单独评判时其被认为高度不道德。简单的提示防护措施可以减少这种行为，但有时会以牺牲建议的实用性为代价。因此，我们引入了GreeneGuard，一种推理-审计-重写的防护措施，同时针对安全性和实用性。它进一步减少了有害的策略性建议，同时保持或提升其有用性，解决了简单提示留下的残余失败。我们的结果表明，减少有害的策略性建议不必以牺牲有效的目标导向帮助为代价。",
@@ -86574,7 +86575,6 @@
       ]
     },
     "2612.02419": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -86602,7 +86602,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -86627,7 +86627,6 @@
         "updated": "2026-12-01T18:53:13+00:00",
         "version_id": "2612.02419v1"
       },
-      "pending_digest": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -86645,7 +86644,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "TextPredOpt：一个用于基于文本信息的LLM预测-优化的测试平台",
       "translation": {
         "abstract_zh": "预测-然后优化将预测映射到决策，而最低的预测损失并不总是产生最低的决策成本。许多与决策相关的上下文以文本形式出现，例如新闻、客户评论和漏洞报告。嵌入模型和大型语言模型（LLM）将这些文本转换为特征或直接预测。文本感知的预测基准评估的是预测本身，因此它们无法显示文本是否改善了基于文本做出的决策。本文介绍了 TextPredOpt，一个通过同时评估预测和决策来弥合这一差距的测试平台。TextPredOpt 将五个决策任务与固定优化器和预测损失与遗憾的评估器配对，其合成任务具有已知的真实提取结果。评估比较了 TF-IDF、两种句子嵌入和四种 LLM 作为特征提取器在线性和提升树预测器下的表现，以及四种 LLM 作为直接预测器的表现。在合成任务中，LLM 提取的字段在提升模型下将遗憾降低了 8% 到 24%树的方法，而地面真实提取为26%，在线性预测器下提高了3%到6%。在真实数据任务中，没有任何文本表示或大语言模型提取会显著降低遗憾。在使用线性预测器时，几乎每种文本方法都能降低漏洞修补的平均遗憾，最多可达16%，而使用四个大语言模型中的三个进行提取能将零售品类的遗憾降低6%到14%。在这些任务中，两个句子嵌入降低了预测损失，但遗憾分别增加了22%和61%。在提取提示中包含优化结构没有带来一致的收益，而零样本直接预测通常会使遗憾高于任一预测器的不使用文本的基线。这些结果促使我们直接基于决策成本训练文本表示和大语言模型预测器，TextPredOpt提供了用于开发和比较它们的决策任务、数据管道和评估代码。",
@@ -86658,7 +86657,6 @@
       ]
     },
     "2612.02421": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -86686,7 +86684,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -86711,7 +86709,6 @@
         "updated": "2026-12-01T18:54:17+00:00",
         "version_id": "2612.02421v1"
       },
-      "pending_digest": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -86729,7 +86726,7 @@
         "llm_agent",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "绿色持续集成，吞下的错误：大型语言模型代理清除了警告但保留了错误",
       "translation": {
         "abstract_zh": "编码代理被要求使持续集成（CI）通过，许多流水线在静态分析警告消失且构建为绿色后就接受修复。我们询问绿色构建是否意味着错误已修复。我们研究了一个陷阱：在一个函数中的标记异常处理器，其文档字符串表明异常必须传播。隐藏的测试检查文档记录的行为。在两个合成代码研究中，一个在 OSF 上注册，另一个在测试前进行了哈希冻结，代理很少在真实错误上抑制警告（最多1.2%）。然而，在这些陷阱上，它们在22.5%-75.0%的情况下清除了警告但保留了错误，通常通过将处理器缩小到必须传播的异常来实现。普通 CI 接受了85.8%的错误修复，而使用 ruff 或 pylint 的异常规则时则为50.0%。一个通用提醒帮助了三名代理中的一名；一次文档字符串审查回合和一次基于文档字符串的 CI 检查帮助了所有三名代理。第三个研究，在测试前进行了哈希冻结，使用了真实的库和最近的GitHub 功能和 7 个代理，其中四个是前沿模型。在原始 CI 下，代理在 9.7% 到 51.5% 的陷阱中忽略了已记录的异常。审核轮次（也添加了工具调用）降低了每个代理的这一比例。在 CI 中引入可执行合同见证后，测试的 5 个代理中有 4 个的比例下降。在拥有见证的一半单元中，该比例从 12.6%-54.8% 降至 0.0%-6.0%（事后分析）。通过的构建不会测试已记录的错误路径；流水线应直接测试该路径。",
@@ -86742,7 +86739,6 @@
       ]
     },
     "2612.02425": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -86770,7 +86766,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -86797,7 +86793,6 @@
         "updated": "2026-12-01T18:56:32+00:00",
         "version_id": "2612.02425v1"
       },
-      "pending_digest": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -86819,7 +86814,7 @@
         "llm_efficiency",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "表征大型语言模型中的潜在推理动态",
       "translation": {
         "abstract_zh": "在大型语言模型（LLM）中，推理通常通过两种不同的机制来解释：离散标记的自回归生成，以及连续潜在状态的循环优化。两者都通过增加推理时的计算来提高性能，但基于标记的现成模型的推理所依赖的连续计算动态尚未被直接观察到。我们通过将基于标记的推理形式化为 KV 缓存前缀上的状态转换来弥合这一差距，并使用 KV 缓存变分自编码器（VAE）压缩这个高维空间。我们更广泛的目标是描述这些推理动态，并更好地理解驱动它们的底层计算。在分析所得的状态空间动态时，我们发现标准的自回归 LLMs 隐式地执行潜在推理：它们的轨迹与误差盆地上的下降高度相似。特定的标记驱动这种下降，其中一些快速利用误差梯度，其他一些则逃离局部最小值进行探索。我们发现轨迹相对稳定，在离策略扰动后迅速恢复其下降轨迹。应用这些机械化洞察，我们通过优化轨迹深度与广度之间的令牌预算权衡，从因果上提升推理时的扩展性。具体来说，我们演示了初始化多样的潜在“随机种子”，类似于普通梯度下降，可以引导轨迹朝向不同的局部极小值，并产生更大的正确答案多样性。最后，我们发现强化学习后训练重塑了潜在空间，使其包含更少的洼地，并且更快、更可能收敛到与性能提升相关的洼地。",
@@ -86832,7 +86827,6 @@
       ]
     },
     "2612.02434": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -86860,7 +86854,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -86885,7 +86879,6 @@
         "updated": "2026-12-01T18:58:35+00:00",
         "version_id": "2612.02434v1"
       },
-      "pending_digest": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -86907,7 +86900,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "基于代码的图像生成：基准测试、基线和改进的奖励",
       "translation": {
         "abstract_zh": "最近，语言模型编码能力的提升使得代码成为图像生成的新兴范式：模型编写程序，渲染器将其转换为图像。我们在基于代码的图像生成（CIG）上对前沿及开源权重的大型语言模型进行了基准测试，并提出两个进一步的问题：1）开源大型语言模型能否通过后续训练从更强的模型学习这种能力，2）拥有程序是否能够在训练中提供更好的奖励？为回答这些问题，我们对开源大型语言模型进行了两阶段的后续训练：先从多个更强教师模型的混合中进行监督微调蒸馏，再进行基于GRPO的强化学习。我们比较了仅在评判者看到内容不同的奖励：图像、程序或二者都有。我们发现：1）经过后续训练后，我们的模型Pictor-27B在GenEval2和PRISM-Bench上匹配或超过了其教师混合的表现。2）程序确实能够提供更好的奖励：当评判者同时看到图像和程序时训练的模型，比其基线在GenEval2 GM上提升了18.0点。模型，对比仅程序为15.5，仅图像为14.3。人们也更喜欢它的图像胜过仅图像模型的图像。我们分析了原因。单独的图像无法显示一个形状的预期用途，单独的程序无法显示它在渲染中是否可见。当两者都显示时，评判者可以根据渲染图像验证程序的意图。代码、数据和模型可在 https://codeimagegen.github.io 获取。",
@@ -86920,7 +86913,6 @@
       ]
     },
     "2612.02437": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -86948,7 +86940,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -86978,7 +86970,6 @@
         "updated": "2026-12-01T18:58:55+00:00",
         "version_id": "2612.02437v1"
       },
-      "pending_digest": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -86994,7 +86985,7 @@
       "rule_hits": [
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "使用大语言模型作为环境评估开放式决策",
       "translation": {
         "abstract_zh": "我们研究大型语言模型（LLM）在长期、开放式决策中的表现，从职业选择到商业策略。我们称这些为\\textit{模糊决策问题}：序列决策，其结果依赖于情境的多个方面，并以复杂的方式作用，无法通过硬编码规则来指定。评估此类决策需要让LLM实际做出现实世界的决策并观察其随时间的结果，或者模拟其决策的可能发展。模拟因其低成本和低延迟而受到青睐，但现有的长期决策环境使用硬编码规则来模拟结果，这限制了其现实性。受战争游戏的启发，在战争游戏中人类裁判判断每个决策的结果，我们提出由领域专家提示的LLM裁判。该方法可扩展，因为专家只需在提示中编码他们的知识，而不是判断每个决策，并且随着LLM的改进而改进。我们介绍了“LLM作为环境”的框架，用于构建这些模拟环境使用LLM预测状态变化、大型且详细的状态空间以及开放式动作空间。作为概念验证，我们利用该框架构建了FuzzyDecisionBench，其中包含三个环境：职业规划、创业创始和NFL主教练。我们基于开发数据校准每个环境，并在持有的人类和大型语言模型评分及历史数据上验证，提供初步证据证明LLM裁判能够模拟模糊判罚。最强模型仅能缩小37.1美元至69.1美元的效用差距，接近近似的预言机上限，且即使环境中存在更高得分的策略，模型也趋向类似的传统策略。更广泛地说，此类环境有助于预测决策的长期影响，并训练出那些实际结果延迟且未观察到反事实的模型。",
@@ -87007,7 +86998,6 @@
       ]
     },
     "2612.02448": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -87035,7 +87025,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -87057,7 +87047,6 @@
         "updated": "2026-12-01T18:59:31+00:00",
         "version_id": "2612.02448v1"
       },
-      "pending_digest": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -87079,7 +87068,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "序列级得分中心化稳定了离策略大语言模型强化学习",
       "translation": {
         "abstract_zh": "在语言模型强化学习（RL）策略梯度中， rollout 引擎和训练引擎之间的数值差异会引入漂移。得分中心化（SC）在 token 级别抵消了这种漂移，每一步独立地减去采样器下的期望得分。序列级 RL 方法则通过一个有界的重要性比率对整个响应加权，从而在不进行路由重放的情况下实现专家混合（MoE）训练，但 token 级 SC 会留下显著漂移，因为每个 token 也会改变该序列比率。我们提出了序列级得分中心化（SeqSC），通过减去每个 token 的期望加权得分来抵消序列级 RL 的这种漂移。将事后边界替换为对平均为一的运行比率的可选停止，使得在每个前缀下这些期望权重保持闭式，使中心化对于任何策略和采样器都是精确的。应用于三种序列级 RL 方法（Seq-TIS、GSPO 和 TOPR），SeqSC 训练 Qwen3 模型从 4B 到 30B 且零在量化、有噪声和过时采样器下崩溃。在十五种不匹配设置下，Seq-TIS 的平均评估准确率比 SC 提高了 14.6 个百分点，GSPO 提高了 12.7 个百分点，TOPR 提高了 6.6 个百分点。在没有路由重放的 Qwen3-30B-A3B 上，SeqSC 达到了最高的评估准确率，并且在不增加每步成本的情况下，将达到与 SC 相同效果所需的训练步骤减少了约一半，从而实现快速、稳定的 MoE RL 后训练。",
@@ -87092,7 +87081,6 @@
       ]
     },
     "2612.02456": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -87120,7 +87108,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -87149,7 +87137,6 @@
         "updated": "2026-12-01T18:59:57+00:00",
         "version_id": "2612.02456v1"
       },
-      "pending_digest": "20261202T235619Z-4207dcc7-60fdcf310e00",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -87171,7 +87158,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "仅知道位置是不够的：评估搜索代理中的多模态证据获取",
       "translation": {
         "abstract_zh": "主动搜索使智能体能够发现相关来源并获取证据以支持推理、规划和决策。端到端的评估结合了这些能力，使得在发现来源之后的失败难以诊断。因此，我们推出了 InSite-Bench，包括跨越 145 个真实网站的 802 个任务。每个任务指定一个起始 URL 和来源边界，用于研究站点内的证据获取。我们在代表性的大型语言模型（LLM）和智能体框架上测量任务成功率，并检查选定的轨迹以分析获取失败。我们的分析显示，智能体可以到达正确的资源，但可能未能检查答题所需的视图或时刻。这些发现表明，证据选择和观察覆盖是提升搜索智能体的实际目标，并激励研究获取行为与答案质量之间的关系。我们将很快开源评估代码。基准数据集可在https://huggingface.co/datasets/John1208/InSite-Bench.",
