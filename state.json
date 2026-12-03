@@ -88965,7 +88965,13 @@
         "uncertainty": []
       },
       "events": [],
-      "failures": {},
+      "failures": {
+        "translation": {
+          "attempts": 1,
+          "error": "translation_request_failed",
+          "last_at": "2026-12-02T23:56:27.371974+00:00"
+        }
+      },
       "first_discovered": "2026-12-02T23:56:27.371974+00:00",
       "intended_tier": "translation",
       "model": "rules",
@@ -89002,11 +89008,6 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-02T23:56:27.371974+00:00",
-        "run_id": "20261202T235627Z-7d8150a3",
-        "stage": "translation"
-      },
       "versions": [
         "2612.02370v1"
       ]
