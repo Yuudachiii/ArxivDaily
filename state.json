@@ -113,7 +113,7 @@
       "created_at": "2026-12-01T18:45:11.256857+00:00"
     },
     "20261202T235627Z-7d8150a3-alert-656fabe4d42e": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-02T23:56:27.371974+00:00"
     }
   },
@@ -692,7 +692,9 @@
       "send_attempts": 1
     },
     "2026-12-03": {
-      "alerts": [],
+      "alerts": [
+        "20261202T235627Z-7d8150a3-alert-656fabe4d42e"
+      ],
       "full_ids": [],
       "normal_digests": [],
       "paper_ids": [
@@ -709,7 +711,7 @@
       ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -11711,6 +11713,8 @@
     "20261202T235627Z-7d8150a3-alert-656fabe4d42e": {
       "alert": true,
       "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-google/archive/2026/12/03/20261202T235627Z-7d8150a3-alert-656fabe4d42e.md",
+      "attempt_run": "20261202T235627Z-7d8150a3",
+      "attempt_started": "2026-12-03T00:09:49.281471+00:00",
       "chain_root": "20261202T235627Z-7d8150a3-alert-656fabe4d42e",
       "chain_roots": [
         "20261202T235627Z-7d8150a3-alert-656fabe4d42e"
@@ -11722,11 +11726,12 @@
       "empty": false,
       "items": [],
       "notification_hash": "76fc0c6378654a55d3543993fbd4fddd9ad029375e9fe877958772e48220beb3",
+      "quota_day": "2026-12-03",
       "recovery_of": [],
       "rendered": {},
       "run_id": "20261202T235627Z-7d8150a3",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "papers": {
