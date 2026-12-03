@@ -13,7 +13,7 @@
 | 2026-12-03 | TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information | TextPredOpt：一个用于基于文本信息的LLM预测-优化的测试平台 | [arXiv 2612.02419v1](https://arxiv.org/abs/2612.02419v1) |
 | 2026-12-03 | The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice | 《LLM 权力的48条法则：基准测试与缓解马基雅维利式代理建议》 | [arXiv 2612.02409v1](https://arxiv.org/abs/2612.02409v1) |
 | 2026-12-03 | Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes | 教学相同，评分相同：为什么更好的模型会犯相同的错误 | [arXiv 2612.02380v1](https://arxiv.org/abs/2612.02380v1) |
-| 2026-12-03 | Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs | 待翻译 | [arXiv 2612.02370v1](https://arxiv.org/abs/2612.02370v1) |
+| 2026-12-03 | Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs | 用于多模态大语言模型选择性视觉复查的受控归因 | [arXiv 2612.02370v1](https://arxiv.org/abs/2612.02370v1) |
 | 2026-12-02 | SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection | SelfGuard：用于多模态越狱检测的自监督偏差建模 | [arXiv 2611.41910v1](https://arxiv.org/abs/2611.41910v1) |
 | 2026-12-02 | When and Why Muon Wins: A Complexity-Theoretic Separation from SGD | 当穆子获胜以及原因：与SGD的复杂性理论分离 | [arXiv 2611.41906v1](https://arxiv.org/abs/2611.41906v1) |
 | 2026-12-02 | QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers | QFrBLiMa：魁北克法语区域语言标记基准 | [arXiv 2611.41884v1](https://arxiv.org/abs/2611.41884v1) |
