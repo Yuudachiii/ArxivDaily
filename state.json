@@ -90358,7 +90358,8 @@
     },
     "2612.04951": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "6503a95a9da1882f825679ee6caef18ec828924649f92acbd5d22a49162bbad5",
       "decision": {
@@ -90416,6 +90417,11 @@
         "llm_core"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-04T02:53:46.813925+00:00",
+        "run_id": "20261204T025346Z-a03f9c50",
+        "stage": "translation"
+      },
       "versions": [
         "2612.04951v1"
       ]
