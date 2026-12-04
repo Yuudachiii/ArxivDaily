@@ -10,7 +10,7 @@
 | 2026-12-04 | Copanion: Towards a Trustworthy Autonomous Research Agent | Copanion：迈向可信赖的自主研究代理 | [arXiv 2612.04936v1](https://arxiv.org/abs/2612.04936v1) |
 | 2026-12-04 | PingParty: Real-Time Coordination of Embodied Agent Teams | PingParty：具身代理团队的实时协调 | [arXiv 2612.04935v1](https://arxiv.org/abs/2612.04935v1) |
 | 2026-12-04 | Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA | 粗到精：用于驾驶VLA的单次自回归过程中的轨迹自我优化 | [arXiv 2612.04922v1](https://arxiv.org/abs/2612.04922v1) |
-| 2026-12-04 | Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation | 待翻译 | [arXiv 2612.04920v1](https://arxiv.org/abs/2612.04920v1) |
+| 2026-12-04 | Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation | 训练中发生偏移，推理时恢复：在特权内策略自蒸馏中重新定位思维模型 | [arXiv 2612.04920v1](https://arxiv.org/abs/2612.04920v1) |
 | 2026-12-04 | Rule2Referee: An Efficient Referee Framework for Functional Fitness via Rulebook and Video Alignment | 待翻译 | [arXiv 2612.04917v1](https://arxiv.org/abs/2612.04917v1) |
 | 2026-12-04 | When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses | 待翻译 | [arXiv 2612.04885v1](https://arxiv.org/abs/2612.04885v1) |
 | 2026-12-04 | A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding | 待翻译 | [arXiv 2612.04878v1](https://arxiv.org/abs/2612.04878v1) |
