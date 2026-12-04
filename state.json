@@ -89978,7 +89978,9 @@
       ]
     },
     "2612.04935": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-04T02:53:46.813925+00:00",
@@ -90011,6 +90013,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-04T02:53:46.813925+00:00",
+        "run_id": "20261204T025346Z-a03f9c50",
+        "stage": "selection"
+      },
       "versions": [
         "2612.04935v1"
       ]
