@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-04 | FIRE: Fisher-Inspired Representation Enhancement for Vision-Language Model Adaptation | FIRE：受费舍尔启发的视觉-语言模型适应表示增强 | [arXiv 2612.04957v1](https://arxiv.org/abs/2612.04957v1) |
-| 2026-12-04 | The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve | 待翻译 | [arXiv 2612.04951v1](https://arxiv.org/abs/2612.04951v1) |
+| 2026-12-04 | The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve | 基于大语言模型的程序搜索经济学：哪种模型、方法和预算能实现目标 | [arXiv 2612.04951v1](https://arxiv.org/abs/2612.04951v1) |
 | 2026-12-04 | Predict the Product, Not the Observation: Product-Level World Models for Coding Agents | 待翻译 | [arXiv 2612.04946v1](https://arxiv.org/abs/2612.04946v1) |
 | 2026-12-04 | Copanion: Towards a Trustworthy Autonomous Research Agent | 待翻译 | [arXiv 2612.04936v1](https://arxiv.org/abs/2612.04936v1) |
 | 2026-12-04 | PingParty: Real-Time Coordination of Embodied Agent Teams | 待翻译 | [arXiv 2612.04935v1](https://arxiv.org/abs/2612.04935v1) |
