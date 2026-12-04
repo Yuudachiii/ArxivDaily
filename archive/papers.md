@@ -7,7 +7,7 @@
 | 2026-12-04 | FIRE: Fisher-Inspired Representation Enhancement for Vision-Language Model Adaptation | FIRE：费舍尔启发的视觉语言模型自适应表示增强 | [arXiv 2612.04957v1](https://arxiv.org/abs/2612.04957v1) |
 | 2026-12-04 | The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve | LLM 驱动的项目搜索的经济学：什么模型、方法和预算实现 | [arXiv 2612.04951v1](https://arxiv.org/abs/2612.04951v1) |
 | 2026-12-04 | Predict the Product, Not the Observation: Product-Level World Models for Coding Agents | 预测产品，而不是观察：编码代理的产品级世界模型 | [arXiv 2612.04946v1](https://arxiv.org/abs/2612.04946v1) |
-| 2026-12-04 | Copanion: Towards a Trustworthy Autonomous Research Agent | 待翻译 | [arXiv 2612.04936v1](https://arxiv.org/abs/2612.04936v1) |
+| 2026-12-04 | Copanion: Towards a Trustworthy Autonomous Research Agent | Copanion：迈向值得信赖的自主研究代理 | [arXiv 2612.04936v1](https://arxiv.org/abs/2612.04936v1) |
 | 2026-12-04 | PingParty: Real-Time Coordination of Embodied Agent Teams | 待翻译 | [arXiv 2612.04935v1](https://arxiv.org/abs/2612.04935v1) |
 | 2026-12-04 | Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA | 待翻译 | [arXiv 2612.04922v1](https://arxiv.org/abs/2612.04922v1) |
 | 2026-12-04 | Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation | 待翻译 | [arXiv 2612.04920v1](https://arxiv.org/abs/2612.04920v1) |
