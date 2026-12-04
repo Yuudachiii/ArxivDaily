@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-04 | FIRE: Fisher-Inspired Representation Enhancement for Vision-Language Model Adaptation | 待翻译 | [arXiv 2612.04957v1](https://arxiv.org/abs/2612.04957v1) |
+| 2026-12-04 | The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve | 待翻译 | [arXiv 2612.04951v1](https://arxiv.org/abs/2612.04951v1) |
+| 2026-12-04 | Predict the Product, Not the Observation: Product-Level World Models for Coding Agents | 待翻译 | [arXiv 2612.04946v1](https://arxiv.org/abs/2612.04946v1) |
+| 2026-12-04 | Copanion: Towards a Trustworthy Autonomous Research Agent | 待翻译 | [arXiv 2612.04936v1](https://arxiv.org/abs/2612.04936v1) |
+| 2026-12-04 | PingParty: Real-Time Coordination of Embodied Agent Teams | 待翻译 | [arXiv 2612.04935v1](https://arxiv.org/abs/2612.04935v1) |
+| 2026-12-04 | Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA | 待翻译 | [arXiv 2612.04922v1](https://arxiv.org/abs/2612.04922v1) |
+| 2026-12-04 | Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation | 待翻译 | [arXiv 2612.04920v1](https://arxiv.org/abs/2612.04920v1) |
+| 2026-12-04 | Rule2Referee: An Efficient Referee Framework for Functional Fitness via Rulebook and Video Alignment | 待翻译 | [arXiv 2612.04917v1](https://arxiv.org/abs/2612.04917v1) |
+| 2026-12-04 | When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses | 待翻译 | [arXiv 2612.04885v1](https://arxiv.org/abs/2612.04885v1) |
+| 2026-12-04 | A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding | 待翻译 | [arXiv 2612.04878v1](https://arxiv.org/abs/2612.04878v1) |
 | 2026-12-03 | Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents | 待翻译 | [arXiv 2612.02456v1](https://arxiv.org/abs/2612.02456v1) |
 | 2026-12-03 | Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning | 待翻译 | [arXiv 2612.02448v1](https://arxiv.org/abs/2612.02448v1) |
 | 2026-12-03 | Evaluating Open-Ended Decision-Making with LLM-as-Environment | 待翻译 | [arXiv 2612.02437v1](https://arxiv.org/abs/2612.02437v1) |
