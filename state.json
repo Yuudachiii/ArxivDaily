@@ -115,6 +115,10 @@
     "20261202T235619Z-4207dcc7-60fdcf310e00": {
       "attempts": 1,
       "created_at": "2026-12-02T23:56:19.018090+00:00"
+    },
+    "20261204T025343Z-02021f67-4e1a6fceacb6": {
+      "attempts": 0,
+      "created_at": "2026-12-04T02:53:43.414402+00:00"
     }
   },
   "collection": {
@@ -11342,6 +11346,467 @@
       "run_id": "20261202T235619Z-4207dcc7",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261204T025343Z-02021f67-4e1a6fceacb6": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/04/20261204T025343Z-02021f67-4e1a6fceacb6.md",
+      "chain_root": "20261204T025343Z-02021f67-4e1a6fceacb6",
+      "chain_roots": [
+        "20261204T025343Z-02021f67-4e1a6fceacb6"
+      ],
+      "content_hash": "4e1a6fceacb6fba9516c90a36149db10cd52d36875243cd5e20975e04c4e3c84",
+      "created_at": "2026-12-04T02:53:43.414402+00:00",
+      "day": "2026-12-04",
+      "digest_id": "20261204T025343Z-02021f67-4e1a6fceacb6",
+      "empty": false,
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Adapting CLIP to downstream tasks requires incorporating task-specific knowledge while preserving its generalization to novel classes and distribution shifts. However, existing methods largely overlook the relative optimization behavior of the visual and textual pathways. From an empirical Fisher perspective, we observe that global textual injection is often associated with substantial pathway-wise optimization asymmetry, reflected by markedly different parameter-normalized gradient sensitivities between the visual and textual pathways. Based on this observation, we propose Fisher Inspired Representation Enhancement (FIRE), which constructs a frozen, non-parametric multimodal memory from LLM-generated class descriptions and labeled visual prototypes. A hierarchical retrieval mechanism selects input-relevant semantic evidence, while a consistency-aware bounded calibration module regulates its contribution and retains the original CLIP prediction as an anchor. FIRE keeps the external descriptions, memory entries, and retrieval structure frozen, and optimizes only four D-dimensional channel-wise modulation vectors, totaling 4D scalar parameters. Extensive experiments demonstrate that FIRE substantially reduces modal asymmetry while achieving strong base-to-novel recognition and robust generalization under distribution shifts.",
+            "authors": [
+              "Chenhao Ding",
+              "Xin Jin",
+              "Jizhou Han",
+              "SongLin Dong",
+              "Qiang Wang",
+              "Lixin Xiu",
+              "Yihong Gong"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.04957v1",
+            "published": "2026-12-03T04:24:54+00:00",
+            "title": "FIRE: Fisher-Inspired Representation Enhancement for Vision-Language Model Adaptation",
+            "updated": "2026-12-03T04:24:54+00:00",
+            "version_id": "2612.04957v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_multimodal",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "将CLIP适应下游任务需要在保持其对新类别和分布偏移的泛化能力的同时，融合特定任务的知识。然而，现有方法在很大程度上忽略了视觉和文本通道的相对优化行为。从经验Fisher的角度来看，我们观察到全局文本注入通常与显著的通道间优化不对称相关，这反映在视觉和文本通道之间参数归一化梯度敏感性存在明显差异。基于这一观察，我们提出了Fisher启发的表示增强（FIRE），它通过LLM生成的类别描述和带标签的视觉原型构建一个冻结的、非参数的多模态记忆。分层检索机制选择与输入相关的语义证据，而一致性感知的有界校准模块调节其贡献并保留原始CLIP预测作为锚点。FIRE保持了外部描述、记忆条目和检索结构被冻结，只优化四个D维通道调制向量，总共4D个标量参数。大量实验表明，FIRE在显著减少模态不对称的同时，实现了强大的从基础类到新类别的识别能力，并在分布变化下具有稳健的泛化能力。",
+            "title_zh": "FIRE：受费舍尔启发的视觉-语言模型适应表示增强"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "LLM-driven program search has produced strong scientific and engineering results. Its outcome depends on three inputs, the model that proposes changes, the search method that selects parents, and the compute budget. Earlier works mostly vary one input at a time and use different computational cost units, tasks and scoring, so they cannot show how to divide a budget among them. We present, to our knowledge, the most thorough controlled evaluation of all three, spanning 20 tasks in six domains, seven search methods (three open evolutionary systems, four simple controls) and nine models from three families, all scored in one shared environment. Half the tasks, including popular ones, are too saturated to rank methods. On the rest, three findings emerge. First, the computational cost unit decides which method leads. Per attempt, an evolutionary system ranks first for Codex and Qwen, but these systems use up to 4.3 times the median net tokens. At equal computational cost, no evolutionary system is clearly better than Greedy and Parallel Greedy Search, two controls that build on the best program. Second, a stronger model achieves more than a better search method for Claude and Qwen, and about as much for Codex. Third, a larger compute budget gives diminishing returns. With Sonnet on three tasks, going from 1,000 to 3,000 attempts tripled the computational cost with no clear improvement. We propose Strong-First Parallel Greedy Search (SFPG), which hands each chain from a strong model to a computationally cheaper one. On held-out tasks it matches the quality of Parallel Greedy Search and the open systems at 0.16-0.70 times their computational cost in token rate units. Our evaluation protocol and its results give practitioners an order of priority (model first, a simple greedy loop second, compute budget last) and the research community a more principled basis for comparing new approaches.",
+            "authors": [
+              "Tuyen",
+              "Tran",
+              "Raffay Hamid"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.CL",
+              "cs.SE"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.04951v1",
+            "published": "2026-12-03T04:18:09+00:00",
+            "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+            "updated": "2026-12-03T04:18:09+00:00",
+            "version_id": "2612.04951v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "由大型语言模型（LLM）驱动的程序搜索已经产生了强有力的科学和工程成果。其结果取决于三个输入：提出更改的模型、选择父代的搜索方法以及计算预算。早期的工作大多一次只变动一个输入，并使用不同的计算成本单位、任务和评分，因此无法展示如何在它们之间分配预算。据我们所知，我们提出了对这三者最全面的受控评估，涵盖六个领域的20个任务、七种搜索方法（三种开放进化系统、四种简单控制）以及来自三个家族的九种模型，所有任务都在同一个共享环境中评分。半数任务，包括一些热门任务，已经过于饱和而无法用于方法排名。在其余任务中，有三点发现。首先，计算成本单位决定了哪种方法领先。按每次尝试计算，对于Codex和Qwen，进化系统排名第一，但这些系统使用的净标记数是中位数的最多4.3倍。在相等计算成本下，没有进化系统明显优于贪婪搜索（Greedy）和并行贪婪搜索（Parallel Greedy Search），这两种控制方法都是建立在最佳程序的基础上的。其次，对于Claude和Qwen来说，更强大的模型比更好的搜索方法产生的效果更好，而对于Codex则大致相当。第三，更大的计算预算带来的收益递减。在Sonnet的三个任务中，将尝试次数从1,000增加到3,000使计算成本增加了三倍，但并没有明显的改进。我们提出了强优先并行贪婪搜索（Strong-First Parallel Greedy Search，SFPG），它将来自强模型的每条链传递给计算成本更低的模型。在保留任务上，它以0.16-0.70倍的计算成本（以token率单位计）实现了与并行贪婪搜索和开源系统相当的质量。我们的评估协议及其结果为从业者提供了优先顺序（模型优先，其次是简单的贪婪循环，最后是计算预算），并为研究社区提供了比较新方法的更有原则的依据。",
+            "title_zh": "基于大语言模型的程序搜索经济学：哪种模型、方法和预算能实现目标"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often fail to reflect meaningful changes in program behavior: an edit returns the same confirmation whether or not it fixes a bug, and local tests can disagree with official outcomes. We argue that world models for coding agents should forecast the state of the product these agents build: whether the code passes official tests and how the rendered program behaves. We propose PreVision, a training approach that internalizes product-level world modeling to guide action selection. By writing verified product forecasts into the agent's reasoning at key decision points during training, PreVision teaches the agent to anticipate outcomes and act on its own predictions. On ProWM-Bench, which evaluates agent and world-model ability on the same real repository tasks, PreVision improves trial-level task success over agent-only training by 10.4 percentage points on SWE-MM and 7.7 points on SWE-rebench V2 + ScaleSWE, while also improving product-level prediction. These results show that learning to forecast product outcomes within the agent's reasoning translates world-model capability into better task completion.",
+            "authors": [
+              "Qingyao Li",
+              "Xinyi Dai",
+              "Di Yin",
+              "Xing Sun",
+              "Weiwen Liu",
+              "Weinan Zhang",
+              "Yong Yu"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.SE"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.04946v1",
+            "published": "2026-12-03T04:12:17+00:00",
+            "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+            "updated": "2026-12-03T04:12:17+00:00",
+            "version_id": "2612.04946v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_agent",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "世界模型预测环境如何响应动作而变化，从而帮助大型语言模型（LLM）代理进行计划和学习。现有的代理世界模型大多预测下一个观察结果。然而，对于编码代理来说，观察结果往往无法反映程序行为的实际变化：一次编辑无论是否修复了错误，通常都会返回相同的确认，本地测试结果也可能与官方结果不一致。我们认为，编码代理的世界模型应当预测这些代理所构建产品的状态：代码是否通过官方测试以及渲染后的程序行为如何。我们提出了 PreVision，这是一种训练方法，将产品级世界建模内化，以指导动作选择。通过在训练中的关键决策点将经过验证的产品预测写入代理的推理过程，PreVision 教会代理预判结果并根据自身预测采取行动。在 ProWM-Bench 上评估代理和世界模型在相同真实代码仓库任务上的能力时，PreVision 提升了表现在SWE-MM上比仅代理训练的试验级任务成功率高出10.4个百分点，在SWE-rebench V2 + ScaleSWE上高出7.7个百分点，同时还提高了产品级预测。这些结果表明，在代理的推理中学习预测产品结果，将世界模型的能力转化为更好的任务完成效果。",
+            "title_zh": "预测产品，而非观察：面向编码代理的产品级世界模型"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+            "authors": [
+              "Xiaohe Bo",
+              "Ruifeng Hu",
+              "Jianxun Lian",
+              "Haotian Li",
+              "Ji Zhu",
+              "Hao Liao",
+              "Xu Chen"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.SE"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.04936v1",
+            "published": "2026-12-03T04:01:32+00:00",
+            "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+            "updated": "2026-12-03T04:01:32+00:00",
+            "version_id": "2612.04936v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_training",
+            "llm_agent",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "自主研究正在吸引越来越多的关注，在加速科学发现以及人工智能研发方面取得了有希望的进展。然而，目前的系统可能在局部探索中停滞不前，并产生虚构或验证不足的发现。它们不断扩展的研究轨迹也使研究人员难以评估进展、审查证据并进行有效干预。为了解决这些挑战，我们提出了可信自动研究的三个核心原则：自我改进、可审计性和人类能动性。在这些原则的指导下，我们推出了Copanion，一种结合自主探索与有效、间歇性人类参与的人工智能研究代理。Copanion整合了基于经验的方法演化、结构化证据契约和互动生成式用户界面报告，以及主动与被动的人类引导和预算感知执行。在开放式科学研究、机器学习工程和大语言模型后期训练方面在各类任务中，Copanion使论文评审评分比最强基线提高了7.0%，开发的推荐模型超越了人类设计的最先进方法（SOTA）和Codex开发的方法，并且在训练后推理准确率比Codex高25%。证据审计显示，相比最佳基线，每个论点的文件读取量减少了51.7%，文档完整性更高，而案例研究则展示了人类引导如何纠正目标偏移并更新停滞的探索。Copanion为可信的自主研究提供了实用基础，将持续的科学进展与可审计证据及人类主导相结合。",
+            "title_zh": "Copanion：迈向可信赖的自主研究代理"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For real-time tasks, teams must act in small time frames while agents still share private observations about the environment, creating a speed-expressiveness tension seldom covered by existing benchmarks. Our work aims to fill this gap. Here we introduce PingParty, a benchmark that tests the behavior for collaborative tasks when the world keeps running while multiple agents decide, where the action of an agent is based on an expired world state due to its own decision latency. In both a 120 Hz 2-4 player puzzle Platformer game and a 1 Hz role-specialized World of Warcraft with 10- and 25-player Raids, we observe moderate clearance and kill rates under a fixed decision-action delay, where the world pauses while agents think and applies actions a fixed interval later. These rates drop significantly, however, when actions are applied in real time, as slow decisions miss physical windows and act on expired world states. Across seven open-weight models, 12,555 Platformer episodes, and 665 Raid encounters, LLM (generative chat) and Jev-LLM (candidate scoring, no reasoning) modes on shared weights trade capability for speed. LLM modes outperform Jev-LLM modes when the world waits for each decision, while Jev-LLM modes, albeit less capable when paused and limited to preset messages, respond faster and overtake LLM chat in loosely coupled real-time 10-player Raids, yet all modes collapse in tightly coupled real-time Platformer and 25-player Raids. Our benchmarks demonstrate that decision latency in a continuously running world is a major obstacle towards real-time collaborations between agents and also serve as a test bench for multi-agent collaboration.",
+            "authors": [
+              "Yunwei Jiang",
+              "Fanrui Zhang",
+              "Kang He",
+              "Zizhen Li",
+              "Jianwen Sun",
+              "Yukang Feng",
+              "Yufei Zheng",
+              "Hongyi Xin",
+              "Kaipeng Zhang"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.04935v1",
+            "published": "2026-12-03T04:01:12+00:00",
+            "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+            "updated": "2026-12-03T04:01:12+00:00",
+            "version_id": "2612.04935v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_agent",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "具身基础模型团队大多在世界暂停以便智能体思考的情况下进行评估，这种方式隔离了暂停时的任务能力，同时掩盖了深思熟虑和通信的物理成本。对于实时任务，团队必须在短时间内行动，同时智能体仍共享关于环境的私人观察，这就产生了现有基准很少涉及的速度-表达性张力。我们的工作旨在填补这一空白。在这里，我们介绍 PingParty，这是一个基准，用于测试在多个智能体决策时世界持续运行情况下的协作任务行为，其中智能体的行动基于由于自身决策延迟而导致的过期世界状态。在一个 120 Hz 的 2-4 人拼图平台游戏和一个 1 Hz 的具有 10 人和 25 人团队副本的角色专职《魔兽世界》中，我们观察到在固定的决策-行动延迟下适中的通关率和击杀率，即世界在智能体思考时暂停，并在固定时间间隔后应用行动。然而，当动作在实时中应用时，影响显著，因为缓慢的决策会错过物理窗口并对过期的世界状态进行操作。在七个开放权重模型、12,555个平台游戏回合和665次突袭战斗中，LLM（生成式聊天）模式和Jev-LLM（候选评分，无推理）模式在共享权重下以能力换取速度。当世界等待每个决策时，LLM模式胜过Jev-LLM模式，而Jev-LLM模式虽然在暂停时能力较弱且仅限于预设消息，但在松耦合的实时10人突袭中响应更快，并超过LLM聊天模式。然而，在紧耦合的实时平台游戏和25人突袭中，所有模式均会崩溃。我们的基准测试表明，在持续运行的世界中，决策延迟是实现代理实时协作的主要障碍，同时也为多代理协作提供了测试平台。",
+            "title_zh": "PingParty：具身代理团队的实时协调"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Vision-language-action (VLA) models have emerged as a promising paradigm for autonomous driving trajectory planning. While explicit test-time thinking has driven mainstream progress in Large Language Models (LLMs), how to effectively utilize reasoning in driving VLA remains unsettled. We revisit this gap through Coarse-to-Refine (C2R), a trajectory self-refinement framework for driving VLA that completes refinement in a single autoregressive pass. C2R first predicts a coarse trajectory, performs explicit reasoning over it, and then generates a refined trajectory autoregressively. We show that the refinement formulation itself drives Imitation Learning improvement while enabling Reinforcement Learning to utilize reasoning content for further optimization. C2R establishes VLA state-of-the-art performance across standard and challenging benchmarks, achieving 92.1 PDMS on NAVSIM v1, 90.4 EPDMS$^\\dagger$ on NAVSIM v2, and 49.6 EPDMS on NavHard. EPDMS$^\\dagger$ denotes the bug-fixed EPDMS metric released by the official repository of NAVSIM v2. Code: https://mashiroln.github.io/coarse2refine/ .",
+            "authors": [
+              "Canyu Chen",
+              "Yuguang Yang",
+              "Jianing Pang",
+              "Zhewen Tan",
+              "Cheng Chi",
+              "Chunyang Liu",
+              "Kehua Sheng",
+              "Linlin Yang",
+              "Xiaoyan Luo",
+              "Bo Zhang",
+              "Yan Wang",
+              "Baochang Zhang"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.04922v1",
+            "published": "2026-12-03T03:50:05+00:00",
+            "title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
+            "updated": "2026-12-03T03:50:05+00:00",
+            "version_id": "2612.04922v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "视觉-语言-行动（VLA）模型已成为自主驾驶轨迹规划的一种有前景的范式。虽然显式测试时思维推动了大型语言模型（LLMs）的主流进展，但如何有效利用推理驱动VLA仍悬而未决。我们通过粗至精化（C2R）重新探讨这一空白，这是一种用于驱动VLA的轨迹自精炼框架，该框架在单次自回归中完成细化。C2R首先预测粗略轨迹，对其进行显式推理，然后通过自回归生成精细轨迹。我们展示了精炼表述本身推动模仿学习的改进，同时使强化学习能够利用推理内容进行进一步优化。C2R 在标准和高难度基准测试中实现了 VLA 的顶尖性能，在 NAVSIM v1 上实现了 92.1 PDMS，在 NAVSIM v2 上达到 90.4 EPDMS$^\\dagger$，在 NavHard 上达到 49.6 EPDMS。EPDMS$^\\dagger$ 表示已修复错误的 EPDMS。由 NAVSIM v2 官方仓库发布的指标。代码：https://mashiroln.github.io/coarse2refine/。",
+            "title_zh": "粗到精：用于驾驶VLA的单次自回归过程中的轨迹自我优化"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "On-policy self-distillation (OPSD) has recently emerged as a popular post-training method for large language models (LLMs). However, when applied directly to thinking models with long chain-of-thought reasoning, it exhibits several critical issues, particularly performance degradation, reference hallucination, and suppressed reconsideration. We identify an activation offset in the OPSD-trained student whose removal mitigates these issues, and show how to measure it: when the student and its original base model are run on a small set of shared prefixes, each consisting of a held-out question followed by a pre-written answer, their averaged residual streams over a fixed token span differ mainly by one common offset vector per layer that is independent of the question. We propose recentering, a simple training-free correction that subtracts this offset at inference, which effectively reverses the performance degradation and curbs reference hallucination and suppressed reconsideration. In experiments on Qwen3 (1.7B, 4B, 8B) and OLMo 3 (7B), recentering recovered the accuracy lost at the full generation budget and retained 58% to 95% of OPSD's accuracy gain at a short budget. Also, on the Qwen3 models, it reduced reference hallucination by 56% to 75% and restored 35% to 63% of the suppressed reconsideration.",
+            "authors": [
+              "Ruijie Wang",
+              "Bowen Fan",
+              "Tarcisio Mendes de Farias",
+              "Ana-Claudia Sima",
+              "Michael Krauthammer"
+            ],
+            "categories": [
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.04920v1",
+            "published": "2026-12-03T03:48:33+00:00",
+            "title": "Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation",
+            "updated": "2026-12-03T03:48:33+00:00",
+            "version_id": "2612.04920v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_training",
+            "llm_efficiency",
+            "llm_safety",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "策略内自蒸馏（OPSD）近年来已成为大语言模型（LLM）的一种流行的后训练方法。然而，当直接应用于具有长推理链思维的模型时，它表现出几个关键问题，尤其是性能下降、参考幻觉和抑制的再考虑。我们在经过OPSD训练的学生模型中识别出一个激活偏移，移除该偏移可以缓解这些问题，并展示了如何测量它：当学生模型及其原始基础模型在一小组共享前缀上运行时，每个前缀由一个保留问题及其预写答案组成，在固定的标记跨度内，它们的平均残差流主要通过每层一个独立于问题的公共偏移向量来区分。我们提出重新居中（recentering），这是一种简单的无需训练即可进行的校正方法，在推理时减去该偏移，它有效地逆转了性能下降，并抑制了参考幻觉和抑制的再考虑。在对 Qwen3（1.7B、4B、8B）和 OLMo 3（7B）进行的实验表明，重新中心化恢复了在完整生成预算下丢失的准确性，并在短预算下保留了 OPSD 精度提升的 58% 到 95%。此外，在 Qwen3 模型上，它将参考虚构减少了 56% 到 75%，并恢复了受到抑制的重新考虑的 35% 到 63%。",
+            "title_zh": "训练中发生偏移，推理时恢复：在特权内策略自蒸馏中重新定位思维模型"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "In functional fitness, rulebooks define movement boundaries and validity requirements, providing consistent standards for repetition (rep) segmentation and assessment. Existing segmentation methods rely on learned periodic patterns or manually defined procedures that may not align with rulebooks. General Vision-Language Models (VLMs) struggle to capture fine-grained movement and link rules to visual evidence, while existing coaching frameworks often rely on human-defined features or evaluation procedures, risking rule-inconsistent assessments. Moreover, processing numerous video frames incurs high token and computational overhead. To this end, we propose Rule2Referee, an efficient referee framework aligning rulebooks with videos for automated rep segmentation and consistent assessment. A constrained Large Language Model (LLM)-based compilation derives a movement-specific Temporal Phase Pattern (TPP) from rulebooks. A general matching method aligns TPP with kinematic trends to locate rep boundaries and rule-aligned keyframes. Then, a compact, rule-linked evidence enables efficient LLM assessment. Experiments across multiple datasets show a 22.7% relative reduction in rep counting nMAE on RepCountA and an improvement of 6.2 points in valid rep assessment F1 on CFRep over the best baselines. Rule2Referee uses 3.7x fewer input tokens than video-based VLMs with higher accuracy. A collaborative edge deployment on Jetson Xavier and GPU workstation demonstrates Rule2Referee's practical feasibility.",
+            "authors": [
+              "Fan Li",
+              "Zhengyi Lu",
+              "Lanyu Xu",
+              "Arun Iyengar",
+              "Yao Qiang"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.04917v1",
+            "published": "2026-12-03T03:39:04+00:00",
+            "title": "Rule2Referee: An Efficient Referee Framework for Functional Fitness via Rulebook and Video Alignment",
+            "updated": "2026-12-03T03:39:04+00:00",
+            "version_id": "2612.04917v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_safety",
+            "llm_multimodal",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "在功能性健身中，规则手册定义了动作边界和有效性要求，为重复次数（rep）的分段和评估提供了一致的标准。现有的分段方法依赖于学习到的周期性模式或手动定义的程序，这些方法可能与规则手册不一致。通用视觉-语言模型（VLMs）难以捕捉细粒度动作并将规则与视觉证据关联，而现有的教练框架通常依赖于人工定义的特征或评估程序，存在评估与规则不一致的风险。此外，处理大量视频帧会产生高令牌和计算开销。为此，我们提出了Rule2Referee，一种高效的裁判框架，用于将规则手册与视频对齐，实现自动重复分段和一致评估。基于受限的大型语言模型（LLM）的编译方法，从规则手册中推导出特定动作的时间阶段模式（TPP）。一种通用匹配方法将TPP与运动趋势对齐以定位重复边界和规则对齐的关键帧。然后，紧凑的、与规则关联的证据能够实现高效的LLM评估。在多个数据集上的实验表明，在RepCountA上，重复计数nMAE相对降低了22.7%，在CFRep上，有效重复评估F1较最佳基线提高了6.2点。Rule2Referee使用的输入标记比基于视频的VLM少3.7倍，同时准确率更高。在Jetson Xavier和GPU工作站上的协作边缘部署展示了Rule2Referee的实际可行性。",
+            "title_zh": "Rule2Referee：通过规则书和视频对齐实现功能性健身的高效裁判框架"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Large Language Models (LLMs) are increasingly used to simulate human attitudes, preferences, and behaviors. Previous research finds, however, that LLM-generated responses do not reliably reproduce the attitudinal distributions of real populations and distort them in ways that remain poorly understood. This study investigates how LLMs represent specific, demographically defined population groups and how representativeness varies across seven topic areas: health, employment, crime, politics, technology use, education, and values. We assess how social groups defined by sex, age, education, race/ethnicity, income, and employment are represented by three leading LLMs, evaluated against these groups' responses to questions in ten high-quality surveys covering the contemporary U.S. and Canada. Through experiments using persona prompting, we find that the models' group-specific answers are less accurate than they would be by simply assigning every group the survey's average answer. Across all questions, models are less accurate for disadvantaged groups: those with less education, lower incomes, or no work, and racial and ethnic minorities. Depending on the topic, models either compress or exaggerate differences between groups, and they rarely reproduce which groups differ most. Different models also distort groups differently, sometimes misrepresenting the same groups in divergent ways on the same question. On specific questions, models erase group differences in reports of service access and other aspects of lived experience, while sharpening differences by education, sex, and race/ethnicity compared to survey data. Our findings highlight the potential for significant harms when current models are deployed to simulate the attitudes and behaviors of specific population groups in high-stakes contexts, including policy design and health- and employment-related counseling.",
+            "authors": [
+              "Martin Lukk",
+              "Neemias B. da Silva",
+              "Ali Sutani",
+              "Abhishek Moturu",
+              "Harris Yang",
+              "Daniel Silver",
+              "Thiago H. Silva",
+              "Matt Ratto"
+            ],
+            "categories": [
+              "cs.CL",
+              "cs.AI",
+              "cs.CY"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.04885v1",
+            "published": "2026-12-03T03:06:22+00:00",
+            "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
+            "updated": "2026-12-03T03:06:22+00:00",
+            "version_id": "2612.04885v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "大型语言模型（LLMs）越来越多地被用于模拟人类的态度、偏好和行为。然而，以前的研究发现，LLM生成的回答并不能可靠地再现真实人群的态度分布，而且会以尚不清楚的方式扭曲这些分布。本研究探讨了LLMs如何表示特定的人口统计学群体，以及在七个主题领域（健康、就业、犯罪、政治、技术使用、教育和价值观）中代表性如何变化。我们评估了按性别、年龄、教育、种族/民族、收入和就业定义的社会群体在三大主流LLMs中的表示情况，并将其与这些群体对涵盖当代美国和加拿大的十项高质量调查中的问题的回答进行对比。通过使用角色提示的实验，我们发现模型的群体特定回答的准确性低于简单地为每个群体分配该调查的平均答案的情况。在所有方面问题是，对于弱势群体——教育程度较低、收入较少或无工作，以及种族和少数民族——模型的准确性较低。根据不同主题，模型要么压缩，要么夸大群体间的差异，而且它们很少能再现哪些群体差异最大。不同模型对群体的扭曲方式也不同，有时会在同一问题上以不同方式错误地表现同一群体。在特定问题上，模型在报告服务获取和其他生活经历方面抹掉了群体差异，同时与调查数据相比，在教育、性别和种族/族裔方面放大了差异。我们的研究结果凸显了在高风险情境中，如政策制定以及健康和就业相关咨询中，使用现有模型模拟特定人口群体态度和行为时，可能带来的重大危害。",
+            "title_zh": "当大型语言模型代表群体发言：合成调查回应中的人口统计误表示"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Existing semantic communication systems are powerful but limited by their task-specific design, requiring costly retraining for new applications and lacking the ability to interpret high-level instructions. The advent of large language models (LLMs) offers a path toward task-agnostic communication, yet these models cannot natively comprehend non-textual source messages or physical channel conditions. Existing approaches bridge this gap with costly task-specific fine-tuning or auxiliary modules, which compromises the goal of a universal system. This paper introduces the first framework that enables a frozen, off-the-shelf LLM to act as the core reasoning engine for semantic communication, eliminating the need for any model retraining. Our key innovation is a knowledge-base-grounded tokenization process that translates raw perceptual messages and channel state information directly into the LLM's native vocabulary. This translation allows the LLM to reason about the source content, transmission conditions, and on-the-fly task requirements within a single, unified prompt. This grounds the model's abstract textual knowledge in the physical world. Extensive experiments show that the proposed approach generalizes across downstream tasks, remains interpretable, and is robust to channel conditions.",
+            "authors": [
+              "Shumin Yao",
+              "Aini Li",
+              "Jiaqiong Zhou",
+              "Hao Chen",
+              "Yaping Sun",
+              "Nan Ma",
+              "Xiaodong Xu"
+            ],
+            "categories": [
+              "cs.CL",
+              "cs.IT"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.04878v1",
+            "published": "2026-12-03T03:03:15+00:00",
+            "title": "A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding",
+            "updated": "2026-12-03T03:03:15+00:00",
+            "version_id": "2612.04878v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_training",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "现有的语义通信系统功能强大，但受限于其特定任务的设计，对于新应用需要高成本的重新训练，并且缺乏解释高层指令的能力。大型语言模型（LLM）的出现为任务不可知的通信提供了一条途径，然而这些模型无法原生理解非文本源消息或物理信道条件。现有方法通过昂贵的特定任务微调或辅助模块来弥补这一差距，这损害了通用系统的目标。本文提出了第一个框架，使得一个冻结的、现成的LLM能够作为语义通信的核心推理引擎，无需任何模型重新训练。我们的关键创新是基于知识库的标记化过程，它将原始感知消息和信道状态信息直接翻译成LLM的原生词汇。这种翻译使LLM能够对源内容进行推理,传输条件以及即时任务需求都可以在一个统一的提示中处理。这使得模型的抽象文本知识能够与物理世界结合。大量实验表明，所提出的方法能够在下游任务中进行泛化，保持可解释性，并且对信道条件具有鲁棒性。",
+            "title_zh": "一种基于知识库的任务无关语义通信框架，通过上下文大语言模型解码实现"
+          }
+        }
+      ],
+      "notification_hash": "e935e3365324b8e4b832bebe05fd9198279403de5b1e761afc6f73195601978c",
+      "recovery_of": [],
+      "rendered": {
+        "2612.04878": "translation_archive_link_only",
+        "2612.04885": "rendered_inline_translation",
+        "2612.04917": "rendered_inline_translation",
+        "2612.04920": "rendered_inline_translation",
+        "2612.04922": "rendered_inline_translation",
+        "2612.04935": "rendered_inline_translation",
+        "2612.04936": "rendered_inline_translation",
+        "2612.04946": "rendered_inline_translation",
+        "2612.04951": "rendered_inline_translation",
+        "2612.04957": "rendered_inline_translation"
+      },
+      "run_id": "20261204T025343Z-02021f67",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "papers": {
