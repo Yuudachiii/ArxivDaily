@@ -87536,11 +87536,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-04T02:53:43.414402+00:00",
-        "run_id": "20261204T025343Z-02021f67",
-        "stage": "translation"
+      "title_zh": "粗到精：用于驾驶VLA的单次自回归过程中的轨迹自我优化",
+      "translation": {
+        "abstract_zh": "视觉-语言-行动（VLA）模型已成为自主驾驶轨迹规划的一种有前景的范式。虽然显式测试时思维推动了大型语言模型（LLMs）的主流进展，但如何有效利用推理驱动VLA仍悬而未决。我们通过粗至精化（C2R）重新探讨这一空白，这是一种用于驱动VLA的轨迹自精炼框架，该框架在单次自回归中完成细化。C2R首先预测粗略轨迹，对其进行显式推理，然后通过自回归生成精细轨迹。我们展示了精炼表述本身推动模仿学习的改进，同时使强化学习能够利用推理内容进行进一步优化。C2R 在标准和高难度基准测试中实现了 VLA 的顶尖性能，在 NAVSIM v1 上实现了 92.1 PDMS，在 NAVSIM v2 上达到 90.4 EPDMS$^\\dagger$，在 NavHard 上达到 49.6 EPDMS。EPDMS$^\\dagger$ 表示已修复错误的 EPDMS。由 NAVSIM v2 官方仓库发布的指标。代码：https://mashiroln.github.io/coarse2refine/。",
+        "title_zh": "粗到精：用于驾驶VLA的单次自回归过程中的轨迹自我优化"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.04922v1"
       ]
