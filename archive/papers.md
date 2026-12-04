@@ -12,7 +12,7 @@
 | 2026-12-04 | Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA | 粗到精：用于驾驶VLA的单次自回归过程中的轨迹自我优化 | [arXiv 2612.04922v1](https://arxiv.org/abs/2612.04922v1) |
 | 2026-12-04 | Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation | 训练中发生偏移，推理时恢复：在特权内策略自蒸馏中重新定位思维模型 | [arXiv 2612.04920v1](https://arxiv.org/abs/2612.04920v1) |
 | 2026-12-04 | Rule2Referee: An Efficient Referee Framework for Functional Fitness via Rulebook and Video Alignment | Rule2Referee：通过规则书和视频对齐实现功能性健身的高效裁判框架 | [arXiv 2612.04917v1](https://arxiv.org/abs/2612.04917v1) |
-| 2026-12-04 | When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses | 待翻译 | [arXiv 2612.04885v1](https://arxiv.org/abs/2612.04885v1) |
+| 2026-12-04 | When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses | 当大型语言模型代表群体发言：合成调查回应中的人口统计误表示 | [arXiv 2612.04885v1](https://arxiv.org/abs/2612.04885v1) |
 | 2026-12-04 | A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding | 待翻译 | [arXiv 2612.04878v1](https://arxiv.org/abs/2612.04878v1) |
 | 2026-12-03 | Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents | 仅知道位置是不够的：评估搜索代理中的多模态证据获取 | [arXiv 2612.02456v1](https://arxiv.org/abs/2612.02456v1) |
 | 2026-12-03 | Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning | 序列级得分中心化稳定了离策略大语言模型强化学习 | [arXiv 2612.02448v1](https://arxiv.org/abs/2612.02448v1) |
