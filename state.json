@@ -91270,6 +91270,11 @@
       },
       "events": [],
       "failures": {
+        "title_translation": {
+          "attempts": 1,
+          "error": "translation_request_failed",
+          "last_at": "2026-12-05T10:16:44.592320+00:00"
+        },
         "translation": {
           "attempts": 1,
           "error": "translation_request_failed",
@@ -91315,11 +91320,6 @@
         "llm_core"
       ],
       "stage": "presentation_pending",
-      "stage_started": {
-        "at": "2026-12-05T10:16:44.592320+00:00",
-        "run_id": "20261205T101644Z-6715d2da",
-        "stage": "title_translation"
-      },
       "versions": [
         "2612.06114v1"
       ]
