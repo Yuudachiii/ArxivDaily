@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-05 | PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers | PLAIDEval：一个用于遵循指令的提示级轴控指令数据集，带有统一的评估验证器 | [arXiv 2612.06258v1](https://arxiv.org/abs/2612.06258v1) |
-| 2026-12-05 | Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs | 待翻译 | [arXiv 2612.06243v1](https://arxiv.org/abs/2612.06243v1) |
+| 2026-12-05 | Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs | 持保留态度对待：当水印削弱大型语言模型的不确定性量化 | [arXiv 2612.06243v1](https://arxiv.org/abs/2612.06243v1) |
 | 2026-12-05 | On the use and limitations of large language models in historical scholarship | 待翻译 | [arXiv 2612.06215v1](https://arxiv.org/abs/2612.06215v1) |
 | 2026-12-05 | Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs | 待翻译 | [arXiv 2612.06192v1](https://arxiv.org/abs/2612.06192v1) |
 | 2026-12-05 | NetHack+: A Configurable Environment for Long-Horizon Agent Research | 待翻译 | [arXiv 2612.06161v1](https://arxiv.org/abs/2612.06161v1) |
