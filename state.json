@@ -11858,8 +11858,15 @@
       "content_hash": "a9387391949ed90c4c2503677cf884b064e649fc4495ae386aafb9421d920b9f",
       "created_at": "2026-12-05T10:16:41.187278+00:00",
       "day": "2026-12-05",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "73268731",
+        "status": "confirmed"
+      },
       "digest_id": "20261205T101641Z-d6d0eb96-a9387391949e",
       "empty": false,
+      "finished_at": "2026-12-05T10:20:27.364772+00:00",
       "items": [
         {
           "modules": [
@@ -12284,7 +12291,7 @@
       },
       "run_id": "20261205T101641Z-d6d0eb96",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -89015,7 +89022,6 @@
       ]
     },
     "2612.06109": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -89043,7 +89049,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -89070,7 +89076,6 @@
         "updated": "2026-12-03T17:24:48+00:00",
         "version_id": "2612.06109v1"
       },
-      "pending_digest": "20261205T101641Z-d6d0eb96-a9387391949e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -89090,7 +89095,7 @@
         "llm_efficiency",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "RSPrune：面向超高分辨率遥感多模态大模型的去除敏感性引导视觉令牌裁剪",
       "translation": {
         "abstract_zh": "使用多模态大型语言模型处理超高分辨率遥感图像由于视觉标记序列过长而产生大量计算开销。现有的剪枝方法通常在视觉编码器之后移除视觉标记，从而降低下游推理的成本，同时保持视觉编码阶段不变。在中间视觉编码器层进行剪枝可以进一步降低这一成本，但在该阶段移除标记可能会破坏后续特征交互。为了研究这个问题，我们进行了一种逐层组移除分析，并得出三个观察结果：(1)仅依靠文本-视觉相关性可能忽略那些移除后会显著影响后续特征编码的视觉组；(2)这些对移除敏感的组通常对应于任务相关的视觉区域；(3)它们的相对移除敏感性在各层中一致。受到这些发现的启发，我们提出了RSPrune，这是一种无训练、基于移除敏感性指导的视觉...在中间 ViT 层的 token 剪枝。RSPrune 模拟组移除以估计基于查询的移除敏感性，从而指导 token 的选择。我们进一步将固定预算选择形式化为一个空间约束的证据覆盖问题，该问题联合保留语义相关性和移除敏感的上下文信息。与未剪枝的 Qwen3-VL-8B 相比，RSPrune 将三个数据集的平均准确率从 41.6% 提升到 47.1%。在 XLRS-Bench 上，它剪掉了 80% 的视觉 token，实现了 6.43 倍的推理加速，并且相对于相同基线减少了 55.8% 的 FLOPs。",
@@ -89103,7 +89108,6 @@
       ]
     },
     "2612.06114": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -89131,7 +89135,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -89155,7 +89159,6 @@
         "updated": "2026-12-03T17:27:09+00:00",
         "version_id": "2612.06114v1"
       },
-      "pending_digest": "20261205T101641Z-d6d0eb96-a9387391949e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -89175,7 +89178,7 @@
         "llm_training",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "新兴符号还是推理捷径？",
       "translation": {
         "abstract_zh": "大型语言模型在推理过程中真的能够自行形成符号表示吗？最近的研究在一个简单任务上给出了肯定的答案。一个模型将“cat dog cat sun moon”续写为“sun”，将“cat dog dog sun moon”续写为“moon”。在内部，一个记录每个标记在ABA或ABB模式中是A还是B的变量被视为新出现的符号。目前尚不清楚网络是从模式中还是从标记本身读取角色，而后者是神经符号学习中已知的一种推理捷径。我们证明了当训练数据无法区分这两种方法时，例如，当“cat”和“sun”总是作为A出现，而“dog”和“moon”总是作为B出现时，即使是交换所有标记角色的常见测试也可能被错误解法迷惑。语义损失、固定符号程序以及使用交换的内部状态进行训练都无法完全消除这些解法，但通过增加具有不同角色交换的训练提示或使用一种架构可以仅考虑哪些标记相等可以消除它们。在具有固定角色和大词汇量的实验中，从零开始训练的6层变换器最初读取模式，然后在保持训练准确度的同时，转而记住每个标记的角色。这展示了上下文学习已知的短暂性，而对该变量的标准干预仍然有效。在相同的训练量下，12层变换器大多保持读取模式。经过微调固定角色后，预训练的Gemma 2和Llama 3.1仍然读取模式。",
@@ -89188,7 +89191,6 @@
       ]
     },
     "2612.06124": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -89216,7 +89218,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -89245,7 +89247,6 @@
         "updated": "2026-12-03T17:31:07+00:00",
         "version_id": "2612.06124v1"
       },
-      "pending_digest": "20261205T101641Z-d6d0eb96-a9387391949e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -89263,7 +89264,7 @@
         "llm_multimodal",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "PlanSimArt：基于图像的结构规划，使用多模态大型语言模型生成可用于仿真的关节资产",
       "translation": {
         "abstract_zh": "可用于仿真的关节资产不仅需要可见的表面：部分分解、运动学结构和物理属性都必须从单一的部分视图中推断出来。我们观察到，一个物体的结构可以远比它的几何形状粗略地指定，因此提出了 PlanSimArt，该方法首先规划一个关节物体，然后在该规划下解码其几何形状。一个多模态大型语言模型生成一个明确的结构计划，包括部件语义、三维部件布局、图像空间部件定位、关节参数和物理属性。基于查询的解码器从完整的多模态对话中聚合上下文表示以及密集的图像特征，从而实现整个物体几何编码的并行预测。由于准确的规划可能成为捷径，使几何解码器绕过视觉证据，我们在训练期间引入结构上下文损坏，并使用输入轮廓监督解码形状，以保持几何性。以视觉证据为基础。规划的布局和解码后的形状随后会影响部件合成和运动学组装，从而生成可直接导出到 URDF 和 MJCF 的资产。在 PhysXNet 和 PhysX-Mobility 的 1,310 个对象上，PlanSimArt 在现有方法中实现了最佳的几何保真度和三维部件布局准确性，同时在物理属性预测方面保持竞争力，其训练计算量约减少 5 倍，结构预测阶段比最强的先前方法快 20 倍。其图像空间的基础进一步实现了全自动流程，质量损失可忽略不计，并且生成的资产支持在重建场景中的机器人操作。",
@@ -89276,7 +89277,6 @@
       ]
     },
     "2612.06134": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -89304,7 +89304,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -89337,7 +89337,6 @@
         "updated": "2026-12-03T17:36:07+00:00",
         "version_id": "2612.06134v1"
       },
-      "pending_digest": "20261205T101641Z-d6d0eb96-a9387391949e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -89357,7 +89356,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "StageGate-RSI：用于自主漏洞发现的阶段解耦归因与统计门控递归自我优化",
       "translation": {
         "abstract_zh": "由大型语言模型（LLM）驱动的自主漏洞发现代理在审计生产代码库方面具有前景，但使它们能够从自身执行轨迹中递归自我改进（RSI）面临三个障碍：（i）历史基准污染，泄露真实标签或颠倒修复前/修复后的极性；（ii）修复后特异性崩溃，即端到端代理实现了较高的修复前召回率（74.84%-76.96%），但修复后特异性接近随机水平（39.22%-43.12%）；以及（iii）高方差随机优化，其中每个样本轨迹14%-15%的翻转率导致天真的反思进化过拟合验证噪声或在召回和特异性之间权衡。我们提出了StageGate-RSI，这是一个用于评估并递归自我改进此类代理的框架。首先，我们通过五阶段自动策展流水线构建了两个零泄漏配对基准（PairVuln-Multi, 203个提交对；PairVuln-Single, 1,241个提交对）。其次，我们解耦Stage-1使用教师强制假设卡从第二阶段的能动验证中生成假设。第三，我们设计了一个七槽RSI外环，特点是四象限对比对反思和预注册的多门统计防御协议。阶段解耦归因显示，在PairVuln-Single上端到端的修复后假阳性中，有56.9%源自第一阶段修复后主题偏移；修复前的假设强制使修复后的特异性提高32.36个百分点至75.48%，配对准确率提高14.25个百分点至73.23%。在仅限位置的卡片下，大约70%的第二阶段修复后误报转向无关的次级代码异味。最后，我们的门控RSI外环中和了赢家诅咒和阈值变化，通过分段限定的基础评分演变实现了确认的2.26个百分点搜索增益和1.83个百分点保留验证增益（特异性为6.67个百分点）。",
@@ -89370,7 +89369,6 @@
       ]
     },
     "2612.06157": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -89398,7 +89396,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -89422,7 +89420,6 @@
         "updated": "2026-12-03T17:44:48+00:00",
         "version_id": "2612.06157v1"
       },
-      "pending_digest": "20261205T101641Z-d6d0eb96-a9387391949e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -89440,7 +89437,7 @@
         "llm_safety",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "MedLean：在大规模语言模型时代，朝着恢复正式医疗验证作为安全世界模型迈出的一小步",
       "translation": {
         "abstract_zh": "正式的医疗验证将临床指南编码为数学逻辑，以审核护理计划，但传统工具在沉重的编码负担、手工记录提取和不透明输出下停滞不前。相反，多模态和大型语言模型（MLLM 和 LLM）在临床文本处理方面表现出色，但在缺少测试时仍会释放禁忌疗法，并遗漏必需的临床职责。我们研究是否可以将正式医疗验证与 MLLM 结合，作为其交互式安全世界模型。在肿瘤学领域，我们引入了 MedLean，这是一个两阶段的 Lean 4 框架，包括一个离线编译器和 Z3 全空间审计器（MedLean-Compiler），覆盖四个 NCCN 和 CSCO 指南（1,861 条可执行规则），以及一个通过 23 条机器校验定理验证的在线验证内核（MedLean-Verifier）。静态审计发现了 362 条二进制负默认泄漏以及真实的已发布指南矛盾。在 428 个多癌症案例中使用 DeepSeek-V4.1-Flash 测试而 GPT-6.2-Astra，MedLean 将高风险发布降至 0%，并将整体计划认证提升至 98.4% 和 100%。二进制规则引擎主动降低强制职责完成率，低于未经验证的 LLM，而以安全为先的模型部分通过保守遗漏来实现完整的基础认证，除非与咨询目标责任配合使用。",
@@ -89453,7 +89450,6 @@
       ]
     },
     "2612.06161": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -89481,7 +89477,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -89505,7 +89501,6 @@
         "updated": "2026-12-03T17:48:01+00:00",
         "version_id": "2612.06161v1"
       },
-      "pending_digest": "20261205T101641Z-d6d0eb96-a9387391949e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -89525,7 +89520,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "NetHack+: 一个可配置的长期目标智能体研究环境",
       "translation": {
         "abstract_zh": "尽管已有大量研究采用强化学习、模仿学习和语言模型代理，NetHack 仍然是长远决策制定方面的一个具有挑战性的基准。NetHack 的一个重大困难源于缺乏围绕游戏的基础设施。因此，我们推出了 NetHack+，一个升级的游戏引擎，提供 17 种不同的游戏难度设置，线程每 64 个游戏的吞吐量是 NetHack 学习环境（NLE）的 2.1 倍，并集成了 Gym 和 Prime Intellect 的验证器。我们通过重构 NLE 实现了这一目标，使其支持保存和恢复游戏状态、可配置的游戏机制，以及嵌入现代大型语言模型框架（Prime Agent 和 Claude Code）的自定义观察和动作接口。我们还设计了一个新的指标 BAL$_{min}$，用于奖励地下城深度和经验的平衡进展，其灵感来自成功的人类游戏记录，并旨在限制仅仅下潜而不获取经验的代理的奖励。在实验上，界面改进和持续的哈恩斯优化在 BAL$_{min}$ 上带来适度提升，达到大约基线性能的 1.5 倍。为了展示检查点的作用，我们引入了 Prime-Agent-Explore (PAE)，一种基于协调器的搜索算法，它选择已保存的检查点并指导后续探索。使用 30 次全视角尝试，PAE 达到 11.4% 的 BAL$_{min}$ 和 34.7% 的 BAL$_{max}$，分别比单次生命基线提高 8.6 倍和 3.5 倍，并超过相同次数尝试的 k 个独立生命的最佳表现 1.6-2.8 倍。在战争迷雾条件下，PAE 达到 6.0% 的 BAL$_{min}$ 和 30.9% 的 BAL$_{max}$，而 BALROG 排行榜上最强的单次生命录入（GPT-6 Astra）为 4.0% 和 13.2%。我们还在 MiniHack、Crafter 和 TextWorld 上评估了 PAE，它在所有三个中都优于单次尝试，并在 TextWorld 上达到了已报告的最高分数。",
@@ -89538,7 +89533,6 @@
       ]
     },
     "2612.06192": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -89566,7 +89560,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -89599,7 +89593,6 @@
         "updated": "2026-12-03T18:12:36+00:00",
         "version_id": "2612.06192v1"
       },
-      "pending_digest": "20261205T101641Z-d6d0eb96-a9387391949e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -89615,7 +89608,7 @@
       "rule_hits": [
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "快速训练，更快推理：面向语音大语言模型的掩码驱动多标记预测",
       "translation": {
         "abstract_zh": "语音语言模型将几秒钟的音频编码为数百个声学标记。在一次前向传递中预测多个标记可以缩短合成时间，但在训练期间插入额外的预测位置会减少每个序列中实际语音的空间。我们提出了掩码驱动的语音多标记预测（MSMTP），它用掩码替换原始位置的连续语音标记。解码器学习在部分声学历史缺失的情况下预测下一个真实标记。在推理时，其原生输出头从最终真实位置和 K 个附加掩码中预测最多 K+1 个标记。解码器直接提交这些预测并从缓存中移除掩码。在 VocalNet-8B 上，MSMTP 四轮训练耗时 116 GPU 小时，TiDAR 语音适配耗时 161 小时，YLKF 适配耗时 467 小时（种子 2026）。在 SEED-TTS 英文和中文上，每次前向传递生成最多三个语音标记（K=2）使波形合成速度相比之前加快了 1.34-1.77 倍。在 NVIDIA H800 上匹配的自回归基线。在 CosyVoice 2 上，英文单词和中文字符错误率分别上升了 0.25 和 0.10 个百分点，在 CosyVoice 3 上分别上升了 1.23 和 1.38 个百分点。在该设置下，五位听众的平均自然度评分在 4.40 到 4.95（满分 5 分）之间。因此，MSMTP 在单一模型中结合了较低的训练成本与更快的语音生成，无需单独的草稿模型或验证阶段。",
@@ -89628,7 +89621,6 @@
       ]
     },
     "2612.06215": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -89656,7 +89648,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -89680,7 +89672,6 @@
         "updated": "2026-12-03T18:24:04+00:00",
         "version_id": "2612.06215v1"
       },
-      "pending_digest": "20261205T101641Z-d6d0eb96-a9387391949e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -89698,7 +89689,7 @@
         "llm_safety",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "关于大型语言模型在历史学研究中的使用及其局限性",
       "translation": {
         "abstract_zh": "将大型语言模型（LLM）整合到历史研究中提出了方法论和认识论的挑战。本分析涉及五个关键问题：（1）幻觉问题，（2）时间敏感性缺失，（3）信息呈现主义与英语中心主义，（4）人类对齐与内容审核，以及（5）不透明性。在此背景下，我们通过对德意志民主共和国（GDR）记忆话语的案例研究，展示了大型语言模型在命名实体识别（NER）方面的潜力，并倡导对大型语言模型进行批判性、针对特定用途的使用。",
@@ -89711,7 +89702,6 @@
       ]
     },
     "2612.06243": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -89739,7 +89729,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -89764,7 +89754,6 @@
         "updated": "2026-12-03T18:39:41+00:00",
         "version_id": "2612.06243v1"
       },
-      "pending_digest": "20261205T101641Z-d6d0eb96-a9387391949e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -89784,7 +89773,7 @@
         "llm_safety",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "持保留态度对待：当水印削弱大型语言模型的不确定性量化",
       "translation": {
         "abstract_zh": "不确定性量化（UQ）方法通过根据标记的概率、采样响应之间的一致性或模型的自我评估，为每个大型语言模型（LLM）响应分配置信度分数，从而检测幻觉现象。监管越来越要求对LLM生成的文本进行水印处理，这会改变模型选择标记的方式，从而改变UQ方法依赖的信号。我们在水印LLM上评估UQ，发现当置信度分数从水印标记概率或具有相同水印密钥的重复生成中计算时，其性能可能大幅下降，这是商业API用户可能遇到的两种情况。在SynthID和GumbelSoft下，基于标记概率评分器的模型和数据集的平均AUROC下降了0.05--0.09，基于自我一致性评分器下降了0.10--0.15。为了恢复自我一致性评分器的性能，这是在无法获取标记概率时的常用方法，我们提出了\\emph{echoed-salt}。generation}，一种黑箱方法，它提示模型在每个采样响应的开头生成一个不同的随机字符串，并在评分前丢弃该字符串。在四种水印方案、五个开源权重大语言模型和四个短文本数据集上，echoed-salt generation 将自我一致性评分器的 AUROC 恢复到与无水印的标准采样相差不超过 0.01，并在两个商业大语言模型上恢复了大部分丢失的 AUROC。",
@@ -89797,7 +89786,6 @@
       ]
     },
     "2612.06258": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -89825,7 +89813,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -89851,7 +89839,6 @@
         "updated": "2026-12-03T18:46:05+00:00",
         "version_id": "2612.06258v1"
       },
-      "pending_digest": "20261205T101641Z-d6d0eb96-a9387391949e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -89873,7 +89860,7 @@
         "llm_eval",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "PLAIDEval：一个用于遵循指令的提示级轴控指令数据集，带有统一的评估验证器",
       "translation": {
         "abstract_zh": "遵循指令（IF）是评估大型语言模型（LLM）的常用任务。IF 基准使用不同的约束词汇（例如，回答不超过 100 个字）和评分器，使得它们的分数难以比较。我们分析了 11 个 IF 基准，以识别它们测试内容的空白，并从指令中实例化了 78 种共享约束类型，以便在共同尺度上进行比较。推理指令和上下文示例很少，而不可解指令几乎不存在。为了解决这些空白，我们引入了 PLAIDEval，这是一个包含 1,450 个项目的基准，分为五个部分：基础（Base）、推理（Reason）、上下文学习（ICL）、代理（Agentic）和不可解（Unsolvable）。一个合成流水线生成每条指令及其验证器，经过强化过滤器选择最终项目。在 1,300 个非不可解项目上，最佳前沿模型得分为 0.37，最佳本地模型得分为 0.25（严格，即通过所有验证器的项目），而在现有基准上得分为 0.70-0.95，并且模型在缺口部分表现最差。我们在 https://github.com/IBM/PLAIDEval 上根据 Apache 2.0 许可证发布基准和验证器。",
