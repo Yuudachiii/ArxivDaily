@@ -89226,11 +89226,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-05T10:16:41.187278+00:00",
-        "run_id": "20261205T101641Z-d6d0eb96",
-        "stage": "translation"
+      "title_zh": "PLAIDEval：一个用于遵循指令的提示级轴控指令数据集，带有统一的评估验证器",
+      "translation": {
+        "abstract_zh": "遵循指令（IF）是评估大型语言模型（LLM）的常用任务。IF 基准使用不同的约束词汇（例如，回答不超过 100 个字）和评分器，使得它们的分数难以比较。我们分析了 11 个 IF 基准，以识别它们测试内容的空白，并从指令中实例化了 78 种共享约束类型，以便在共同尺度上进行比较。推理指令和上下文示例很少，而不可解指令几乎不存在。为了解决这些空白，我们引入了 PLAIDEval，这是一个包含 1,450 个项目的基准，分为五个部分：基础（Base）、推理（Reason）、上下文学习（ICL）、代理（Agentic）和不可解（Unsolvable）。一个合成流水线生成每条指令及其验证器，经过强化过滤器选择最终项目。在 1,300 个非不可解项目上，最佳前沿模型得分为 0.37，最佳本地模型得分为 0.25（严格，即通过所有验证器的项目），而在现有基准上得分为 0.70-0.95，并且模型在缺口部分表现最差。我们在 https://github.com/IBM/PLAIDEval 上根据 Apache 2.0 许可证发布基准和验证器。",
+        "title_zh": "PLAIDEval：一个用于遵循指令的提示级轴控指令数据集，带有统一的评估验证器"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.06258v1"
       ]
