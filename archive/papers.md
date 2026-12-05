@@ -13,7 +13,7 @@
 | 2026-12-05 | StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery | StageGate-RSI：用于自主漏洞发现的阶段解耦归因与统计门控递归自我优化 | [arXiv 2612.06134v1](https://arxiv.org/abs/2612.06134v1) |
 | 2026-12-05 | PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation | PlanSimArt：基于图像的结构规划，使用多模态大型语言模型生成可用于仿真的关节资产 | [arXiv 2612.06124v1](https://arxiv.org/abs/2612.06124v1) |
 | 2026-12-05 | Emergent Symbols or Reasoning Shortcuts? | 新兴符号还是推理捷径？ | [arXiv 2612.06114v1](https://arxiv.org/abs/2612.06114v1) |
-| 2026-12-05 | RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs | 待翻译 | [arXiv 2612.06109v1](https://arxiv.org/abs/2612.06109v1) |
+| 2026-12-05 | RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs | RSPrune：面向超高分辨率遥感多模态大模型的去除敏感性引导视觉令牌裁剪 | [arXiv 2612.06109v1](https://arxiv.org/abs/2612.06109v1) |
 | 2026-12-04 | FIRE: Fisher-Inspired Representation Enhancement for Vision-Language Model Adaptation | FIRE：受费舍尔启发的视觉-语言模型适应表示增强 | [arXiv 2612.04957v1](https://arxiv.org/abs/2612.04957v1) |
 | 2026-12-04 | The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve | 基于大语言模型的程序搜索经济学：哪种模型、方法和预算能实现目标 | [arXiv 2612.04951v1](https://arxiv.org/abs/2612.04951v1) |
 | 2026-12-04 | Predict the Product, Not the Observation: Product-Level World Models for Coding Agents | 预测产品，而非观察：面向编码代理的产品级世界模型 | [arXiv 2612.04946v1](https://arxiv.org/abs/2612.04946v1) |
