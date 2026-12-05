@@ -10,7 +10,7 @@
 | 2026-12-05 | Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs | 快速训练，更快推理：面向语音大语言模型的掩码驱动多标记预测 | [arXiv 2612.06192v1](https://arxiv.org/abs/2612.06192v1) |
 | 2026-12-05 | NetHack+: A Configurable Environment for Long-Horizon Agent Research | NetHack+: 一个可配置的长期目标智能体研究环境 | [arXiv 2612.06161v1](https://arxiv.org/abs/2612.06161v1) |
 | 2026-12-05 | MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs | MedLean：在大规模语言模型时代，朝着恢复正式医疗验证作为安全世界模型迈出的一小步 | [arXiv 2612.06157v1](https://arxiv.org/abs/2612.06157v1) |
-| 2026-12-05 | StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery | 待翻译 | [arXiv 2612.06134v1](https://arxiv.org/abs/2612.06134v1) |
+| 2026-12-05 | StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery | StageGate-RSI：用于自主漏洞发现的阶段解耦归因与统计门控递归自我优化 | [arXiv 2612.06134v1](https://arxiv.org/abs/2612.06134v1) |
 | 2026-12-05 | PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation | 待翻译 | [arXiv 2612.06124v1](https://arxiv.org/abs/2612.06124v1) |
 | 2026-12-05 | Emergent Symbols or Reasoning Shortcuts? | 待翻译 | [arXiv 2612.06114v1](https://arxiv.org/abs/2612.06114v1) |
 | 2026-12-05 | RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs | 待翻译 | [arXiv 2612.06109v1](https://arxiv.org/abs/2612.06109v1) |
