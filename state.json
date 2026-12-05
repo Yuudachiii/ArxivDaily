@@ -89163,7 +89163,8 @@
     },
     "2612.06258": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "a71fec15f5043de3f378b8923bdae8d392d07e37823ad263b03b4ed869bdd70e",
       "decision": {
@@ -89225,6 +89226,11 @@
         "llm_core"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-05T10:16:41.187278+00:00",
+        "run_id": "20261205T101641Z-d6d0eb96",
+        "stage": "translation"
+      },
       "versions": [
         "2612.06258v1"
       ]
