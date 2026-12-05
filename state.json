@@ -91475,7 +91475,9 @@
       ]
     },
     "2612.06258": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-05T10:16:44.592320+00:00",
@@ -91504,6 +91506,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-05T10:16:44.592320+00:00",
+        "run_id": "20261205T101644Z-6715d2da",
+        "stage": "selection"
+      },
       "versions": [
         "2612.06258v1"
       ]
