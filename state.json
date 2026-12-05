@@ -88770,7 +88770,9 @@
       ]
     },
     "2612.06192": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-05T10:16:41.187278+00:00",
@@ -88803,6 +88805,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-05T10:16:41.187278+00:00",
+        "run_id": "20261205T101641Z-d6d0eb96",
+        "stage": "selection"
+      },
       "versions": [
         "2612.06192v1"
       ]
