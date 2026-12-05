@@ -88898,11 +88898,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-05T10:16:41.187278+00:00",
-        "run_id": "20261205T101641Z-d6d0eb96",
-        "stage": "translation"
+      "title_zh": "MedLean：在大规模语言模型时代，朝着恢复正式医疗验证作为安全世界模型迈出的一小步",
+      "translation": {
+        "abstract_zh": "正式的医疗验证将临床指南编码为数学逻辑，以审核护理计划，但传统工具在沉重的编码负担、手工记录提取和不透明输出下停滞不前。相反，多模态和大型语言模型（MLLM 和 LLM）在临床文本处理方面表现出色，但在缺少测试时仍会释放禁忌疗法，并遗漏必需的临床职责。我们研究是否可以将正式医疗验证与 MLLM 结合，作为其交互式安全世界模型。在肿瘤学领域，我们引入了 MedLean，这是一个两阶段的 Lean 4 框架，包括一个离线编译器和 Z3 全空间审计器（MedLean-Compiler），覆盖四个 NCCN 和 CSCO 指南（1,861 条可执行规则），以及一个通过 23 条机器校验定理验证的在线验证内核（MedLean-Verifier）。静态审计发现了 362 条二进制负默认泄漏以及真实的已发布指南矛盾。在 428 个多癌症案例中使用 DeepSeek-V4.1-Flash 测试而 GPT-6.2-Astra，MedLean 将高风险发布降至 0%，并将整体计划认证提升至 98.4% 和 100%。二进制规则引擎主动降低强制职责完成率，低于未经验证的 LLM，而以安全为先的模型部分通过保守遗漏来实现完整的基础认证，除非与咨询目标责任配合使用。",
+        "title_zh": "MedLean：在大规模语言模型时代，朝着恢复正式医疗验证作为安全世界模型迈出的一小步"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.06157v1"
       ]
