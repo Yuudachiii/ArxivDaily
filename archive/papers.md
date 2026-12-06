@@ -12,7 +12,7 @@
 | 2026-12-05 | MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs | 待翻译 | [arXiv 2612.06157v1](https://arxiv.org/abs/2612.06157v1) |
 | 2026-12-05 | StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery | 待翻译 | [arXiv 2612.06134v1](https://arxiv.org/abs/2612.06134v1) |
 | 2026-12-05 | PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation | 待翻译 | [arXiv 2612.06124v1](https://arxiv.org/abs/2612.06124v1) |
-| 2026-12-05 | Emergent Symbols or Reasoning Shortcuts? | 待翻译 | [arXiv 2612.06114v1](https://arxiv.org/abs/2612.06114v1) |
+| 2026-12-05 | Emergent Symbols or Reasoning Shortcuts? | 涌现符号还是推理捷径？ | [arXiv 2612.06114v1](https://arxiv.org/abs/2612.06114v1) |
 | 2026-12-05 | RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs | RSPrune：用于超高分辨率遥感 MLLM 的去除灵敏度引导视觉标记修剪 | [arXiv 2612.06109v1](https://arxiv.org/abs/2612.06109v1) |
 | 2026-12-04 | FIRE: Fisher-Inspired Representation Enhancement for Vision-Language Model Adaptation | FIRE：费舍尔启发的视觉语言模型自适应表示增强 | [arXiv 2612.04957v1](https://arxiv.org/abs/2612.04957v1) |
 | 2026-12-04 | The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve | LLM 驱动的项目搜索的经济学：什么模型、方法和预算实现 | [arXiv 2612.04951v1](https://arxiv.org/abs/2612.04951v1) |
