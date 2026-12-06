@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-06 | Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models | 待翻译 | [arXiv 2612.06063v1](https://arxiv.org/abs/2612.06063v1) |
+| 2026-12-06 | Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models | 阿尔茨海默病连续体的多语言分类，将语言特征与微调语言模型进行比较（谷歌备用翻译） | [arXiv 2612.06063v1](https://arxiv.org/abs/2612.06063v1) |
 | 2026-12-06 | Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs | 待翻译 | [arXiv 2612.06029v1](https://arxiv.org/abs/2612.06029v1) |
 | 2026-12-06 | A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS | 待翻译 | [arXiv 2612.06025v1](https://arxiv.org/abs/2612.06025v1) |
 | 2026-12-06 | CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows | 待翻译 | [arXiv 2612.06015v1](https://arxiv.org/abs/2612.06015v1) |
