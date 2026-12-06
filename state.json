@@ -91669,11 +91669,6 @@
           "attempts": 1,
           "error": "translation_request_failed",
           "last_at": "2026-12-05T10:16:44.592320+00:00"
-        },
-        "translation": {
-          "attempts": 1,
-          "error": "translation_request_failed",
-          "last_at": "2026-12-05T10:16:44.592320+00:00"
         }
       },
       "first_discovered": "2026-12-05T10:16:44.592320+00:00",
@@ -91716,11 +91711,13 @@
         "llm_eval"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-06T09:57:23.960347+00:00",
-        "run_id": "20261206T095723Z-82864fa1",
-        "stage": "translation"
+      "title_zh": "NetHack+：用于长期代理研究的可配置环境",
+      "translation": {
+        "abstract_zh": "尽管广泛的研究采用了强化学习、模仿学习和语言模型代理，但 NetHack 仍然是长期决策的一个具有挑战性的基准。 NetHack 的一个重大困难源于游戏周围基础设施的缺乏。因此，我们推出了 NetHack+，这是一款升级版游戏引擎，具有针对不同游戏难度的 17 种设置，每线程 64 场游戏时 NetHack 学习环境 (NLE) 的吞吐量是 NetHack 学习环境 (NLE) 的 2.1 倍，并集成到 Gym 和 Prime Intellect 的验证程序中。我们通过重构 NLE 来实现这一目标，以允许保存和恢复游戏状态、可配置的游戏机制以及嵌入现代 LLM 工具（Prime Agent 和 Claude Code）中的自定义观察和操作界面。我们还打包了一个新的指标 BAL$_{min}$ 来奖励地牢深度和经验的平衡进展，受到成功的人类运行的激励，并旨在限制对没有获得经验的下降的代理的奖励。实验上，界面改进和持续的线束优化在 BAL$_{min}$ 方面产生了一定的收益，达到了基准性能的约 1.5 倍。为了演示检查点的实用性，我们引入了 Prime-Agent-Explore (PAE)，这是一种基于协调器的搜索算法，可以选择保存的检查点并指导后续探索。在全视力情况下进行 30 次尝试，PAE 达到 11.4% BAL$_{min}$ 和 34.7% BAL$_{max}$，分别比单一生命基线提高 8.6 倍和 3.5 倍，并且比相同尝试次数的 k 个独立生命中的最佳值高出 1.6-2.8 倍。在战争迷雾下，PAE 达到 6.0% BAL$_{min}$ 和 30.9% BAL$_{max}$，而 BALROG 排行榜上最强的单人生命条目 (GPT-6 Astra) 则为 4.0% 和 13.2%。我们还在 MiniHack、Crafter 和 TextWorld 上评估了 PAE，它比这三者的单次尝试都有所提高，并达到了 TextWorld 上报告的最高分数。",
+        "title_zh": "NetHack+：用于长期代理研究的可配置环境"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.06161v1"
       ]
