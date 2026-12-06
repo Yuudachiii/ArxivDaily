@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-06 | Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models | 待翻译 | [arXiv 2612.06063v1](https://arxiv.org/abs/2612.06063v1) |
+| 2026-12-06 | Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs | 待翻译 | [arXiv 2612.06029v1](https://arxiv.org/abs/2612.06029v1) |
+| 2026-12-06 | A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS | 待翻译 | [arXiv 2612.06025v1](https://arxiv.org/abs/2612.06025v1) |
+| 2026-12-06 | CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows | 待翻译 | [arXiv 2612.06015v1](https://arxiv.org/abs/2612.06015v1) |
+| 2026-12-06 | Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade | 待翻译 | [arXiv 2612.05991v1](https://arxiv.org/abs/2612.05991v1) |
+| 2026-12-06 | Tracing Perceptual Transfer in Vision-Language Models via Model Merging | 待翻译 | [arXiv 2612.05958v1](https://arxiv.org/abs/2612.05958v1) |
+| 2026-12-06 | HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification | 待翻译 | [arXiv 2612.05954v1](https://arxiv.org/abs/2612.05954v1) |
+| 2026-12-06 | TraceMetis: Towards Agent Comprehensibility | 待翻译 | [arXiv 2612.05953v1](https://arxiv.org/abs/2612.05953v1) |
+| 2026-12-06 | ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning | 待翻译 | [arXiv 2612.05939v1](https://arxiv.org/abs/2612.05939v1) |
+| 2026-12-06 | Resume optimization with large language models disrupts candidate rankings in recruitment | 待翻译 | [arXiv 2612.05930v1](https://arxiv.org/abs/2612.05930v1) |
 | 2026-12-05 | PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers | PLAIDEval：一个用于遵循指令的提示级轴控指令数据集，带有统一的评估验证器 | [arXiv 2612.06258v1](https://arxiv.org/abs/2612.06258v1) |
 | 2026-12-05 | Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs | 持保留态度对待：当水印削弱大型语言模型的不确定性量化 | [arXiv 2612.06243v1](https://arxiv.org/abs/2612.06243v1) |
 | 2026-12-05 | On the use and limitations of large language models in historical scholarship | 关于大型语言模型在历史学研究中的使用及其局限性 | [arXiv 2612.06215v1](https://arxiv.org/abs/2612.06215v1) |
