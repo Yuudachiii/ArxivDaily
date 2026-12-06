@@ -13,7 +13,7 @@
 | 2026-12-06 | HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification | HypOC：基于排名的分类的假设输出条件提示（谷歌备用翻译） | [arXiv 2612.05954v1](https://arxiv.org/abs/2612.05954v1) |
 | 2026-12-06 | TraceMetis: Towards Agent Comprehensibility | TraceMetis：迈向代理可理解性（谷歌备用翻译） | [arXiv 2612.05953v1](https://arxiv.org/abs/2612.05953v1) |
 | 2026-12-06 | ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning | ESTA-Mem：将多智能体轨迹编译到可审计内存中以进行高分辨率视觉推理（谷歌备用翻译） | [arXiv 2612.05939v1](https://arxiv.org/abs/2612.05939v1) |
-| 2026-12-06 | Resume optimization with large language models disrupts candidate rankings in recruitment | 待翻译 | [arXiv 2612.05930v1](https://arxiv.org/abs/2612.05930v1) |
+| 2026-12-06 | Resume optimization with large language models disrupts candidate rankings in recruitment | 使用大型语言模型进行简历优化会扰乱招聘中的候选人排名（谷歌备用翻译） | [arXiv 2612.05930v1](https://arxiv.org/abs/2612.05930v1) |
 | 2026-12-05 | PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers | PLAIDEval：一个用于遵循指令的提示级轴控指令数据集，带有统一的评估验证器 | [arXiv 2612.06258v1](https://arxiv.org/abs/2612.06258v1) |
 | 2026-12-05 | Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs | 持保留态度对待：当水印削弱大型语言模型的不确定性量化 | [arXiv 2612.06243v1](https://arxiv.org/abs/2612.06243v1) |
 | 2026-12-05 | On the use and limitations of large language models in historical scholarship | 关于大型语言模型在历史学研究中的使用及其局限性 | [arXiv 2612.06215v1](https://arxiv.org/abs/2612.06215v1) |
