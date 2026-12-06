@@ -91305,7 +91305,7 @@
         "llm_efficiency",
         "llm_reasoning"
       ],
-      "stage": "presentation_pending",
+      "stage": "ready",
       "versions": [
         "2612.06109v1"
       ]
