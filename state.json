@@ -91993,11 +91993,6 @@
           "attempts": 1,
           "error": "translation_request_failed",
           "last_at": "2026-12-05T10:16:44.592320+00:00"
-        },
-        "translation": {
-          "attempts": 1,
-          "error": "translation_request_failed",
-          "last_at": "2026-12-05T10:16:44.592320+00:00"
         }
       },
       "first_discovered": "2026-12-05T10:16:44.592320+00:00",
@@ -92044,11 +92039,13 @@
         "llm_reasoning"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-06T09:57:23.960347+00:00",
-        "run_id": "20261206T095723Z-82864fa1",
-        "stage": "translation"
+      "title_zh": "PLAIDEval：一个即时级轴控制指令数据集，用于使用统一评估验证器进行指令跟踪",
+      "translation": {
+        "abstract_zh": "指令遵循 (IF) 是评估大型语言模型 (LLM) 的一项流行任务。 IF 基准使用不同的约束词汇（例如，答案在 100 个单词以内）和评分器，使得它们的分数难以比较。我们分析了 11 个 IF 基准，以确定其测试内容中的差距，并根据指令实例化包含 78 种约束类型的共享套件，以便在通用范围内进行比较。推理指令和上下文示例很少，而无法解决的指令几乎不存在。为了解决这些差距，我们引入了 PLAIDEval，这是一个包含 1,450 个项目的基准，分为五个部分：Base、Reason、ICL、Agentic 和 Unsolvable。合成管道生成每条指令及其验证器，并且强化过滤器选择最终项目。在 Unsolvable 之外的 1,300 个项目中，最佳前沿模型得分 0.37，最佳本地模型得分 0.25 STRICT（通过所有验证者的项目），而现有基准的得分为 0.70-0.95，并且模型在差距分割方面失败最多。我们在 Apache 2.0 许可证下在 https://github.com/IBM/PLAIDEval 发布了基准测试和验证程序。",
+        "title_zh": "PLAIDEval：一个即时级轴控制指令数据集，用于使用统一评估验证器进行指令跟踪"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.06258v1"
       ]
