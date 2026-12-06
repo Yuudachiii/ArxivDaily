@@ -92025,7 +92025,7 @@
         "llm_eval",
         "llm_reasoning"
       ],
-      "stage": "presentation_pending",
+      "stage": "ready",
       "versions": [
         "2612.06258v1"
       ]
