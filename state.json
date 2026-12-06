@@ -91834,11 +91834,6 @@
           "attempts": 1,
           "error": "translation_request_failed",
           "last_at": "2026-12-05T10:16:44.592320+00:00"
-        },
-        "translation": {
-          "attempts": 1,
-          "error": "translation_request_failed",
-          "last_at": "2026-12-05T10:16:44.592320+00:00"
         }
       },
       "first_discovered": "2026-12-05T10:16:44.592320+00:00",
@@ -91879,11 +91874,13 @@
         "llm_safety"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-06T09:57:23.960347+00:00",
-        "run_id": "20261206T095723Z-82864fa1",
-        "stage": "translation"
+      "title_zh": "大型语言模型在历史学术中的使用和局限性",
+      "translation": {
+        "abstract_zh": "法学硕士融入历史研究提出了方法论和认识论的挑战。该分析解决了五个关键问题：（1）幻觉，（2）时间不敏感，（3）信息呈现主义和英国中心主义，（4）人类对齐和内容节制，以及（5）不透明性。在此背景下，我们通过 GDR 记忆话语的案例研究展示了法学硕士在命名实体识别 (NER) 方面的潜力，并提倡与法学硕士进行关键的、特定用途的接触。",
+        "title_zh": "大型语言模型在历史学术中的使用和局限性"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.06215v1"
       ]
