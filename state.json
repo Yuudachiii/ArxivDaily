@@ -91383,7 +91383,7 @@
         "llm_reasoning",
         "llm_training"
       ],
-      "stage": "presentation_pending",
+      "stage": "ready",
       "versions": [
         "2612.06114v1"
       ]
