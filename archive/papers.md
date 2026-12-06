@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-06 | Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models | 阿尔茨海默病连续体的多语言分类，将语言特征与微调语言模型进行比较（谷歌备用翻译） | [arXiv 2612.06063v1](https://arxiv.org/abs/2612.06063v1) |
 | 2026-12-06 | Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs | 掩蔽扩散 LLM 的多跳注意力图采样（谷歌备用翻译） | [arXiv 2612.06029v1](https://arxiv.org/abs/2612.06029v1) |
-| 2026-12-06 | A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS | 待翻译 | [arXiv 2612.06025v1](https://arxiv.org/abs/2612.06025v1) |
+| 2026-12-06 | A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS | RMFS 中联合订单货架优化的两阶段 LLM 驱动通用框架（谷歌备用翻译） | [arXiv 2612.06025v1](https://arxiv.org/abs/2612.06025v1) |
 | 2026-12-06 | CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows | 待翻译 | [arXiv 2612.06015v1](https://arxiv.org/abs/2612.06015v1) |
 | 2026-12-06 | Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade | 待翻译 | [arXiv 2612.05991v1](https://arxiv.org/abs/2612.05991v1) |
 | 2026-12-06 | Tracing Perceptual Transfer in Vision-Language Models via Model Merging | 待翻译 | [arXiv 2612.05958v1](https://arxiv.org/abs/2612.05958v1) |
