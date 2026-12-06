@@ -91912,11 +91912,6 @@
           "attempts": 1,
           "error": "translation_request_failed",
           "last_at": "2026-12-05T10:16:44.592320+00:00"
-        },
-        "translation": {
-          "attempts": 1,
-          "error": "translation_request_failed",
-          "last_at": "2026-12-05T10:16:44.592320+00:00"
         }
       },
       "first_discovered": "2026-12-05T10:16:44.592320+00:00",
@@ -91960,11 +91955,13 @@
         "llm_safety"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-06T09:57:23.960347+00:00",
-        "run_id": "20261206T095723Z-82864fa1",
-        "stage": "translation"
+      "title_zh": "持保留态度：当水印破坏法学硕士的不确定性量化时",
+      "translation": {
+        "abstract_zh": "不确定性量化 (UQ) 方法通过根据每个 LLM 响应的标记概率、采样响应之间的自我一致性或模型的自我评估为每个 LLM 响应分配一个置信度分数来检测幻觉。监管越来越要求对 LLM 生成的文本加水印，这改变了模型选择标记的方式，从而改变了昆士兰大学方法所依赖的信号。我们在带水印的 LLM 上评估 UQ，发现当根据带水印的令牌概率或共享相同水印密钥的重复生成（商业 API 用户可能面临的两种设置）计算置信度分数时，其性能可能会大幅下降。在 SynthID 和 GumbelSoft 下，基于令牌概率的评分器的模型和数据集的平均 AUROC 下降 0.05--0.09，而自我一致性评分器的平均 AUROC 下降 0.10--0.15。为了恢复自一致性评分器的性能，这是当令牌概率不可用时的传统方法，我们提出了 \\emph{echoed-salt Generation}，这是一种黑盒方法，提示模型以不同的随机字符串开始每个采样响应，并在评分之前丢弃该字符串。在四个水印方案、五个开放权重 LLM 和四个短格式数据集中，回显盐生成将自一致性评分器的 AUROC 恢复到无水印的标准采样的 0.01 以内，并恢复了两个商业 LLM 上丢失的大部分 AUROC。",
+        "title_zh": "持保留态度：当水印破坏法学硕士的不确定性量化时"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.06243v1"
       ]
