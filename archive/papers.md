@@ -10,7 +10,7 @@
 | 2026-12-06 | CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows | CADAgentBench：在端到端机械工程工作流程上对 LLM 代理进行基准测试（谷歌备用翻译） | [arXiv 2612.06015v1](https://arxiv.org/abs/2612.06015v1) |
 | 2026-12-06 | Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade | 测试基于 LLM 的模拟患者的安全关键匹配组件：盲测试集、过度拟合截止值和级联（谷歌备用翻译） | [arXiv 2612.05991v1](https://arxiv.org/abs/2612.05991v1) |
 | 2026-12-06 | Tracing Perceptual Transfer in Vision-Language Models via Model Merging | 通过模型合并追踪视觉语言模型中的感知传递（谷歌备用翻译） | [arXiv 2612.05958v1](https://arxiv.org/abs/2612.05958v1) |
-| 2026-12-06 | HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification | 待翻译 | [arXiv 2612.05954v1](https://arxiv.org/abs/2612.05954v1) |
+| 2026-12-06 | HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification | HypOC：基于排名的分类的假设输出条件提示（谷歌备用翻译） | [arXiv 2612.05954v1](https://arxiv.org/abs/2612.05954v1) |
 | 2026-12-06 | TraceMetis: Towards Agent Comprehensibility | 待翻译 | [arXiv 2612.05953v1](https://arxiv.org/abs/2612.05953v1) |
 | 2026-12-06 | ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning | 待翻译 | [arXiv 2612.05939v1](https://arxiv.org/abs/2612.05939v1) |
 | 2026-12-06 | Resume optimization with large language models disrupts candidate rankings in recruitment | 待翻译 | [arXiv 2612.05930v1](https://arxiv.org/abs/2612.05930v1) |
