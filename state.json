@@ -91591,11 +91591,6 @@
           "attempts": 1,
           "error": "translation_request_failed",
           "last_at": "2026-12-05T10:16:44.592320+00:00"
-        },
-        "translation": {
-          "attempts": 1,
-          "error": "translation_request_failed",
-          "last_at": "2026-12-05T10:16:44.592320+00:00"
         }
       },
       "first_discovered": "2026-12-05T10:16:44.592320+00:00",
@@ -91636,11 +91631,13 @@
         "llm_safety"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-06T09:57:23.960347+00:00",
-        "run_id": "20261206T095723Z-82864fa1",
-        "stage": "translation"
+      "title_zh": "MedLean：在 MLLM 时代恢复正式医疗验证作为安全世界模式的一小步",
+      "translation": {
+        "abstract_zh": "正式的医学验证将临床指南编码成数学逻辑来审核护理计划，但传统工具因沉重的编码负担、手动记录提取和不透明的输出而陷入停滞。相反，多模式和大语言模型（MLLM 和 LLM）擅长临床文本处理，但仍然在缺失测试的情况下发布禁忌疗法并省略强制性临床职责。我们研究正式的医疗验证是否可以与 MLLM 一起恢复作为其交互式安全世界模型。专注于肿瘤学，我们介绍了 MedLean，一个两阶段的 Lean 4 框架，包括一个离线编译器和 Z3 全空间审计器 (MedLean-Compiler)，涵盖四个 NCCN 和 CSCO 指南（1,861 个可执行规则），以及一个通过 23 个机器检查定理证明的在线验证内核 (MedLean-Verifier)。静态审计发现了 362 个二元负默认泄漏以及真正的已发布指南矛盾。在使用 DeepSeek-V4.1-Flash 和 GPT-6.2-Astra 的 428 个多种癌症病例中，MedLean 将高风险释放率降至 0%，并将整体计划认证率提高至 98.4% 和 100%。二元规则引擎主动降低未经验证的法学硕士以下的强制性义务完成度，而安全第一模型部分通过保守的遗漏实现全面的基础认证，除非与咨询目标问责制相结合。",
+        "title_zh": "MedLean：在 MLLM 时代恢复正式医疗验证作为安全世界模式的一小步"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.06157v1"
       ]
