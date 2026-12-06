@@ -7,7 +7,7 @@
 | 2026-12-05 | PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers | 待翻译 | [arXiv 2612.06258v1](https://arxiv.org/abs/2612.06258v1) |
 | 2026-12-05 | Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs | 待翻译 | [arXiv 2612.06243v1](https://arxiv.org/abs/2612.06243v1) |
 | 2026-12-05 | On the use and limitations of large language models in historical scholarship | 待翻译 | [arXiv 2612.06215v1](https://arxiv.org/abs/2612.06215v1) |
-| 2026-12-05 | Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs | 待翻译 | [arXiv 2612.06192v1](https://arxiv.org/abs/2612.06192v1) |
+| 2026-12-05 | Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs | 快速训练，更快推理：语音法学硕士的掩模驱动多标记预测 | [arXiv 2612.06192v1](https://arxiv.org/abs/2612.06192v1) |
 | 2026-12-05 | NetHack+: A Configurable Environment for Long-Horizon Agent Research | NetHack+：用于长期代理研究的可配置环境 | [arXiv 2612.06161v1](https://arxiv.org/abs/2612.06161v1) |
 | 2026-12-05 | MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs | MedLean：在 MLLM 时代恢复正式医疗验证作为安全世界模式的一小步 | [arXiv 2612.06157v1](https://arxiv.org/abs/2612.06157v1) |
 | 2026-12-05 | StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery | StageGate-RSI：用于代理漏洞发现的阶段解耦归因和统计门控递归自我改进 | [arXiv 2612.06134v1](https://arxiv.org/abs/2612.06134v1) |
