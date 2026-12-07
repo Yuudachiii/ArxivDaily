@@ -91389,11 +91389,14 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-07T11:02:21.719997+00:00",
-        "run_id": "20261207T110221Z-0cb092a3",
-        "stage": "translation"
+      "title_zh": "通过状态主动感知利用 MLLM 进行 3D 细粒度具体推理",
+      "translation": {
+        "abstract_zh": "实体代理需要定位交互实际作用的细粒度功能元素。给定 3D 场景和自然语言指令，模型必须预测目标可供性区域及其操纵运动。现有方法将此任务表述为单遍（感知-推理-答案）问题，其中所有预测都是根据固定的全局观察做出的。当关键的细粒度证据遥远或视觉上模糊时，再多的额外推理也无法恢复从未被感知的信息，从而导致不正确的可供性定位和操纵预测。然而，当前的 3D 细粒度可供推理器是无状态的，它们无法主动决定何时何地获取细粒度具体推理所需的信息丰富的视觉证据。我们提出了 AffordHarness，这是一种免培训的安全带，为冻结的 MLLM 配备了迭代主动感知的基础设施。 AffordHarness 识别不明确的可供性区域，主动获取信息丰富的细粒度观察结果，将累积的观察结果保留在工作记忆中，并迭代更新可供性区域上的信念分布，以确定下一步要观察的内容，直到达到可靠的预测。在 SceneFun3D 上，AffordHarness 达到 29.33 mAP 和 23.72 mIoU，比之前发布的最佳结果高出 6.13 和 4.02 点。代码即将发布。",
+        "fallback_provider": "google_free",
+        "title_zh": "通过状态主动感知利用 MLLM 进行 3D 细粒度具体推理"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.07823v1"
       ]

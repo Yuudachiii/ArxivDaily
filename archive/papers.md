@@ -12,7 +12,7 @@
 | 2026-12-07 | Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents | 作为环境权威的学习行为：限制自我进化的 LLM 代理中的跨上下文披露漂移（谷歌备用翻译） | [arXiv 2612.07857v1](https://arxiv.org/abs/2612.07857v1) |
 | 2026-12-07 | Beyond Pixels: Grounding Video World Models with State-Centric Information | 超越像素：以国家为中心的信息为视频世界模型奠定基础（谷歌备用翻译） | [arXiv 2612.07837v1](https://arxiv.org/abs/2612.07837v1) |
 | 2026-12-07 | Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts | Archaeo-NER-Greek：考古文本中实体提取的数据集和基准（谷歌备用翻译） | [arXiv 2612.07830v1](https://arxiv.org/abs/2612.07830v1) |
-| 2026-12-07 | Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning | 待翻译 | [arXiv 2612.07823v1](https://arxiv.org/abs/2612.07823v1) |
+| 2026-12-07 | Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning | 通过状态主动感知利用 MLLM 进行 3D 细粒度具体推理（谷歌备用翻译） | [arXiv 2612.07823v1](https://arxiv.org/abs/2612.07823v1) |
 | 2026-12-07 | Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers | 待翻译 | [arXiv 2612.07806v1](https://arxiv.org/abs/2612.07806v1) |
 | 2026-12-06 | Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models | 阿尔茨海默病连续体的多语言分类，将语言特征与微调语言模型进行比较（谷歌备用翻译） | [arXiv 2612.06063v1](https://arxiv.org/abs/2612.06063v1) |
 | 2026-12-06 | Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs | 掩蔽扩散 LLM 的多跳注意力图采样（谷歌备用翻译） | [arXiv 2612.06029v1](https://arxiv.org/abs/2612.06029v1) |
