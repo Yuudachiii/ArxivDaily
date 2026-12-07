@@ -91457,7 +91457,8 @@
     },
     "2612.07837": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "a71fec15f5043de3f378b8923bdae8d392d07e37823ad263b03b4ed869bdd70e",
       "decision": {
@@ -91512,6 +91513,11 @@
         "llm_core"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-07T11:02:21.719997+00:00",
+        "run_id": "20261207T110221Z-0cb092a3",
+        "stage": "translation"
+      },
       "versions": [
         "2612.07837v1"
       ]
