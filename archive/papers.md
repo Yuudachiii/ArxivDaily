@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-07 | UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization | UnderPar：用于精益证明优化的预算上限 LLM 代理工具（谷歌备用翻译） | [arXiv 2612.07926v1](https://arxiv.org/abs/2612.07926v1) |
-| 2026-12-07 | No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents | 待翻译 | [arXiv 2612.07885v1](https://arxiv.org/abs/2612.07885v1) |
+| 2026-12-07 | No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents | 顶级 ARC-AGI-2 和 3 特工没有灵丹妙药（谷歌备用翻译） | [arXiv 2612.07885v1](https://arxiv.org/abs/2612.07885v1) |
 | 2026-12-07 | gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries | 待翻译 | [arXiv 2612.07866v1](https://arxiv.org/abs/2612.07866v1) |
 | 2026-12-07 | LLMs for Reliable and Robust Emotion Annotations in Financial Corpora | 待翻译 | [arXiv 2612.07863v1](https://arxiv.org/abs/2612.07863v1) |
 | 2026-12-07 | Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X | 待翻译 | [arXiv 2612.07862v1](https://arxiv.org/abs/2612.07862v1) |
