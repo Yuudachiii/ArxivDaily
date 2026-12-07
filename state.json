@@ -127,6 +127,10 @@
     "20261206T095729Z-8b3178a3-7f01cbbb7e00": {
       "attempts": 1,
       "created_at": "2026-12-06T09:57:29.580671+00:00"
+    },
+    "20261207T110221Z-0cb092a3-e5dcdc8fd1c6": {
+      "attempts": 0,
+      "created_at": "2026-12-07T11:02:21.719997+00:00"
     }
   },
   "collection": {
@@ -12805,6 +12809,427 @@
       "run_id": "20261206T095729Z-8b3178a3",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261207T110221Z-0cb092a3-e5dcdc8fd1c6": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/07/20261207T110221Z-0cb092a3-e5dcdc8fd1c6.md",
+      "chain_root": "20261207T110221Z-0cb092a3-e5dcdc8fd1c6",
+      "chain_roots": [
+        "20261207T110221Z-0cb092a3-e5dcdc8fd1c6"
+      ],
+      "content_hash": "e5dcdc8fd1c680b500d5d32ede8c11a8a0da7b37a7c1633f075ae81ab5156a60",
+      "created_at": "2026-12-07T11:02:21.719997+00:00",
+      "day": "2026-12-07",
+      "digest_id": "20261207T110221Z-0cb092a3-e5dcdc8fd1c6",
+      "empty": false,
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no model: eight families of text edits, each kept only if Lean accepts it and the score rises, lift the mean score of 47 problems from 33.2 to 39.8 before the first model call. Third, we use category-specialized agents across six corpora (Strata, PhysLib, CSLib, ArkLib, LeanPool and PutnamBench). On 18 benchmark problems, four recipe variants differed by at most 1.7 points in overall mean score and by up to 10.8 points in the three-problem category means. Our final submission includes 47 proofs from the reported run and 13 from earlier runs. Each was generated from its original benchmark proof under a USD 3 model budget. Together they achieved a combined leaderboard score of 84.71% (length reduction 74.04%, heartbeat reduction 80.08%, zero-shot 100%). Code: https://github.com/Xinyu-XC/underpar.",
+            "authors": [
+              "Xinyu Guo",
+              "Zelin Zhao",
+              "Cassie S. Mitchell",
+              "Yongxin Chen"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07926v1",
+            "published": "2026-12-04T18:31:24+00:00",
+            "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+            "updated": "2026-12-04T18:31:24+00:00",
+            "version_id": "2612.07926v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "我们推出 UnderPar，这是我们进入 Lean Refactor Arena 闭源赛道的入口。它缩短了 Lean 4 证明并降低了其阐述成本，同时保留了其陈述，模型预算为每个问题 3 美元（按 OpenRouter 标价计算）。三个使用 Claude Opus 5.5 的代理提出补丁。补丁必须在每个列出的工具链上编译并提高本地分数。该安全带基于三个想法。首先，增量对话：在缓存的对话中，稍后仅添加新信息。在针对相同 47 个问题的两次连续运行中，每次调用使用增量对话的输入令牌多了 24%，而平均输入成本降低了约 10%。按标准费率计费的未缓存输入从每次调用 5,793 个令牌减少到 175 个令牌。其次，基于规则的搜索不调用任何模型：八个文本编辑系列，每个文本编辑只有在 Lean 接受并且分数上升时才保留，在第一次模型调用之前，将 47 个问题的平均分数从 33.2 提高到 39.8。第三，我们在六个语料库（Strata、PhysLib、CSLib、ArkLib、LeanPool 和 PutnamBench）中使用类别专用代理。在 18 个基准问题上，四种配方变体的总体平均得分最多相差 1.7 分，而三问题类别平均值最多相差 10.8 分。我们的最终提交内容包括 47 份报告运行的证明和 13 份早期运行的证明。每一个都是在 3 美元的模型预算下根据其原始基准证明生成的。他们总共取得了 84.71% 的综合排行榜分数（长度减少 74.04%，心跳减少 80.08%，零射击 100%）。代码：https://github.com/Xinyu-XC/underpar。",
+            "fallback_provider": "google_free",
+            "title_zh": "UnderPar：用于精益证明优化的预算上限 LLM 代理工具"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-time learning happens only through the context and the agent's own files: each agent tests hypotheses about a game's rules with short action batches and records confirmed rules, ruled-out hypotheses and reusable scripts in files that persist across context windows. No weights are trained on the test games, and there is no learned exploration policy. Both pipelines run on the Codex agent runtime. To deploy the 176B-parameter LLM alongside concurrent agent sessions, we combine expert pruning, three-bit expert quantization and quantization-aware distillation. We adapt SGLang to keep sparse-attention history in host memory and preserve session state across tool calls, reducing memory pressure and repeated prefill, and a speculative drafter trained on agent trajectories improves decoding throughput. A server-side trajectory recorder preserves exact token sequences and behavior probabilities, supporting distillation and offline reinforcement learning (RL) on trajectories from the deployed runtime. One selected submission per track uses RL-trained weights, loaded at start-up on ARC-AGI-2 and swapped in after six hours on ARC-AGI-3. Our highest-scoring submissions scored 87.22 on ARC-AGI-2 (four L4 GPUs, twelve hours) and 75.56 on ARC-AGI-3 (one RTX PRO 6000, nine hours) on the public leaderboards. Taken together, our results show that there is no silver bullet: top-ranked performance comes from many complementary design, inference and training choices, not from any single component.",
+            "authors": [
+              "Yi-Chia Chen",
+              "Simon Frieder"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07885v1",
+            "published": "2026-12-04T17:55:23+00:00",
+            "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+            "updated": "2026-12-04T17:55:23+00:00",
+            "version_id": "2612.07885v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_efficiency",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "我们为 ARC 奖 2026 的 ARC-AGI-2 和 ARC-AGI-3 Kaggle 赛道提供了一个编码代理系统，该系统基于开源 LLM Qwen3.8-Flash-Next 构建，无需访问互联网即可在有限的硬件和时间上运行。对于 ARC-AGI-2，独立代理在单独的工作空间中构建和测试转换程序，而精炼者检查他们的解决方案并修改候选输出。对于 ARC-AGI-3，测试时学习仅通过上下文和代理自己的文件进行：每个代理使用短动作批次测试有关游戏规则的假设，并在跨上下文窗口持续存在的文件中记录确认的规则、排除的假设和可重用脚本。测试游戏中没有训练任何权重，也没有学习到的探索策略。两个管道都在 Codex 代理运行时上运行。为了将 176B 参数 LLM 与并发代理会话一起部署，我们结合了专家剪枝、三位专家量化和量化感知蒸馏。我们采用 SGLang 将稀疏注意力历史记录保留在主机内存中，并在工具调用之间保留会话状态，从而减少内存压力和重复预填充，并且在代理轨迹上训练的推测起草者提高了解码吞吐量。服务器端轨迹记录器保留精确的标记序列和行为概率，支持对部署的运行时轨迹进行蒸馏和离线强化学习 (RL)。每个轨道选定的一个提交使用 RL 训练的权重，在 ARC-AGI-2 上启动时加载，并在 ARC-AGI-3 上六小时后交换。在公共排行榜上，我们提交的最高分作品在 ARC-AGI-2（四个 L4 GPU，12 小时）上得分为 87.22，在 ARC-AGI-3（1 个 RTX PRO 6000，9 小时）上得分为 75.56。总而言之，我们的结果表明不存在灵丹妙药：顶级性能来自许多互补的设计、推理和训练选择，而不是来自任何单一组件。",
+            "fallback_provider": "google_free",
+            "title_zh": "顶级 ARC-AGI-2 和 3 特工没有灵丹妙药"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Research on gender inequality often relies on data that record names but not gender, which must then be inferred. The tools available are commercial services, open dictionaries of given names and large language models; each has limitations of cost, coverage, confidentiality or reproducibility, and their error is seldom documented in the detail that an analysis needs. We present gender-predict, an open tool that infers a binary gender label from a person's full name with a small character-level neural network, runs offline on a personal computer and is distributed with a fixed, versioned model. We evaluated it on a gold standard of 97,273 persons from 40 countries built from Wikidata and validated by hand on a sample, on public registers of Italy, France and Brazil, and on published benchmarks, alongside two dictionaries, a commercial service and five language models. On the gold standard the error is 2.8% (1.3% in 25 Western countries, 5.7% in the other 15), and 0.6% on Italian municipal administrators. This is in the range of a leading commercial service and of the best local language model, and below the dictionaries. Two hosted language models are more accurate, by 0.5 and 1.2 points, but not significantly so for persons without a Wikipedia page, which is consistent with their partly recognising known persons. The family name reduces the error by about 30%, mainly because it indicates the language in which to read the given name. Errors concentrate on rare and ambiguous names and on East Asian names, and on the gold standard women are classified as men about twice as often as the reverse; we show how this biases an estimated share of women and when a correction by error rates helps. The tool, the gold standard and the answers of the systems compared on it are openly available.",
+            "authors": [
+              "Guglielmo Pescatore",
+              "Greta Iapalucci"
+            ],
+            "categories": [
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07866v1",
+            "published": "2026-12-04T17:42:30+00:00",
+            "title": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
+            "updated": "2026-12-04T17:42:30+00:00",
+            "version_id": "2612.07866v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "关于性别不平等的研究通常依赖于记录姓名但不记录性别的数据，然后必须推断性别。可用的工具包括商业服务、开放的名字词典和大型语言模型；每个方法都有成本、覆盖范围、保密性或可重复性方面的限制，并且它们的错误很少被记录在分析所需的详细信息中。我们提出了性别预测，这是一种开放工具，它通过一个小型字符级神经网络从一个人的全名推断出二进制性别标签，在个人计算机上离线运行，并以固定的版本化模型进行分发。我们根据来自 40 个国家/地区的 97,273 人的黄金标准对其进行了评估，这些人根据维基数据构建，并在意大利、法国和巴西的公共登记册上手工验证了样本，并根据已发布的基准以及两本词典、一项商业服务和五种语言模型进行了评估。按照金本位制，误差为 2.8%（25 个西方国家为 1.3%，其他 15 个国家为 5.7%），意大利市政管理者的误差为 0.6%。这是领先的商业服务和最好的本地语言模型的范围，并且低于词典。两种托管语言模型更准确，分别提高了 0.5 点和 1.2 点，但对于没有维基百科页面的人来说，准确率不高，这与他们部分识别已知人员的情况一致。姓氏可以减少大约 30% 的错误，主要是因为它表明了读名字的语言。错误集中在罕见和模糊的名字以及东亚名字上，而在黄金标准上，女性被归类为男性的几率大约是相反的两倍；我们展示了这种情况如何使女性的估计比例产生偏差，以及通过错误率进行修正何时有帮助。该工具、黄金标准以及与之比较的系统的答案都是公开可用的。",
+            "fallback_provider": "google_free",
+            "title_zh": "性别预测：一种开放的离线工具，用于根据全名推断性别，并在 40 个国家/地区记录了错误"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance while generating a natural-language explanation. Across ten system configurations, acoustic features are incorporated into prompts and the temperature parameter is varied to characterize the trade-off between model determinism and output diversity. Annotations are characterized by reliability, measured as internal consistency across repeated responses, together with explanation consistency and grounding, treating model-generated explanations as observable diagnostic signals. Findings indicate that low-temperature systems yield stable, grounded outputs and that, within fixed configurations, explanation consistency co-varies weakly but consistently with label agreement. In a crowdsourced preference study, graduate students with domain expertise showed a small, order-confounded preference for the low-temperature system and no reliable preference between prompts with and without acoustic features. Directional patterns are examined in two additional models, Llama 3.3 and Claude Sonnet 4.6, at a low temperature and the highest supported under the deployments used. These results characterize how prompt design and temperature shape the reliability and explanation consistency of LLM annotations in a subjective, domain-specific task, offering an evaluation protocol for settings without a gold standard.",
+            "authors": [
+              "Jamshed Kaikaus",
+              "Robert J. Brunner"
+            ],
+            "categories": [
+              "cs.CL",
+              "q-fin.GN"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07863v1",
+            "published": "2026-12-04T17:40:23+00:00",
+            "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+            "updated": "2026-12-04T17:40:23+00:00",
+            "version_id": "2612.07863v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "大型语言模型 (LLM) 已成为有前途的数据注释器，但它们对于 (i) 情感注释等主观任务的可靠性和稳健性，这些任务通常缺乏黄金标准，因为底层数据存在多种合理的解释，以及 (ii) 高风险、特定领域的设置仍未得到充分探索。这项工作利用 GPT-4o，开发并评估了一个解释驱动的财务收益电话会议中的情绪注释框架，使用两阶段提示，首先总结准备好的评论，然后根据此摘要来标记每个话语，同时生成自然语言解释。在十种系统配置中，声学特征被纳入提示中，并且温度参数变化以表征模型确定性和输出多样性之间的权衡。注释的特点是可靠性，通过重复响应的内部一致性来衡量，以及解释的一致性和基础，将模型生成的解释视为可观察的诊断信号。研究结果表明，低温系统产生稳定、接地的输出，并且在固定配置内，解释一致性的共同变化较弱，但与标签一致性一致。在一项众包偏好研究中，具有领域专业知识的研究生对低温系统表现出较小的、顺序混杂的偏好，并且在具有和不具有声学特征的提示之间没有可靠的偏好。在另外两个模型 Llama 3.3 和 Claude Sonnet 4.6 中，在低温和所用部署下支持的最高温度下检查了方向模式。这些结果描述了即时设计和温度如何在主观的、特定领域的任务中塑造法学硕士注释的可靠性和解释一致性，为没有黄金标准的设置提供了评估协议。",
+            "fallback_provider": "google_free",
+            "title_zh": "法学硕士在金融语料库中提供可靠且稳健的情感注释"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions. In this study, we conduct an exploratory assessment of the sentiment inference capabilities of several leading large language models: ChatGPT, DeepSeek, Llama, Gemini, and Claude. Specifically, we analyze 195 political posts in the social media platform X related to the U.S. elections to compare model performance in sentiment classification tasks, benchmarking their judgments against human-coded ground truth. Results of the study reveal that the LLM majority decision of all LLMs outperformed individual models with an accuracy of 0.831 and Cohen's Kappa of 0.662, compared to individual models, with Claude achieving the highest individual performance (accuracy 0.826, F1-score 0.823). Strong interrater agreement was observed among LLMs (Krippendorff's Alpha 0.739), though alignment with human ground truth was lower (Alpha 0.660), with discrepancies often due to sarcasm and multimedia misinterpretation. Overall, the study contributes to current applications of artificial intelligence in the analysis of textual and visual data, suggesting that large language models can serve as reliable tools for automated sentiment classification when benchmarked against human coding, especially when their combined inference power is computed, as the collective judgment of LLMs outperform those of individual models.",
+            "authors": [
+              "José-María Gutiérrez-Martínez",
+              "Luis de-Marcos",
+              "Manuel Goyanes"
+            ],
+            "categories": [
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07862v1",
+            "published": "2026-12-04T17:40:19+00:00",
+            "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+            "updated": "2026-12-04T17:40:19+00:00",
+            "version_id": "2612.07862v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_safety",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "大型语言模型（LLM）的出现及其在自然语言处理（NLP）背景下内容分析的应用开辟了新的研究途径。一个有前景的领域是使用人工智能进行情感分析，这是一种越来越流行的理解人们情绪、态度和观点的实证方法。在本研究中，我们对几种领先的大型语言模型的情感推理能力进行了探索性评估：ChatGPT、DeepSeek、Llama、Gemini 和 Claude。具体来说，我们分析了社交媒体平台 X 中与美国选举相关的 195 个政治帖子，以比较模型在情绪分类任务中的表现，将他们的判断与人类编码的基本事实进行比较。研究结果显示，与个体模型相比，所有法学硕士的多数决策均优于个体模型，准确度为 0.831，Cohen 的 Kappa 为 0.662，其中 Claude 取得了最高的个体表现（准确度 0.826，F1 分数 0.823）。法学硕士之间观察到了很强的参与者间一致性（Krippendorff 的 Alpha 0.739），尽管与人类基本事实的一致性较低（Alpha 0.660），差异通常是由于讽刺和多媒体误解造成的。总体而言，该研究有助于当前人工智能在文本和视觉数据分析中的应用，表明大型语言模型在以人类编码为基准时可以作为自动情感分类的可靠工具，特别是在计算它们的综合推理能力时，因为法学硕士的集体判断优于单个模型的集体判断。",
+            "fallback_provider": "google_free",
+            "title_zh": "评估用于多模态情感分析的 AI 大语言模型：X 中政治表达的简短评估者间可靠性研究"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization context they had never learned from. On six open models from 7B to 32B parameters, six generations of learning multiplied these releases by 1.7 to 3.2, and 59% to 79% of the final increase was already there after the first consolidation into memory notes.\n  We trace the increase to the missing scope. Each learned artifact can be bound to the policy key of the episode it came from (authenticated role, declared purpose, consent state); a derived artifact inherits the intersection of its parents' labels, and the selector filters by label before it ranks. At any key the agent never learned at, its prompt is then the pre-learning prompt by construction: confined agents matched the pre-learning agent in all 3,672 comparisons outside the learned keys. Switching the filter off with the learned libraries unchanged brought the increase back, and writing each artifact's scope into the prompt without enforcing it removed only 30% and 64% of it. Two preregistered studies (1,280 learning lineages) establish these results on two primary models; follow-up runs extend them to larger models and to real records from MIMIC-IV and the PKDD'99 bank data.\n  Confinement gives up transfer of lessons across contexts: raw task completion was two to eight points lower than with unconfined learning. Counting only tasks completed without a denied release, confined learning did as well or better on both primary models.",
+            "authors": [
+              "Faouzi El Yagoubi",
+              "Alejandro Quintero",
+              "Ranwa Al Mallah"
+            ],
+            "categories": [
+              "cs.CR",
+              "cs.AI",
+              "cs.CL",
+              "cs.LG"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07857v1",
+            "published": "2026-12-04T17:36:43+00:00",
+            "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+            "updated": "2026-12-04T17:36:43+00:00",
+            "version_id": "2612.07857v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "自我进化的 LLM 代理根据自己的交互编写程序和内存注释，并在以后的请求中重用它们。在将一个授权上下文提供给该上下文时，没有什么可以限制所学到的教训，因此学到的行为充当环境权威。我们测量了当没有人攻击代理时的成本。反馈奖励任务完成，没有其他任何奖励，没有数据被毒害，但是学习的代理会向他们从未从中学习过授权上下文的请求者发布更多策略拒绝的数据。在从 7B 到 32B 参数的 6 个开放模型上，六代学习将这些版本乘以 1.7 到 3.2，并且在第一次合并到内存笔记后，最终增量的 59% 到 79% 已经存在。\n  我们追踪到缺失范围的增加。每个学习的工件都可以绑定到它来自的情节的策略密钥（经过身份验证的角色、声明的目的、同意状态）；派生工件继承其父标签的交集，并且选择器在排名之前按标签进行过滤。在智能体从未学习过的任何键上，其提示都是通过构造而得到的预学习提示：受限智能体在所学按键之外的所有 3,672 次比较中都与预学习智能体相匹配。在学习的库保持不变的情况下关闭过滤器可以恢复增加，并且将每个工件的范围写入提示中而不强制执行，仅删除了其中的 30% 和 64%。两项预先注册的研究（1,280 个学习谱系）在两个主要模型上建立了这些结果；后续运行将它们扩展到更大的模型以及 MIMIC-IV 和 PKDD'99 银行数据的真实记录。\n  封闭式学习放弃了跨环境的课程转移：原始任务完成率比非封闭式学习低两到八分。仅计算在没有拒绝发布的情况下完成的任务，有限学习在两种主要模型上的表现都一样甚至更好。",
+            "fallback_provider": "google_free",
+            "title_zh": "作为环境权威的学习行为：限制自我进化的 LLM 代理中的跨上下文披露漂移"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-coded physics simulations are standard (e.g., autonomous driving or robotics), world models often rely on explicit 3D, sensor information or dedicated logic engines. In this work, we study how explicit state information can be used alongside video data to unlock new properties of video world models: We first show that a modular training recipe enables improved efficiency. We also exploit the structure of the state space to infuse LLM priors during training as a form of data augmentation to correct policy bias or introduce novel actions. Second, we propose a dual-stream model where states and frames are noised separately, such that the model can also train on unpaired data: With only 10% of the clips paired and the rest video-only, it comes within 0.4 gFID of the fully paired model with the same state error. We show that modeling both the states and video streams jointly also induces a natural measure of uncertainty of the full world state, which may only be partially observable in the video. Finally, we design state-based metrics for the Rocket Science dataset to evaluate the world model's in-game physics understanding, and confirm our main findings on a second game, ViZDoom.",
+            "authors": [
+              "Alyx Liao",
+              "Vaclav Volhejn",
+              "Amelie Royer"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07837v1",
+            "published": "2026-12-04T17:17:02+00:00",
+            "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+            "updated": "2026-12-04T17:17:02+00:00",
+            "version_id": "2612.07837v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "视频世界模型经过训练，可以从输入动作流中预测未来的视频帧，希望仅从视频数据中解锁快速、交互式和物理精确的模拟环境。许多最先进的世界模型依赖于现成的文本到视频生成模型的 VAE 编码器，从而继承了它们特设的潜在空间，这也很难解释或控制，并且不是为了世界建模的任务而构建的。相比之下，在硬编码物理模拟为标准的环境中（例如自动驾驶或机器人技术），世界模型通常依赖于显式 3D、传感器信息或专用逻辑引擎。在这项工作中，我们研究了如何将显式状态信息与视频数据一起使用来解锁视频世界模型的新属性：我们首先证明模块化训练配方可以提高效率。我们还利用状态空间的结构在训练期间注入 LLM 先验作为数据增强的一种形式，以纠正政策偏差或引入新的行动。其次，我们提出了一种双流模型，其中状态和帧分别进行噪声处理，以便该模型还可以在未配对的数据上进行训练：只有 10% 的剪辑配对，其余的仅视频，它与具有相同状态误差的完全配对模型的误差在 0.4 gFID 以内。我们表明，对状态和视频流进行联合建模还可以自然地测量整个世界状态的不确定性，这可能只能在视频中部分观察到。最后，我们为 Rocket Science 数据集设计了基于状态的指标，以评估世界模型对游戏中物理的理解，并确认我们在第二款游戏 ViZDoom 上的主要发现。",
+            "fallback_provider": "google_free",
+            "title_zh": "超越像素：以国家为中心的信息为视频世界模型奠定基础"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "We present Archaeo-NER-Greek, the first manually annotated Named Entity Recognition (NER) dataset and benchmark for archaeological texts in Modern Greek, intended to support information extraction and search over archaeological literature. The corpus comprises 1,464 sentences (5,126 entities) from 99 publications, reports, and catalogue descriptions, annotated with eight domain-specific categories (e.g., Artefact, Context, Period); double annotation of 195 sentences yields 0.89 micro-F1 agreement. We benchmark eight open-weight Large Language Models (LLMs) under zero- and few-shot prompting against four supervised architectures: GreekBERT, SpanMarker, GLiNER2, and LoRA-adapted Qwen 3 8B. Under mention-level exact match, the supervised models reach 0.75--0.78 micro-F1 (SpanMarker 0.78, GLiNER2 0.77), outperforming all evaluated LLMs (<= 0.66). The dataset and code for reproducibility are released as open resources.",
+            "authors": [
+              "Stavroula Alexandropoulou",
+              "Prokopis Prokopidis"
+            ],
+            "categories": [
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07830v1",
+            "published": "2026-12-04T17:13:16+00:00",
+            "title": "Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts",
+            "updated": "2026-12-04T17:13:16+00:00",
+            "version_id": "2612.07830v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "我们提出了 Archaeo-NER-Greek，这是第一个手动注释的命名实体识别 (NER) 数据集和现代希腊语考古文本的基准，旨在支持考古文献的信息提取和搜索。该语料库包含来自 99 份出版物、报告和目录描述的 1,464 个句子（5,126 个实体），并用八个特定领域类别（例如 Artefact、Context、Period）进行注释； 195 个句子的双重注释产生 0.89 micro-F1 一致性。我们在零样本和少样本提示下对八个开放权重大型语言模型 (LLM) 与四种监督架构进行了基准测试：GreekBERT、SpanMarker、GLiNER2 和 LoRA-adapted Qwen 3 8B。在提及级精确匹配下，监督模型达到 0.75--0.78 micro-F1（SpanMarker 0.78，GLiNER2 0.77），优于所有评估的 LLM（<= 0.66）。用于再现性的数据集和代码作为开放资源发布。",
+            "fallback_provider": "google_free",
+            "title_zh": "Archaeo-NER-Greek：考古文本中实体提取的数据集和基准"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Embodied agents need to locate the fine-grained functional elements that an interaction actually acts on. Given a 3D scene and a natural-language instruction, the model must predict the target affordance region together with its manipulation motion. Existing methods formulate this task as a single-pass (perception-reasoning-answer) problem, where all predictions are made from a fixed global observation. When critical fine-grained evidence is distant or visually ambiguous, no amount of additional reasoning can recover information that was never perceived, leading to incorrect affordance localization and manipulation prediction. However, current 3D fine-grained affordance reasoners are stateless, and they cannot actively decide when and where to acquire the informative visual evidence required for fine-grained embodied reasoning. We propose AffordHarness, a training-free harness that equips a frozen MLLM with the infrastructure for iterative active perception. AffordHarness identifies ambiguous affordance regions, actively acquires informative fine-grained observations, maintains the accumulated observations in working memory, and iteratively updates the belief distribution over affordance regions to determine what to observe next until a reliable prediction is reached. On SceneFun3D, AffordHarness reaches 29.33 mAP and 23.72 mIoU, outperforming the previous best published results by 6.13 and 4.02 points. Code will be released soon.",
+            "authors": [
+              "Xianbin Yang",
+              "Shan Zhang",
+              "Yifan Xu",
+              "Yaguang Song",
+              "Xiaoshan Yang",
+              "Changsheng Xu"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07823v1",
+            "published": "2026-12-04T17:10:52+00:00",
+            "title": "Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning",
+            "updated": "2026-12-04T17:10:52+00:00",
+            "version_id": "2612.07823v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_agent",
+            "llm_multimodal",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "实体代理需要定位交互实际作用的细粒度功能元素。给定 3D 场景和自然语言指令，模型必须预测目标可供性区域及其操纵运动。现有方法将此任务表述为单遍（感知-推理-答案）问题，其中所有预测都是根据固定的全局观察做出的。当关键的细粒度证据遥远或视觉上模糊时，再多的额外推理也无法恢复从未被感知的信息，从而导致不正确的可供性定位和操纵预测。然而，当前的 3D 细粒度可供推理器是无状态的，它们无法主动决定何时何地获取细粒度具体推理所需的信息丰富的视觉证据。我们提出了 AffordHarness，这是一种免培训的安全带，为冻结的 MLLM 配备了迭代主动感知的基础设施。 AffordHarness 识别不明确的可供性区域，主动获取信息丰富的细粒度观察结果，将累积的观察结果保留在工作记忆中，并迭代更新可供性区域上的信念分布，以确定下一步要观察的内容，直到达到可靠的预测。在 SceneFun3D 上，AffordHarness 达到 29.33 mAP 和 23.72 mIoU，比之前发布的最佳结果高出 6.13 和 4.02 点。代码即将发布。",
+            "fallback_provider": "google_free",
+            "title_zh": "通过状态主动感知利用 MLLM 进行 3D 细粒度具体推理"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchases remain consistent with a delegated task or make its recorded history independently verifiable. This paper proposes a DLT-backed lifecycle that relates delegated intent, runtime-selected actions, payments, and evidence within a persistent task instance. A lifecycle controller evaluates proposed actions against delegated constraints and previous results. An independent verifier reconstructs the recorded history from DLT state and committed off-chain artifacts, checks bindings and transition order, and re-evaluates admission under the committed policy. The approach is formalized and implemented with an LLM planner and x402 payments on Base Sepolia. The evaluation demonstrates task-level control of autonomous economic interactions, permitting alternative service purchases after insufficient results and preventing redundant or post-completion actions. Independent verification further detects policy violations that are not revealed by structural consistency checks. Measurements characterize transaction overhead, and integration with an independently operated x402 service demonstrates interoperability. A separate live payment test validates x402 requirements before signing and independently verifies an ERC-20 transfer. The approach combines runtime service selection with task-level economic control and independently verifiable recorded decisions across trust boundaries.",
+            "authors": [
+              "Felix Härer"
+            ],
+            "categories": [
+              "cs.DC",
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07806v1",
+            "published": "2026-12-04T16:55:49+00:00",
+            "title": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
+            "updated": "2026-12-04T16:55:49+00:00",
+            "version_id": "2612.07806v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_eval",
+            "llm_core"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "自治代理在委托的任务中选择服务并执行经济行动。现有协议支持个人支付和服务调用，但本身并不能确保购买与委托任务保持一致或使其记录的历史记录可独立验证。本文提出了一个 DLT 支持的生命周期，它将委托意图、运行时选择的操作、支付和持久任务实例中的证据联系起来。生命周期控制器根据委派的约束和先前的结果评估建议的操作。独立验证者根据 DLT 状态和提交的链下工件重建记录的历史记录，检查绑定和转换顺序，并根据提交的策略重新评估准入。该方法通过 LLM 规划师和 Base Sepolia 上的 x402 付款进行正式化和实施。该评估展示了自主经济互动的任务级控制，允许在结果不足后购买替代服务，并防止冗余或完成后的行动。独立验证进一步检测结构一致性检查未揭示的策略违规行为。测量表征了事务开销，与独立运行的 x402 服务的集成展示了互操作性。单独的实时支付测试会在签名前验证 x402 要求，并独立验证 ERC-20 转账。该方法将运行时服务选择与任务级经济控制以及跨信任边界的独立可验证记录决策相结合。",
+            "fallback_provider": "google_free",
+            "title_zh": "使用分布式账本的自治经济主体的可验证任务生命周期"
+          }
+        }
+      ],
+      "notification_hash": "94c4c776b40f594d0775f7dbc17288da0fd46a4e063ed22d880510557ee2c027",
+      "recovery_of": [],
+      "rendered": {
+        "2612.07806": "translation_archive_link_only",
+        "2612.07823": "rendered_inline_translation",
+        "2612.07830": "rendered_inline_translation",
+        "2612.07837": "rendered_inline_translation",
+        "2612.07857": "rendered_inline_translation",
+        "2612.07862": "rendered_inline_translation",
+        "2612.07863": "rendered_inline_translation",
+        "2612.07866": "rendered_inline_translation",
+        "2612.07885": "rendered_inline_translation",
+        "2612.07926": "rendered_inline_translation"
+      },
+      "run_id": "20261207T110221Z-0cb092a3",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "papers": {
