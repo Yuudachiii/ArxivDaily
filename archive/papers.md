@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-07 | UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization | 待翻译 | [arXiv 2612.07926v1](https://arxiv.org/abs/2612.07926v1) |
+| 2026-12-07 | No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents | 待翻译 | [arXiv 2612.07885v1](https://arxiv.org/abs/2612.07885v1) |
+| 2026-12-07 | gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries | 待翻译 | [arXiv 2612.07866v1](https://arxiv.org/abs/2612.07866v1) |
+| 2026-12-07 | LLMs for Reliable and Robust Emotion Annotations in Financial Corpora | 待翻译 | [arXiv 2612.07863v1](https://arxiv.org/abs/2612.07863v1) |
+| 2026-12-07 | Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X | 待翻译 | [arXiv 2612.07862v1](https://arxiv.org/abs/2612.07862v1) |
+| 2026-12-07 | Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents | 待翻译 | [arXiv 2612.07857v1](https://arxiv.org/abs/2612.07857v1) |
+| 2026-12-07 | Beyond Pixels: Grounding Video World Models with State-Centric Information | 待翻译 | [arXiv 2612.07837v1](https://arxiv.org/abs/2612.07837v1) |
+| 2026-12-07 | Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts | 待翻译 | [arXiv 2612.07830v1](https://arxiv.org/abs/2612.07830v1) |
+| 2026-12-07 | Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning | 待翻译 | [arXiv 2612.07823v1](https://arxiv.org/abs/2612.07823v1) |
+| 2026-12-07 | Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers | 待翻译 | [arXiv 2612.07806v1](https://arxiv.org/abs/2612.07806v1) |
 | 2026-12-06 | Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models | 阿尔茨海默病连续体的多语言分类，将语言特征与微调语言模型进行比较（谷歌备用翻译） | [arXiv 2612.06063v1](https://arxiv.org/abs/2612.06063v1) |
 | 2026-12-06 | Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs | 掩蔽扩散 LLM 的多跳注意力图采样（谷歌备用翻译） | [arXiv 2612.06029v1](https://arxiv.org/abs/2612.06029v1) |
 | 2026-12-06 | A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS | RMFS 中联合订单货架优化的两阶段 LLM 驱动通用框架（谷歌备用翻译） | [arXiv 2612.06025v1](https://arxiv.org/abs/2612.06025v1) |
