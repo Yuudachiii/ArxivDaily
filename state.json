@@ -91479,7 +91479,9 @@
       ]
     },
     "2612.07866": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-07T11:02:21.719997+00:00",
@@ -91503,6 +91505,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-07T11:02:21.719997+00:00",
+        "run_id": "20261207T110221Z-0cb092a3",
+        "stage": "selection"
+      },
       "versions": [
         "2612.07866v1"
       ]
