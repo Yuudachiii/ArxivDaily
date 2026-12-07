@@ -91452,11 +91452,14 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-07T11:02:21.719997+00:00",
-        "run_id": "20261207T110221Z-0cb092a3",
-        "stage": "translation"
+      "title_zh": "Archaeo-NER-Greek：考古文本中实体提取的数据集和基准",
+      "translation": {
+        "abstract_zh": "我们提出了 Archaeo-NER-Greek，这是第一个手动注释的命名实体识别 (NER) 数据集和现代希腊语考古文本的基准，旨在支持考古文献的信息提取和搜索。该语料库包含来自 99 份出版物、报告和目录描述的 1,464 个句子（5,126 个实体），并用八个特定领域类别（例如 Artefact、Context、Period）进行注释； 195 个句子的双重注释产生 0.89 micro-F1 一致性。我们在零样本和少样本提示下对八个开放权重大型语言模型 (LLM) 与四种监督架构进行了基准测试：GreekBERT、SpanMarker、GLiNER2 和 LoRA-adapted Qwen 3 8B。在提及级精确匹配下，监督模型达到 0.75--0.78 micro-F1（SpanMarker 0.78，GLiNER2 0.77），优于所有评估的 LLM（<= 0.66）。用于再现性的数据集和代码作为开放资源发布。",
+        "fallback_provider": "google_free",
+        "title_zh": "Archaeo-NER-Greek：考古文本中实体提取的数据集和基准"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.07830v1"
       ]
