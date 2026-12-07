@@ -91385,6 +91385,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-07T11:02:21.719997+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "We present Archaeo-NER-Greek, the first manually annotated Named Entity Recognition (NER) dataset and benchmark for archaeological texts in Modern Greek, intended to support information extraction and search over archaeological literature. The corpus comprises 1,464 sentences (5,126 entities) from 99 publications, reports, and catalogue descriptions, annotated with eight domain-specific categories (e.g., Artefact, Context, Period); double annotation of 195 sentences yields 0.89 micro-F1 agreement. We benchmark eight open-weight Large Language Models (LLMs) under zero- and few-shot prompting against four supervised architectures: GreekBERT, SpanMarker, GLiNER2, and LoRA-adapted Qwen 3 8B. Under mention-level exact match, the supervised models reach 0.75--0.78 micro-F1 (SpanMarker 0.78, GLiNER2 0.77), outperforming all evaluated LLMs (<= 0.66). The dataset and code for reproducibility are released as open resources.",
@@ -91401,13 +91402,26 @@
         "updated": "2026-12-04T17:13:16+00:00",
         "version_id": "2612.07830v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_reasoning",
+        "llm_eval",
+        "llm_core"
+      ],
       "prompt_fingerprint": "ce12ebafcc76c72f9d6e6bf0f20a69e7558aaa2302d1b186813f2ffd5c26fd55",
       "rule_hits": [
         "llm_reasoning",
         "llm_eval",
         "llm_core"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.07830v1"
       ]
