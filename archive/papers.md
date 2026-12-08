@@ -12,7 +12,7 @@
 | 2026-12-08 | SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics | SWELL：将大型语言模型对公司披露的判断提炼为持久的股票特征 | [arXiv 2612.11667v1](https://arxiv.org/abs/2612.11667v1) |
 | 2026-12-08 | Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity | 许多良性错误胜过少数严重错误：评估幻觉严重性 | [arXiv 2612.11636v1](https://arxiv.org/abs/2612.11636v1) |
 | 2026-12-08 | Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026 | 攻击代理时代的网络安全：代理进攻框架的时间线与分析，2024 至 2026 年 | [arXiv 2612.11607v1](https://arxiv.org/abs/2612.11607v1) |
-| 2026-12-08 | Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries | 待翻译 | [arXiv 2612.11599v1](https://arxiv.org/abs/2612.11599v1) |
+| 2026-12-08 | Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries | 超越错误检测：不确定性揭示工具选择边界的可修复性 | [arXiv 2612.11599v1](https://arxiv.org/abs/2612.11599v1) |
 | 2026-12-08 | LLM agents refine a single-site water model | 待翻译 | [arXiv 2612.11592v1](https://arxiv.org/abs/2612.11592v1) |
 | 2026-12-07 | UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization | UnderPar：用于精益证明优化的预算上限 LLM 代理工具（谷歌备用翻译） | [arXiv 2612.07926v1](https://arxiv.org/abs/2612.07926v1) |
 | 2026-12-07 | No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents | 顶级 ARC-AGI-2 和 3 特工没有灵丹妙药（谷歌备用翻译） | [arXiv 2612.07885v1](https://arxiv.org/abs/2612.07885v1) |
