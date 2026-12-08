@@ -10,7 +10,7 @@
 | 2026-12-08 | MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding | MedNav：用于循证外科手术编码的指南图导航 | [arXiv 2612.11687v1](https://arxiv.org/abs/2612.11687v1) |
 | 2026-12-08 | WorldBind: Explicit Correspondence Makes 4D Composition Easy | WorldBind：显式对应使4D组合变得容易 | [arXiv 2612.11686v1](https://arxiv.org/abs/2612.11686v1) |
 | 2026-12-08 | SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics | SWELL：将大型语言模型对公司披露的判断提炼为持久的股票特征 | [arXiv 2612.11667v1](https://arxiv.org/abs/2612.11667v1) |
-| 2026-12-08 | Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity | 待翻译 | [arXiv 2612.11636v1](https://arxiv.org/abs/2612.11636v1) |
+| 2026-12-08 | Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity | 许多良性错误胜过少数严重错误：评估幻觉严重性 | [arXiv 2612.11636v1](https://arxiv.org/abs/2612.11636v1) |
 | 2026-12-08 | Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026 | 待翻译 | [arXiv 2612.11607v1](https://arxiv.org/abs/2612.11607v1) |
 | 2026-12-08 | Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries | 待翻译 | [arXiv 2612.11599v1](https://arxiv.org/abs/2612.11599v1) |
 | 2026-12-08 | LLM agents refine a single-site water model | 待翻译 | [arXiv 2612.11592v1](https://arxiv.org/abs/2612.11592v1) |
