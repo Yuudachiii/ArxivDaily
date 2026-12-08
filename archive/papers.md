@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-08 | Code Any Shape: Feedforward 3D Program Generation from a Single Image | 生成任意形状代码：从单张图像进行前馈3D程序生成 | [arXiv 2612.11712v1](https://arxiv.org/abs/2612.11712v1) |
-| 2026-12-08 | WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling | 待翻译 | [arXiv 2612.11702v1](https://arxiv.org/abs/2612.11702v1) |
+| 2026-12-08 | WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling | WorldRender：用于代理条件世界建模的多模态多保真度数据集 | [arXiv 2612.11702v1](https://arxiv.org/abs/2612.11702v1) |
 | 2026-12-08 | Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL | 待翻译 | [arXiv 2612.11688v1](https://arxiv.org/abs/2612.11688v1) |
 | 2026-12-08 | MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding | 待翻译 | [arXiv 2612.11687v1](https://arxiv.org/abs/2612.11687v1) |
 | 2026-12-08 | WorldBind: Explicit Correspondence Makes 4D Composition Easy | 待翻译 | [arXiv 2612.11686v1](https://arxiv.org/abs/2612.11686v1) |
