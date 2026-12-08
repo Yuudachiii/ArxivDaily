@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-08 | Code Any Shape: Feedforward 3D Program Generation from a Single Image | 待翻译 | [arXiv 2612.11712v1](https://arxiv.org/abs/2612.11712v1) |
+| 2026-12-08 | Code Any Shape: Feedforward 3D Program Generation from a Single Image | 对任何形状进行编码：从单个图像生成前馈 3D 程序 | [arXiv 2612.11712v1](https://arxiv.org/abs/2612.11712v1) |
 | 2026-12-08 | WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling | 待翻译 | [arXiv 2612.11702v1](https://arxiv.org/abs/2612.11702v1) |
 | 2026-12-08 | Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL | 待翻译 | [arXiv 2612.11688v1](https://arxiv.org/abs/2612.11688v1) |
 | 2026-12-08 | MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding | 待翻译 | [arXiv 2612.11687v1](https://arxiv.org/abs/2612.11687v1) |
