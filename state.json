@@ -131,7 +131,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:41:59.424237+00:00",
-    "last_complete_end": "2026-12-06T09:57:23.960347+00:00"
+    "last_complete_end": "2026-12-08T12:52:27.403515+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -790,6 +790,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-08": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -92612,6 +92621,346 @@
       "versions": [
         "2612.06258v1"
       ]
+    },
+    "2612.11592": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T12:52:27.403515+00:00",
+      "paper": {
+        "abstract": "Automated fitting can tune the parameters of an interatomic potential, but changing its functional form requires diagnosing why a model fails. We report a proof of concept in which large language model (LLM) agents refine the single-site mW water potential through repeated cycles of proposal, molecular dynamics testing, diagnosis and model freezing, with humans approving each launch. Starting from a polynomial representation of mW, the agents added a coordination embedding and flexible radial terms for pairwise interactions, then pursued a remaining thermal-response error through coefficient optimization, independent agent reviews and falsification tests. The resulting model, LLM-mW, retains the accuracy of mW for ambient structure and energetics, with the density at 298 K within 0.1% of water, the enthalpy of vaporization within 1.2% and a slightly lower radial distribution function error. It gives an isothermal compressibility of $46.4\\times10^{-6}$ bar$^{-1}$ at 298 K, against 45.3 for water and 19.5 for mW, exhibiting a substantial improvement over the original mW model. Among properties never used in fitting, it places the density maximum at 278.5 K, against 277 K for water and below 253 K for mW, predicts the density at 1000 bar within 0.3%, and gives an ice I$_h$ density of 0.916 g cm$^{-3}$, against 0.917 for ice and 0.979 for mW. The agents attributed the remaining expansion error to the thermal-pressure coefficient, which is 4.3 bar K$^{-1}$ in LLM-mW and 5.7 bar K$^{-1}$ in water. A targeted change to three coefficients did not address this deficit. LLM-mW overestimates the melting temperature by about 20 K, with an entropy of melting 17% below experiment, and has a self-diffusion coefficient 2.2 times that of water. We document the agents' decisions, their errors, the human interventions and the computational cost.",
+        "authors": [
+          "Alexander Zhao",
+          "Achuth Chandrasekhar",
+          "Dariush M. Heiranian",
+          "Amir Barati Farimani"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11592v1",
+        "published": "2026-12-07T18:03:16+00:00",
+        "title": "LLM agents refine a single-site water model",
+        "updated": "2026-12-07T18:03:16+00:00",
+        "version_id": "2612.11592v1"
+      },
+      "rule_hits": [
+        "llm_agent",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.11592v1"
+      ]
+    },
+    "2612.11599": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T12:52:27.403515+00:00",
+      "paper": {
+        "abstract": "LLM agents that use tools increasingly rely on escalation guided by uncertainty to decide when a stronger LLM should replace a base LLM's action. However, uncertainty indicates where intervention may be needed, not whether it will help: replacement may Repair an error, repeat the same failure, preserve a correct action, or Damage it. At explicit tool selection boundaries, uncertainty contains transition information beyond error likelihood. We decompose escalation value into error opportunity, conditional Repair rate among base errors, conditional Damage rate among base-correct decisions, and the resulting Repair minus Damage Net mass. With LoTIS (Logit-based Tool-selection Intrinsic Signal), a set of four boundary measures derived from logits, we examine three base LLMs and two strong LLMs across three agent tool selection benchmarks. Regions of high uncertainty contain more base errors, and those errors have higher",
+        "authors": [
+          "Wenrui Xu"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11599v1",
+        "published": "2026-12-07T18:06:12+00:00",
+        "title": "Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries",
+        "updated": "2026-12-07T18:06:12+00:00",
+        "version_id": "2612.11599v1"
+      },
+      "rule_hits": [
+        "llm_agent",
+        "llm_eval",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.11599v1"
+      ]
+    },
+    "2612.11607": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T12:52:27.403515+00:00",
+      "paper": {
+        "abstract": "The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model, was a remarkable development which, in the second half of 2026, moved from research prototypes to the routine tooling of cyber-criminals and state-linked actors alike. This shift generated a body of reporting which is extremely dispersed and is published by vendors, laboratories, agencies and scanning projects, each utilising its own vocabulary, fingerprints and counting rules. This paper analyses the rise of agentic offensive frameworks and highlights the range of events reported globally, from the first academic field observation of an attacking AI agent (October 2024) to the agency alerts of late November 2026. To this end, we propose a novel timeline of 51 reported events, where each event is categorised by framework and by the type of observation it relies upon. The analysis shows how, following what appeared to be a large gap between a framework being named in public and its appearance in governmental alerts (approximately one year), this interval reduced to approximately five weeks. The analysis further reveals that published counts of exposed consoles for a single framework differ by a factor of eight, as sources disagree on fingerprints, time windows and the inclusion of honeypot consoles, and that whilst reports examining operator infrastructure agree that agents operate at machine tempo with little human direction, the few reports which test the results claimed by the agents find many of them to be unfounded. The analysis proceeds to utilise one framework as a case study to demonstrate the path from the first public report to an agency alert. Finally, we reflect on the impact on defenders and on the cyber-security workforce, and outline the measurements which are still lacking. The timeline is released as an open dataset.",
+        "authors": [
+          "Xavier Bellekens"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11607v1",
+        "published": "2026-12-07T18:12:18+00:00",
+        "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+        "updated": "2026-12-07T18:12:18+00:00",
+        "version_id": "2612.11607v1"
+      },
+      "rule_hits": [
+        "llm_agent",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.11607v1"
+      ]
+    },
+    "2612.11636": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T12:52:27.403515+00:00",
+      "paper": {
+        "abstract": "Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs increasingly generate summaries that go beyond the literal source, including inferences and implicatures that are only partially grounded in it. The factual severity of such content can vary widely---from benign reasonable inferences to consequential distortions, and a binary label cannot distinguish between the two. We therefore propose a framework for quantifying hallucination severity along two interpretable dimensions: implausibility (how unreasonable a span is given the source or general knowledge) and impact (its potential to mislead or cause harm if assumed true). Applying this framework to obtain annotations on model generations across domains, we find that many hallucinations are both plausible and benign, indicating that not all hallucinations are harmful. We further show that severity-aware evaluation can lead to different model rankings by favoring models that generate benign hallucinations over those producing more detrimental errors, a distinction that conventional evaluation settings fail to capture. Finally, we evaluate LLMs as judges both in detecting hallucinations and rating their severity. While LLM span detection is weak in absolute terms, their severity ratings moderately align with human judgments, suggesting they could assist with fine-grained span annotations. Using our severity framework, we further diagnose failure modes in hallucination detection: LLMs detect egregious errors more reliably than plausible errors, even when the latter are high-impact. Together, these findings argue for a shift toward severity-aware factuality evaluation. We release our dataset publicly (https://huggingface.co/datasets/srampras/hallucination-severity-annotations)",
+        "authors": [
+          "Sanjana Ramprasad",
+          "Pranav Mani",
+          "Chenhao Tan",
+          "Byron C. Wallace",
+          "Elisa Ferracane"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11636v1",
+        "published": "2026-12-07T18:30:18+00:00",
+        "title": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
+        "updated": "2026-12-07T18:30:18+00:00",
+        "version_id": "2612.11636v1"
+      },
+      "rule_hits": [
+        "llm_safety",
+        "llm_eval",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.11636v1"
+      ]
+    },
+    "2612.11667": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T12:52:27.403515+00:00",
+      "paper": {
+        "abstract": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, point-in-time variables. We present SWELL, a pilot application that translates natural-language intents into persistent equity characteristics at a low marginal cost, which makes a hypothesis about disclosure about as cheap to test as a ratio. SWELL distills an LLM's judgment on a small passage sample into a lightweight classifier over frozen embeddings, which then propagates that judgment across the disclosure corpus and subsequent filings without further LLM inference. An equity research team has used SWELL on S&P500 annual filings since December 2025, as a screening instrument and as a source of findings; each characteristic is validated against conventional factor exposures, temporal persistence, and external market sensitivities before promotion. Against an exhaustive LLM reading of every passage on sixteen intents, the distilled classifier is the closest of the methods with no recurring cost on fifteen; across the production library it exceeds embedding retrieval on 91% of intents (61 of 67) under company-grouped cross-validation. The characteristics are persistent, and about half of their variance lies outside standard style and sector factors. We describe the system, the governance controls the pilot surfaced, and the work that remains before broader deployment.",
+        "authors": [
+          "Olivier Gandouet",
+          "Paul Kelendji",
+          "Armelle Jezequel",
+          "Philip Gendreau",
+          "Yuriy Bodjov",
+          "Mouloud Belbahri"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11667v1",
+        "published": "2026-12-07T18:48:05+00:00",
+        "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+        "updated": "2026-12-07T18:48:05+00:00",
+        "version_id": "2612.11667v1"
+      },
+      "rule_hits": [
+        "llm_efficiency",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.11667v1"
+      ]
+    },
+    "2612.11686": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T12:52:27.403515+00:00",
+      "paper": {
+        "abstract": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs make this correspondence explicit: RGB provides appearance, while shared world coordinates encoded as colors link guidance videos to reference images. We train the model on monocular videos alone with cross-time reprojection, which renders each guidance frame from content observed at other frames. This removes the copying shortcut and needs no authored controls or paired editing data. At inference, an LLM agent helps users author the 4D scene in Blender. One model performs six tasks, surpasses specialized methods on camera retargeting and motion editing, and outperforms standard fine-tuning with fewer training iterations. Our project website is https://worldbind.github.io/.",
+        "authors": [
+          "Jiahan Zhang",
+          "Shaoteng Liu",
+          "Tianyu Wang",
+          "Chongjian Ge",
+          "Soo Ye Kim",
+          "Yijun Li",
+          "Yuqian Zhou",
+          "Zhifei Zhang",
+          "Haodong Li",
+          "Zhe Lin",
+          "Anand Bhattad"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11686v1",
+        "published": "2026-12-07T18:53:34+00:00",
+        "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+        "updated": "2026-12-07T18:53:34+00:00",
+        "version_id": "2612.11686v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_agent",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.11686v1"
+      ]
+    },
+    "2612.11687": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T12:52:27.403515+00:00",
+      "paper": {
+        "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health.",
+        "authors": [
+          "Amir Aghdam",
+          "Shawn Bonk",
+          "Mahdi Alizadeh"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11687v1",
+        "published": "2026-12-07T18:53:35+00:00",
+        "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+        "updated": "2026-12-07T18:53:35+00:00",
+        "version_id": "2612.11687v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_agent",
+        "llm_rag",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.11687v1"
+      ]
+    },
+    "2612.11688": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T12:52:27.403515+00:00",
+      "paper": {
+        "abstract": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy's execution match by 10.0 points for Claude Sonnet 5.5 and 2.9 for GPT-5.4 (all conditions), and by 40.0 and 14.0 points on incomplete top-5 retrievals. Much of the excess comes from queries that read unshown tables or use original identifier values. We propose GEX (grounded execution match), computed from saved SQL, which keeps a match if the query reads only shown or evidence-named tables, still matches when identifier keys are scrambled, and passes a literal check on natural keys. For both models, GEX on BIRD is within about 1 point of the copy and agrees with it case by case at kappa 0.90 and 0.85 (EX 0.71 and 0.78), partly by construction. Across three retrieval changes per model, GEX estimates effects on the copy with a mean absolute error of 1.2 points versus 4.9 for EX; it is closer in five of six, and overstates the reranker's cost for Sonnet (7.9 points; 4.7 on the copy). On an audit sample drawn before GEX was refined, a three-family LLM-judge panel finds initial GEX credit deserved 92.3% of the time, versus 82.2% for EX (+10.1, question bootstrap [5.8, 16.1]), partly by construction. For teams' own systems, we propose GDM (grounded data match): GEX's grounding gate over a lenient data match, reporting the ungrounded share as a deployment risk. Later metric versions and their pass criteria were fixed before scoring; GDM failed its first test and passed a second, declared afterwards.",
+        "authors": [
+          "Arjun Rao",
+          "Nishant Gopinath"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.DB"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11688v1",
+        "published": "2026-12-07T18:54:03+00:00",
+        "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+        "updated": "2026-12-07T18:54:03+00:00",
+        "version_id": "2612.11688v1"
+      },
+      "rule_hits": [
+        "llm_rag",
+        "llm_eval",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.11688v1"
+      ]
+    },
+    "2612.11702": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T12:52:27.403515+00:00",
+      "paper": {
+        "abstract": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views. Each sequence also includes aligned ground-truth depth, normals, optical flow, and material buffers. To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation. Trained on WorldRender, the resulting model produces high-quality videos and surpasses state-of-the-art closed-source models in revisit consistency. Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control.",
+        "authors": [
+          "Chaofan Luo",
+          "Zihao Yang",
+          "Wangbo Yu",
+          "Wenbo Hu",
+          "Xiao-Lei Li",
+          "Yiran Wang",
+          "Zhihang Zhong",
+          "Shaofeng Zhang",
+          "Ying Shan",
+          "Yanyong Zhang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11702v1",
+        "published": "2026-12-07T18:57:21+00:00",
+        "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+        "updated": "2026-12-07T18:57:21+00:00",
+        "version_id": "2612.11702v1"
+      },
+      "rule_hits": [
+        "llm_agent",
+        "llm_safety",
+        "llm_eval",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.11702v1"
+      ]
+    },
+    "2612.11712": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T12:52:27.403515+00:00",
+      "paper": {
+        "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+        "authors": [
+          "Zehan Zheng",
+          "Wei Cao",
+          "Chenlong Wang",
+          "Xingrui Wang",
+          "Esther Xu Fei",
+          "Jianwen Xie",
+          "Yaoyao Liu",
+          "Jieneng Chen",
+          "Alan Yuille"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11712v1",
+        "published": "2026-12-07T18:59:32+00:00",
+        "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+        "updated": "2026-12-07T18:59:32+00:00",
+        "version_id": "2612.11712v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_agent",
+        "llm_safety",
+        "llm_multimodal",
+        "llm_eval",
+        "llm_core"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.11712v1"
+      ]
     }
   },
   "runs": [
@@ -94139,10 +94488,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "6503a95a9da1882f825679ee6caef18ec828924649f92acbd5d22a49162bbad5",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-08",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261208T125227Z-19dfc0c6",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-08T12:52:00+00:00",
+          "seen": 55,
+          "start": "2026-12-01T12:52:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-12-08T12:52:27.403515+00:00",
       "window": {
         "end": "2026-12-08T12:52:27.403515+00:00",

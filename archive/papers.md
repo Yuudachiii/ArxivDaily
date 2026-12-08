@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-08 | Code Any Shape: Feedforward 3D Program Generation from a Single Image | 待翻译 | [arXiv 2612.11712v1](https://arxiv.org/abs/2612.11712v1) |
+| 2026-12-08 | WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling | 待翻译 | [arXiv 2612.11702v1](https://arxiv.org/abs/2612.11702v1) |
+| 2026-12-08 | Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL | 待翻译 | [arXiv 2612.11688v1](https://arxiv.org/abs/2612.11688v1) |
+| 2026-12-08 | MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding | 待翻译 | [arXiv 2612.11687v1](https://arxiv.org/abs/2612.11687v1) |
+| 2026-12-08 | WorldBind: Explicit Correspondence Makes 4D Composition Easy | 待翻译 | [arXiv 2612.11686v1](https://arxiv.org/abs/2612.11686v1) |
+| 2026-12-08 | SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics | 待翻译 | [arXiv 2612.11667v1](https://arxiv.org/abs/2612.11667v1) |
+| 2026-12-08 | Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity | 待翻译 | [arXiv 2612.11636v1](https://arxiv.org/abs/2612.11636v1) |
+| 2026-12-08 | Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026 | 待翻译 | [arXiv 2612.11607v1](https://arxiv.org/abs/2612.11607v1) |
+| 2026-12-08 | Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries | 待翻译 | [arXiv 2612.11599v1](https://arxiv.org/abs/2612.11599v1) |
+| 2026-12-08 | LLM agents refine a single-site water model | 待翻译 | [arXiv 2612.11592v1](https://arxiv.org/abs/2612.11592v1) |
 | 2026-12-05 | PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers | PLAIDEval：一个即时级轴控制指令数据集，用于使用统一评估验证器进行指令跟踪 | [arXiv 2612.06258v1](https://arxiv.org/abs/2612.06258v1) |
 | 2026-12-05 | Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs | 持保留态度：当水印破坏法学硕士的不确定性量化时 | [arXiv 2612.06243v1](https://arxiv.org/abs/2612.06243v1) |
 | 2026-12-05 | On the use and limitations of large language models in historical scholarship | 大型语言模型在历史学术中的使用和局限性 | [arXiv 2612.06215v1](https://arxiv.org/abs/2612.06215v1) |
