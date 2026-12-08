@@ -93020,11 +93020,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-08T12:52:27.403515+00:00",
-        "run_id": "20261208T125227Z-19dfc0c6",
-        "stage": "translation"
+      "title_zh": "WorldBind：显式对应使 4D 合成变得简单",
+      "translation": {
+        "abstract_zh": "4D 合成将图像和视频参考中的主体放置在共享场景中，并控制它们的运动和相机。现有方法通过单独的模型来解决这些任务。我们观察到，预训练的视频模型可以很好地呈现参考外观，但通常很难将指导视频的每个区域与正确的参考相匹配。基于这一观察，我们引入了 WorldBind，这是一个用于 4D 合成的单一模型，使这种对应关系变得明确。成对的 RGB 和 XYZ 输入使这种对应关系变得明确：RGB 提供外观，而编码为颜色的共享世界坐标将指导视频链接到参考图像。我们仅通过跨时间重投影在单目视频上训练模型，这会根据在其他帧中观察到的内容渲染每个引导帧。这消除了复制快捷方式，并且不需要创作控件或配对编辑数据。推理时，LLM 代理可以帮助用户在 Blender 中创作 4D 场景。一种模型可以执行六项任务，超越了相机重定向和运动编辑方面的专业方法，并且以更少的训练迭代次数超越了标准微调。我们的项目网站是 https://worldbind.github.io/。",
+        "title_zh": "WorldBind：显式对应使 4D 合成变得简单"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.11686v1"
       ]
