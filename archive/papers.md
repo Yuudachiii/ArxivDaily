@@ -13,7 +13,7 @@
 | 2026-12-08 | Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity | 许多良性错误胜过少数严重错误：评估幻觉严重性 | [arXiv 2612.11636v1](https://arxiv.org/abs/2612.11636v1) |
 | 2026-12-08 | Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026 | 攻击代理时代的网络安全：代理进攻框架的时间线与分析，2024 至 2026 年 | [arXiv 2612.11607v1](https://arxiv.org/abs/2612.11607v1) |
 | 2026-12-08 | Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries | 超越错误检测：不确定性揭示工具选择边界的可修复性 | [arXiv 2612.11599v1](https://arxiv.org/abs/2612.11599v1) |
-| 2026-12-08 | LLM agents refine a single-site water model | 待翻译 | [arXiv 2612.11592v1](https://arxiv.org/abs/2612.11592v1) |
+| 2026-12-08 | LLM agents refine a single-site water model | 大型语言模型代理改进单点水模型 | [arXiv 2612.11592v1](https://arxiv.org/abs/2612.11592v1) |
 | 2026-12-07 | UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization | UnderPar：用于精益证明优化的预算上限 LLM 代理工具（谷歌备用翻译） | [arXiv 2612.07926v1](https://arxiv.org/abs/2612.07926v1) |
 | 2026-12-07 | No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents | 顶级 ARC-AGI-2 和 3 特工没有灵丹妙药（谷歌备用翻译） | [arXiv 2612.07885v1](https://arxiv.org/abs/2612.07885v1) |
 | 2026-12-07 | gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries | 性别预测：一种开放的离线工具，用于根据全名推断性别，并在 40 个国家/地区记录了错误（谷歌备用翻译） | [arXiv 2612.07866v1](https://arxiv.org/abs/2612.07866v1) |
