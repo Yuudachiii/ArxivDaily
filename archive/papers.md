@@ -9,7 +9,7 @@
 | 2026-12-08 | Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL | 没有上下文的信用：重新思考检索增强文本到 SQL 的执行准确性 | [arXiv 2612.11688v1](https://arxiv.org/abs/2612.11688v1) |
 | 2026-12-08 | MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding | MedNav：循证外科手术编码的导航指南图 | [arXiv 2612.11687v1](https://arxiv.org/abs/2612.11687v1) |
 | 2026-12-08 | WorldBind: Explicit Correspondence Makes 4D Composition Easy | WorldBind：显式对应使 4D 合成变得简单 | [arXiv 2612.11686v1](https://arxiv.org/abs/2612.11686v1) |
-| 2026-12-08 | SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics | 待翻译 | [arXiv 2612.11667v1](https://arxiv.org/abs/2612.11667v1) |
+| 2026-12-08 | SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics | SWELL：将法学硕士对公司披露的判断提炼为持续的股权特征 | [arXiv 2612.11667v1](https://arxiv.org/abs/2612.11667v1) |
 | 2026-12-08 | Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity | 待翻译 | [arXiv 2612.11636v1](https://arxiv.org/abs/2612.11636v1) |
 | 2026-12-08 | Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026 | 待翻译 | [arXiv 2612.11607v1](https://arxiv.org/abs/2612.11607v1) |
 | 2026-12-08 | Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries | 待翻译 | [arXiv 2612.11599v1](https://arxiv.org/abs/2612.11599v1) |
