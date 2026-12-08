@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-08 | Code Any Shape: Feedforward 3D Program Generation from a Single Image | 待翻译 | [arXiv 2612.11712v1](https://arxiv.org/abs/2612.11712v1) |
+| 2026-12-08 | WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling | 待翻译 | [arXiv 2612.11702v1](https://arxiv.org/abs/2612.11702v1) |
+| 2026-12-08 | Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL | 待翻译 | [arXiv 2612.11688v1](https://arxiv.org/abs/2612.11688v1) |
+| 2026-12-08 | MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding | 待翻译 | [arXiv 2612.11687v1](https://arxiv.org/abs/2612.11687v1) |
+| 2026-12-08 | WorldBind: Explicit Correspondence Makes 4D Composition Easy | 待翻译 | [arXiv 2612.11686v1](https://arxiv.org/abs/2612.11686v1) |
+| 2026-12-08 | SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics | 待翻译 | [arXiv 2612.11667v1](https://arxiv.org/abs/2612.11667v1) |
+| 2026-12-08 | Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity | 待翻译 | [arXiv 2612.11636v1](https://arxiv.org/abs/2612.11636v1) |
+| 2026-12-08 | Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026 | 待翻译 | [arXiv 2612.11607v1](https://arxiv.org/abs/2612.11607v1) |
+| 2026-12-08 | Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries | 待翻译 | [arXiv 2612.11599v1](https://arxiv.org/abs/2612.11599v1) |
+| 2026-12-08 | LLM agents refine a single-site water model | 待翻译 | [arXiv 2612.11592v1](https://arxiv.org/abs/2612.11592v1) |
 | 2026-12-07 | UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization | UnderPar：用于精益证明优化的预算上限 LLM 代理工具（谷歌备用翻译） | [arXiv 2612.07926v1](https://arxiv.org/abs/2612.07926v1) |
 | 2026-12-07 | No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents | 顶级 ARC-AGI-2 和 3 特工没有灵丹妙药（谷歌备用翻译） | [arXiv 2612.07885v1](https://arxiv.org/abs/2612.07885v1) |
 | 2026-12-07 | gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries | 性别预测：一种开放的离线工具，用于根据全名推断性别，并在 40 个国家/地区记录了错误（谷歌备用翻译） | [arXiv 2612.07866v1](https://arxiv.org/abs/2612.07866v1) |
