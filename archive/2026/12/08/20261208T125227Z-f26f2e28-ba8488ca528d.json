@@ -1,0 +1,439 @@
+{
+  "alert": false,
+  "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/08/20261208T125227Z-f26f2e28-ba8488ca528d.md",
+  "chain_roots": [
+    "20261208T125227Z-f26f2e28-ba8488ca528d"
+  ],
+  "content_hash": "ba8488ca528d96bf1bc94890ce3561122d97f8eca87d21c426a4255ad519c7a5",
+  "day": "2026-12-08",
+  "digest_id": "20261208T125227Z-f26f2e28-ba8488ca528d",
+  "empty": false,
+  "items": [
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+        "authors": [
+          "Zehan Zheng",
+          "Wei Cao",
+          "Chenlong Wang",
+          "Xingrui Wang",
+          "Esther Xu Fei",
+          "Jianwen Xie",
+          "Yaoyao Liu",
+          "Jieneng Chen",
+          "Alan Yuille"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11712v1",
+        "published": "2026-12-07T18:59:32+00:00",
+        "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+        "updated": "2026-12-07T18:59:32+00:00",
+        "version_id": "2612.11712v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_training",
+        "llm_agent",
+        "llm_safety",
+        "llm_multimodal",
+        "llm_eval",
+        "llm_core"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "大多数三维形状都是以网格或其他密集格式表示的，这些格式是非结构化的，难以编辑。代码提供了一种引人注目的替代方案：程序将形状表示为参数化操作的结构化、可编辑组合，并可以通过利用大型语言模型的先验知识进行自回归生成。然而，现有的图像到程序的方法要么仅限于机械CAD模型，要么依赖于迭代渲染与比较代理，这会产生高昂的推理成本。为了弥合这一差距，我们提出了Code-Any-Shape，一种视觉-语言模型，可以在一次前向传播中生成与图像对齐的三维程序。具体而言，我们引入了GeoFunc，一种统一的通用几何语言，并构建了CAS-600K，这是一个大型语料库，包含617K个图像-三维-代码三元组，覆盖五个领域的19.8K个类别，同时提供了CAS-Bench评估基准。在此数据上，通过有监督微调和带有层次化执行的强化学习进行训练。奖励方面，Code-Any-Shape 展示了强大的视觉几何对齐能力。大量实验表明，它在几何精度上超越了前沿的专有模型，在成本上大约以 200 倍的低成本匹配基于代理的方法，并在 CAS-Bench 以及三个外部基准上实现了最先进的性能。",
+        "title_zh": "生成任意形状代码：从单张图像进行前馈3D程序生成"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views. Each sequence also includes aligned ground-truth depth, normals, optical flow, and material buffers. To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation. Trained on WorldRender, the resulting model produces high-quality videos and surpasses state-of-the-art closed-source models in revisit consistency. Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control.",
+        "authors": [
+          "Chaofan Luo",
+          "Zihao Yang",
+          "Wangbo Yu",
+          "Wenbo Hu",
+          "Xiao-Lei Li",
+          "Yiran Wang",
+          "Zhihang Zhong",
+          "Shaofeng Zhang",
+          "Ying Shan",
+          "Yanyong Zhang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11702v1",
+        "published": "2026-12-07T18:57:21+00:00",
+        "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+        "updated": "2026-12-07T18:57:21+00:00",
+        "version_id": "2612.11702v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_agent",
+        "llm_safety",
+        "llm_eval",
+        "llm_core"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "基于大型语言模型（LLM）的3D建模的最新进展使得将代理构建的粗略代理与视频扩散渲染器配对成为可能，从而实现了交互式视频世界模型的混合生成范式。要扩大这一范式，需要模型能够处理多种代理类型和不同的细节级别，同时在长轨迹和重复访问中保持外观一致性。然而，现有的数据集在规模上有限，涵盖的代理保真度和模态范围狭窄，轨迹较短，缺乏足够的闭环以学习长期一致性。为了解决这些限制，我们引入了WorldRender，这是一个用于代理条件世界建模的综合数据集。它将RGB视频与三个细节级别的彩色和白盒代理配对，涵盖不同的局部重访和长途遍历，支持第一人称和第三人称视角。每个序列还包括对齐的真实深度、法线、光流和材质缓冲数据。为了改进为了实现长期一致性，我们还开发了一种几何引导的记忆机制，从历史视角中检索互补信息，以作为后续生成的参考。在 WorldRender 上训练后，得到的模型能够生成高质量视频，并在重新访问一致性方面超越了最先进的闭源模型。最后，我们引入了一个基准，用于评估跨场景和重新访问间隔的外观记忆，从而能够系统地比较模型在代理控制下保留生成内容的能力。",
+        "title_zh": "WorldRender：用于代理条件世界建模的多模态多保真度数据集"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy's execution match by 10.0 points for Claude Sonnet 5.5 and 2.9 for GPT-5.4 (all conditions), and by 40.0 and 14.0 points on incomplete top-5 retrievals. Much of the excess comes from queries that read unshown tables or use original identifier values. We propose GEX (grounded execution match), computed from saved SQL, which keeps a match if the query reads only shown or evidence-named tables, still matches when identifier keys are scrambled, and passes a literal check on natural keys. For both models, GEX on BIRD is within about 1 point of the copy and agrees with it case by case at kappa 0.90 and 0.85 (EX 0.71 and 0.78), partly by construction. Across three retrieval changes per model, GEX estimates effects on the copy with a mean absolute error of 1.2 points versus 4.9 for EX; it is closer in five of six, and overstates the reranker's cost for Sonnet (7.9 points; 4.7 on the copy). On an audit sample drawn before GEX was refined, a three-family LLM-judge panel finds initial GEX credit deserved 92.3% of the time, versus 82.2% for EX (+10.1, question bootstrap [5.8, 16.1]), partly by construction. For teams' own systems, we propose GDM (grounded data match): GEX's grounding gate over a lenient data match, reporting the ungrounded share as a deployment risk. Later metric versions and their pass criteria were fixed before scoring; GDM failed its first test and passed a second, declared afterwards.",
+        "authors": [
+          "Arjun Rao",
+          "Nishant Gopinath"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.DB"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11688v1",
+        "published": "2026-12-07T18:54:03+00:00",
+        "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+        "updated": "2026-12-07T18:54:03+00:00",
+        "version_id": "2612.11688v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_rag",
+        "llm_eval",
+        "llm_core"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "检索器、表格预算器以及文本到 SQL 的生成器在公共基准上通过执行匹配（EX）进行比较：查询是否返回参考行？我们展示了当模型无法依赖熟悉的表名和关键值时，公共基准的 EX 可能会高估性能，主要是在检索不完整的情况下。在具有不透明数据库和表名以及重新映射标识符键的 BIRD 副本上，模型从相同的检索表中编写了新查询。对于 Claude Sonnet 5.5，公共 EX 高估了副本的执行匹配 10.0 个点，对于 GPT-5.4（所有条件）为 2.9 个点，在不完整的前 5 次检索中分别为 40.0 和 14.0 个点。大量的超额来自读取未显示表或使用原始标识符值的查询。我们提出了 GEX（基础执行匹配），从保存的 SQL 计算，如果查询仅读取显示的或证据命名的表，就保持匹配，即使标识符键被打乱仍然匹配，并通过自然键的文字检查。对于两者模型方面，BIRD 上的 GEX 与副本相差约 1 分，并且在个案上与副本一致，卡帕系数为 0.90 和 0.85（EX 为 0.71 和 0.78），部分原因是构造所致。在每个模型的三个检索变更中，GEX 对副本效果的估计平均绝对误差为 1.2 分，而 EX 为 4.9 分；在六次中有五次更接近，并且高估了 Sonnet 的重新排序成本（7.9 分；副本为 4.7 分）。在 GEX 精炼之前抽取的一份审计样本中，三家大型语言模型评审小组发现初始 GEX 值得认可的情况占 92.3%，而 EX 为 82.2%（+10.1，问题自助法 [5.8, 16.1]），部分原因是构造所致。对于团队自己的系统，我们提出 GDM（基于数据匹配）：在宽松数据匹配上的 GEX 定位门，将未匹配部分作为部署风险报告。之后的指标版本及其通过标准在评分前已固定；GDM 在第一次测试中未通过，而在随后宣布的第二次测试中通过。",
+        "title_zh": "无上下文的信用：重新思考检索增强型文本到 SQL 的执行准确性"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health.",
+        "authors": [
+          "Amir Aghdam",
+          "Shawn Bonk",
+          "Mahdi Alizadeh"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11687v1",
+        "published": "2026-12-07T18:53:35+00:00",
+        "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+        "updated": "2026-12-07T18:53:35+00:00",
+        "version_id": "2612.11687v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_agent",
+        "llm_rag",
+        "llm_core"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "程序编码将每份手术记录转换为当前操作术语（CPT）代码，这些代码决定报销和合规性，因此每个代码都必须基于已记录的事实，并遵守每年变化的相关计费规则。我们提出了MedNav，它将大型语言模型（LLM）的推理基础置于从编码指南编译的可执行知识图中。LLM充当一个只能通过工具在图中导航的代理，为记录的每个事实引用手术记录；一个确定性的执行器选择代码，执行每条编码规则，并在任何决定性事实未解决的情况下向外科医生提出有针对性的问题。临床工作空间向编码员展示可复查的推理路径，并允许外科医生一键回答问题；该知识图可与任何兼容LLM一起使用，无需微调。在来自Jefferson Health神经外科的1,965份真实手术记录上，使用四个本地部署的开源权重模型，MedNav在微F1上提升了检索增强提高了3.9到25.0点，达到74.6，没有NCCI、附加费用或单位限制违规，一旦一个神谕从已计费代码中回答其问题，其输出包括多达71%的病历中的每一个已计费代码。MedNav是开源的，并计划在杰斐逊医疗部署。",
+        "title_zh": "MedNav：用于循证外科手术编码的指南图导航"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs make this correspondence explicit: RGB provides appearance, while shared world coordinates encoded as colors link guidance videos to reference images. We train the model on monocular videos alone with cross-time reprojection, which renders each guidance frame from content observed at other frames. This removes the copying shortcut and needs no authored controls or paired editing data. At inference, an LLM agent helps users author the 4D scene in Blender. One model performs six tasks, surpasses specialized methods on camera retargeting and motion editing, and outperforms standard fine-tuning with fewer training iterations. Our project website is https://worldbind.github.io/.",
+        "authors": [
+          "Jiahan Zhang",
+          "Shaoteng Liu",
+          "Tianyu Wang",
+          "Chongjian Ge",
+          "Soo Ye Kim",
+          "Yijun Li",
+          "Yuqian Zhou",
+          "Zhifei Zhang",
+          "Haodong Li",
+          "Zhe Lin",
+          "Anand Bhattad"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11686v1",
+        "published": "2026-12-07T18:53:34+00:00",
+        "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+        "updated": "2026-12-07T18:53:34+00:00",
+        "version_id": "2612.11686v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_training",
+        "llm_agent",
+        "llm_core"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "4D 组合将图像和视频参考中的主体放置在共享场景中，并控制它们的运动和摄像机。现有方法通过单独的模型来解决这些任务。我们观察到，预训练的视频模型能够很好地呈现参考外观，但通常难以将指导视频的每个区域与正确的参考相匹配。基于这一观察，我们提出了 WorldBind，一种用于 4D 组合的单一模型，使这种对应关系显而易见。配对的 RGB 和 XYZ 输入使这种对应关系显而易见：RGB 提供外观，而作为颜色编码的共享世界坐标将指导视频与参考图像关联。我们仅在单目视频上使用跨时间重投影训练模型，该方法从其他帧观察到的内容渲染每个指导帧。这消除了复制捷径，不需要人工控制或配对的编辑数据。在推理阶段，LLM 代理帮助用户在 Blender 中创作 4D 场景。一个模型执行六项任务，超越了...关于相机重定向和动作编辑的专门方法，并且在训练迭代次数更少的情况下优于标准微调。我们的项目网站是 https://worldbind.github.io/。",
+        "title_zh": "WorldBind：显式对应使4D组合变得容易"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, point-in-time variables. We present SWELL, a pilot application that translates natural-language intents into persistent equity characteristics at a low marginal cost, which makes a hypothesis about disclosure about as cheap to test as a ratio. SWELL distills an LLM's judgment on a small passage sample into a lightweight classifier over frozen embeddings, which then propagates that judgment across the disclosure corpus and subsequent filings without further LLM inference. An equity research team has used SWELL on S&P500 annual filings since December 2025, as a screening instrument and as a source of findings; each characteristic is validated against conventional factor exposures, temporal persistence, and external market sensitivities before promotion. Against an exhaustive LLM reading of every passage on sixteen intents, the distilled classifier is the closest of the methods with no recurring cost on fifteen; across the production library it exceeds embedding retrieval on 91% of intents (61 of 67) under company-grouped cross-validation. The characteristics are persistent, and about half of their variance lies outside standard style and sector factors. We describe the system, the governance controls the pilot surfaced, and the work that remains before broader deployment.",
+        "authors": [
+          "Olivier Gandouet",
+          "Paul Kelendji",
+          "Armelle Jezequel",
+          "Philip Gendreau",
+          "Yuriy Bodjov",
+          "Mouloud Belbahri"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11667v1",
+        "published": "2026-12-07T18:48:05+00:00",
+        "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+        "updated": "2026-12-07T18:48:05+00:00",
+        "version_id": "2612.11667v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_efficiency",
+        "llm_core"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "定量股票研究越来越多地需要由复杂语义条件定义的公司特征，例如与商业战略相关的生成式人工智能的重大采纳。由于这些条件难以编码为结构化比率或关键词规则，它们很少成为可维护的、点时间变量。我们提出了SWELL，一种试验性应用，它可以将自然语言意图转化为持续的股票特征，边际成本低，这使得关于披露的假设测试几乎像测试一个比率一样廉价。SWELL将大型语言模型（LLM）在小段文本样本上的判断提炼为关于冻结嵌入的轻量级分类器，然后将该判断传播到整个披露语料库及后续文件中，而无需进一步的LLM推理。自2025年12月起，一个股票研究团队已在标普500的年度报告中使用SWELL，作为筛选工具和发现来源；每个特征都经过与传统因子暴露、时间序列的验证。在晋升之前，需要考虑坚持性和外部市场敏感性。与对十六种意图的每个段落进行详尽的LLM阅读相比，精炼的分类器是在十五种意图上没有重复成本的方法中最接近的；在生产库中，根据公司分组的交叉验证，它在91%的意图（67个中的61个）上超越了嵌入检索。其特性是持久的，大约一半的方差位于标准风格和行业因素之外。我们描述了该系统，试点中体现的治理控制，以及在更广泛部署之前仍需完成的工作。",
+        "title_zh": "SWELL：将大型语言模型对公司披露的判断提炼为持久的股票特征"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs increasingly generate summaries that go beyond the literal source, including inferences and implicatures that are only partially grounded in it. The factual severity of such content can vary widely---from benign reasonable inferences to consequential distortions, and a binary label cannot distinguish between the two. We therefore propose a framework for quantifying hallucination severity along two interpretable dimensions: implausibility (how unreasonable a span is given the source or general knowledge) and impact (its potential to mislead or cause harm if assumed true). Applying this framework to obtain annotations on model generations across domains, we find that many hallucinations are both plausible and benign, indicating that not all hallucinations are harmful. We further show that severity-aware evaluation can lead to different model rankings by favoring models that generate benign hallucinations over those producing more detrimental errors, a distinction that conventional evaluation settings fail to capture. Finally, we evaluate LLMs as judges both in detecting hallucinations and rating their severity. While LLM span detection is weak in absolute terms, their severity ratings moderately align with human judgments, suggesting they could assist with fine-grained span annotations. Using our severity framework, we further diagnose failure modes in hallucination detection: LLMs detect egregious errors more reliably than plausible errors, even when the latter are high-impact. Together, these findings argue for a shift toward severity-aware factuality evaluation. We release our dataset publicly (https://huggingface.co/datasets/srampras/hallucination-severity-annotations)",
+        "authors": [
+          "Sanjana Ramprasad",
+          "Pranav Mani",
+          "Chenhao Tan",
+          "Byron C. Wallace",
+          "Elisa Ferracane"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11636v1",
+        "published": "2026-12-07T18:30:18+00:00",
+        "title": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
+        "updated": "2026-12-07T18:30:18+00:00",
+        "version_id": "2612.11636v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_safety",
+        "llm_eval",
+        "llm_core"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "以往关于评估摘要中真实性的研究大多将“幻觉”视为二元属性，即内容要么由参考资料支持，要么不支持。然而，现代大型语言模型（LLM）生成的摘要越来越多地超越了字面来源，包括仅部分基于来源的推断和暗示性内容。此类内容的事实严重性可能差异很大——从无害的合理推断到重大扭曲，而二元标签无法区分两者。因此，我们提出了一个框架，用于沿两个可解释维度量化幻觉的严重性：不可信度（考虑到来源或一般知识，某一片段有多不合理）和影响力（如果被当作真实，其可能误导或造成伤害的程度）。将该框架应用于各领域模型生成内容的标注结果发现，许多幻觉既可信又无害，这表明并非所有幻觉都是有害的。我们进一步展示了基于严重性的评估可能会导致不同的模型排名，因为它更青睐生成轻微幻觉的模型，而不是那些产生更有害错误的模型，而传统的评估设置无法捕捉这一区别。最后，我们将大型语言模型（LLM）作为评审者评估其在检测幻觉和评分严重性方面的能力。虽然在绝对意义上，LLM 的跨度检测能力较弱，但它们的严重性评分与人类判断中等程度一致，这表明它们可能有助于细粒度跨度标注。利用我们的严重性框架，我们进一步诊断了幻觉检测中的失败模式：LLM 在检测明显错误方面比检测合理但高影响的错误更可靠。综合来看，这些发现支持向基于严重性的事实性评估转变。我们公开发布了我们的数据集（https://huggingface.co/datasets/srampras/hallucination-severity-annotations）。",
+        "title_zh": "许多良性错误胜过少数严重错误：评估幻觉严重性"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model, was a remarkable development which, in the second half of 2026, moved from research prototypes to the routine tooling of cyber-criminals and state-linked actors alike. This shift generated a body of reporting which is extremely dispersed and is published by vendors, laboratories, agencies and scanning projects, each utilising its own vocabulary, fingerprints and counting rules. This paper analyses the rise of agentic offensive frameworks and highlights the range of events reported globally, from the first academic field observation of an attacking AI agent (October 2024) to the agency alerts of late November 2026. To this end, we propose a novel timeline of 51 reported events, where each event is categorised by framework and by the type of observation it relies upon. The analysis shows how, following what appeared to be a large gap between a framework being named in public and its appearance in governmental alerts (approximately one year), this interval reduced to approximately five weeks. The analysis further reveals that published counts of exposed consoles for a single framework differ by a factor of eight, as sources disagree on fingerprints, time windows and the inclusion of honeypot consoles, and that whilst reports examining operator infrastructure agree that agents operate at machine tempo with little human direction, the few reports which test the results claimed by the agents find many of them to be unfounded. The analysis proceeds to utilise one framework as a case study to demonstrate the path from the first public report to an agency alert. Finally, we reflect on the impact on defenders and on the cyber-security workforce, and outline the measurements which are still lacking. The timeline is released as an open dataset.",
+        "authors": [
+          "Xavier Bellekens"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11607v1",
+        "published": "2026-12-07T18:12:18+00:00",
+        "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+        "updated": "2026-12-07T18:12:18+00:00",
+        "version_id": "2612.11607v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_agent",
+        "llm_core"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "代理性攻击框架的出现，即将入侵行为交由大型语言模型执行的开源工具，这一发展令人瞩目，2026年下半年从研究原型转向网络犯罪分子和与国家关联行为者的常规工具。这一转变催生了极为分散的报告体系，由供应商、实验室、机构和扫描项目发布，每个项目都采用自己的词汇、指纹和计数规则。本文分析了代理性进攻框架的兴起，并突出全球报告的事件范围，从首次学术实地观察攻击AI代理（2024年10月）到2026年11月底机构警报。为此，我们提出了一个包含51个报告事件的新时间线，每个事件按框架及其依赖的观察类型进行分类。分析显示，在一个框架之间似乎存在巨大空白之后，情况如何在被公之于众及其出现在政府警报中的时间（大约一年）之后，这个间隔缩短到大约五周。分析进一步显示，对于单一框架，曝光控制台的已公布数量相差八倍，因为各个来源在指纹识别、时间窗口和蜜罐控制台的包含方面存在分歧；同时，虽然审查操作员基础设施的报告一致认为代理以机器节奏运作且几乎不受人工指导，但少数测试代理宣称结果的报告发现其中许多结果都是没有根据的。分析接着利用一个框架作为案例研究，展示从首个公开报告到机构警报的路径。最后，我们反思其对防御者和网络安全工作队伍的影响，并概述仍然缺失的评估指标。时间线作为开放数据集发布。",
+        "title_zh": "攻击代理时代的网络安全：代理进攻框架的时间线与分析，2024 至 2026 年"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "LLM agents that use tools increasingly rely on escalation guided by uncertainty to decide when a stronger LLM should replace a base LLM's action. However, uncertainty indicates where intervention may be needed, not whether it will help: replacement may Repair an error, repeat the same failure, preserve a correct action, or Damage it. At explicit tool selection boundaries, uncertainty contains transition information beyond error likelihood. We decompose escalation value into error opportunity, conditional Repair rate among base errors, conditional Damage rate among base-correct decisions, and the resulting Repair minus Damage Net mass. With LoTIS (Logit-based Tool-selection Intrinsic Signal), a set of four boundary measures derived from logits, we examine three base LLMs and two strong LLMs across three agent tool selection benchmarks. Regions of high uncertainty contain more base errors, and those errors have higher",
+        "authors": [
+          "Wenrui Xu"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11599v1",
+        "published": "2026-12-07T18:06:12+00:00",
+        "title": "Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries",
+        "updated": "2026-12-07T18:06:12+00:00",
+        "version_id": "2612.11599v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_agent",
+        "llm_eval",
+        "llm_core"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "使用工具的 LLM 代理越来越依赖由不确定性引导的升级来决定何时应该由更强大的 LLM 替换基础 LLM 的操作。然而，不确定性表明可能需要干预的地方，而不表明干预是否有用：替换可能修复错误、重复相同的失败、保留正确的操作，或者造成损害。在明确的工具选择边界上，不确定性包含超出错误可能性的转换信息。我们将升级值分解为错误机会、基础错误中的条件修复率、基础正确决策中的条件损害率，以及由此产生的修复减损害净值。使用 LoTIS（基于 Logit 的工具选择内在信号），一组由 logit 导出的四个边界测度，我们在三个基础 LLM 和两个强大 LLM 上考察了三个代理工具选择基准。高不确定性区域包含更多的基础错误，这些错误的出现率更高",
+        "title_zh": "超越错误检测：不确定性揭示工具选择边界的可修复性"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Automated fitting can tune the parameters of an interatomic potential, but changing its functional form requires diagnosing why a model fails. We report a proof of concept in which large language model (LLM) agents refine the single-site mW water potential through repeated cycles of proposal, molecular dynamics testing, diagnosis and model freezing, with humans approving each launch. Starting from a polynomial representation of mW, the agents added a coordination embedding and flexible radial terms for pairwise interactions, then pursued a remaining thermal-response error through coefficient optimization, independent agent reviews and falsification tests. The resulting model, LLM-mW, retains the accuracy of mW for ambient structure and energetics, with the density at 298 K within 0.1% of water, the enthalpy of vaporization within 1.2% and a slightly lower radial distribution function error. It gives an isothermal compressibility of $46.4\\times10^{-6}$ bar$^{-1}$ at 298 K, against 45.3 for water and 19.5 for mW, exhibiting a substantial improvement over the original mW model. Among properties never used in fitting, it places the density maximum at 278.5 K, against 277 K for water and below 253 K for mW, predicts the density at 1000 bar within 0.3%, and gives an ice I$_h$ density of 0.916 g cm$^{-3}$, against 0.917 for ice and 0.979 for mW. The agents attributed the remaining expansion error to the thermal-pressure coefficient, which is 4.3 bar K$^{-1}$ in LLM-mW and 5.7 bar K$^{-1}$ in water. A targeted change to three coefficients did not address this deficit. LLM-mW overestimates the melting temperature by about 20 K, with an entropy of melting 17% below experiment, and has a self-diffusion coefficient 2.2 times that of water. We document the agents' decisions, their errors, the human interventions and the computational cost.",
+        "authors": [
+          "Alexander Zhao",
+          "Achuth Chandrasekhar",
+          "Dariush M. Heiranian",
+          "Amir Barati Farimani"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11592v1",
+        "published": "2026-12-07T18:03:16+00:00",
+        "title": "LLM agents refine a single-site water model",
+        "updated": "2026-12-07T18:03:16+00:00",
+        "version_id": "2612.11592v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_agent",
+        "llm_core"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "自动拟合可以调整原子间势能的参数，但改变其函数形式需要诊断模型失败的原因。我们报告了一个概念验证，其中大型语言模型（LLM）代理通过提案、分子动力学测试、诊断和模型冻结的反复循环来优化单点 mW 水势，并由人工审批每次发布。从 mW 的多项式表示开始，代理添加了配位嵌入和柔性径向项用于成对相互作用，然后通过系数优化、独立代理审查和伪证测试来解决剩余的热响应误差。结果模型 LLM-mW 保留了 mW 在环境结构和能量学方面的准确性，在 298 K 时，密度与水相差不到 0.1%，汽化焓误差在 1.2% 以内，径向分布函数误差略低。它在 298 K 下给出等温压缩系数为 $46.4\\times10^{-6}$ bar$^{-1}$，而参考值为 45.3。对于水为 19.5，对于 mW，显示出比原始 mW 模型显著改进。在从未用于拟合的性质中，它将密度最大值置于 278.5 K，而水为 277 K，mW 低于 253 K；预测 1000 bar 下的密度误差在 0.3% 以内，并给出了冰 I$_h$ 的密度为 0.916 g cm$^{-3}$，而冰为 0.917，mW 为 0.979。研究人员将剩余的膨胀误差归因于热压系数，在 LLM-mW 中为 4.3 bar K$^{-1}$，而在水中为 5.7 bar K$^{-1}$。针对三个系数的定向更改未能解决这一缺陷。LLM-mW 高估了约 20 K 的熔化温度，熔化熵比实验低 17%，其自扩散系数为水的 2.2 倍。我们记录了研究人员的决策、他们的错误、人为干预以及计算成本。",
+        "title_zh": "大型语言模型代理改进单点水模型"
+      }
+    }
+  ],
+  "notification_hash": "991d9d5a482f5ab2a69697d1c852cfce382b139209bab121d95894e1eeda13c3",
+  "recovery_of": [],
+  "rendered": {
+    "2612.11592": "translation_archive_link_only",
+    "2612.11599": "rendered_inline_translation",
+    "2612.11607": "rendered_inline_translation",
+    "2612.11636": "rendered_inline_translation",
+    "2612.11667": "rendered_inline_translation",
+    "2612.11686": "rendered_inline_translation",
+    "2612.11687": "rendered_inline_translation",
+    "2612.11688": "rendered_inline_translation",
+    "2612.11702": "rendered_inline_translation",
+    "2612.11712": "rendered_inline_translation"
+  },
+  "run_id": "20261208T125227Z-f26f2e28",
+  "schema_version": 1
+}
