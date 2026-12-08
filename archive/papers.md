@@ -12,7 +12,7 @@
 | 2026-12-08 | SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics | SWELL：将法学硕士对公司披露的判断提炼为持续的股权特征 | [arXiv 2612.11667v1](https://arxiv.org/abs/2612.11667v1) |
 | 2026-12-08 | Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity | 许多良性错误比少数严重错误要好：评估幻觉的严重程度 | [arXiv 2612.11636v1](https://arxiv.org/abs/2612.11636v1) |
 | 2026-12-08 | Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026 | 攻击代理时代的网络安全：2024 年至 2026 年代理攻击框架的时间表和分析 | [arXiv 2612.11607v1](https://arxiv.org/abs/2612.11607v1) |
-| 2026-12-08 | Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries | 待翻译 | [arXiv 2612.11599v1](https://arxiv.org/abs/2612.11599v1) |
+| 2026-12-08 | Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries | 超越错误检测：不确定性揭示了工具选择边界的可修复性 | [arXiv 2612.11599v1](https://arxiv.org/abs/2612.11599v1) |
 | 2026-12-08 | LLM agents refine a single-site water model | 待翻译 | [arXiv 2612.11592v1](https://arxiv.org/abs/2612.11592v1) |
 | 2026-12-05 | PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers | PLAIDEval：一个即时级轴控制指令数据集，用于使用统一评估验证器进行指令跟踪 | [arXiv 2612.06258v1](https://arxiv.org/abs/2612.06258v1) |
 | 2026-12-05 | Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs | 持保留态度：当水印破坏法学硕士的不确定性量化时 | [arXiv 2612.06243v1](https://arxiv.org/abs/2612.06243v1) |
