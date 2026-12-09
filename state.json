@@ -94284,11 +94284,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-09T14:20:50.432931+00:00",
-        "run_id": "20261209T142050Z-c8ed939e",
-        "stage": "translation"
+      "title_zh": "白质束文献自动化元分析的标准化方案",
+      "translation": {
+        "abstract_zh": "皮层区域之间的协调通信依赖于白质（WM）结构连接，而白质占有人脑体积的一半，并且对白质的发展、衰老和疾病的理解至关重要。扩散MRI（dMRI）和束成像技术的进展使得跨个体在体内绘制主要白质束成为可能。然而，文献快速增长和缺乏标准化报告阻碍了自动信息提取。为了解决这一问题，我们开发了一个基于模式的、由大型语言模型（LLM）驱动的白质提取框架，该框架具有一个统一的束词汇表，来源于图谱、处理流程（如TractSeg）和生物医学本体（Uberon、SNOMED CT）。在对关于痴呆症的PubMed文献手动标注的数据集进行评估时，我们的框架显著提高了四个中五个LLM的束提取F1分数，最高提高18%（所有 q < 0.001）。这表明，词汇指导的LLM提取能够扩展白质研究的综合，推动大规模荟萃分析的进展。",
+        "title_zh": "白质束文献自动化元分析的标准化方案"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.13658v1"
       ]
