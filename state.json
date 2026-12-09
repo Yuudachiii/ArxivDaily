@@ -94106,7 +94106,7 @@
         "llm_multimodal",
         "llm_core"
       ],
-      "stage": "ready",
+      "stage": "presentation_pending",
       "versions": [
         "2612.13621v1"
       ]
