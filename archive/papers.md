@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-09 | TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images | TWMI-Bench：跨多张图像对主动视觉代理进行基准测试 | [arXiv 2612.13699v1](https://arxiv.org/abs/2612.13699v1) |
 | 2026-12-09 | AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent | AmphionLive：一个开源全双工语音交互代理 | [arXiv 2612.13684v1](https://arxiv.org/abs/2612.13684v1) |
-| 2026-12-09 | Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation | 待翻译 | [arXiv 2612.13678v1](https://arxiv.org/abs/2612.13678v1) |
+| 2026-12-09 | Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation | Program2Video：可控视频生成的统一视觉程序词汇 | [arXiv 2612.13678v1](https://arxiv.org/abs/2612.13678v1) |
 | 2026-12-09 | Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue | 待翻译 | [arXiv 2612.13673v1](https://arxiv.org/abs/2612.13673v1) |
 | 2026-12-09 | A standardized schema for automated meta-analysis of white-matter tracts literature | 待翻译 | [arXiv 2612.13658v1](https://arxiv.org/abs/2612.13658v1) |
 | 2026-12-09 | Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models | 待翻译 | [arXiv 2612.13645v1](https://arxiv.org/abs/2612.13645v1) |
