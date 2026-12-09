@@ -94106,7 +94106,9 @@
       ]
     },
     "2612.13645": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-09T14:21:03.191591+00:00",
@@ -94137,6 +94139,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-09T14:21:03.191591+00:00",
+        "run_id": "20261209T142103Z-4875a409",
+        "stage": "selection"
+      },
       "versions": [
         "2612.13645v1"
       ]
