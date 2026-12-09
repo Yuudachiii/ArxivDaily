@@ -10,7 +10,7 @@
 | 2026-12-09 | Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue | 衡量人工智能代理如何说服和谈判：基于结果的战略对话过程评估 | [arXiv 2612.13673v1](https://arxiv.org/abs/2612.13673v1) |
 | 2026-12-09 | A standardized schema for automated meta-analysis of white-matter tracts literature | 白质束文献自动化元分析的标准化方案 | [arXiv 2612.13658v1](https://arxiv.org/abs/2612.13658v1) |
 | 2026-12-09 | Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models | 在推理时控制机器人行为：基于权重的 SAE 驾驶在视觉语言行动模型中 | [arXiv 2612.13645v1](https://arxiv.org/abs/2612.13645v1) |
-| 2026-12-09 | Safe Deployment-Time Learning from Untrusted Users | 待翻译 | [arXiv 2612.13633v1](https://arxiv.org/abs/2612.13633v1) |
+| 2026-12-09 | Safe Deployment-Time Learning from Untrusted Users | 从不可信用户的安全部署时学习 | [arXiv 2612.13633v1](https://arxiv.org/abs/2612.13633v1) |
 | 2026-12-09 | The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated | 待翻译 | [arXiv 2612.13623v1](https://arxiv.org/abs/2612.13623v1) |
 | 2026-12-09 | SimNet++: From Real Captures to Physically Interactive Worlds | 待翻译 | [arXiv 2612.13621v1](https://arxiv.org/abs/2612.13621v1) |
 | 2026-12-09 | Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2 | 待翻译 | [arXiv 2612.13614v1](https://arxiv.org/abs/2612.13614v1) |
