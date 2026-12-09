@@ -94289,6 +94289,11 @@
       },
       "events": [],
       "failures": {
+        "title_translation": {
+          "attempts": 1,
+          "error": "translation_http_nonretryable",
+          "last_at": "2026-12-09T14:21:03.191591+00:00"
+        },
         "translation": {
           "attempts": 1,
           "error": "translation_http_nonretryable",
@@ -94338,11 +94343,6 @@
         "llm_core"
       ],
       "stage": "presentation_pending",
-      "stage_started": {
-        "at": "2026-12-09T14:21:03.191591+00:00",
-        "run_id": "20261209T142103Z-4875a409",
-        "stage": "title_translation"
-      },
       "versions": [
         "2612.13645v1"
       ]
