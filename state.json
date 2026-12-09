@@ -93925,9 +93925,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "a71fec15f5043de3f378b8923bdae8d392d07e37823ad263b03b4ed869bdd70e",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_agent、llm_safety、llm_multimodal、llm_core",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_agent",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-09T14:20:50.432931+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations. We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically interactive twins, with instance, part, articulation, material, and physical property annotations. From a multi-view image capture of a scene, we reconstruct it as an editable, part-based scene program. The scene programs are constructed by multimodal LLM agents orchestrated to create reusable part-based object programs specifying objects, parts, joints, and physical properties. To achieve accurate alignment to the real observations, we introduce a part-aware geometric alignment to fit rigid alignment, joint states, and local nonrigid corrections. To produce physically interactive reconstructions, we use observation-grounded physical refinement, combining visual, geometric, and physical checks to guide reconstruction at both object and scene levels, addressing penetration, instability, and articulation motion.",
         "authors": [
@@ -93947,18 +93963,14 @@
         "updated": "2026-12-08T18:09:38+00:00",
         "version_id": "2612.13621v1"
       },
+      "prompt_fingerprint": "ce12ebafcc76c72f9d6e6bf0f20a69e7558aaa2302d1b186813f2ffd5c26fd55",
       "rule_hits": [
         "llm_agent",
         "llm_safety",
         "llm_multimodal",
         "llm_core"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-09T14:20:50.432931+00:00",
-        "run_id": "20261209T142050Z-c8ed939e",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.13621v1"
       ]
