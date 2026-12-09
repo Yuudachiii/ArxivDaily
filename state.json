@@ -94344,6 +94344,7 @@
     "2612.13658": {
       "attempts": {
         "selection": 1,
+        "title_translation": 1,
         "translation": 1
       },
       "config_fingerprint": "6503a95a9da1882f825679ee6caef18ec828924649f92acbd5d22a49162bbad5",
@@ -94407,6 +94408,11 @@
         "llm_core"
       ],
       "stage": "presentation_pending",
+      "stage_started": {
+        "at": "2026-12-09T14:21:03.191591+00:00",
+        "run_id": "20261209T142103Z-4875a409",
+        "stage": "title_translation"
+      },
       "versions": [
         "2612.13658v1"
       ]
