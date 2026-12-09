@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-09 | TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images | 待翻译 | [arXiv 2612.13699v1](https://arxiv.org/abs/2612.13699v1) |
+| 2026-12-09 | TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images | TWMI-Bench：跨多张图像对主动视觉代理进行基准测试 | [arXiv 2612.13699v1](https://arxiv.org/abs/2612.13699v1) |
 | 2026-12-09 | AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent | 待翻译 | [arXiv 2612.13684v1](https://arxiv.org/abs/2612.13684v1) |
 | 2026-12-09 | Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation | 待翻译 | [arXiv 2612.13678v1](https://arxiv.org/abs/2612.13678v1) |
 | 2026-12-09 | Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue | 待翻译 | [arXiv 2612.13673v1](https://arxiv.org/abs/2612.13673v1) |
