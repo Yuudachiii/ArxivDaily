@@ -13,7 +13,7 @@
 | 2026-12-11 | MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing | MAPP：通过表征对齐和性能差距探测进行跨语言迁移（谷歌备用翻译） | [arXiv 2612.15402v1](https://arxiv.org/abs/2612.15402v1) |
 | 2026-12-11 | SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs | SwitchXL-Think - 选择任何思维语言：法学硕士可切换推理语言的冷启动秘诀（谷歌备用翻译） | [arXiv 2612.15396v1](https://arxiv.org/abs/2612.15396v1) |
 | 2026-12-11 | cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents | 认知：值得信赖的自主代理的神经符号基础（谷歌备用翻译） | [arXiv 2612.15388v1](https://arxiv.org/abs/2612.15388v1) |
-| 2026-12-11 | How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition | 待翻译 | [arXiv 2612.15384v1](https://arxiv.org/abs/2612.15384v1) |
+| 2026-12-11 | How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition | 部分欺骗检测器的可信度如何？说话人识别的跨域操作审计（谷歌备用翻译） | [arXiv 2612.15384v1](https://arxiv.org/abs/2612.15384v1) |
 | 2026-12-09 | TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images | TWMI-Bench：跨多张图像对主动视觉代理进行基准测试 | [arXiv 2612.13699v1](https://arxiv.org/abs/2612.13699v1) |
 | 2026-12-09 | AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent | AmphionLive：一个开源全双工语音交互代理 | [arXiv 2612.13684v1](https://arxiv.org/abs/2612.13684v1) |
 | 2026-12-09 | Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation | Program2Video：可控视频生成的统一视觉程序词汇 | [arXiv 2612.13678v1](https://arxiv.org/abs/2612.13678v1) |

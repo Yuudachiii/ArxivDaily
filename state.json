@@ -95297,11 +95297,14 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-10T16:26:36.645953+00:00",
-        "run_id": "20261210T162636Z-accf1022",
-        "stage": "translation"
+      "title_zh": "部分欺骗检测器的可信度如何？说话人识别的跨域操作审计",
+      "translation": {
+        "abstract_zh": "部分欺骗检测比完整话语检测更难，因为只有一小部分信号被操纵。与此同时，其余的内容仍然是真实的，因此检测器需要确定话语是否被操纵以及它发生在哪里。现有系统在 PartialSpoof 上表现良好，但较新的数据集使用更真实的攻击（LLM 引导的单词替换、现代多语言 TTS、神经语音编辑），因此尚不清楚从旧攻击中学到的线索是否仍在转移，或者不同的架构是否以不同的方式失败。我们审核了 PartialSpoof、LlamaPartialSpoof、PartialEdit 和 HQ-MPSD 英语子集的三个代表性定位检测器 MRM、BAM 和 CFPRF，阈值在域内校准，并且无需目标域重新校准即可应用。一旦攻击分布发生变化，在 PartialSpoof 上表现良好的检测器就会急剧退化。 BAM 和 MRM 在 PartialSpoof 上的话语级 EER 低于 1%，但在 LlamaPartialSpoof 上，话语级 EER 达到 12.26 - 27.65 %，段级 EER 为 24.52 - 43.82 %，而 PartialEdit 将段级 EER 推至 32.71 - 45.15 %。多数投票融合不会恢复性能，因为检测器在相同的话语上失败，并且每个话语 IoU 表明检测器可以标记一个话语，同时仍然丢失操作区域。因此，经过部分欺骗训练的线索传输不均匀，这里使用的审核协议提供了一种在部署之前测试检测器泛化的实用方法。",
+        "fallback_provider": "google_free",
+        "title_zh": "部分欺骗检测器的可信度如何？说话人识别的跨域操作审计"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.15384v1"
       ]
