@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-11 | On the science of autonomous research and discovery I | 论自主研究和发现的科学 I | [arXiv 2612.15488v1](https://arxiv.org/abs/2612.15488v1) |
 | 2026-12-11 | Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection | 基于锁存器的 Top-1 和固定半径选择的可重构 CAM 的时域相似性搜索 | [arXiv 2612.15449v1](https://arxiv.org/abs/2612.15449v1) |
-| 2026-12-11 | Training LLMs to Guide Research by Studying AI Research Papers | 待翻译 | [arXiv 2612.15445v1](https://arxiv.org/abs/2612.15445v1) |
+| 2026-12-11 | Training LLMs to Guide Research by Studying AI Research Papers | 培训法学硕士通过研究人工智能研究论文来指导研究 | [arXiv 2612.15445v1](https://arxiv.org/abs/2612.15445v1) |
 | 2026-12-11 | When English Says Only "You": Script and Social Register in LLM Generation | 待翻译 | [arXiv 2612.15419v1](https://arxiv.org/abs/2612.15419v1) |
 | 2026-12-11 | A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning | 待翻译 | [arXiv 2612.15417v1](https://arxiv.org/abs/2612.15417v1) |
 | 2026-12-11 | From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail | 待翻译 | [arXiv 2612.15411v1](https://arxiv.org/abs/2612.15411v1) |
