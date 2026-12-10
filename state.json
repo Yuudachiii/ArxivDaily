@@ -95614,7 +95614,8 @@
     },
     "2612.15419": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "a71fec15f5043de3f378b8923bdae8d392d07e37823ad263b03b4ed869bdd70e",
       "decision": {
@@ -95669,6 +95670,11 @@
         "llm_core"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-10T16:26:36.645953+00:00",
+        "run_id": "20261210T162636Z-accf1022",
+        "stage": "translation"
+      },
       "versions": [
         "2612.15419v1"
       ]
