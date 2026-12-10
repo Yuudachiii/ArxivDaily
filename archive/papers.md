@@ -8,7 +8,7 @@
 | 2026-12-11 | Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection | 基于锁存器的 Top-1 和固定半径选择的可重构 CAM 的时域相似性搜索（谷歌备用翻译） | [arXiv 2612.15449v1](https://arxiv.org/abs/2612.15449v1) |
 | 2026-12-11 | Training LLMs to Guide Research by Studying AI Research Papers | 培训法学硕士通过研究人工智能研究论文来指导研究（谷歌备用翻译） | [arXiv 2612.15445v1](https://arxiv.org/abs/2612.15445v1) |
 | 2026-12-11 | When English Says Only "You": Script and Social Register in LLM Generation | 当英语只说“你”时：LLM一代的脚本和社交语域（谷歌备用翻译） | [arXiv 2612.15419v1](https://arxiv.org/abs/2612.15419v1) |
-| 2026-12-11 | A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning | 待翻译 | [arXiv 2612.15417v1](https://arxiv.org/abs/2612.15417v1) |
+| 2026-12-11 | A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning | 用于科学数值推理的空间结构化字段到 LLM 接口（谷歌备用翻译） | [arXiv 2612.15417v1](https://arxiv.org/abs/2612.15417v1) |
 | 2026-12-11 | From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail | 待翻译 | [arXiv 2612.15411v1](https://arxiv.org/abs/2612.15411v1) |
 | 2026-12-11 | MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing | 待翻译 | [arXiv 2612.15402v1](https://arxiv.org/abs/2612.15402v1) |
 | 2026-12-11 | SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs | 待翻译 | [arXiv 2612.15396v1](https://arxiv.org/abs/2612.15396v1) |
