@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-11 | On the science of autonomous research and discovery I | 论自主研究和发现的科学 I（谷歌备用翻译） | [arXiv 2612.15488v1](https://arxiv.org/abs/2612.15488v1) |
-| 2026-12-11 | Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection | 待翻译 | [arXiv 2612.15449v1](https://arxiv.org/abs/2612.15449v1) |
+| 2026-12-11 | Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection | 基于锁存器的 Top-1 和固定半径选择的可重构 CAM 的时域相似性搜索（谷歌备用翻译） | [arXiv 2612.15449v1](https://arxiv.org/abs/2612.15449v1) |
 | 2026-12-11 | Training LLMs to Guide Research by Studying AI Research Papers | 待翻译 | [arXiv 2612.15445v1](https://arxiv.org/abs/2612.15445v1) |
 | 2026-12-11 | When English Says Only "You": Script and Social Register in LLM Generation | 待翻译 | [arXiv 2612.15419v1](https://arxiv.org/abs/2612.15419v1) |
 | 2026-12-11 | A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning | 待翻译 | [arXiv 2612.15417v1](https://arxiv.org/abs/2612.15417v1) |
