@@ -94834,7 +94834,9 @@
       ]
     },
     "2612.15384": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T16:26:29.269482+00:00",
@@ -94861,6 +94863,11 @@
         "llm_core"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-10T16:26:29.269482+00:00",
+        "run_id": "20261210T162629Z-0dd37877",
+        "stage": "selection"
+      },
       "versions": [
         "2612.15384v1"
       ]
