@@ -12,7 +12,7 @@
 | 2026-12-11 | From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail | 从预测到决策：零售业会话干预分析的因果代理框架 | [arXiv 2612.15411v1](https://arxiv.org/abs/2612.15411v1) |
 | 2026-12-11 | MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing | MAPP：通过表征对齐和性能差距探测进行跨语言迁移 | [arXiv 2612.15402v1](https://arxiv.org/abs/2612.15402v1) |
 | 2026-12-11 | SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs | SwitchXL-Think - 选择任何思维语言：法学硕士可切换推理语言的冷启动秘诀 | [arXiv 2612.15396v1](https://arxiv.org/abs/2612.15396v1) |
-| 2026-12-11 | cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents | 待翻译 | [arXiv 2612.15388v1](https://arxiv.org/abs/2612.15388v1) |
+| 2026-12-11 | cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents | 认知：值得信赖的自主代理的神经符号基础 | [arXiv 2612.15388v1](https://arxiv.org/abs/2612.15388v1) |
 | 2026-12-11 | How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition | 待翻译 | [arXiv 2612.15384v1](https://arxiv.org/abs/2612.15384v1) |
 | 2026-12-09 | TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images | 待翻译 | [arXiv 2612.13699v1](https://arxiv.org/abs/2612.13699v1) |
 | 2026-12-09 | AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent | 待翻译 | [arXiv 2612.13684v1](https://arxiv.org/abs/2612.13684v1) |
