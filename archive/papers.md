@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-11 | On the science of autonomous research and discovery I | 待翻译 | [arXiv 2612.15488v1](https://arxiv.org/abs/2612.15488v1) |
+| 2026-12-11 | Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection | 待翻译 | [arXiv 2612.15449v1](https://arxiv.org/abs/2612.15449v1) |
+| 2026-12-11 | Training LLMs to Guide Research by Studying AI Research Papers | 待翻译 | [arXiv 2612.15445v1](https://arxiv.org/abs/2612.15445v1) |
+| 2026-12-11 | When English Says Only "You": Script and Social Register in LLM Generation | 待翻译 | [arXiv 2612.15419v1](https://arxiv.org/abs/2612.15419v1) |
+| 2026-12-11 | A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning | 待翻译 | [arXiv 2612.15417v1](https://arxiv.org/abs/2612.15417v1) |
+| 2026-12-11 | From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail | 待翻译 | [arXiv 2612.15411v1](https://arxiv.org/abs/2612.15411v1) |
+| 2026-12-11 | MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing | 待翻译 | [arXiv 2612.15402v1](https://arxiv.org/abs/2612.15402v1) |
+| 2026-12-11 | SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs | 待翻译 | [arXiv 2612.15396v1](https://arxiv.org/abs/2612.15396v1) |
+| 2026-12-11 | cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents | 待翻译 | [arXiv 2612.15388v1](https://arxiv.org/abs/2612.15388v1) |
+| 2026-12-11 | How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition | 待翻译 | [arXiv 2612.15384v1](https://arxiv.org/abs/2612.15384v1) |
 | 2026-12-09 | TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images | TWMI-Bench：跨多张图像对主动视觉代理进行基准测试 | [arXiv 2612.13699v1](https://arxiv.org/abs/2612.13699v1) |
 | 2026-12-09 | AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent | AmphionLive：一个开源全双工语音交互代理 | [arXiv 2612.13684v1](https://arxiv.org/abs/2612.13684v1) |
 | 2026-12-09 | Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation | Program2Video：可控视频生成的统一视觉程序词汇 | [arXiv 2612.13678v1](https://arxiv.org/abs/2612.13678v1) |
