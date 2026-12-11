@@ -97759,6 +97759,13 @@
         "start": "2026-12-03T16:26:29.269482+00:00",
         "uncovered": []
       }
+    },
+    {
+      "config_fingerprint": "6503a95a9da1882f825679ee6caef18ec828924649f92acbd5d22a49162bbad5",
+      "coverage_complete": false,
+      "day": "2026-12-12",
+      "run_id": "20261211T174238Z-6b9a748b",
+      "started_at": "2026-12-11T17:42:38.179625+00:00"
     }
   ],
   "schema_version": 1,
