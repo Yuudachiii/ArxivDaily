@@ -98243,11 +98243,24 @@
       "collection_errors": [
         "incomplete collection shard 202612041742..202612111742 (cs.CL,cs.LG,cs.AI,cs.CV): HTTPError"
       ],
+      "completed_at": "2026-12-11T17:44:55.713861+00:00",
       "config_fingerprint": "a71fec15f5043de3f378b8923bdae8d392d07e37823ad263b03b4ed869bdd70e",
       "coverage_complete": false,
       "day": "2026-12-12",
+      "delivery_day": "2026-12-12",
+      "delivery_kind": "alert",
+      "delivery_status": "confirmed",
+      "digest_id": "20261211T174256Z-c4bb102a-alert-1ae32fa06ba6",
       "discovered_candidates": 0,
       "discovered_papers": 0,
+      "errors": [
+        "collection:incomplete collection shard 202612041742..202612111742 (cs.CL,cs.LG,cs.AI,cs.CV): HTTPError",
+        "collection_incomplete"
+      ],
+      "full": 0,
+      "google_fallback_count": 0,
+      "light": 0,
+      "recovery": 0,
       "run_id": "20261211T174256Z-c4bb102a",
       "shards": [
         {
@@ -98264,7 +98277,9 @@
           "status": "failed"
         }
       ],
+      "silent": false,
       "started_at": "2026-12-11T17:42:56.823454+00:00",
+      "translation": 0,
       "window": {
         "end": "2026-12-11T17:42:56.823454+00:00",
         "initial_floor": "2026-11-02T02:42:00.481953+00:00",
