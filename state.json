@@ -145,7 +145,7 @@
       "created_at": "2026-12-10T16:26:36.645953+00:00"
     },
     "20261211T174256Z-c4bb102a-alert-1ae32fa06ba6": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-11T17:42:56.823454+00:00"
     }
   },
@@ -900,13 +900,15 @@
       "send_attempts": 1
     },
     "2026-12-12": {
-      "alerts": [],
+      "alerts": [
+        "20261211T174256Z-c4bb102a-alert-1ae32fa06ba6"
+      ],
       "full_ids": [],
       "normal_digests": [],
       "paper_ids": [],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -14679,6 +14681,8 @@
     "20261211T174256Z-c4bb102a-alert-1ae32fa06ba6": {
       "alert": true,
       "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/12/20261211T174256Z-c4bb102a-alert-1ae32fa06ba6.md",
+      "attempt_run": "20261211T174256Z-c4bb102a",
+      "attempt_started": "2026-12-11T17:44:45.667080+00:00",
       "chain_root": "20261211T174256Z-c4bb102a-alert-1ae32fa06ba6",
       "chain_roots": [
         "20261211T174256Z-c4bb102a-alert-1ae32fa06ba6"
@@ -14690,11 +14694,12 @@
       "empty": false,
       "items": [],
       "notification_hash": "a53bca67228496d0e5a22c3a2121211902398a1a5749c85f2c5385afc96c45c9",
+      "quota_day": "2026-12-12",
       "recovery_of": [],
       "rendered": {},
       "run_id": "20261211T174256Z-c4bb102a",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "papers": {
