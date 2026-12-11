@@ -94914,11 +94914,6 @@
           "attempts": 1,
           "error": "translation_http_nonretryable",
           "last_at": "2026-12-09T14:21:03.191591+00:00"
-        },
-        "translation": {
-          "attempts": 1,
-          "error": "translation_http_nonretryable",
-          "last_at": "2026-12-09T14:21:03.191591+00:00"
         }
       },
       "first_discovered": "2026-12-09T14:21:03.191591+00:00",
@@ -94959,11 +94954,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-11T17:42:38.179625+00:00",
-        "run_id": "20261211T174238Z-6b9a748b",
-        "stage": "translation"
+      "title_zh": "白质束文献自动荟萃分析的标准化模式",
+      "translation": {
+        "abstract_zh": "皮质区域之间的协调通信依赖于白质 (WM) 结构连接，白质占人类大脑体积的一半，对于理解发育、衰老和疾病至关重要。扩散 MRI (dMRI) 和纤维束成像技术的进步使得能够在体内绘制个体主要 WM 纤维束的图谱。然而，文献的快速增长和标准化报告的缺乏阻碍了信息的自动化提取。为了解决这个问题，我们开发了一个基于模式、LLM 驱动的 WM 提取框架，该框架具有源自地图集、管道（例如 TractSeg）和生物医学本体（Uberon、SNOMED CT）的统一区域词汇。通过对有关痴呆症的 PubMed 文章的手动注释数据集进行评估，我们的框架将五个法学硕士中的四个的束提取 F1 分数显着提高了 18%（所有 q < 0.001）。这表明词汇引导的 LLM 提取可以扩展 WM 研究综合，推进大规模荟萃分析。",
+        "title_zh": "白质束文献自动荟萃分析的标准化模式"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.13658v1"
       ]

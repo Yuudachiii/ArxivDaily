@@ -18,7 +18,7 @@
 | 2026-12-09 | AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent | 待翻译 | [arXiv 2612.13684v1](https://arxiv.org/abs/2612.13684v1) |
 | 2026-12-09 | Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation | 待翻译 | [arXiv 2612.13678v1](https://arxiv.org/abs/2612.13678v1) |
 | 2026-12-09 | Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue | 待翻译 | [arXiv 2612.13673v1](https://arxiv.org/abs/2612.13673v1) |
-| 2026-12-09 | A standardized schema for automated meta-analysis of white-matter tracts literature | 待翻译 | [arXiv 2612.13658v1](https://arxiv.org/abs/2612.13658v1) |
+| 2026-12-09 | A standardized schema for automated meta-analysis of white-matter tracts literature | 白质束文献自动荟萃分析的标准化模式 | [arXiv 2612.13658v1](https://arxiv.org/abs/2612.13658v1) |
 | 2026-12-09 | Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models | 在推理时控制机器人行为：视觉语言动作模型中基于权重的 SAE 转向 | [arXiv 2612.13645v1](https://arxiv.org/abs/2612.13645v1) |
 | 2026-12-09 | Safe Deployment-Time Learning from Untrusted Users | 安全部署时向不受信任的用户学习 | [arXiv 2612.13633v1](https://arxiv.org/abs/2612.13633v1) |
 | 2026-12-09 | The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated | 毒性的错误测量：大多数已发布的分数无法被识别、复制或验证 | [arXiv 2612.13623v1](https://arxiv.org/abs/2612.13623v1) |
