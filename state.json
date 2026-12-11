@@ -868,6 +868,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-12": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -97761,10 +97770,30 @@
       }
     },
     {
+      "collection_errors": [
+        "incomplete collection shard 202612041742..202612111742 (cs.CL,cs.LG,cs.AI,cs.CV): HTTPError"
+      ],
       "config_fingerprint": "6503a95a9da1882f825679ee6caef18ec828924649f92acbd5d22a49162bbad5",
       "coverage_complete": false,
       "day": "2026-12-12",
+      "discovered_candidates": 0,
+      "discovered_papers": 0,
       "run_id": "20261211T174238Z-6b9a748b",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-11T17:42:00+00:00",
+          "error": "HTTPError",
+          "seen": 0,
+          "start": "2026-12-04T17:42:00+00:00",
+          "status": "failed"
+        }
+      ],
       "started_at": "2026-12-11T17:42:38.179625+00:00",
       "window": {
         "end": "2026-12-11T17:42:38.179625+00:00",
