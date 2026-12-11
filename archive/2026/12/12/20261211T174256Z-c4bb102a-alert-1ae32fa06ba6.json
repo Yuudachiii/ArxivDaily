@@ -1,0 +1,17 @@
+{
+  "alert": true,
+  "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/12/20261211T174256Z-c4bb102a-alert-1ae32fa06ba6.md",
+  "chain_roots": [
+    "20261211T174256Z-c4bb102a-alert-1ae32fa06ba6"
+  ],
+  "content_hash": "1ae32fa06ba6bfbc740ee7df3b8900ab308b4181a77b492a31ce8483ba4ef801",
+  "day": "2026-12-12",
+  "digest_id": "20261211T174256Z-c4bb102a-alert-1ae32fa06ba6",
+  "empty": false,
+  "items": [],
+  "notification_hash": "a53bca67228496d0e5a22c3a2121211902398a1a5749c85f2c5385afc96c45c9",
+  "recovery_of": [],
+  "rendered": {},
+  "run_id": "20261211T174256Z-c4bb102a",
+  "schema_version": 1
+}
