@@ -94948,7 +94948,7 @@
       "rule_hits": [
         "llm_core"
       ],
-      "stage": "presentation_pending",
+      "stage": "ready",
       "versions": [
         "2612.13658v1"
       ]
