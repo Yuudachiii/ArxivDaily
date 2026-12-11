@@ -95159,11 +95159,6 @@
           "attempts": 1,
           "error": "translation_http_nonretryable",
           "last_at": "2026-12-09T14:21:03.191591+00:00"
-        },
-        "translation": {
-          "attempts": 1,
-          "error": "translation_http_nonretryable",
-          "last_at": "2026-12-09T14:21:03.191591+00:00"
         }
       },
       "first_discovered": "2026-12-09T14:21:03.191591+00:00",
@@ -95212,11 +95207,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-11T17:42:38.179625+00:00",
-        "run_id": "20261211T174238Z-6b9a748b",
-        "stage": "translation"
+      "title_zh": "AmphionLive：开源全双工语音交互代理",
+      "translation": {
+        "abstract_zh": "我们推出了 AmphionLive，一个开源全双工语音交互代理，发布了数据、模型和实时代理工具。遵循交互模型范式，AmphionLive 将快速、始终在线的语音前端与异步后端 LLM 代理配对，处理直接对话和工具调用，同时让用户听到进度、中断或引导正在进行的任务。我们的数据和模型处理交错的语音和键入或粘贴的文本，包括代码、精确标识符和通话中更正。 EmiliaDuplex 提供生成的 55.8k 小时多语言双通道对话。据我们所知，它是第一个异步委托交互模型的公共语料库。我们的 AmphionLive-1.0 套件（1.7B、4B 和 9B）通过轻量级单节点 LoRA 训练将公共文本 LLM 调整为 Thinker-Talker 前端，每 80 毫秒做出一次轮流和插话决策，让说话、工具调用和听力实时并行运行。在 Full-Duplex-Bench v1.0、v1.5 和 v3、$τ$-Voice、VoiceBench 和 OpenAudioBench 中，AmphionLive-1.0-9B 通过自然轮流提供低延迟，并在工具使用方面引导评估开放式全双工模型。我们开源了数据集、模型和 AmphionLive 代理工具，它们直接集成到 DeepSeek Harness、Pi、Claude Code 和 Codex CLI 中。该版本位于 https://github.com/AmphionTeam/AmphionLive，现场演示页面位于 https://amphionlive.github.io",
+        "title_zh": "AmphionLive：开源全双工语音交互代理"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.13684v1"
       ]
