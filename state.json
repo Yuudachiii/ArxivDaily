@@ -94583,11 +94583,6 @@
           "attempts": 1,
           "error": "translation_http_nonretryable",
           "last_at": "2026-12-09T14:21:03.191591+00:00"
-        },
-        "translation": {
-          "attempts": 1,
-          "error": "translation_http_nonretryable",
-          "last_at": "2026-12-09T14:21:03.191591+00:00"
         }
       },
       "first_discovered": "2026-12-09T14:21:03.191591+00:00",
@@ -94634,11 +94629,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-11T17:42:38.179625+00:00",
-        "run_id": "20261211T174238Z-6b9a748b",
-        "stage": "translation"
+      "title_zh": "SimNet++：从真实捕获到物理交互世界",
+      "translation": {
+        "abstract_zh": "真实场景捕捉人们如何通过小物体、可移动部件以及因互动而形成的杂乱排列来利用空间。重建这些场景需要恢复详细的几何形状以及物理结构，以反映这些真实观察中的复杂排列。我们引入了 SimNet++，这是一个从所有 1006 个 ScanNet++ 场景重建为物理交互双胞胎的数据集，带有实例、零件、关节、材料和物理属性注释。从场景的多视图图像捕获中，我们将其重建为可编辑的、基于部分的场景程序。场景程序由多模式 LLM 代理构建，精心编排以创建可重复使用的基于零件的对象程序，指定对象、零件、关节和物理属性。为了实现与真实观测值的精确对准，我们引入了零件感知的几何对准来适应刚性对准、关节状态和局部非刚性校正。为了产生物理交互式重建，我们使用基于观察的物理细化，结合视觉、几何和物理检查来指导对象和场景级别的重建，解决穿透、不稳定性和关节运动问题。",
+        "title_zh": "SimNet++：从真实捕获到物理交互世界"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.13621v1"
       ]
