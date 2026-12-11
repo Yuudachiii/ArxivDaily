@@ -94507,11 +94507,6 @@
           "attempts": 1,
           "error": "translation_http_nonretryable",
           "last_at": "2026-12-09T14:21:03.191591+00:00"
-        },
-        "translation": {
-          "attempts": 1,
-          "error": "translation_http_nonretryable",
-          "last_at": "2026-12-09T14:21:03.191591+00:00"
         }
       },
       "first_discovered": "2026-12-09T14:21:03.191591+00:00",
@@ -94550,11 +94545,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-11T17:42:38.179625+00:00",
-        "run_id": "20261211T174238Z-6b9a748b",
-        "stage": "translation"
+      "title_zh": "Heimdal：优于 OpenAI 隐私过滤器和 GLiNER2 的 PII 屏蔽模型",
+      "translation": {
+        "abstract_zh": "我们推出了 Bineric Heimdal，这是一种模型，可在个人数据 (PII) 到达任何法学硕士之前以文本形式对其进行屏蔽，并将真实值返回到答案中，支持 25 种欧洲语言。在第三方基准 REDACT 上，Heimdal 在其 13 种欧洲语言中留下了 7.9% 的个人数据字符可见，而 GLiNER2 为 12.9%，OpenAI 隐私过滤器为 16.0%，这是我们在 13 种语言中的每一种语言中测试的所有六个模型中最低的。在我们使用的每个基准测试中，它的泄漏量都比 GLiNER2 少，最多是 OpenAI 隐私过滤器的一半，包括 Gretel 多语言和 Nor-check（挪威新基准测试）。它并不是在所有地方都是最好的：bardsai v3 在 Gretel English（它自己的训练发行版）上获胜，并且所有基准测试都是综合的。我们描述了一个公平的评估协议，报告配对的置信区间，并显示海姆达尔仍然失败的地方。",
+        "title_zh": "Heimdal：优于 OpenAI 隐私过滤器和 GLiNER2 的 PII 屏蔽模型"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.13614v1"
       ]

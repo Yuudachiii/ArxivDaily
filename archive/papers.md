@@ -23,7 +23,7 @@
 | 2026-12-09 | Safe Deployment-Time Learning from Untrusted Users | 待翻译 | [arXiv 2612.13633v1](https://arxiv.org/abs/2612.13633v1) |
 | 2026-12-09 | The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated | 待翻译 | [arXiv 2612.13623v1](https://arxiv.org/abs/2612.13623v1) |
 | 2026-12-09 | SimNet++: From Real Captures to Physically Interactive Worlds | 待翻译 | [arXiv 2612.13621v1](https://arxiv.org/abs/2612.13621v1) |
-| 2026-12-09 | Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2 | 待翻译 | [arXiv 2612.13614v1](https://arxiv.org/abs/2612.13614v1) |
+| 2026-12-09 | Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2 | Heimdal：优于 OpenAI 隐私过滤器和 GLiNER2 的 PII 屏蔽模型 | [arXiv 2612.13614v1](https://arxiv.org/abs/2612.13614v1) |
 | 2026-12-08 | Code Any Shape: Feedforward 3D Program Generation from a Single Image | 对任何形状进行编码：从单个图像生成前馈 3D 程序 | [arXiv 2612.11712v1](https://arxiv.org/abs/2612.11712v1) |
 | 2026-12-08 | WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling | WorldRender：用于代理条件世界建模的多模式和多保真度数据集 | [arXiv 2612.11702v1](https://arxiv.org/abs/2612.11702v1) |
 | 2026-12-08 | Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL | 没有上下文的信用：重新思考检索增强文本到 SQL 的执行准确性 | [arXiv 2612.11688v1](https://arxiv.org/abs/2612.11688v1) |
