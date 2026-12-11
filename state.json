@@ -95195,7 +95195,7 @@
         "llm_agent",
         "llm_core"
       ],
-      "stage": "presentation_pending",
+      "stage": "ready",
       "versions": [
         "2612.13684v1"
       ]
