@@ -11,7 +11,7 @@
 | 2026-12-13 | Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth | 具有成本意识的自适应生成深度的随时有效的法学硕士评估 | [arXiv 2612.17256v1](https://arxiv.org/abs/2612.17256v1) |
 | 2026-12-13 | FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning | FM-Pochi-32B：超越开放重量，采用完全开放的 IMO 奖牌获得者法学硕士来研究紧急数学推理 | [arXiv 2612.17241v1](https://arxiv.org/abs/2612.17241v1) |
 | 2026-12-13 | EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices | EfficientStream：实现移动设备上的实时流媒体视频理解 | [arXiv 2612.17232v1](https://arxiv.org/abs/2612.17232v1) |
-| 2026-12-13 | Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents | 待翻译 | [arXiv 2612.17231v1](https://arxiv.org/abs/2612.17231v1) |
+| 2026-12-13 | Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents | 类型化计划、轻量级判断：重新思考工具调用代理中的表示和验证 | [arXiv 2612.17231v1](https://arxiv.org/abs/2612.17231v1) |
 | 2026-12-13 | AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems | 待翻译 | [arXiv 2612.17228v1](https://arxiv.org/abs/2612.17228v1) |
 | 2026-12-13 | The Vase Test: When Honest Work Fails the Check in Robot-Use Agents | 待翻译 | [arXiv 2612.17223v1](https://arxiv.org/abs/2612.17223v1) |
 | 2026-12-11 | On the science of autonomous research and discovery I | 论自主研究和发现的科学 I | [arXiv 2612.15488v1](https://arxiv.org/abs/2612.15488v1) |
