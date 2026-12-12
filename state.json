@@ -96977,11 +96977,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-12T16:35:11.927159+00:00",
-        "run_id": "20261212T163511Z-e94ec615",
-        "stage": "translation"
+      "title_zh": "EfficientStream：实现移动设备上的实时流媒体视频理解",
+      "translation": {
+        "abstract_zh": "手机或智能眼镜上的视频助理必须与摄像头保持同步，检索很久以前的事件，并且只在该说话的时候说话。目前的流媒体视频法学硕士至少缺少其中一项需求。每一步重建上下文都比实时慢，仅保留最近的帧会忘记过去，并且大多数模型在等待的事件之前回答并在其之后继续回答。解决这三个问题的方法是避免冗余工作，而视频助理会为每个块付费。我们提出了 EfficientStream，一种流视频 LLM，它不会在每一步都重建其上下文，将每个块存储一次，并经过训练以回答每个事件一次。它缓存上下文，并且在混合模型中，仅从注意力层中驱逐旧块。被驱逐的键和值会被写入磁盘，并且有关过去的问题会将它们放回原处，而无需重新编码任何帧。我们追踪训练流的早期和冗余答案，这些答案以答案结束，并且不会向模型显示其错误。时序校正将这些流扩展到答案之外并在模型的推出上进行训练，仅重新标记其错误答案，这将 OVO-Timing F1 提高了 7.8%。通过避免冗余工作，EfficientStream 在流视频法学硕士中设置了新的准确性-延迟边界。在 GPU 上，缓存使 EfficientStream-0.8B 比重建上下文快 2.6 倍，且精度相当。在 iPhone 17 Pro 上，EfficientStream-0.8B 在电量为 8% 的情况下流式传输直播视频一小时，首次启动时间为 0.12 秒。代码和模型将被发布。代码：https://github.com/ahmedheakl/EfficientStream",
+        "title_zh": "EfficientStream：实现移动设备上的实时流媒体视频理解"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.17232v1"
       ]
