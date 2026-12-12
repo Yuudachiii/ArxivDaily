@@ -97188,11 +97188,13 @@
         "llm_core"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-12T16:35:11.927159+00:00",
-        "run_id": "20261212T163511Z-e94ec615",
-        "stage": "translation"
+      "title_zh": "DocTwin：用于生成文档伪造检测的成对分解数据集",
+      "translation": {
+        "abstract_zh": "生成式人工智能已将文档伪造从手艺变成了商品：可以用页面自己的字体重写金额、日期或名称，而其他像素保持不变。我们认为，测量生成时代的取证需要双胞胎：伪造的页面与真实页面的区别仅在于编辑。我们提出了 DocTwin，这是一个基于此原理构建的配对分解数据集和评估框架，具有 32k/3.7k/7.6k 训练/验证/测试样本。 DocTwin 涵盖收据、发票、多语言表格和技术文档的六个公共语料库以及三个攻击范围，从一个拼接字段到耦合的、语义一致的编辑，再到整个重新生成的页面。一个统一的评估工具向最先进的视觉检测器、通用 MLLM 和取证调整的 MLLM 提出关于相同项目的相同问题：页面是否被更改以及哪个字段被更改，因此可以在检测和定位方面直接比较两个模型系列。 Across twelve zero-shot models, generative document forgery is unsolved: vision detectors are near chance at the page level, and the strongest MLLM flags one genuine page in three. DocTwin 培训让两个家庭都受益匪浅。 A compact vision detector trained on it reaches 0.87 AUC against 0.77 for the best zero-shot model Claude Opus 5, at a fifth of its false-alarm rate (6% against 33%);在同一页面上进行微调将 Qwen3-VL-8B 的定位精度从 41% 提升到 75%，高于所有零样本 MLLM。作为训练数据，DocTwin 比现有的生成训练集更进一步：在相同大小的情况下，在 DocTwin 上训练的检测器会传输到 AIForge-Doc（一个由两个看不见的生成器伪造的外部数据集），而在 AIForge-Doc 自己的训练分割上训练的检测器则有机会在 DocTwin 上训练。",
+        "title_zh": "DocTwin：用于生成文档伪造检测的成对分解数据集"
       },
+      "translation_prompt_fingerprint": "google_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.17277v1"
       ]
