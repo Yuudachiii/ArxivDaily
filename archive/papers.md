@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-13 | MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search | 待翻译 | [arXiv 2612.17347v1](https://arxiv.org/abs/2612.17347v1) |
+| 2026-12-13 | Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? | 待翻译 | [arXiv 2612.17333v1](https://arxiv.org/abs/2612.17333v1) |
+| 2026-12-13 | Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans | 待翻译 | [arXiv 2612.17326v1](https://arxiv.org/abs/2612.17326v1) |
+| 2026-12-13 | DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection | 待翻译 | [arXiv 2612.17277v1](https://arxiv.org/abs/2612.17277v1) |
+| 2026-12-13 | Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth | 待翻译 | [arXiv 2612.17256v1](https://arxiv.org/abs/2612.17256v1) |
+| 2026-12-13 | FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning | 待翻译 | [arXiv 2612.17241v1](https://arxiv.org/abs/2612.17241v1) |
+| 2026-12-13 | EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices | 待翻译 | [arXiv 2612.17232v1](https://arxiv.org/abs/2612.17232v1) |
+| 2026-12-13 | Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents | 待翻译 | [arXiv 2612.17231v1](https://arxiv.org/abs/2612.17231v1) |
+| 2026-12-13 | AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems | 待翻译 | [arXiv 2612.17228v1](https://arxiv.org/abs/2612.17228v1) |
+| 2026-12-13 | The Vase Test: When Honest Work Fails the Check in Robot-Use Agents | 待翻译 | [arXiv 2612.17223v1](https://arxiv.org/abs/2612.17223v1) |
 | 2026-12-11 | On the science of autonomous research and discovery I | 论自主研究和发现的科学 I | [arXiv 2612.15488v1](https://arxiv.org/abs/2612.15488v1) |
 | 2026-12-11 | Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection | 基于锁存器的 Top-1 和固定半径选择的可重构 CAM 的时域相似性搜索 | [arXiv 2612.15449v1](https://arxiv.org/abs/2612.15449v1) |
 | 2026-12-11 | Training LLMs to Guide Research by Studying AI Research Papers | 培训法学硕士通过研究人工智能研究论文来指导研究 | [arXiv 2612.15445v1](https://arxiv.org/abs/2612.15445v1) |
