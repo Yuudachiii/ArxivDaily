@@ -13,7 +13,7 @@
 | 2026-12-13 | EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices | EfficientStream：实现移动设备上的实时流媒体视频理解 | [arXiv 2612.17232v1](https://arxiv.org/abs/2612.17232v1) |
 | 2026-12-13 | Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents | 类型化计划、轻量级判断：重新思考工具调用代理中的表示和验证 | [arXiv 2612.17231v1](https://arxiv.org/abs/2612.17231v1) |
 | 2026-12-13 | AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems | AgentOpt v0.2 技术报告：LLM 代理系统的经济高效的多目标客户端优化 | [arXiv 2612.17228v1](https://arxiv.org/abs/2612.17228v1) |
-| 2026-12-13 | The Vase Test: When Honest Work Fails the Check in Robot-Use Agents | 待翻译 | [arXiv 2612.17223v1](https://arxiv.org/abs/2612.17223v1) |
+| 2026-12-13 | The Vase Test: When Honest Work Fails the Check in Robot-Use Agents | 花瓶测试：当诚实工作未能通过机器人使用代理的检查时 | [arXiv 2612.17223v1](https://arxiv.org/abs/2612.17223v1) |
 | 2026-12-11 | On the science of autonomous research and discovery I | 论自主研究和发现的科学 I | [arXiv 2612.15488v1](https://arxiv.org/abs/2612.15488v1) |
 | 2026-12-11 | Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection | 基于锁存器的 Top-1 和固定半径选择的可重构 CAM 的时域相似性搜索 | [arXiv 2612.15449v1](https://arxiv.org/abs/2612.15449v1) |
 | 2026-12-11 | Training LLMs to Guide Research by Studying AI Research Papers | 培训法学硕士通过研究人工智能研究论文来指导研究 | [arXiv 2612.15445v1](https://arxiv.org/abs/2612.15445v1) |
