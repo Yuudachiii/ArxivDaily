@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-13 | MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search | MI-MMSearch：多模式代理搜索的多图像视觉中心基准 | [arXiv 2612.17347v1](https://arxiv.org/abs/2612.17347v1) |
 | 2026-12-13 | Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? | 迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？ | [arXiv 2612.17333v1](https://arxiv.org/abs/2612.17333v1) |
-| 2026-12-13 | Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans | 待翻译 | [arXiv 2612.17326v1](https://arxiv.org/abs/2612.17326v1) |
+| 2026-12-13 | Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans | 认知时代精神：绘制工具如何影响人类的交互式框架 | [arXiv 2612.17326v1](https://arxiv.org/abs/2612.17326v1) |
 | 2026-12-13 | DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection | 待翻译 | [arXiv 2612.17277v1](https://arxiv.org/abs/2612.17277v1) |
 | 2026-12-13 | Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth | 待翻译 | [arXiv 2612.17256v1](https://arxiv.org/abs/2612.17256v1) |
 | 2026-12-13 | FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning | 待翻译 | [arXiv 2612.17241v1](https://arxiv.org/abs/2612.17241v1) |
