@@ -1,10 +1,7 @@
 name: Daily arXiv digest
 
 on:
-  schedule:
-    # Beijing time is set explicitly so the cron expression is not UTC.
-    - cron: '0 10 * * *'
-      timezone: Asia/Shanghai
+  # Cloudflare arxivdaily-scheduler dispatches daily at 09:55 Asia/Shanghai.
   workflow_dispatch:
     inputs:
       mode:
