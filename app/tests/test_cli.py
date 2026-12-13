@@ -113,14 +113,13 @@ def test_rules_mode_send_requires_only_the_push_key(tmp_path, monkeypatch):
     assert "SERVERCHAN_SENDKEY" in error and "DEEPSEEK_API_KEY" not in error
 
 
-def test_workflow_matrix_has_two_translation_variants_and_no_llm_secret():
+def test_workflow_matrix_has_only_microsoft_and_no_llm_secret():
     root = Path(__file__).resolve().parents[2]
     workflow = yaml.load((root / ".github/workflows/daily-digest.yml").read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
     job = workflow["jobs"]["digest"]
     variants = job["strategy"]["matrix"]["translation"]
-    assert {item["provider"] for item in variants} == {"google_free", "microsoft_free"}
-    branches = {item["state_branch"] for item in variants}
-    assert branches == {"arxivdaily-state-google", "arxivdaily-state-microsoft"}
+    assert variants == [{"provider": "microsoft_free", "label": "微软", "state": "microsoft",
+                         "state_branch": "arxivdaily-state-microsoft"}]
     assert job["concurrency"]["group"] == "arxivdaily-state-${{ matrix.translation.state }}"
     assert "concurrency" not in workflow  # per-variant groups, not a shared workflow lock
     run_step = next(step for step in job["steps"] if step["name"] == "Run digest and checkpoint before side effects")

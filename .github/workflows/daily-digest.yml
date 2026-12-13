@@ -46,20 +46,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
-      # Two independent variants push two distinguishable digests per day.
-      fail-fast: false
       matrix:
         translation:
-          - provider: google_free
-            label: 谷歌
-            state: google
-            state_branch: arxivdaily-state-google
           - provider: microsoft_free
             label: 微软
             state: microsoft
             state_branch: arxivdaily-state-microsoft
     concurrency:
-      # Never cancel the sibling variant; only serialize the same variant.
       group: arxivdaily-state-${{ matrix.translation.state }}
       cancel-in-progress: false
     env:
@@ -139,6 +132,7 @@ jobs:
       - name: Check public files and repository visibility
         env:
           REPOSITORY: ${{ github.repository }}
+          GITHUB_TOKEN: ${{ github.token }}
           EVENT_NAME: ${{ github.event_name }}
           INPUT_SEND: ${{ github.event.inputs.send }}
         run: |
@@ -152,6 +146,7 @@ jobs:
 
           url = f"https://api.github.com/repos/{os.environ['REPOSITORY']}"
           with urlopen(Request(url, headers={'Accept': 'application/vnd.github+json',
+                                             'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'],
                                              'User-Agent': 'ArxivDaily-preflight'}), timeout=15) as response:
               details = json.load(response)
           if details.get('private') is not False:

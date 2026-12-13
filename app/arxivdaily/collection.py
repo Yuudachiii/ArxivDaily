@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from datetime import date, datetime, time, timedelta, timezone
+from time import sleep
 from typing import Any, Iterable
 
 from .models import Paper, ProcessingError, iso, normalize_id, parse_time
@@ -164,6 +165,7 @@ class Collector:
         # still be resolved into a single base ID. All boundaries overlap by a
         # minute because the API's date syntax is inclusive and minute-grained.
         pending = [(start, end, categories, 0)]
+        retried_first_page = False
         while pending:
             if len(result.shards) >= 256:
                 result.complete = False
@@ -214,6 +216,17 @@ class Collector:
                 # candidates remain useful, but the shard cannot checkpoint.
                 shard["status"] = "failed"
                 shard["error"] = type(exc).__name__
+                status = getattr(exc, "status", None)
+                if isinstance(status, int):
+                    shard["error"] += f" {status}"
+                # arxiv.py has already retried three times at short intervals.
+                if (limit and not retried_first_page and depth == 0 and not shard["seen"]
+                        and status in (408, 429, 500, 502, 503, 504)):
+                    retried_first_page = True
+                    shard["status"] = "retrying"
+                    sleep(60)
+                    pending.append((lo, hi, cats, depth))
+                    continue
             if shard["status"] == "candidate_limit":
                 for unvisited in pending:
                     result.shards.append({"start": iso(unvisited[0]), "end": iso(unvisited[1]), "categories": list(unvisited[2]), "status": "unvisited", "seen": 0})
