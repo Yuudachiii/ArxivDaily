@@ -39,13 +39,42 @@ LLM = [
     "multi-modal large language model",
     "multimodal LLM",
     "MLLM",
-    "large multimodal model"
+    "MLLMs",
+    "large multimodal model",
+    "large multimodal models"
+]
+
+# 模型架构与注意力机制
+ARCH = [
+    "model architecture",
+    "model architectures",
+    "LLM architecture",
+    "LLM architectures",
+    "transformer architecture",
+    "transformer architectures",
+    "decoder-only",
+    "attention mechanism",
+    "attention mechanisms",
+    "multi-head attention",
+    "grouped-query attention",
+    "sparse attention",
+    "mixture of experts",
+    "MoE",
+    "state space model",
+    "state space models",
+    "positional encoding",
+    "rotary position embeddings"
 ]
 
 # 训练：预训练、后训练、指令微调、偏好对齐
 TRAIN = [
     "pre-training",
     "pretraining",
+    "continued pretraining",
+    "training LLMs",
+    "training large language models",
+    "low-rank adaptation",
+    "LoRA",
     "post-training",
     "post training",
     "instruction tuning",
@@ -69,8 +98,8 @@ INFER = [
     "CoT",
     "reasoning",
     "in-context learning",
-    "in-context",
-    "prompting",
+    "few-shot prompting",
+    "zero-shot prompting",
     "prompt engineering",
     "test-time compute",
     "test time compute",
@@ -80,9 +109,18 @@ INFER = [
 
 # Agent：工具调用、函数调用、多智能体
 AGENT = [
-    "agent",
-    "agents",
-    "agentic",
+    "LLM agent",
+    "LLM agents",
+    "LLM-based agent",
+    "LLM-based agents",
+    "AI agents",
+    "agentic systems",
+    "language model agent",
+    "language model agents",
+    "agentic LLMs",
+    "agentic reasoning",
+    "agent memory",
+    "autonomous agents",
     "tool use",
     "tool-use",
     "tool calling",
@@ -99,6 +137,9 @@ RAG = [
     "retrieval-augmented",
     "retrieval augmentation",
     "RAG",
+    "GraphRAG",
+    "graph RAG",
+    "agentic RAG",
     "graph retrieval"
 ]
 
@@ -114,6 +155,9 @@ EFF = [
     "long context",
     "long-context",
     "speculative decoding",
+    "multi-token prediction",
+    "inference acceleration",
+    "inference efficiency",
     "distillation",
     "distilled",
     "pruning",
@@ -123,15 +167,23 @@ EFF = [
 
 # 安全与对齐
 SAFETY = [
-    "alignment",
-    "aligned",
+    "LLM alignment",
+    "model alignment",
+    "preference alignment",
+    "safety alignment",
+    "human preferences",
+    "LLM safety",
+    "safety of LLMs",
+    "safety of large language models",
+    "aligning LLMs",
+    "aligning large language models",
+    "prompt injection",
     "hallucination",
     "hallucinations",
     "jailbreak",
     "jailbreaking",
     "red teaming",
     "red-teaming",
-    "safety",
     "harmlessness",
     "toxicity"
 ]
@@ -142,40 +194,54 @@ MM = [
     "multi-modal large language model",
     "multimodal LLM",
     "MLLM",
+    "MLLMs",
     "vision-language model",
     "vision language model",
     "vision-language models",
     "VLM",
+    "VLMs",
     "large multimodal model",
+    "large multimodal models",
     "multimodal foundation model",
-    "LMM"
+    "multimodal LLMs"
 ]
 
 # 评测与基准
 EVAL = [
-    "benchmark",
-    "benchmarks",
-    "evaluation",
-    "evaluations",
-    "leaderboard",
-    "human evaluation"
+    "LLM evaluation",
+    "LLM evaluations",
+    "LLM benchmark",
+    "LLM benchmarks",
+    "LLM benchmarking",
+    "language model evaluation",
+    "language model benchmarks",
+    "evaluate LLMs",
+    "evaluating LLMs",
+    "evaluating large language models",
+    "evaluation of LLMs",
+    "evaluation of large language models",
+    "benchmarking LLMs",
+    "benchmarking large language models",
+    "benchmark for LLMs",
+    "benchmark for large language models",
+    "LLM-as-a-judge"
 ]
 
 # 组合规则：
 # 路线之间 OR；
 # 每个内层列表中的组之间 AND；
 # 多个内层列表 OR。
-# 具体方向在前、llm_core 最后：规则模式取“首个命中路线”，因此顺序也决定条目归属展示。
+# 同时命中大语言模型和至少一个研究方向才入选，保留所有命中标签。
 [rules.routes]
 llm_reasoning = [["LLM", "INFER"]]
 llm_training = [["LLM", "TRAIN"]]
+llm_architecture = [["LLM", "ARCH"]]
 llm_agent = [["LLM", "AGENT"]]
 llm_rag = [["LLM", "RAG"]]
 llm_efficiency = [["LLM", "EFF"]]
 llm_safety = [["LLM", "SAFETY"]]
 llm_multimodal = [["LLM", "MM"]]
 llm_eval = [["LLM", "EVAL"]]
-llm_core = [["LLM"]]
 
 # 正文名额分配顺序（规则模式下全部为翻译档，顺序决定条目排列）。
 [selection]
@@ -183,13 +249,13 @@ mode = "rules"
 route_priority = [
     "llm_reasoning",
     "llm_training",
+    "llm_architecture",
     "llm_agent",
     "llm_rag",
     "llm_efficiency",
     "llm_safety",
     "llm_multimodal",
-    "llm_eval",
-    "llm_core"
+    "llm_eval"
 ]
 
 # 翻译服务：Actions 的每日任务会按 matrix 覆盖为 google_free / microsoft_free，

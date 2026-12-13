@@ -33,10 +33,10 @@ def test_committed_config_is_llm_research_rules_mode():
     assert config["presentation"]["llm_summary"] is False
     assert config["presentation"]["evidence"] is False
     assert set(config["rules"]["routes"]) == {
-        "llm_core", "llm_training", "llm_reasoning", "llm_agent", "llm_rag",
+        "llm_architecture", "llm_training", "llm_reasoning", "llm_agent", "llm_rag",
         "llm_efficiency", "llm_safety", "llm_multimodal", "llm_eval",
     }
-    assert {"LLM", "TRAIN", "INFER", "AGENT", "RAG", "EFF", "SAFETY", "MM", "EVAL"} <= set(config["rules"]["groups"])
+    assert {"LLM", "ARCH", "TRAIN", "INFER", "AGENT", "RAG", "EFF", "SAFETY", "MM", "EVAL"} <= set(config["rules"]["groups"])
     assert config["rules"]["categories"] == ["cs.CL", "cs.LG", "cs.AI", "cs.CV"]
     # The committed provider stays "llm" only as a test-safe default; Actions
     # overrides it per matrix variant.

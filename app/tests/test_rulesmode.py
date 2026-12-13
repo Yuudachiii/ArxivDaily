@@ -199,11 +199,12 @@ def test_recent_week_is_filled_with_newest_month_papers_only_when_needed(tmp_pat
 def test_committed_rules_require_language_model_specific_terms():
     config = load_config(default_config_path())
     for abstract in ("A vision foundation model for segmentation.", "We prune a base model for image recognition.",
-                     "Reinforcement learning agents for robotics."):
+                     "Reinforcement learning agents for robotics.", "We use an LLM to annotate images.",
+                     "Our evaluation uses large language models to label images."):
         paper = _llm_paper(1, timedelta(days=1))
         paper.title, paper.abstract = "Computer vision research", abstract
         assert match_rules(paper, config) == []
-    for abstract in ("We optimize large language models.", "We study LLM reasoning.",
+    for abstract in ("We study sparse attention in large language models.", "We study LLM reasoning.",
                      "A multimodal large language model with visual instruction tuning."):
         paper = _llm_paper(2, timedelta(days=1))
         paper.title, paper.abstract = "Language research", abstract
