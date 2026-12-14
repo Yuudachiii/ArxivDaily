@@ -14746,8 +14746,15 @@
       "content_hash": "b194aad316e50c8a3852f5c077966a3eaf05f2621aeb1aafe6c11872569cb9e0",
       "created_at": "2026-12-14T01:55:58.632003+00:00",
       "day": "2026-12-14",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "75264941",
+        "status": "confirmed"
+      },
       "digest_id": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "empty": false,
+      "finished_at": "2026-12-14T02:00:21.465442+00:00",
       "items": [
         {
           "modules": [
@@ -15188,7 +15195,7 @@
       },
       "run_id": "20261214T015558Z-5bd6d2d0",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -97037,7 +97044,6 @@
       ]
     },
     "2612.17189": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -97065,7 +97071,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -97091,7 +97097,6 @@
         "updated": "2026-12-10T17:47:18+00:00",
         "version_id": "2612.17189v1"
       },
-      "pending_digest": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -97107,7 +97112,7 @@
       "rule_hits": [
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "加权Copula-Veto用于大型语言模型的稳健高效层剪枝",
       "translation": {
         "abstract_zh": "层剪枝为大型语言模型（LLM）提供了直接的实际加速，但现有方法通常依赖单一评估指标——例如损失敏感度、余弦相似度或困惑度——来选择剪枝层。我们的初步分析表明，这些指标捕捉了互补的结构特性，并且在保守否决策略下其整合最为有效，该策略在哪怕只有一个指标强烈反对移除某一层时也会保护该层。在此基础上，我们提出了 CoVeR（基于 Copula 的否决恢复），这是一个以 copula 函数为基础的框架，用于保守地保护关键表示。此外，CoVeR 通过训练自适应低秩模块重建被剪除的层动态，该模块整合了残差学习和非线性激活，以简化优化并确保表达能力。在 LLaMA2 和 Qwen3 上验证 20-60% 的稀疏性时，CoVeR 一直实现了最先进或具有竞争力的表现。与标准基线相比，训练参数减少约 4 倍的同时保持准确性。",
@@ -97120,7 +97125,6 @@
       ]
     },
     "2612.17197": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -97148,7 +97152,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -97173,7 +97177,6 @@
         "updated": "2026-12-10T17:52:21+00:00",
         "version_id": "2612.17197v1"
       },
-      "pending_digest": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -97191,7 +97194,7 @@
         "llm_reasoning",
         "llm_safety"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "膜智能 | 心脏 QC 与 DIWER：通过确定性治理、证据推理和可审计的大型语言模型实现架构级幻觉控制",
       "translation": {
         "abstract_zh": "大型语言模型仍然容易受到上下文瓶颈、幻觉、黑箱推理以及不可重复的安全保证的影响，这限制了它们在受监管环境和高风险环境中的可靠性。我们提出了一种被称为“膜智能”的新型架构。本文介绍了 Heart QC，即嵌入膜智能中的多阶段质量控制机制，该架构旨在在进入主动记忆之前，将候选知识分类为已接受、延期、拒绝、弃权或隔离。Heart QC 通过一个六阶段的顺序管道评估候选知识，如事实、规则或推论：精度验证、矛盾检测、熵门控、干扰分析、治理评分和光谱守护。该架构通过确定性推理路径、符号特征、高熵事实和明确的来源相结合，对结论施加约束，从而确保结论既可重复又可审计。Heart QC 不将幻觉视为事后过滤，而是作为一种架构治理控制来降低安全风险；在这里，安全是数学性的，而非启发式的。被定义为不确定或结构上不安全的知识会被拒于进入活动内存状态之外。评估报告显示，在 Chat-GPT 基线中观察到的幻觉从 24% 减少到在 Heart QC 治理条件下观察到的 0%，报告的延迟低于 1 毫秒。Heart QC 还实施了正式的安全防护措施，旨在确保所有被接纳的知识在各组成部分上保持单调性。确定性干扰加权集成推理（DIWER）与 Heart QC 协同工作，通过维持多个证明路径、模拟证据一致性和冲突，并向治理决策提供可重复的置信和干扰信号。",
@@ -97204,7 +97207,6 @@
       ]
     },
     "2612.17228": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -97232,7 +97234,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -97262,7 +97264,6 @@
         "updated": "2026-12-10T18:12:47+00:00",
         "version_id": "2612.17228v1"
       },
-      "pending_digest": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -97278,7 +97279,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "AgentOpt v0.2 技术报告：面向大型语言模型代理系统的低成本多目标客户端优化",
       "translation": {
         "abstract_zh": "在LLM工作流中为每个角色选择模型需要比较各个任务分配的任务质量和部署成本。随着角色数量和候选模型的增加，评估每个分配变得昂贵。\nAgentOpt是一个与框架无关的软件包，用于评估和选择LLM代理配置。它在评估候选模型分配时跟踪模型使用情况、成本和延迟。在v0.1的单目标搜索基础上，v0.2增加了在任务质量和部署成本上的帕累托推荐。用于这些推荐的核心算法——成本耦合Gittins（CC-Gittins）——利用评估成本和部署成本之间的耦合关系来决定接下来评估哪些分配。一个交互式界面让开发人员能够跟踪搜索过程并检查推荐配置，然后选择适合其部署预算的配置。\n我们的配套研究通过在八个基准上的离线回放评估了CC-Gittins，这些基准涵盖了二到五个角色和更高的复杂度。对1,681个候选分配。在对应于全面评估成本30%的检查点处，相对于经验参考帕累托前沿的平均精度在82%到100%之间，平均召回率在各基准测试中为65%到100%不等。每个固定基准矩阵的结果是对20个搜索种子的平均值。",
@@ -97291,7 +97292,6 @@
       ]
     },
     "2612.17231": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -97319,7 +97319,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -97346,7 +97346,6 @@
         "updated": "2026-12-10T18:13:41+00:00",
         "version_id": "2612.17231v1"
       },
-      "pending_digest": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -97364,7 +97363,7 @@
         "llm_training",
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "类型化计划，轻量级判定器：重新思考工具调用代理中的表示和验证",
       "translation": {
         "abstract_zh": "工具调用代理允许语言模型通过外部 API 执行操作，现在已用于许多助手和自动化流程中。现有工作通过增加一个大型审查模型来检查每个临时调用，或通过图结构和基于搜索的方法来构建问题，从而改进工具规划。这些方法存在两个问题。它们成本高，因为每次调用都需要运行一个大型模型，即使是小模型也能处理的简单任务。它们也不是确定性的：大型语言模型审查员可能产生幻觉，因此可能批准错误的计划或破坏正确的计划，且结果无法提前预测。我们提出了一种基于 JEV 的架构，以更低的成本为规划增加确定性。Qwen3-4B[17] 规划器生成带有明确数据引用、返回类型和安全/危险标签的类型化中间表示（IR）；JEV 是一个仅作决策的验证器，返回标签概率，并通过固定阈值应用，在执行和每一步之前筛查计划。之后；而27B编辑器和审判器仅在JEV标记出问题时运行。我们在BFCL上与强化代理（GPT-4o配o3-mini审查器）进行比较。在BFCL非实时任务上，我们的4B计划器与审查系统匹配（相关性91.2比91.8，而单独GPT-4o为90.9），同时使用的审查器调用次数少9.5倍，损害减少19倍（0.6% vs. 11.7%），帮助与损害比率提高2.9倍（9.1:1 vs. 3.1:1）。LoRA调优将相关性提高到94.9，并且与图形计划相比，审查器破坏类型化信息检索（IR）的情况更少（帮助:损害 9.1:1 vs. 3.7:1）。在TaskBench和τ2-bench上也表现出类似性能。因此，通过选择性概率验证的类型化计划以较低成本匹配大型审查器的性能。",
@@ -97377,7 +97376,6 @@
       ]
     },
     "2612.17241": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -97405,7 +97403,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -97438,7 +97436,6 @@
         "updated": "2026-12-10T18:21:41+00:00",
         "version_id": "2612.17241v1"
       },
-      "pending_digest": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -97460,7 +97457,7 @@
         "llm_agent",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "FM-Pochi-32B：通过完全开放的IMO奖牌级大型语言模型研究新兴数学推理，超越公开权重",
       "translation": {
         "abstract_zh": "我们推出了 FM-Pochi-32B，这是一款完全开放的 32B 参数模型，基于 Olmo-3.1-32B-Think 构建，据我们所知，也是首个完全开放的语言模型（不仅发布权重，还公开训练数据、代码和中间检查点），在专家人类评估下达到了相当于IMO奖牌的水平。我们的模型首先是作为研究成果存在：它首次让社区能够详细评估语言模型中数学能力的出现过程。竞赛结果主要用于展示它达到了一定的数学表现门槛：在完整的六题评估中，该系统在 IMO26 题目中得分 21 / 42，Problems 1、4 和 5 获得满分，高于 16 / 42 的铜牌门槛。在预算较高的重测中，Problems 1、4 和 5 再次获得满分。同一位人类专家验证了我们在 IMO 2025 上 28 / 42 的结果，相当于银牌。我们的方法结合了监督微调，多智能体在策略内进行全词汇蒸馏，以及一个生成、验证、改进并选择候选解的证明搜索程序。我们在 IMO 2026 考试开始前完成了训练并公开发布了评估权重，建立了一个可验证的截止时间，从而排除了对随后发布的比赛题目和解答进行训练的可能性。我们发布了模型权重、中间检查点、训练数据和代码、精选证明、完整推理轨迹、评分记录以及容器化的推理框架。通过在 IMO26 之前固定权重、开放管道的每个阶段，并由专业人工评分员验证我们的结果，我们为 AI 数学推理的透明和可重复开发与评估树立了标准。",
@@ -97473,7 +97470,6 @@
       ]
     },
     "2612.17256": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -97501,7 +97497,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -97526,7 +97522,6 @@
         "updated": "2026-12-10T18:32:30+00:00",
         "version_id": "2612.17256v1"
       },
-      "pending_digest": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -97542,7 +97537,7 @@
       "rule_hits": [
         "llm_eval"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "具成本感知自适应生成深度的任意时间有效的大语言模型评估",
       "translation": {
         "abstract_zh": "评估大型语言模型（LLM）通常涉及对同一任务生成多个响应。由于来自同一任务的生成结果往往成簇分布，因此不应将其视为独立的实验单元。更多的生成可以减少任务内的不确定性，而更多的任务则提供跨任务的信息。我们在使用有界任务级 aGRAPA e-过程的序贯配对模型比较中研究这种广度-深度权衡，其中生成深度从已完成任务中可预测地选择。我们将经典的成本最优分配规则与局部 e 值增长联系起来，并在二次 aGRAPA 近似下推导了效应感知深度。在各个成本情景下，基于数据的策略在六个通过发现选择的人类评估（HumanEval）比较中平均，与验证最佳固定深度相比，拒绝概率最多相差 1.1 个百分点，受限决策成本的预算最多相差 1.5 个百分点。",
@@ -97555,7 +97550,6 @@
       ]
     },
     "2612.17277": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -97583,7 +97577,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -97610,7 +97604,6 @@
         "updated": "2026-12-10T18:44:12+00:00",
         "version_id": "2612.17277v1"
       },
-      "pending_digest": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -97628,7 +97621,7 @@
         "llm_training",
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "DocTwin：一个用于生成文档伪造检测的配对因子化数据集",
       "translation": {
         "abstract_zh": "生成式人工智能已将文档伪造从一门手艺变成了一种商品：页面上的数量、日期或姓名可以用原有字体重写，而其他像素保持不变。我们认为，在生成时代评估取证需要“双胞胎”：一个伪造页面与真实页面唯一不同之处在于所做的编辑。我们提出了DocTwin，一个基于这一原则构建的配对且因子化的数据集和评估框架，包含32k/3.7k/7.6k 训练/验证/测试样本。DocTwin涵盖六个公开语料库，包括收据、发票、多语言表单和技术文档，以及三种攻击范围，从单一拼接字段到耦合、语义一致的编辑，再到整个页面重新生成。一个统一的评估工具对最先进的视觉检测器、通用多模态大模型（MLLMs）和取证调优的大模型提出相同的问题和相同的样本：页面是否被篡改，以及哪个字段被篡改，从而可以直接比较两类模型在检测和定位上的表现。在十二个零样本模型中，生成文档伪造仍未解决：在页面级别，视觉检测器的表现接近随机，而最强的多模态大模型（MLLM）在三页中仅能标记一页为真实。在DocTwin上的训练提升了这两类方法的表现。在其上训练的紧凑型视觉检测器实现了0.87的AUC，而最佳零样本模型Claude Opus 5为0.77，并且其误报率仅为后者的五分之一（6%对33%）；在相同页面上进行微调将Qwen3-VL-8B的定位准确率从41%提高到75%，超过了所有零样本MLLM。作为训练数据，DocTwin比现有的生成训练集具有更广泛的迁移能力：在相同数据量下，在DocTwin上训练的检测器可以迁移到AIForge-Doc（一个使用两个未见生成器伪造的外部数据集），而在AIForge-Doc自身训练集上训练的模型在DocTwin上表现则接近随机。",
@@ -97641,7 +97634,6 @@
       ]
     },
     "2612.17307": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -97669,7 +97661,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -97692,7 +97684,6 @@
         "updated": "2026-12-10T18:55:02+00:00",
         "version_id": "2612.17307v1"
       },
-      "pending_digest": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -97708,7 +97699,7 @@
       "rule_hits": [
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "了解照片无法传达的地方：图像地理定位的地点知识先验",
       "translation": {
         "abstract_zh": "全球图像地理定位器从带有地理标签的图像中学习，但这些图像在世界范围内分布不均。在标准训练集 MP-16 中，28% 的已有人口居住的 71 公里单元没有照片，59% 的单元最多只有五位摄影师。像 GeoNames 这样的地名词典不存在这种空缺。当 GeoNames 在某单元中列出有人居住的地方时，我们称该单元为有人居住，因此每个有人居住的单元，无论是否有拍照，都附带一个命名地点、地区和国家。我们将这种知识转化为无需训练的先验，可嵌入任何地理定位器。CLIP 将查询照片与 GeoNames 对 15,850 个有人居住单元的描述进行匹配，所得文本先验会对地理定位器提出的候选项重新评分，而无需带地理标签的训练照片，也无需重新训练。每个模型的少量超参数是在标注验证集的一个规则下选择的。在四个不同的地理定位器系列（GeoCLIP、G3、GeoRanker 和 OSV-5M 基线）和五个测试集上，它在 38 个比较中显著提高了 31 项，且从未在200公里或更远处显著受损。在来自稀疏单元格的保留图像上，它在750公里处增加了2.1到11.5个点，并使GeoCLIP能够匹配或超过我们在国家级规模上测试的零-shot开放多语言大模型（MLLMs）。单独使用时，在这些稀疏单元格中，没有任何专用地理定位器在750公里处能够击败该先验。地理定位器只有在训练覆盖范围增加时才会领先，而向检索数据库添加目标照片只会帮助接收这些照片的单元格，这确认了视觉覆盖在城市规模上仍然重要。消融实验验证了增益来自正确的地名，而不是人口先验。我们发布了按覆盖率分层的测试拆分，以及YFCC4k的泄露审计。我们的项目页面：https://dinuransika.github.io/know-where-photos-dont/",
@@ -97721,7 +97712,6 @@
       ]
     },
     "2612.17333": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -97749,7 +97739,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -97795,7 +97785,6 @@
         "updated": "2026-12-10T18:59:30+00:00",
         "version_id": "2612.17333v1"
       },
-      "pending_digest": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -97811,7 +97800,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "迷你前沿实验室：代理可以自动化人工智能研究并从零训练语言模型吗？",
       "translation": {
         "abstract_zh": "人工智能系统在构建其继任者方面变得越来越有能力，将递归自我改进（RSI）从一个概念变成可测量的能力。然而，现有的大多数RSI基准仅涵盖有限的场景，主要集中在小型模型和有限的GPU访问上。我们介绍了Mini-Frontier-Lab（MFL），这是一个模拟前沿模型开发循环的基准。我们的基准包含29个长期、开放式研究任务，这些任务涉及大规模架构、现实的LLM训练堆栈以及一个8-GPU节点。基准的真实性和难度的关键在于\\emph{环境链}，其中智能体将其成果从一个任务带入下一个任务，这种评估设置反映了前沿模型的完整研发周期。例如，在“全循环”设置中，我们从29个任务中选择了5个任务，涵盖预训练、中期训练、SFT、RL和RLHF，并评估智能体从零开始构建LLM的能力。我们为每个开放式任务补充了前沿标准：一个水平的由人类专家设定的表现水平，智能体必须达到该水平才能完成任务。我们发现，对于当前模型来说，我们的基准测试极其困难：在8个前沿模型中，表现最好的模型达到这一标准的概率为3.4%（pass@1）。总体而言，我们的基准测试表明当前的人工智能能力与完全的RSI之间存在明显差距。",
@@ -97824,7 +97813,6 @@
       ]
     },
     "2612.17347": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -97852,7 +97840,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -97883,7 +97871,6 @@
         "updated": "2026-12-10T18:59:59+00:00",
         "version_id": "2612.17347v1"
       },
-      "pending_digest": "20261214T015558Z-5bd6d2d0-b194aad316e5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -97903,7 +97890,7 @@
         "llm_agent",
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "MI-MMSearch：面向多模态代理搜索的多图像视觉中心基准",
       "translation": {
         "abstract_zh": "多模态大型语言模型（MLLMs）现在能够利用外部搜索工具进行视觉问答。然而，现有的多模态深度研究系统仍然表现出浅层的多模态推理。目前的基准测试通常依赖单张图像，之后的检索和推理主要在文本领域进行。同样，大多数数据生成管道仍然以文本为中心，主要将图像用作检索线索，而非推理的核心组成部分。这种设置未能捕捉如跨图像证据整合、视觉歧义消解以及分布式视觉上下文推理等挑战。为了量化这些局限性，我们引入了MI-MMSearch，这是一个包含339个问题的基准，涵盖单图像、双图像和三图像设置。我们的任务要求对分布在多张图像和外部知识源上的相互关联的视觉和文本证据进行联合推理，从而防止依赖单图像或仅文本的捷径。对我们基准上最先进多模态搜索代理的评估显示，随着图像基数的增加，其性能显著下降，暴露出跨图像定位、规划和多模态工具使用的失败。这些发现强调了在未来基于多模态大语言模型的研究代理中更深入整合视觉证据的必要性。",
