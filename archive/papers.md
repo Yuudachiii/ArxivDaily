@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-14 | MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search | MI-MMSearch：面向多模态代理搜索的多图像视觉中心基准 | [arXiv 2612.17347v1](https://arxiv.org/abs/2612.17347v1) |
-| 2026-12-14 | Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? | 待翻译 | [arXiv 2612.17333v1](https://arxiv.org/abs/2612.17333v1) |
+| 2026-12-14 | Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? | 迷你前沿实验室：代理可以自动化人工智能研究并从零训练语言模型吗？ | [arXiv 2612.17333v1](https://arxiv.org/abs/2612.17333v1) |
 | 2026-12-14 | Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation | 待翻译 | [arXiv 2612.17307v1](https://arxiv.org/abs/2612.17307v1) |
 | 2026-12-14 | DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection | 待翻译 | [arXiv 2612.17277v1](https://arxiv.org/abs/2612.17277v1) |
 | 2026-12-14 | Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth | 待翻译 | [arXiv 2612.17256v1](https://arxiv.org/abs/2612.17256v1) |
