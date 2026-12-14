@@ -96862,6 +96862,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-14T01:55:58.632003+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide information across tasks. We study this breadth--depth trade-off in sequential paired model comparison using a bounded task-level aGRAPA e-process with generation depth selected predictably from completed tasks. We relate the classical cost-optimal allocation rule to local e-value growth and derive an effect-aware depth under the quadratic aGRAPA approximation. Across the cost scenarios, the data-driven policies averaged over the six discovery-selected HumanEval comparisons differed from the validation-best fixed depths by at most 1.1 percentage points in rejection probability and 1.5 percentage points of budget in restricted decision cost.",
@@ -96880,11 +96881,22 @@
         "updated": "2026-12-10T18:32:30+00:00",
         "version_id": "2612.17256v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_eval"
+      ],
       "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_eval"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.17256v1"
       ]
