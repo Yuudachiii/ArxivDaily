@@ -96637,7 +96637,9 @@
       ]
     },
     "2612.17228": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-14T01:55:58.632003+00:00",
@@ -96667,6 +96669,11 @@
         "llm_agent"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-14T01:55:58.632003+00:00",
+        "run_id": "20261214T015558Z-5bd6d2d0",
+        "stage": "selection"
+      },
       "versions": [
         "2612.17228v1"
       ]
