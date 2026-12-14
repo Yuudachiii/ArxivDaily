@@ -9,7 +9,7 @@
 | 2026-12-14 | Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation | 了解照片无法传达的地方：图像地理定位的地点知识先验 | [arXiv 2612.17307v1](https://arxiv.org/abs/2612.17307v1) |
 | 2026-12-14 | DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection | DocTwin：一个用于生成文档伪造检测的配对因子化数据集 | [arXiv 2612.17277v1](https://arxiv.org/abs/2612.17277v1) |
 | 2026-12-14 | Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth | 具成本感知自适应生成深度的任意时间有效的大语言模型评估 | [arXiv 2612.17256v1](https://arxiv.org/abs/2612.17256v1) |
-| 2026-12-14 | FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning | 待翻译 | [arXiv 2612.17241v1](https://arxiv.org/abs/2612.17241v1) |
+| 2026-12-14 | FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning | FM-Pochi-32B：通过完全开放的IMO奖牌级大型语言模型研究新兴数学推理，超越公开权重 | [arXiv 2612.17241v1](https://arxiv.org/abs/2612.17241v1) |
 | 2026-12-14 | Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents | 待翻译 | [arXiv 2612.17231v1](https://arxiv.org/abs/2612.17231v1) |
 | 2026-12-14 | AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems | 待翻译 | [arXiv 2612.17228v1](https://arxiv.org/abs/2612.17228v1) |
 | 2026-12-14 | Membrane Intelligence &#124; Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models | 待翻译 | [arXiv 2612.17197v1](https://arxiv.org/abs/2612.17197v1) |
