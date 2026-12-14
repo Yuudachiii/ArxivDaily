@@ -96633,11 +96633,13 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-14T01:55:58.632003+00:00",
-        "run_id": "20261214T015558Z-5bd6d2d0",
-        "stage": "translation"
+      "title_zh": "加权Copula-Veto用于大型语言模型的稳健高效层剪枝",
+      "translation": {
+        "abstract_zh": "层剪枝为大型语言模型（LLM）提供了直接的实际加速，但现有方法通常依赖单一评估指标——例如损失敏感度、余弦相似度或困惑度——来选择剪枝层。我们的初步分析表明，这些指标捕捉了互补的结构特性，并且在保守否决策略下其整合最为有效，该策略在哪怕只有一个指标强烈反对移除某一层时也会保护该层。在此基础上，我们提出了 CoVeR（基于 Copula 的否决恢复），这是一个以 copula 函数为基础的框架，用于保守地保护关键表示。此外，CoVeR 通过训练自适应低秩模块重建被剪除的层动态，该模块整合了残差学习和非线性激活，以简化优化并确保表达能力。在 LLaMA2 和 Qwen3 上验证 20-60% 的稀疏性时，CoVeR 一直实现了最先进或具有竞争力的表现。与标准基线相比，训练参数减少约 4 倍的同时保持准确性。",
+        "title_zh": "加权Copula-Veto用于大型语言模型的稳健高效层剪枝"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.17189v1"
       ]
