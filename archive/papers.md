@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-14 | MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search | 待翻译 | [arXiv 2612.17347v1](https://arxiv.org/abs/2612.17347v1) |
+| 2026-12-14 | Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? | 待翻译 | [arXiv 2612.17333v1](https://arxiv.org/abs/2612.17333v1) |
+| 2026-12-14 | Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation | 待翻译 | [arXiv 2612.17307v1](https://arxiv.org/abs/2612.17307v1) |
+| 2026-12-14 | DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection | 待翻译 | [arXiv 2612.17277v1](https://arxiv.org/abs/2612.17277v1) |
+| 2026-12-14 | Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth | 待翻译 | [arXiv 2612.17256v1](https://arxiv.org/abs/2612.17256v1) |
+| 2026-12-14 | FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning | 待翻译 | [arXiv 2612.17241v1](https://arxiv.org/abs/2612.17241v1) |
+| 2026-12-14 | Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents | 待翻译 | [arXiv 2612.17231v1](https://arxiv.org/abs/2612.17231v1) |
+| 2026-12-14 | AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems | 待翻译 | [arXiv 2612.17228v1](https://arxiv.org/abs/2612.17228v1) |
+| 2026-12-14 | Membrane Intelligence &#124; Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models | 待翻译 | [arXiv 2612.17197v1](https://arxiv.org/abs/2612.17197v1) |
+| 2026-12-14 | Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models | 待翻译 | [arXiv 2612.17189v1](https://arxiv.org/abs/2612.17189v1) |
 | 2026-12-11 | On the science of autonomous research and discovery I | 论自主研究和发现的科学 I（谷歌备用翻译） | [arXiv 2612.15488v1](https://arxiv.org/abs/2612.15488v1) |
 | 2026-12-11 | Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection | 基于锁存器的 Top-1 和固定半径选择的可重构 CAM 的时域相似性搜索（谷歌备用翻译） | [arXiv 2612.15449v1](https://arxiv.org/abs/2612.15449v1) |
 | 2026-12-11 | Training LLMs to Guide Research by Studying AI Research Papers | 培训法学硕士通过研究人工智能研究论文来指导研究（谷歌备用翻译） | [arXiv 2612.15445v1](https://arxiv.org/abs/2612.15445v1) |
