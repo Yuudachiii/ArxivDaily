@@ -8,7 +8,7 @@
 | 2026-12-15 | HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering | HarnessKG：用于 LLM 上下文工程的不断发展的超图内存（谷歌备用翻译） | [arXiv 2612.19018v1](https://arxiv.org/abs/2612.19018v1) |
 | 2026-12-15 | LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models | LesionCompass：在文本提示的 3D 医学模型中探测位置理解（谷歌备用翻译） | [arXiv 2612.18862v1](https://arxiv.org/abs/2612.18862v1) |
 | 2026-12-15 | Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation | LLM代理隐私评估中抽象与扣留的区别（谷歌备用翻译） | [arXiv 2612.18837v1](https://arxiv.org/abs/2612.18837v1) |
-| 2026-12-15 | Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification | 待翻译 | [arXiv 2612.18826v1](https://arxiv.org/abs/2612.18826v1) |
+| 2026-12-15 | Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification | 通过主动域发现和人工智能辅助分类自动检测品牌冒充（谷歌备用翻译） | [arXiv 2612.18826v1](https://arxiv.org/abs/2612.18826v1) |
 | 2026-12-15 | Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models | 待翻译 | [arXiv 2612.18807v1](https://arxiv.org/abs/2612.18807v1) |
 | 2026-12-15 | KCert: A Verified Optimizing Compiler for GPU Kernels | 待翻译 | [arXiv 2612.18795v1](https://arxiv.org/abs/2612.18795v1) |
 | 2026-12-15 | Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy | 待翻译 | [arXiv 2612.18742v1](https://arxiv.org/abs/2612.18742v1) |
