@@ -97983,11 +97983,14 @@
         "llm_multimodal"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-15T01:56:05.694554+00:00",
-        "run_id": "20261215T015605Z-55da9a55",
-        "stage": "translation"
+      "title_zh": "LiveSpace：流式空间智能的在线空间记忆和实时推理",
+      "translation": {
+        "abstract_zh": "可穿戴助手和实体机器人必须回答连续视频流中的空间问题，包括有关不再出现在视野中的物体和地点的问题。处理每个查询的整个观察历史是不切实际的，而统一帧采样可能会错过相关观察。此外，仅检索视觉证据可能无法提供跨时间和不断变化的观点进行推理所需的持久空间信息。我们提出了 LiveSpace，这是一个无需训练的框架，它将在线空间内存构建与查询感知推理相结合。随着视频的到来，LiveSpace 使用单目几何和对象检测来逐步构建持久 3D 对象实例、其空间历史和摄像机轨迹的空间记忆，以及场景观察的时间索引。在查询时，计划-检索-答案过程会识别每个问题所需的证据，检索相关的时间窗口和空间记忆读数，并将它们组装成一个紧凑的上下文，用于在有界答案输入预算下的冻结 MLLM。 UCS-Bench 和 OVO-S-Bench 上的实验表明，LiveSpace 使用相同的冻结 MLLM 提高了均匀帧采样的精度，同时支持输入流速率和低延迟响应的在线内存构建。进一步的分析表明，时间证据检索和持久空间记忆为空间推理提供了互补的好处。",
+        "fallback_provider": "google_free",
+        "title_zh": "LiveSpace：流式空间智能的在线空间记忆和实时推理"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.18693v1"
       ]
