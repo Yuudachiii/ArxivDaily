@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-15 | ArcheOne-3D: Grounding Any 3D Object in the Wild | 待翻译 | [arXiv 2612.19038v1](https://arxiv.org/abs/2612.19038v1) |
+| 2026-12-15 | HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering | 待翻译 | [arXiv 2612.19018v1](https://arxiv.org/abs/2612.19018v1) |
+| 2026-12-15 | LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models | 待翻译 | [arXiv 2612.18862v1](https://arxiv.org/abs/2612.18862v1) |
+| 2026-12-15 | Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation | 待翻译 | [arXiv 2612.18837v1](https://arxiv.org/abs/2612.18837v1) |
+| 2026-12-15 | Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification | 待翻译 | [arXiv 2612.18826v1](https://arxiv.org/abs/2612.18826v1) |
+| 2026-12-15 | Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models | 待翻译 | [arXiv 2612.18807v1](https://arxiv.org/abs/2612.18807v1) |
+| 2026-12-15 | KCert: A Verified Optimizing Compiler for GPU Kernels | 待翻译 | [arXiv 2612.18795v1](https://arxiv.org/abs/2612.18795v1) |
+| 2026-12-15 | Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy | 待翻译 | [arXiv 2612.18742v1](https://arxiv.org/abs/2612.18742v1) |
+| 2026-12-15 | Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models | 待翻译 | [arXiv 2612.18699v1](https://arxiv.org/abs/2612.18699v1) |
+| 2026-12-15 | LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence | 待翻译 | [arXiv 2612.18693v1](https://arxiv.org/abs/2612.18693v1) |
 | 2026-12-14 | MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search | MI-MMSearch：面向多模态代理搜索的多图像视觉中心基准 | [arXiv 2612.17347v1](https://arxiv.org/abs/2612.17347v1) |
 | 2026-12-14 | Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? | 迷你前沿实验室：代理可以自动化人工智能研究并从零训练语言模型吗？ | [arXiv 2612.17333v1](https://arxiv.org/abs/2612.17333v1) |
 | 2026-12-14 | Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation | 了解照片无法传达的地方：图像地理定位的地点知识先验 | [arXiv 2612.17307v1](https://arxiv.org/abs/2612.17307v1) |
