@@ -98420,11 +98420,14 @@
         "llm_multimodal"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-15T01:56:05.694554+00:00",
-        "run_id": "20261215T015605Z-55da9a55",
-        "stage": "translation"
+      "title_zh": "LesionCompass：在文本提示的 3D 医学模型中探测位置理解",
+      "translation": {
+        "abstract_zh": "在医学成像中，文本提示的 3D 分割模型和 3D 视觉语言模型 (VLM) 为放射科医生提供了自然语言交互，但它们的基准命名器官或病变类别或使用整个报告，因此它们是否使用类别名称之外的任何内容仍然未经测试。我们按照放射学惯例，使用仅在其所陈述的位置不同的提示来测试这一点。 LesionCompass 将病变分割数据集转换为提示和问题，以便每个提示和问题准确指定其目标病变，而忽略位置的模型将受到惩罚。应用于 AbdomenAtlas 3.0 和 LIDC-IDRI 后，它会生成 LesionLoc-BodyCT：4,257 个 CT 扫描、五个胸部和腹部器官的 14,737 个病变、60,877 个文本-掩模对和 37,167 个问题。我们测试的零样本、大多数专用模型无法使用指定位置，而前沿 LLM 代理可以，并且 LesionLoc-BodyCT 上的训练部分弥补了这一差距。 LesionCompass 的代码和 LesionLoc-BodyCT 的数据可在 https://github.com/raidium-med/LesionCompass 上公开获取。",
+        "fallback_provider": "google_free",
+        "title_zh": "LesionCompass：在文本提示的 3D 医学模型中探测位置理解"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.18862v1"
       ]
