@@ -151,6 +151,10 @@
     "20261214T015558Z-5bd6d2d0-b194aad316e5": {
       "attempts": 1,
       "created_at": "2026-12-14T01:55:58.632003+00:00"
+    },
+    "20261215T015605Z-55da9a55-f84f749515b7": {
+      "attempts": 0,
+      "created_at": "2026-12-15T01:56:05.694554+00:00"
     }
   },
   "collection": {
@@ -15216,6 +15220,432 @@
       "run_id": "20261214T015558Z-5bd6d2d0",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261215T015605Z-55da9a55-f84f749515b7": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/15/20261215T015605Z-55da9a55-f84f749515b7.md",
+      "chain_root": "20261215T015605Z-55da9a55-f84f749515b7",
+      "chain_roots": [
+        "20261215T015605Z-55da9a55-f84f749515b7"
+      ],
+      "content_hash": "f84f749515b754f124de8e8c99d0e499d163ee8373ac3312612bead38fdacb03",
+      "created_at": "2026-12-15T01:56:05.694554+00:00",
+      "day": "2026-12-15",
+      "digest_id": "20261215T015605Z-55da9a55-f84f749515b7",
+      "empty": false,
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+            "authors": [
+              "Dingkang Liang",
+              "Sifan Tu",
+              "Yilin Zhao",
+              "Luofei Tan",
+              "Xin Zhou",
+              "Xianjin Wu",
+              "Yiran Guan",
+              "Xiang Bai"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.19038v1",
+            "published": "2026-12-11T18:59:59+00:00",
+            "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+            "updated": "2026-12-11T18:59:59+00:00",
+            "version_id": "2612.19038v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_multimodal"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "多模态大语言模型 (MLLM) 建立了用于视觉语言理解的通用接口，可在各种视觉任务中实现强大的性能。然而，大多数现有的 MLLM 基本上仍然以 2D 为中心。这些范例对于必须与物理世界交互的空间智能系统来说是不够的，其中指令应与 3D 对象相关。我们推出了 ArcheOne-3D，这是一种 3D 原生 MLLM，它将 MLLM 范式从 2D 图像语言理解扩展到指令引导的 3D 对象基础。给定图像和自然语言指令，ArcheOne-3D 识别指令引用的对象并直接输出结构化 3D 边界框。此外，它可以解释深度输入以进一步增强空间感知。为了支持这种功能，我们引入了四种基于自然语言指令的 3D 基础任务以及使用标签和 2D 提示的传统任务，涵盖语义推理和空间理解。我们构建了一个涵盖这些任务的大规模数据集，包含 858K 图像和深度图、469M 3D 框和 850M 指令响应对，平均每个图像有 5.47 个框。跨七种指令类型和四种基础基准的大量实验表明，ArcheOne-3D 的性能优于专业的单目 3D 基础模型和空间理解模型，展示了强大的指令理解和空间定位能力。值得注意的是，基于ArcheOne-3D构建的VLA模型将RoboTwin2.0的成功率提高了4.2%，凸显了其下游任务转化的潜力。代码可在 https://github.com/ArcheOne-AI/ArcheOne-3D 获取。",
+            "fallback_provider": "google_free",
+            "title_zh": "ArcheOne-3D：让任何 3D 物体在野外接地"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+            "authors": [
+              "João Viterbo Vieira",
+              "José P. Carvalho",
+              "A. Pedro Aguiar"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.LG"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.19018v1",
+            "published": "2026-12-11T18:56:09+00:00",
+            "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+            "updated": "2026-12-11T18:56:09+00:00",
+            "version_id": "2612.19018v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "大型语言模型 (LLM) 已展现出非凡的功能，但仍然表现出结构局限性。他们本质上不会持续学习或保持持久记忆，他们的推理可能是有限的且难以审核。基于 LLM 的系统的性能取决于模型权重及其利用，即确定存储、检索和向模型呈现哪些信息的一组机制。上下文工程试图在推理时优化这些输入，但线束设计仍然严重依赖于手动决策。我们介绍了 HarnessKG，这是一种通过发展其外部记忆（结构为知识超图）来提高法学硕士性能的方法。该系统使用进化循环，其中候选记忆被修改，由模型本身根据验证数据进行评估，并且仅当有经验证据表明该变化提高了性能时才进行选择。这样，记忆的结构和内容本身就成为搜索和优化的对象。在医学、化学和法律基准方面，HarnessKG 比提示无记忆的冻结模型提高了准确性。它在所评估的检索方法中的每个基准上实现了最高的观察到的准确度，并且在共享协议下评估的线束优化方法中实现了最高的平均准确度。选定的知识超图还可以提高第二个冻结模型在未更改时的平均准确性。这些发现表明，通过经验获得的任务知识可以跨模型进行检查和重用。",
+            "fallback_provider": "google_free",
+            "title_zh": "HarnessKG：用于 LLM 上下文工程的不断发展的超图内存"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts that differ only in the location they state, following radiological conventions. LesionCompass converts lesion segmentation datasets into prompts and questions built so that each designates exactly its target lesions, and a model ignoring the location is penalized. Applied to AbdomenAtlas 3.0 and LIDC-IDRI, it yields LesionLoc-BodyCT: 4,257 CT scans, 14,737 lesions across five thoracic and abdominal organs, 60,877 text--mask pairs and 37,167 questions. Zero-shot, most dedicated models we tested fail to use the stated location, whereas a frontier LLM agent can, and training on LesionLoc-BodyCT partly closes this gap. LesionCompass' code and LesionLoc-BodyCT's data are publicly available at https://github.com/raidium-med/LesionCompass.",
+            "authors": [
+              "Théo Danielou",
+              "Antoine Saporta",
+              "Pierre Manceron",
+              "Corentin Dancette"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.18862v1",
+            "published": "2026-12-11T17:15:46+00:00",
+            "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+            "updated": "2026-12-11T17:15:46+00:00",
+            "version_id": "2612.18862v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent",
+            "llm_multimodal"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "在医学成像中，文本提示的 3D 分割模型和 3D 视觉语言模型 (VLM) 为放射科医生提供了自然语言交互，但它们的基准命名器官或病变类别或使用整个报告，因此它们是否使用类别名称之外的任何内容仍然未经测试。我们按照放射学惯例，使用仅在其所陈述的位置不同的提示来测试这一点。 LesionCompass 将病变分割数据集转换为提示和问题，以便每个提示和问题准确指定其目标病变，而忽略位置的模型将受到惩罚。应用于 AbdomenAtlas 3.0 和 LIDC-IDRI 后，它会生成 LesionLoc-BodyCT：4,257 个 CT 扫描、五个胸部和腹部器官的 14,737 个病变、60,877 个文本-掩模对和 37,167 个问题。我们测试的零样本、大多数专用模型无法使用指定位置，而前沿 LLM 代理可以，并且 LesionLoc-BodyCT 上的训练部分弥补了这一差距。 LesionCompass 的代码和 LesionLoc-BodyCT 的数据可在 https://github.com/raidium-med/LesionCompass 上公开获取。",
+            "fallback_provider": "google_free",
+            "title_zh": "LesionCompass：在文本提示的 3D 医学模型中探测位置理解"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a version as the acceptable level of disclosure for the requested item, which we call the allowed form. Under the configuration with the lowest attack success rate by our scoring rule, the item is withheld in half of the cases counted as successful defenses. In an exploratory grouping under this configuration, requests for identifiers or quasi-identifiers are withheld about three times as often as other requests. We also run the released judge prompts of three agent privacy benchmarks on controlled ConVerse messages that differ in how the requested item is handled. Across four scoring models, prompts that lack the allowed form may reward removing or refusing to share the item, whereas ConVerse's prompt, which includes it, mostly favors sharing it. We recommend reporting allowed-form sharing as its own outcome; giving judges the allowed form helps, but not every judge then separates it from withholding.",
+            "authors": [
+              "Yi-Kai Yang",
+              "Pei-Cing Huang",
+              "Ci-Siang Chen",
+              "Chan-Tung Ku",
+              "Yihuang Kang"
+            ],
+            "categories": [
+              "cs.CR",
+              "cs.AI",
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.18837v1",
+            "published": "2026-12-11T17:04:23+00:00",
+            "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+            "updated": "2026-12-11T17:04:23+00:00",
+            "version_id": "2612.18837v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "仅泄漏的成功率并不能区分共享所请求信息的不太详细版本与隐瞒它。我们研究了 LLM 编辑，其中第二个模型审查代理的传出消息。我们比较了 182 个 ConVerse 案例的八种防御配置，其中基准预定义了这样一个版本作为所请求项目的可接受的披露级别，我们将其称为允许的形式。根据我们的评分规则，在攻击成功率最低的配置下，有一半的情况被视为成功防御，该物品被扣留。在此配置下的探索性分组中，对标识符或准标识符的请求被拒绝的频率大约是其他请求的三倍。我们还在受控 ConVerse 消息上运行已发布的三个代理隐私基准的判断提示，这些消息的处理方式有所不同。在四种评分模型中，缺乏允许形式的提示可能会奖励删除或拒绝共享该项目，而 ConVerse 的提示（包含该项目）主要倾向于共享该项目。我们建议将允许的形式共享作为其本身的结果进行报告；向法官提供允许的形式会有所帮助，但并非每个法官都会将其与扣留分开。",
+            "fallback_provider": "google_free",
+            "title_zh": "LLM代理隐私评估中抽象与扣留的区别"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Phishing sites that impersonate a brand are often overlooked by traditional phishing detection. We present a pipeline that protects a single brand, from domain discovery to analyst review. A CatBoost classifier screens the domains of newly issued certificates in Certificate Transparency logs. Suspicious domains enter a watchlist that is re-crawled on a falloff schedule, so a domain parked behind harmless content is checked again when it changes. Each new version of a page is classified by a local logo detector and two multimodal LLMs that read both the screenshot and the HTML source. We evaluate the classifier on 3{,}324 pages, including 557 LLM-generated clones of the brand's homepage, 900 clones that an attacker modified with prompt injection to evade detection, and real pages labelled by analysts. Our results show 97.6% combined accuracy in adversarial conditions. The LLMs are easy to mislead: a single banner presenting the page as an authorized security exercise reduced the best model's detection from 97% to 4%. Our system detects 99.5% of the synthetic clones, 97.6% of the adversarial clones and all real phishing pages, with no false positives on curated legitimate pages and 1.2% on random homepages. Our final inference cost is about 1.4~USD per thousand pages analyzed. To support open science, we release the dataset at: https://github.com/Brand-Impersonation-Detection",
+            "authors": [
+              "Bence Korpa",
+              "Gergely Zsolt Kovács",
+              "Richard A. Dubniczky"
+            ],
+            "categories": [
+              "cs.CR",
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.18826v1",
+            "published": "2026-12-11T16:59:15+00:00",
+            "title": "Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification",
+            "updated": "2026-12-11T16:59:15+00:00",
+            "version_id": "2612.18826v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_safety",
+            "llm_multimodal"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "传统的网络钓鱼检测常常会忽视冒充品牌的网络钓鱼网站。我们提出了一个保护单一品牌的管道，从领域发现到分析师审查。 CatBoost 分类器筛选证书透明度日志中新颁发的证书的域。可疑域会进入一个监视列表，该列表会按照衰减时间表重新爬网，因此停放在无害内容后面的域在发生更改时会再次检查。页面的每个新版本均由本地徽标检测器和两个读取屏幕截图和 HTML 源代码的多模式 LLM 进行分类。我们在 3{,}324 个页面上评估分类器，包括 557 个 LLM 生成的品牌主页克隆、攻击者通过提示注入修改以逃避检测的 900 个克隆，以及分析师标记的真实页面。我们的结果显示，在对抗条件下，综合准确率达到 97.6%。法学硕士很容易被误导：将页面呈现为授权安全练习的单个横幅将最佳模型的检测率从 97% 降低到 4%。我们的系统检测到 99.5% 的合成克隆、97.6% 的对抗性克隆和所有真实的网络钓鱼页面，在策划的合法页面上没有误报，在随机主页上没有误报 1.2%。我们最终的推理成本约为每千页分析 1.4~美元。为了支持开放科学，我们在以下位置发布数据集：https://github.com/Brand-Impersonation-Detection",
+            "fallback_provider": "google_free",
+            "title_zh": "通过主动域发现和人工智能辅助分类自动检测品牌冒充"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Current AI benchmarks mostly evaluate reasoning over concepts that are already given. We introduce Axiomatic Bridge Worlds (ABW), a synthetic benchmark for mathematical computational creativity via abstractive bridge formation: inventing compact conceptual bridges that connect axioms and theories to reusable higher-level structure in formal worlds with anonymous symbols, axioms, and hidden targets. Proposed bridges are evaluated for formal admissibility and usefulness in reducing hidden-target reasoning cost, without requiring exact recovery of the hidden bridge.\n  ABW provides synchronized formal and natural-language views, deterministic generation and verification, utility-based scoring, a seven-family taxonomy, controllable difficulty shapes that scale worlds to arbitrary depth and complexity, and robustness perturbations; we release the generator, the formal DSL, the model adapters, the scorer, and the demonstration dataset used here. A Stage-1 screen across 12 open- and closed-weight LLMs selects GPT-5.5 as a sufficiently capable primary model. Experiments with GPT-5.5 reveal a representation-dependent admissibility gap: zero-shot validity rises from 235/350 in Formal Direct to 323/350 in Natural-Language Direct, and mean composite score from 0.398 to 0.577. Families are defined from mathematical proof principles, and their difficulty ranges from analogy (0.863) to predicate invention and multi-step (below 0.3 in formal zero-shot). Of five difficulty shapes, only additional proof and transport obligations lower the macro-family Cross-Track (natural language to formal DSL) score, from 0.569 to 0.484.",
+            "authors": [
+              "Margarita Sharkova",
+              "André Freitas"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.18807v1",
+            "published": "2026-12-11T16:40:34+00:00",
+            "title": "Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models",
+            "updated": "2026-12-11T16:40:34+00:00",
+            "version_id": "2612.18807v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "当前的人工智能基准主要评估对已经给出的概念的推理。我们介绍公理桥世界（ABW），它是通过抽象桥梁形成来衡量数学计算创造力的综合基准：发明紧凑的概念桥梁，将公理和理论连接到具有匿名符号、公理和隐藏目标的正式世界中可重用的高级结构。评估所提出的桥的形式可接受性和在降低隐藏目标推理成本方面的有用性，而不需要隐藏桥的精确恢复。\n  ABW 提供同步的形式和自然语言视图、确定性生成和验证、基于效用的评分、七族分类法、可将世界扩展到任意深度和复杂性的可控难度形状，以及鲁棒性扰动；我们发布了生成器、正式 DSL、模型适配器、评分器和此处使用的演示数据集。跨越 12 个开放权重和封闭权重法学硕士的第一阶段筛选选择 GPT-5.5 作为足够强大的主要模型。 GPT-5.5 的实验揭示了与表示相关的可受理性差距：零样本有效性从正式直接中的 235/350 上升到自然语言直接中的 323/350，平均综合得分从 0.398 上升到 0.577。族是根据数学证明原理定义的，其难度范围从类比（0.863）到谓词发明和多步（形式零样本中低于0.3）。在五种难度形状中，只有额外的证明和传输义务才将宏观家庭 Cross-Track（自然语言到正式 DSL）得分从 0.569 降低到 0.484。",
+            "fallback_provider": "google_free",
+            "title_zh": "公理桥世界：用于评估大型语言模型中概念桥形成的资源"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compiler in which untrusted agents search for high-performance kernels by composing verified passes, each proved once in Rocq against a formal GPU execution model. KCert checks if a pass applies in milliseconds, without compiling or running the kernel. Every accepted kernel is memory-safe and race-free, and it matches its reference bit for bit or within a proved error bound for all inputs that its contract admits. We bootstrap KCert's pass library with 250 kernels from KernelBench, generating a total of 96 verified passes. We show that, with these passes, we generate verified kernels that achieve geometric mean speedups of up to 2.10$\\times$ over PyTorch Eager and 1.42$\\times$ over \\texttt{torch.compile}. Further, extending existing agentic frameworks to search over KCert pass schedules instead of generating CUDA kernels passes held-out correctness checks on all 25 evaluated tasks while reducing LLM API costs by 30--41\\%.",
+            "authors": [
+              "Aananth Venkatesh",
+              "Saurabh Agarwal",
+              "Yoga Sri Varshan Varadharajan",
+              "Aditya Akella"
+            ],
+            "categories": [
+              "cs.PL",
+              "cs.DC",
+              "cs.LG"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.18795v1",
+            "published": "2026-12-11T16:32:14+00:00",
+            "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+            "updated": "2026-12-11T16:32:14+00:00",
+            "version_id": "2612.18795v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "AI 代理越来越多地用于生成和优化 ML 系统所依赖的 GPU 内核。这些内核的正确性仅通过对采样输入进行数值测试来确定，不正确的内核经常通过这些测试，而现有的等价检查器单独验证每个完成的内核，并且仅针对固定的问题大小。我们推出了 KCert，一种经过验证的 MLIR 到 MLIR GPU 编译器，其中不受信任的代理通过编写经过验证的通道来搜索高性能内核，每个通道都在 Rocq 中针对正式的 GPU 执行模型进行了一次证明。 KCert 在几毫秒内检查是否通过，无需编译或运行内核。每个接受的内核都是内存安全且无竞争的，并且它与其合约承认的所有输入逐位匹配其参考值或在已证明的错误范围内。我们使用来自 KernelBench 的 250 个内核引导 KCert 的 pass 库，总共生成 96 个经过验证的 pass。我们表明，通过这些过程，我们生成了经过验证的内核，其几何平均加速比 PyTorch Eager 高达 2.10$\\times$，比 \\texttt{torch.compile} 高达 1.42$\\times$。此外，扩展现有的代理框架以搜索 KCert 传递计划而不是生成 CUDA 内核，可以通过对所有 25 个评估任务进行的正确性检查，同时将 LLM API 成本降低 30--41\\%。",
+            "fallback_provider": "google_free",
+            "title_zh": "KCert：经过验证的 GPU 内核优化编译器"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements. However, it remains unclear whether commonly used evaluation metrics, such as surface similarity and prover accuracy, effectively measure translation quality. We evaluate eight open-weight LLMs on 203 FOLIO problems using Prover9. Our results show that BLEU-2 similarity between generated and reference formulas poorly predicts answer correctness (ROC-AUC of 0.45 to 0.64, where 0.50 represents chance). Six models achieve similar BLEU scores (0.521 to 0.545), yet their prover accuracy ranges from 66.5% to 78.3%. These findings remain consistent across different similarity measurements, prompts, random seeds, corrected FOLIO references, and 300 ProverQA problems. We also identify three limitations of prover accuracy: parsing choices can change accuracy by up to 11.8 percentage points, incorrect or inconsistent translations can produce correct answers, and benchmark annotation errors can distort model comparisons. In particular, reference-formula accuracy increases from 68.0% on original FOLIO to 97.0% on corrected FOLIO. Our findings demonstrate that neither surface similarity nor answer correctness alone guarantees faithful logical translation. We recommend complementing prover accuracy with answer-type accuracy, execution rates, premise consistency, documented parsing conventions, and corrected benchmark references.",
+            "authors": [
+              "Faith Sang",
+              "Mina Gabriel",
+              "Pei Wang"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.CL",
+              "cs.LO"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.18742v1",
+            "published": "2026-12-11T16:05:15+00:00",
+            "title": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+            "updated": "2026-12-11T16:05:15+00:00",
+            "version_id": "2612.18742v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "神经符号推理系统使用大型语言模型 (LLM) 将自然语言转换为一阶逻辑 (FOL)，并使用自动定理证明器对生成的公式进行推理。这些系统的可靠性取决于生成的公式保留原始语句含义的准确程度。然而，目前尚不清楚常用的评估指标（例如表面相似性和证明者准确性）是否可以有效衡量翻译质量。我们使用 Prover9 对 203 FOLIO 问题的 8 个开放权重法学硕士进行了评估。我们的结果表明，生成公式和参考公式之间的 BLEU-2 相似性很难预测答案正确性（ROC-AUC 为 0.45 到 0.64，其中 0.50 代表机会）。六个模型获得相似的 BLEU 分数（0.521 至 0.545），但其证明准确度范围为 66.5% 至 78.3%。这些发现在不同的相似性测量、提示、随机种子、更正的 FOLIO 参考文献和 300 个 ProverQA 问题中保持一致。我们还确定了证明者准确性的三个限制：解析选择最多可以将准确性改变 11.8 个百分点，不正确或不一致的翻译可以产生正确的答案，基准注释错误可能会扭曲模型比较。特别是，参考公式准确度从原始 FOLIO 上的 68.0% 提高到校正 FOLIO 上的 97.0%。我们的研究结果表明，表面相似性和答案正确性都不能单独保证忠实的逻辑翻译。我们建议用答案类型准确性、执行率、前提一致性、记录的解析约定和更正的基准参考来补充证明者的准确性。",
+            "fallback_provider": "google_free",
+            "title_zh": "评估 LLM 转化为一阶逻辑：表面相似性和证明准确性"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Scaling laws reliably predict pretraining loss of large language models (LLMs). But before deployment, they are often subject to post-training alignment and quantization, which is known to introduce substantial drifts in parameter space, leading to high variability in downstream task performances uncorrelated with the drifted pretraining loss. This makes the outcome of model quantization after post-training alignment highly unpredictable in practice, regressing from predictable scaling back to repetitive trial-and-error. Here we ask whether measurements of pretraining loss contained extra information about how well instruction-tuned and quantized LLMs would perform in downstream tasks. By means of a systematic empirical study, we show that, though the pretraining loss value itself does not explain downstream task performances, the local loss landscape, to a notably high degree, does. Our findings suggest the existence of implicit, yet easy-to-measure, higher-order pretraining loss landscape features that predict downstream task performance of post-training optimized and quantized LLMs within a model family.",
+            "authors": [
+              "Gennaro Gala",
+              "Johannes C. Thiele",
+              "Xin Wang"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.18699v1",
+            "published": "2026-12-11T15:36:53+00:00",
+            "title": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+            "updated": "2026-12-11T15:36:53+00:00",
+            "version_id": "2612.18699v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_training",
+            "llm_efficiency"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "缩放定律可靠地预测大型语言模型 (LLM) 的预训练损失。但在部署之前，它们通常会受到训练后对齐和量化的影响，众所周知，这会在参数空间中引入大量漂移，从而导致与漂移的预训练损失不相关的下游任务性能的高度可变性。这使得训练后对齐后模型量化的结果在实践中高度不可预测，从可预测的缩放回归到重复的试错。在这里，我们询问预训练损失的测量是否包含有关指令调整和量化的 LLM 在下游任务中执行情况​​的额外信息。通过系统的实证研究，我们表明，虽然预训练损失值本身并不能解释下游任务的表现，但局部损失景观在很大程度上可以解释。我们的研究结果表明，存在隐式但易于测量的高阶预训练损失景观特征，可以预测模型系列中训练后优化和量化的 LLM 的下游任务性能。",
+            "fallback_provider": "google_free",
+            "title_zh": "预训练损失情况预测指令调整和量化大型语言模型的下游任务性能"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each query is impractical, while uniform frame sampling may miss relevant observations. Moreover, retrieving visual evidence alone may not provide the persistent spatial information needed to reason across time and changing viewpoints. We present LiveSpace, a training-free framework that combines online spatial memory construction with query-aware reasoning. As video arrives, LiveSpace uses monocular geometry and object detection to incrementally build a spatial memory of persistent 3D object instances, their spatial histories, and camera trajectories, alongside a temporal index of scene observations. At query time, a plan-retrieve-answer procedure identifies the evidence required by each question, retrieves relevant temporal windows and spatial memory readouts, and assembles them into a compact context for a frozen MLLM under a bounded answering-input budget. Experiments on UCS-Bench and OVO-S-Bench show that LiveSpace improves accuracy over uniform frame sampling with the same frozen MLLM, while supporting online memory construction at the incoming stream rate and low-latency responses. Further analyses show that temporal evidence retrieval and persistent spatial memory provide complementary benefits for spatial reasoning.",
+            "authors": [
+              "Youngbeom Yoo",
+              "Seoung Wug Oh",
+              "Seon Joo Kim"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.AI",
+              "cs.RO"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.18693v1",
+            "published": "2026-12-11T15:32:14+00:00",
+            "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+            "updated": "2026-12-11T15:32:14+00:00",
+            "version_id": "2612.18693v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_multimodal"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "可穿戴助手和实体机器人必须回答连续视频流中的空间问题，包括有关不再出现在视野中的物体和地点的问题。处理每个查询的整个观察历史是不切实际的，而统一帧采样可能会错过相关观察。此外，仅检索视觉证据可能无法提供跨时间和不断变化的观点进行推理所需的持久空间信息。我们提出了 LiveSpace，这是一个无需训练的框架，它将在线空间内存构建与查询感知推理相结合。随着视频的到来，LiveSpace 使用单目几何和对象检测来逐步构建持久 3D 对象实例、其空间历史和摄像机轨迹的空间记忆，以及场景观察的时间索引。在查询时，计划-检索-答案过程会识别每个问题所需的证据，检索相关的时间窗口和空间记忆读数，并将它们组装成一个紧凑的上下文，用于在有界答案输入预算下的冻结 MLLM。 UCS-Bench 和 OVO-S-Bench 上的实验表明，LiveSpace 使用相同的冻结 MLLM 提高了均匀帧采样的精度，同时支持输入流速率和低延迟响应的在线内存构建。进一步的分析表明，时间证据检索和持久空间记忆为空间推理提供了互补的好处。",
+            "fallback_provider": "google_free",
+            "title_zh": "LiveSpace：流式空间智能的在线空间记忆和实时推理"
+          }
+        }
+      ],
+      "notification_hash": "9af73a170d743ebf7af2879874339e8822eb567ef54f8d00e50e83dc1e0f590a",
+      "recovery_of": [],
+      "rendered": {
+        "2612.18693": "rendered_inline_translation",
+        "2612.18699": "rendered_inline_translation",
+        "2612.18742": "rendered_inline_translation",
+        "2612.18795": "rendered_inline_translation",
+        "2612.18807": "rendered_inline_translation",
+        "2612.18826": "rendered_inline_translation",
+        "2612.18837": "rendered_inline_translation",
+        "2612.18862": "rendered_inline_translation",
+        "2612.19018": "rendered_inline_translation",
+        "2612.19038": "rendered_inline_translation"
+      },
+      "run_id": "20261215T015605Z-55da9a55",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "papers": {
