@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-15 | ArcheOne-3D: Grounding Any 3D Object in the Wild | 待翻译 | [arXiv 2612.19038v1](https://arxiv.org/abs/2612.19038v1) |
+| 2026-12-15 | ArcheOne-3D: Grounding Any 3D Object in the Wild | ArcheOne-3D：让任何 3D 物体在野外接地（谷歌备用翻译） | [arXiv 2612.19038v1](https://arxiv.org/abs/2612.19038v1) |
 | 2026-12-15 | HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering | 待翻译 | [arXiv 2612.19018v1](https://arxiv.org/abs/2612.19018v1) |
 | 2026-12-15 | LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models | 待翻译 | [arXiv 2612.18862v1](https://arxiv.org/abs/2612.18862v1) |
 | 2026-12-15 | Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation | 待翻译 | [arXiv 2612.18837v1](https://arxiv.org/abs/2612.18837v1) |

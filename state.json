@@ -98548,11 +98548,14 @@
         "llm_multimodal"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-15T01:56:05.694554+00:00",
-        "run_id": "20261215T015605Z-55da9a55",
-        "stage": "translation"
+      "title_zh": "ArcheOne-3D：让任何 3D 物体在野外接地",
+      "translation": {
+        "abstract_zh": "多模态大语言模型 (MLLM) 建立了用于视觉语言理解的通用接口，可在各种视觉任务中实现强大的性能。然而，大多数现有的 MLLM 基本上仍然以 2D 为中心。这些范例对于必须与物理世界交互的空间智能系统来说是不够的，其中指令应与 3D 对象相关。我们推出了 ArcheOne-3D，这是一种 3D 原生 MLLM，它将 MLLM 范式从 2D 图像语言理解扩展到指令引导的 3D 对象基础。给定图像和自然语言指令，ArcheOne-3D 识别指令引用的对象并直接输出结构化 3D 边界框。此外，它可以解释深度输入以进一步增强空间感知。为了支持这种功能，我们引入了四种基于自然语言指令的 3D 基础任务以及使用标签和 2D 提示的传统任务，涵盖语义推理和空间理解。我们构建了一个涵盖这些任务的大规模数据集，包含 858K 图像和深度图、469M 3D 框和 850M 指令响应对，平均每个图像有 5.47 个框。跨七种指令类型和四种基础基准的大量实验表明，ArcheOne-3D 的性能优于专业的单目 3D 基础模型和空间理解模型，展示了强大的指令理解和空间定位能力。值得注意的是，基于ArcheOne-3D构建的VLA模型将RoboTwin2.0的成功率提高了4.2%，凸显了其下游任务转化的潜力。代码可在 https://github.com/ArcheOne-AI/ArcheOne-3D 获取。",
+        "fallback_provider": "google_free",
+        "title_zh": "ArcheOne-3D：让任何 3D 物体在野外接地"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.19038v1"
       ]
