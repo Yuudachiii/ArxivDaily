@@ -98077,7 +98077,9 @@
       ]
     },
     "2612.18826": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-15T01:56:05.694554+00:00",
@@ -98103,6 +98105,11 @@
         "llm_multimodal"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-15T01:56:05.694554+00:00",
+        "run_id": "20261215T015605Z-55da9a55",
+        "stage": "selection"
+      },
       "versions": [
         "2612.18826v1"
       ]
