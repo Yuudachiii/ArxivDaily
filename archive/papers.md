@@ -12,7 +12,7 @@
 | 2026-12-15 | Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models | 公理桥世界：用于评估大型语言模型中概念桥形成的资源（谷歌备用翻译） | [arXiv 2612.18807v1](https://arxiv.org/abs/2612.18807v1) |
 | 2026-12-15 | KCert: A Verified Optimizing Compiler for GPU Kernels | KCert：经过验证的 GPU 内核优化编译器（谷歌备用翻译） | [arXiv 2612.18795v1](https://arxiv.org/abs/2612.18795v1) |
 | 2026-12-15 | Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy | 评估 LLM 转化为一阶逻辑：表面相似性和证明准确性（谷歌备用翻译） | [arXiv 2612.18742v1](https://arxiv.org/abs/2612.18742v1) |
-| 2026-12-15 | Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models | 待翻译 | [arXiv 2612.18699v1](https://arxiv.org/abs/2612.18699v1) |
+| 2026-12-15 | Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models | 预训练损失情况预测指令调整和量化大型语言模型的下游任务性能（谷歌备用翻译） | [arXiv 2612.18699v1](https://arxiv.org/abs/2612.18699v1) |
 | 2026-12-15 | LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence | 待翻译 | [arXiv 2612.18693v1](https://arxiv.org/abs/2612.18693v1) |
 | 2026-12-14 | MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search | MI-MMSearch：面向多模态代理搜索的多图像视觉中心基准 | [arXiv 2612.17347v1](https://arxiv.org/abs/2612.17347v1) |
 | 2026-12-14 | Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? | 迷你前沿实验室：代理可以自动化人工智能研究并从零训练语言模型吗？ | [arXiv 2612.17333v1](https://arxiv.org/abs/2612.17333v1) |
