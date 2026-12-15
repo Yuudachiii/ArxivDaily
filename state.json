@@ -98171,11 +98171,14 @@
         "llm_agent"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-15T01:56:05.694554+00:00",
-        "run_id": "20261215T015605Z-55da9a55",
-        "stage": "translation"
+      "title_zh": "KCert：经过验证的 GPU 内核优化编译器",
+      "translation": {
+        "abstract_zh": "AI 代理越来越多地用于生成和优化 ML 系统所依赖的 GPU 内核。这些内核的正确性仅通过对采样输入进行数值测试来确定，不正确的内核经常通过这些测试，而现有的等价检查器单独验证每个完成的内核，并且仅针对固定的问题大小。我们推出了 KCert，一种经过验证的 MLIR 到 MLIR GPU 编译器，其中不受信任的代理通过编写经过验证的通道来搜索高性能内核，每个通道都在 Rocq 中针对正式的 GPU 执行模型进行了一次证明。 KCert 在几毫秒内检查是否通过，无需编译或运行内核。每个接受的内核都是内存安全且无竞争的，并且它与其合约承认的所有输入逐位匹配其参考值或在已证明的错误范围内。我们使用来自 KernelBench 的 250 个内核引导 KCert 的 pass 库，总共生成 96 个经过验证的 pass。我们表明，通过这些过程，我们生成了经过验证的内核，其几何平均加速比 PyTorch Eager 高达 2.10$\\times$，比 \\texttt{torch.compile} 高达 1.42$\\times$。此外，扩展现有的代理框架以搜索 KCert 传递计划而不是生成 CUDA 内核，可以通过对所有 25 个评估任务进行的正确性检查，同时将 LLM API 成本降低 30--41\\%。",
+        "fallback_provider": "google_free",
+        "title_zh": "KCert：经过验证的 GPU 内核优化编译器"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.18795v1"
       ]

@@ -10,7 +10,7 @@
 | 2026-12-15 | Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation | LLM代理隐私评估中抽象与扣留的区别（谷歌备用翻译） | [arXiv 2612.18837v1](https://arxiv.org/abs/2612.18837v1) |
 | 2026-12-15 | Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification | 通过主动域发现和人工智能辅助分类自动检测品牌冒充（谷歌备用翻译） | [arXiv 2612.18826v1](https://arxiv.org/abs/2612.18826v1) |
 | 2026-12-15 | Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models | 公理桥世界：用于评估大型语言模型中概念桥形成的资源（谷歌备用翻译） | [arXiv 2612.18807v1](https://arxiv.org/abs/2612.18807v1) |
-| 2026-12-15 | KCert: A Verified Optimizing Compiler for GPU Kernels | 待翻译 | [arXiv 2612.18795v1](https://arxiv.org/abs/2612.18795v1) |
+| 2026-12-15 | KCert: A Verified Optimizing Compiler for GPU Kernels | KCert：经过验证的 GPU 内核优化编译器（谷歌备用翻译） | [arXiv 2612.18795v1](https://arxiv.org/abs/2612.18795v1) |
 | 2026-12-15 | Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy | 待翻译 | [arXiv 2612.18742v1](https://arxiv.org/abs/2612.18742v1) |
 | 2026-12-15 | Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models | 待翻译 | [arXiv 2612.18699v1](https://arxiv.org/abs/2612.18699v1) |
 | 2026-12-15 | LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence | 待翻译 | [arXiv 2612.18693v1](https://arxiv.org/abs/2612.18693v1) |
