@@ -11,7 +11,7 @@
 | 2026-12-15 | Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification | 通过主动域发现和人工智能辅助分类自动检测品牌冒充（谷歌备用翻译） | [arXiv 2612.18826v1](https://arxiv.org/abs/2612.18826v1) |
 | 2026-12-15 | Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models | 公理桥世界：用于评估大型语言模型中概念桥形成的资源（谷歌备用翻译） | [arXiv 2612.18807v1](https://arxiv.org/abs/2612.18807v1) |
 | 2026-12-15 | KCert: A Verified Optimizing Compiler for GPU Kernels | KCert：经过验证的 GPU 内核优化编译器（谷歌备用翻译） | [arXiv 2612.18795v1](https://arxiv.org/abs/2612.18795v1) |
-| 2026-12-15 | Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy | 待翻译 | [arXiv 2612.18742v1](https://arxiv.org/abs/2612.18742v1) |
+| 2026-12-15 | Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy | 评估 LLM 转化为一阶逻辑：表面相似性和证明准确性（谷歌备用翻译） | [arXiv 2612.18742v1](https://arxiv.org/abs/2612.18742v1) |
 | 2026-12-15 | Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models | 待翻译 | [arXiv 2612.18699v1](https://arxiv.org/abs/2612.18699v1) |
 | 2026-12-15 | LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence | 待翻译 | [arXiv 2612.18693v1](https://arxiv.org/abs/2612.18693v1) |
 | 2026-12-14 | MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search | MI-MMSearch：面向多模态代理搜索的多图像视觉中心基准 | [arXiv 2612.17347v1](https://arxiv.org/abs/2612.17347v1) |
