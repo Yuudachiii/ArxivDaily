@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-16 | AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots | AtomHarness：高效代理机器人的原子级利用（谷歌备用翻译） | [arXiv 2612.22959v1](https://arxiv.org/abs/2612.22959v1) |
 | 2026-12-16 | The Metacognitive Anatomy of Multi-Turn Failures in LLMs | 法学硕士多轮失败的元认知解剖（谷歌备用翻译） | [arXiv 2612.22939v1](https://arxiv.org/abs/2612.22939v1) |
-| 2026-12-16 | Interpretability (Propositional and Mechanistic) Needs Behavior | 待翻译 | [arXiv 2612.22864v1](https://arxiv.org/abs/2612.22864v1) |
+| 2026-12-16 | Interpretability (Propositional and Mechanistic) Needs Behavior | 可解释性（命题和机械）需要行为（谷歌备用翻译） | [arXiv 2612.22864v1](https://arxiv.org/abs/2612.22864v1) |
 | 2026-12-16 | Operator Language Model: a world model of PDEs with the precision of numerical solvers | 待翻译 | [arXiv 2612.22806v1](https://arxiv.org/abs/2612.22806v1) |
 | 2026-12-16 | PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs | 待翻译 | [arXiv 2612.22794v1](https://arxiv.org/abs/2612.22794v1) |
 | 2026-12-16 | LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback | 待翻译 | [arXiv 2612.22787v1](https://arxiv.org/abs/2612.22787v1) |
