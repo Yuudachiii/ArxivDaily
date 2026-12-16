@@ -155,6 +155,10 @@
     "20261215T015605Z-55da9a55-f84f749515b7": {
       "attempts": 1,
       "created_at": "2026-12-15T01:56:05.694554+00:00"
+    },
+    "20261216T015608Z-c7f803d5-5e069a281a3d": {
+      "attempts": 0,
+      "created_at": "2026-12-16T01:56:08.914590+00:00"
     }
   },
   "collection": {
@@ -15678,6 +15682,445 @@
       "run_id": "20261215T015605Z-55da9a55",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261216T015608Z-c7f803d5-5e069a281a3d": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/16/20261216T015608Z-c7f803d5-5e069a281a3d.md",
+      "chain_root": "20261216T015608Z-c7f803d5-5e069a281a3d",
+      "chain_roots": [
+        "20261216T015608Z-c7f803d5-5e069a281a3d"
+      ],
+      "content_hash": "5e069a281a3da98d365de17b5e4bc2e56b5f724ec9a6fd8b5cf4be3894955c11",
+      "created_at": "2026-12-16T01:56:08.914590+00:00",
+      "day": "2026-12-16",
+      "digest_id": "20261216T015608Z-c7f803d5-5e069a281a3d",
+      "empty": false,
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning, AtomHarness raises the success rate of a frozen $π_{0.5}$ by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, and matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens.",
+            "authors": [
+              "Wenrui Bao",
+              "Anh Dao",
+              "Chetan Choudhary",
+              "Huanrui Yang",
+              "Di Wu",
+              "Yuzhang Shang"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI",
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.22959v1",
+            "published": "2026-12-14T18:59:36+00:00",
+            "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+            "updated": "2026-12-14T18:59:36+00:00",
+            "version_id": "2612.22959v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_training",
+            "llm_agent"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "代理机器人在机器人操纵领域迅速受到关注。 LLM 智能体通过工具感知场景，并通过分析原语控制手臂，通常使用冻结的视觉语言动作模型（VLA）作为更原语。此类系统在端到端策略不稳健的情况下非常稳健。然而，这种稳健性来自于每一步都调用法学硕士，这使得它们既昂贵又缓慢。我们询问法学硕士是否在每一步实际上都需要。为了回答这个问题，我们将一项任务分成原子动作（原子），即具有一个可检查效果的短动作。我们发现执行原子需要精确控制而不是推理，并且分析原语和 VLA 在不同原子类型上具有不同的优势。基于这一发现，我们提出了 AtomHarness，一种围绕原子组织的代理机器人，而不是按步骤进行 LLM 调用。 LLM 规划器将指令转换为任务级计划，每个原子由分析原语或冻结的 VLA 根据其强度执行，并且仅调用 LLM 代理以从故障中恢复。在没有任务记忆或微调的情况下，AtomHarness 在 LIBERO-PRO 上将冻结 $π_{0.5}$ 的成功率提高了 48.0 点，在 RoboTwin 2.0 上提高了 15.8 点，并且将 LIBERO-PRO 上的 Harness VLA 与 LLM 调用的七分之一相匹配，输入令牌减少了约 80 倍。",
+            "fallback_provider": "google_free",
+            "title_zh": "AtomHarness：高效代理机器人的原子级利用"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and how such monitoring relates to the occurrence of MT failures, remains poorly understood. Existing diagnoses primarily rely on anecdotal or text-based analyses, revealing little about when or why such issues emerge. We present the first systematic study of how behavioral and internal signatures of metacognition and MT failures manifest and co-evolve across conversational trajectories. Adapting from established paradigms in psychology, we elicit 8 types of metacognitive judgments from LLMs in MT contexts, and relate these to models' internal representations and to the onset of specific MT failure modes. Across several models and MT tasks spanning 10+ domains, we find that: (a) LLMs' metacognitive judgments are weak and domain-bound from the very first turn, although the outcomes they concern can be linearly decoded from pre-judgment hidden states. Only a small fraction of this signal lies along directions models verbalize, suggesting a bottleneck in expression rather than an absence of monitoring-relevant information. (b) MT failure modes are likewise linearly decodable within domains, and their verbalizable signatures accumulate across post-failure turns. (c) MT failures can be preceded by degradation of the verbalizable metacognitive signal, though such coupling is failure mode-specific. Together, our findings challenge the sufficiency of behavioral evaluation for understanding MT failures and LLM metacognition, and identify internal geometries that present promising targets for improving both.",
+            "authors": [
+              "Gabrielle Kaili-May Liu",
+              "Ben Bogin",
+              "Shawn Xu",
+              "Dror Marcus",
+              "Shruthi Prabhakara",
+              "Avinatan Hassidim",
+              "Yossi Matias",
+              "Arman Cohan",
+              "Alon Jacovi",
+              "Mohit Agarwal"
+            ],
+            "categories": [
+              "cs.CL",
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.22939v1",
+            "published": "2026-12-14T18:57:58+00:00",
+            "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+            "updated": "2026-12-14T18:57:58+00:00",
+            "version_id": "2612.22939v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "多轮 (MT) 交互是现实世界 LLM 部署的核心，但领先的模型仍然存在 MT 故障，例如上下文丢失、自相矛盾和无法适应。此类失败越来越多地与元认知缺陷相关，例如校准不佳或推理效能自我评估错误。然而，法学硕士如何很好地监控自己的行为，以及这种监控与机器翻译故障的发生有何关系，人们仍然知之甚少。现有的诊断主要依赖于轶事或基于文本的分析，很少揭示此类问题何时或为何出现。我们提出了第一个关于元认知和机器翻译失败的行为和内部特征如何在对话轨迹中表现和共同演化的系统研究。根据心理学中已建立的范式，我们从 MT 环境中的法学硕士中引出 8 种类型的元认知判断，并将这些判断与模型的内部表征以及特定 MT 故障模式的发生联系起来。在跨越 10 多个领域的多个模型和 MT 任务中，我们发现：（a）LLM 的元认知判断很弱，并且从一开始就受领域限制，尽管他们关注的结果可以从预判断隐藏状态线性解码。该信号中只有一小部分位于模型语言表达的方向上，这表明表达存在瓶颈，而不是缺乏监控相关信息。 (b) MT 故障模式同样可以在域内线性解码，并且它们的可语言签名在故障后的轮次中累积。 (c) 机器翻译故障之前可能会出现可语言元认知信号的退化，尽管这种耦合是特定于故障模式的。总之，我们的研究结果对理解 MT 失败和 LLM 元认知的行为评估的充分性提出了挑战，并确定了为改善两者提供有希望的目标的内部几何结构。",
+            "fallback_provider": "google_free",
+            "title_zh": "法学硕士多轮失败的元认知解剖"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests. By probing LLM representations in isolation, they remain insensitive to the ecological contexts in which such states are actually deployed, and so pass candidate representations through tests which rival hypotheses (e.g., acceptance rather than belief, trained disposition rather than desire, Plan B reasoning rather than commitment-failure) would pass equally well. What restores severity is systematic manipulation of the context in which the system is deployed and its behavior observed. Drawing inspiration from an influential critique in neuroscience, we propose what we call ``ecologically sensitive behavioral analysis'' (ESBA). Rather than defend an eliminativism about mechanistic tools, our proposal is that behavior is prior and constraining in a way that generates and disciplines the hypotheses that under-the-hood investigation then tests.",
+            "authors": [
+              "Daniel C. Friedman",
+              "Eamon Duede"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.22864v1",
+            "published": "2026-12-14T18:31:53+00:00",
+            "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+            "updated": "2026-12-14T18:31:53+00:00",
+            "version_id": "2612.22864v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "随着法学硕士的能力越来越强，研究人员转向“幕后”方法，使用机械可解释性技术来测试法学硕士是否学习并维持作为信念、欲望或意图的内部表征。我们认为，按照目前的做法，从这些方法中得出的态度归因依赖于不严格的测试。通过孤立地探索法学硕士的表征，他们对这些国家实际部署的生态环境仍然不敏感，因此通过与假设相反的测试（例如，接受而不是信仰，受过训练的倾向而不是欲望，B计划推理而不是承诺失败）的测试，候选人的表征同样可以很好地通过。恢复严重性的是对系统部署环境及其观察行为的系统操作。从神经科学领域有影响力的批评中汲取灵感，我们提出了所谓的“生态敏感行为分析”（ESBA）。我们的建议不是捍卫关于机械工具的取消主义，而是认为行为是先验的，并以某种方式产生和约束假设，然后进行底层调查测试。",
+            "fallback_provider": "google_free",
+            "title_zh": "可解释性（命题和机械）需要行为"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA), OLM learns an operator latent space that organizes itself by the characteristics of the equations without any labels. Since this space identifies the governing equation of each problem, OLM operates as a predictor-corrector: it returns a fast prediction, which a classical solver then corrects by imposing the identified equation, lowering the error from a few percent to as low as $10^{-11}$. This scheme can be read as a Bayesian update, in which the operator latent space is the prior over PDEs and the solver gives the posterior. As a result, OLM reaches solver precision at a small fraction of the time and cost of frontier LLM agents, identifies the equation even when it changes in time, recovers coupled fields that were never observed, and reconstructs experimental flows, from the wake of a cylinder to the motion of cerebrospinal fluid in the brain of a living mouse. These results suggest that AI for the physical world should embed its equations rather than only describe them, combining the reliability of numerical solvers with the accessibility of written descriptions and measurements.",
+            "authors": [
+              "Juan Diego Toscano",
+              "Qile Jiang",
+              "George Em Karniadakis"
+            ],
+            "categories": [
+              "cs.LG",
+              "cs.AI",
+              "math.NA",
+              "physics.comp-ph"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.22806v1",
+            "published": "2026-12-14T17:57:26+00:00",
+            "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+            "updated": "2026-12-14T17:57:26+00:00",
+            "version_id": "2612.22806v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "偏微分方程 (PDE) 表达了自然法则，它以多种形式传递给我们：书面描述、稀疏测量和示例解决方案。从这些形式中获得 PDE 解决方案需要专家或大型语言模型 (LLM) 为每个问题编写专用代码，这是一个成本高昂且容易出错的过程。在这里，我们介绍算子语言模型 (OLM)，这是一种偏微分方程的世界模型，可以直接从书面描述、稀疏测量或一些示例中获得 30 个方程族的解。 OLM 在联合嵌入预测架构 (JEPA) 下进行训练，学习一个算子潜在空间，该算子潜在空间通过方程的特征进行自我组织，无需任何标签。由于该空间识别每个问题的控制方程，OLM 充当预测校正器：它返回快速预测，然后经典求解器通过施加识别的方程来校正该预测，将误差从几个百分点降低到低至 10^{-11}$。该方案可以理解为贝叶斯更新，其中算子潜在空间是偏微分方程的先验，求解器给出后验。因此，OLM 以前沿 LLM 代理的一小部分时间和成本即可达到求解器精度，即使方程随时间变化也能识别，恢复从未观察到的耦合场，并重建实验流（从圆柱体的尾流到活体小鼠大脑中脑脊液的运动）。这些结果表明，物理世界的人工智能应该嵌入其方程，而不仅仅是描述它们，将数值求解器的可靠性与书面描述和测量的可访问性结合起来。",
+            "fallback_provider": "google_free",
+            "title_zh": "算子语言模型：具有数值求解器精度的偏微分方程世界模型"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historically been studied in isolation within formal frameworks, while existing benchmarks typically encode preferences as personas or attribute-value constraints, assessed as a whole. To study these structures jointly within a single grounded, long-horizon plan, we introduce PreferTripPlan, a benchmark for structured preference reasoning, instantiated in multi-day, multi-city travel. As situational requirements routinely change, we pair queries with long-term user profiles from which their preference components may deliberately diverge. Together, these enable structure-aware evaluation, diagnosing satisfaction to each preference component. Across 5 LLMs, the best performing model achieves 20.9% preference-compliant plans under direct planning on test set, whereas equipping the same model with an agentic retrieval-and-repair loop using verifier feedback raises this to 31.1%. Performance varies by preference structure and interaction, and models exhibit profile bias and specification gaming such as inflated trivial satisfaction, sometimes explicitly verbalizing these shortcuts. PreferTripPlan provides a testbed for advancing structure- and profile-aware evaluation of preference-aware planning.",
+            "authors": [
+              "Md Imbesat Hassan Rizvi",
+              "Subhabrata Dutta",
+              "Xiaodan Zhu",
+              "Iryna Gurevych"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.22794v1",
+            "published": "2026-12-14T17:51:40+00:00",
+            "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+            "updated": "2026-12-14T17:51:40+00:00",
+            "version_id": "2612.22794v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "个人偏好通过丰富的结构影响现实世界的决策，包括组成、优先级、权衡、上下文范围、优化和时间顺序。代表用户行事的自动化规划器必须尊重这些以自然语言表述的结构，但历史上它们一直是在正式框架内单独研究的，而现有的基准通常将偏好编码为角色或属性值约束，并作为一个整体进行评估。为了在一个单一的、长期的计划中联合研究这些结构，我们引入了 PreferTripPlan，这是结构化偏好推理的基准，在多日、多城市旅行中实例化。由于情况要求经常发生变化，我们将查询与长期用户配置文件配对，他们的偏好组件可能会故意偏离。这些共同实现了结构感知评估，诊断每个偏好组件的满意度。在 5 个法学硕士中，性能最佳的模型在测试集的直接规划下实现了 20.9% 的偏好合规计划，而使用验证者反馈为同一模型配备代理检索和修复循环，则将这一比例提高到 31.1%。性能因偏好结构和交互而异，并且模型表现出个人资料偏差和规格游戏，例如夸大的琐碎满足感，有时会明确地用语言表达这些捷径。 PreferTripPlan 提供了一个测试平台，用于推进偏好感知规划的结构和概况感知评估。",
+            "fallback_provider": "google_free",
+            "title_zh": "PreferTripPlan：与法学硕士进行偏好感知规划基准测试"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Can inference serve as the update rule of a training loop? We place a large language model (LLM) where an optimizer such as Adam normally sits: at every step it reads the evaluated weight vectors with their scalar losses and writes the complete next weight vector, and every valid proposal is executed, whether the loss falls or rises. The LLM sees no examples, labels, or gradients, and the adapted network runs forward passes only. Across three function-fitting targets, six initializations, and two history conditions, a 25-parameter ReLU network receives 1,400 updates in each of 36 trajectories, and the loss keeps falling throughout. The network is small by design, so that each decision can be checked against exact references. The returned loss steers the next step: when 200 recorded requests are sent once as recorded and once with the sign of the last loss change flipped, the LLM reverses its previous step in 67.0% of the replies shown a rise and in 7.5% of those shown a fall. Large drops come from streaks in which it keeps moving the same weights in the same direction with growing steps, and all 31 loss spikes above tenfold are repaired within three steps. A second controller from another model family, with one twentieth of the parameters, repeats the first 500 updates and every intervention: the descent, the repair of spikes, and the need for reasoning recur, and the flipped loss moves its replies in the same direction with a smaller effect (22.5% against 4.0%), while the growth of the steps appears only with the main controller. The strongest numerical optimizers reach lower loss on all three targets at far smaller cost; the loop runs without gradients or step sizes, with the prompt as its design choice, and leaves a readable record of every update.",
+            "authors": [
+              "Zihe Zhao",
+              "Yutao Yue"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.22787v1",
+            "published": "2026-12-14T17:50:21+00:00",
+            "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
+            "updated": "2026-12-14T17:50:21+00:00",
+            "version_id": "2612.22787v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "推理可以作为训练循环的更新规则吗？我们将一个大型语言模型（LLM）放置在像 Adam 这样的优化器通常所在的位置：在每一步，它都会读取评估的权重向量及其标量损失，并写入完整的下一个权重向量，并且执行每个有效的建议，无论损失下降还是上升。 LLM 没有看到任何示例、标签或梯度，并且适应的网络仅运行前向传递。在三个函数拟合目标、六个初始化和两个历史条件下，25 参数 ReLU 网络在 36 个轨迹中的每一个中接收 1,400 次更新，并且损失始终持续下降。该网络的设计规模很小，因此每个决策都可以根据准确的参考进行检查。返回的损失引导下一步：当按照记录发送一次 200 个记录请求并翻转最后一次损失变化的符号一次时，LLM 会反转其之前的步骤，其中 67.0% 的回复显示上升，7.5% 的回复显示下降。大的下降来自于条纹，在条纹中，它不断地在相同的方向上移动相同的重量，并且步长不断增加，并且所有 31 个超过 10 倍的损失尖峰都在三个步内修复。来自另一个模型系列的第二个控制器，具有二十分之一的参数，重复前 500 次更新和每次干预：下降、尖峰修复和推理需求重复出现，翻转损失将其回复向相同方向移动，影响较小（22.5% 对 4.0%），而步长的增长仅在主控制器中出现。最强大的数值优化器以更小的成本在所有三个目标上实现更低的损失；循环运行时没有梯度或步长，以提示作为其设计选择，并留下每次更新的可读记录。",
+            "fallback_provider": "google_free",
+            "title_zh": "LLM 推理作为学习规则：标量反馈的神经权重适应"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separating which capability to seek (target selection) from how to express the retrieval query (query rendering). We identify the Prerequisite Exposure-Selection Gap: when shown the inferred frontier of unmet prerequisites, LLMs given discretion select an on-frontier capability in at most 20% of decisions across the evaluated model families and reasoning-effort settings. Explicit instruction raises this rate to 77% in the main policy comparison. We formulate Execution-Grounded Capability Acquisition (EGCA), in which evolving execution dependencies determine which capability an agent seeks next. ToolDerive implements EGCA by reasoning backward from the goal when typed execution stalls, identifying an unmet input requirement and retrieving a tool that can supply it without a precompiled dependency graph. At fixed execution states and with identical query rendering, execution-derived targets recover more missing tools from reference routes than matched alternatives. In a prespecified intervention, shifting target selection from an LLM given prerequisite information to the dependency model raises PlanBench-XL task completion from 8.3% to 56.7%. In full-system evaluations with a 20-retrieval cap and the official scorer, ToolDerive solves 70.7% of tasks versus 17.3% for BRIA and 13.3% for MCP-Zero. On MCP-Atlas, it reaches 79.7% mean claim coverage versus 40.1% for BRIA and 54.7% for MCP-Zero.",
+            "authors": [
+              "Mohammad Asadolahi",
+              "Amirfarhad Farhadi",
+              "Azadeh Zamanifar",
+              "Touraj BaniRostam",
+              "Samira Talebi"
+            ],
+            "categories": [
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.22756v1",
+            "published": "2026-12-14T17:31:57+00:00",
+            "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+            "updated": "2026-12-14T17:31:57+00:00",
+            "version_id": "2612.22756v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_agent"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "LLM 代理发现大型目录中的工具，例如模型上下文协议 (MCP) 服务器和代理技能，其中执行所需的功能在语义上可能与任务描述相距甚远。我们将主动工具发现作为获取控制问题进行研究，将寻找哪种能力（目标选择）与如何表达检索查询（查询渲染）分开。我们确定了先决条件暴露-选择差距：当显示未满足先决条件的推断边界时，法学硕士给予酌处权，在评估的模型系列和推理努力设置中最多 20% 的决策中选择前沿能力。在主要政策比较中，明确指示将这一比例提高至 77%。我们制定了以执行为基础的能力获取（EGCA），其中不断变化的执行依赖性决定了代理下一步寻求哪种能力。 ToolDerive 通过在类型执行停止时从目标向后推理、识别未满足的输入要求并检索无需预编译依赖图即可提供该要求的工具来实现 EGCA。在固定的执行状态和相同的查询渲染下，执行派生的目标比匹配的替代方案从参考路径中恢复更多丢失的工具。在预先指定的干预中，将目标选择从给定先决条件信息的 LLM 转移到依赖性模型，可将 PlanBench-XL 任务完成率从 8.3% 提高到 56.7%。在具有 20 次检索上限和官方评分器的全系统评估中，ToolDerive 解决了 70.7% 的任务，而 BRIA 为 17.3%，MCP-Zero 为 13.3%。在 MCP-Atlas 上，平均索赔覆盖率达到 79.7%，而 BRIA 为 40.1%，MCP-Zero 为 54.7%。",
+            "fallback_provider": "google_free",
+            "title_zh": "LLM 代理的 ActiveTool 发现和检索：从相关性到执行"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream the KV cache. Existing low-bit KV-cache methods often apply rotations to keys or allocate precision heuristically for each key dimension, although key errors affect attention scores through the distribution of incoming queries and RoPE couples key dimensions in fixed two-dimensional pairs. We present DEFECT, a query-calibrated mixed-precision KV-cache compression system for efficient long-context LLM serving. DEFECT uses each pre-RoPE coordinate pair as the common unit for codebook learning, precision allocation, storage layout, and fused decoding. During offline calibration, it learns candidate two-dimensional codebooks for every RoPE pair and weights their reconstruction errors by query energy. A global allocation solver then assigns mixed precision across all heads under a configurable target key-cache budget. At runtime, DEFECT stores pair-major label bands and reconstructs keys inside a fused Triton attention decoder. At 2.13 bits per element (BPE) for the KV cache, DEFECT remains competitive with compressed baselines operating at 2.41--4.61 BPE on retrieval and reasoning tasks while reducing measured KV-cache storage by $7.33\\times$ relative to the BF16 cache. On a single NVIDIA A800, end-to-end measurements show up to $1.59\\times$ speedup at large batch sizes, while DEFECT supports longer contexts within the same memory budget. Overall, DEFECT offers a favorable rate--quality frontier for KV cache quantization.",
+            "authors": [
+              "Hongyu Su",
+              "Kun Quan",
+              "Shuai Zhang",
+              "Zuchao Li",
+              "Haojun Ai",
+              "Baoyuan Qi"
+            ],
+            "categories": [
+              "cs.CL",
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.22714v1",
+            "published": "2026-12-14T17:14:39+00:00",
+            "title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
+            "updated": "2026-12-14T17:14:39+00:00",
+            "version_id": "2612.22714v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_efficiency"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "长上下文 LLM 服务越来越受到存储和流式传输 KV 缓存所需的内存容量和带宽的限制。现有的低位 KV 缓存方法通常对键应用旋转或为每个键维度启发式分配精度，尽管键错误通过传入查询的分布影响注意力分数，并且 RoPE 将键维度耦合在固定的二维对中。我们推出 DEFECT，一种查询校准的混合精度 KV 缓存压缩系统，用于高效的长上下文 LLM 服务。 DEFECT使用每个预RoPE坐标对作为码本学习、精度分配、存储布局和融合解码的公共单元。在离线校准过程中，它会学习每个 RoPE 对的候选二维码本，并通过查询能量对其重建误差进行加权。然后，全局分配求解器在可配置的目标密钥缓存预算下为所有头分配混合精度。在运行时，DEFECT 存储主要标签带对并在融合的 Triton 注意力解码器内重建密钥。 KV 缓存的每个元素 (BPE) 为 2.13 位 (BPE)，在检索和推理任务中，DEFECT 与运行在 2.41--4.61 BPE 的压缩基线相比仍然具有竞争力，同时相对于 BF16 缓存将测量的 KV 缓存存储减少了 7.33 美元\\倍$。在单个 NVIDIA A800 上，端到端测量显示，在大批量大小下，速度提升高达 1.59 美元\\倍$，而 DEFECT 在相同内存预算内支持更长的上下文。总体而言，DEFECT 为 KV 缓存量化提供了有利的速率-质量边界。",
+            "fallback_provider": "google_free",
+            "title_zh": "缺陷：用于长上下文 LLM 服务的查询校准混合精度 KV 缓存压缩"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnect bandwidth is the bottleneck. To overcome this, existing offloading systems propose to reduce the KV cache loading traffic via lossy sparsity or quantization. However, this can significantly hurt token generation quality.\n  In this paper, we present Coda, an inference engine that co-designs self-speculative decoding with hierarchical KV caching, with the observation that self-speculative decoding with sparse attention can enable efficient, lossless offloading by keeping a small KV subset in GPU memory during drafting, and only loading the full KV cache from host memory once per verification pass. To best utilize the host-GPU interconnect link bandwidth with large KV cache transfers while keeping KV pages small for drafting accuracy, we design a log-structured KV cache that organizes GPU memory into large, page-aligned segments for coalesced DMA transfers. To eliminate bursty KV fetch traffic during verification, Coda develops a bandwidth-aware request scheduler that mixes drafting and verifying requests in the same forward pass with balanced GPU compute and KV fetch time. To hide KV fetch latency with minimal memory overhead, Coda further introduces layer-pipelined KV prefetching that overlaps KV fetches and computation at layer granularity. We implement Coda within vLLM and evaluate it across diverse LLMs and long-context workloads on both PCIe-attached H100 NVL GPUs and an NVLink-C2C-based GH200 Superchip. Coda improves the token generation throughput by 1.30$\\times$-2.79$\\times$ on H100 NVL and 2.16$\\times$-3.44$\\times$ on GH200 over vLLM, while outperforming the state-of-the-art lossless KV offloading system by 23%-48%.",
+            "authors": [
+              "Yikang Yue",
+              "Yuqi Xue",
+              "Chen Wang",
+              "Alaa Youssef",
+              "Jian Huang"
+            ],
+            "categories": [
+              "cs.LG",
+              "cs.DC"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.22688v1",
+            "published": "2026-12-14T16:59:20+00:00",
+            "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+            "updated": "2026-12-14T16:59:20+00:00",
+            "version_id": "2612.22688v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_architecture",
+            "llm_efficiency"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "由于 KV 缓存随着序列长度而增长，长上下文 LLM 推理会迅速耗尽 GPU 内存容量。虽然KV缓存卸载可以使用主机内存扩展GPU内存容量（即分层KV缓存），但主机-GPU互连带宽是瓶颈。为了克服这个问题，现有的卸载系统建议通过有损稀疏性或量化来减少 KV 缓存加载流量。然而，这可能会严重损害代币生成的质量。\n  在本文中，我们提出了 Coda，一种将自推测解码与分层 KV 缓存共同设计的推理引擎，观察到具有稀疏注意力的自推测解码可以通过在起草期间在 GPU 内存中保留一个小的 KV 子集，并且每次验证通过时仅从主机内存加载一次完整的 KV 缓存来实现高效、无损的卸载。为了通过大型 KV 缓存传输充分利用主机-GPU 互连链路带宽，同时保持 KV 页面较小以确保绘图准确性，我们设计了一个日志结构的 KV 缓存，它将 GPU 内存组织为大型、页面对齐的段，以进行合并 DMA 传输。为了消除验证过程中突发的 KV 获取流量，Coda 开发了一种带宽感知请求调度程序，该调度程序将同一前向传递中的起草和验证请求与平衡的 GPU 计算和 KV 获取时间混合在一起。为了以最小的内存开销隐藏 KV 获取延迟，Coda 进一步引入了层流水线 KV 预取，它与层粒度的 KV 获取和计算重叠。我们在 vLLM 中实现了 Coda，并在 PCIe 连接的 H100 NVL GPU 和基于 NVLink-C2C 的 GH200 Superchip 上跨不同的 LLM 和长上下文工作负载对其进行评估。与 vLLM 相比，Coda 将 H100 NVL 上的代币生成吞吐量提高了 1.30$\\times$-2.79$\\times$，将 GH200 上的代币生成吞吐量提高了 2.16$\\times$-3.44$\\times$，同时比最先进的无损 KV 卸载系统提高了 23%-48%。",
+            "fallback_provider": "google_free",
+            "title_zh": "Coda：通过无损 KV 缓存卸载实现高效的长上下文 LLM 服务"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation signals and corrupt RL training rewards, misdirecting self-improvement. We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejections can be verified by code execution and an LLM agent is tasked with outputting the exact set of unfair tests: tests that pass under one reference solution yet falsely reject other valid solutions with zero reward. Every unfair-test label is backed by a concrete valid solution that satisfies the prompt, codebase, and domain conventions yet fails the test, without relying on LLM-judge prompts or cross-model voting. Across 26 frontier LLMs paired with their agent harnesses, Claude Fable 5.2 (max) reaches 57.5% Pass@1 but costs $111 per audit (1.27M output tokens), followed by Claude Opus 5.5 (max), Gemini 4 Neon (xhigh), and Gemini 4 Carbon (high) at 45.0%, 45.0%, and 43.3% Pass@1 (60.0%, 52.5%, and 52.5% Pass@3), seven models at 23.3%--30.0%, and fifteen models at 10.8%--22.5% (vs. 15.0% for an always-empty baseline). These results show that even today's frontier coding LLMs are not yet reliable environment auditors, motivating explicit methods and training to audit benchmarks and training environments as RSI scales across domains.",
+            "authors": [
+              "Zhengyan Shi",
+              "Yixuan Su",
+              "Anqing Zheng",
+              "Billy Porter",
+              "Jeonghye Kim",
+              "Yao Lu",
+              "Hyunwoo Kim",
+              "Qiang Zhang",
+              "Xingdi Yuan"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.22670v1",
+            "published": "2026-12-14T16:49:03+00:00",
+            "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+            "updated": "2026-12-14T16:49:03+00:00",
+            "version_id": "2612.22670v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_agent"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "自动评估和强化学习 (RL) 奖励是递归自我改进 (RSI) 的主要驱动力，但由于大型语言模型 (LLM) 生成基准和 RL 环境的速度比人类验证它们的速度快，确保其正确性已成为关键瓶颈。如果不加以控制，有缺陷的环境会扭曲评估信号并破坏强化学习训练奖励，从而误导自我改进。我们引入 RSI-Audit 来衡量基准测试和培训环境的自主审核，策划 40 个长期软件工程环境，其中可以通过代码执行来验证评分者的拒绝，并且 LLM 代理的任务是输出一组精确的不公平测试：在一个参考解决方案下通过的​​测试，但错误地拒绝零奖励的其他有效解决方案。每个不公平测试标签都有一个具体的有效解决方案支持，该解决方案满足提示、代码库和领域约定，但未通过测试，而不依赖于 LLM 法官提示或跨模型投票。在 26 个与其代理工具配对的前沿 LLM 中，Claude Fable 5.2（最大）达到 57.5% Pass@1，但每次审核成本为 111 美元（127 万输出代币），其次是 Claude Opus 5.5（最大）、Gemini 4 Neon（xhigh）和 Gemini 4 Carbon（高），分别为 45.0%、45.0% 和 43.3% Pass@1（60.0%、52.5% 和 52.5% Pass@3），7 个模型为 23.3%--30.0%，15 个模型为 10.8%--22.5%（相对于始终为空的基线为 15.0%）。这些结果表明，即使是今天的前沿编码法学硕士也还不是可靠的环境审计师，随着 RSI 跨领域扩展，他们会激发明确的方法和培训来审计基准和培训环境。",
+            "fallback_provider": "google_free",
+            "title_zh": "RSI-Audit：衡量前沿代理在审计 RL 环境中的递归自我改进"
+          }
+        }
+      ],
+      "notification_hash": "967b6e443f33de480ac37969f4a517af357c1c99765d35e2f158fe641d6880fa",
+      "recovery_of": [],
+      "rendered": {
+        "2612.22670": "translation_archive_link_only",
+        "2612.22688": "rendered_inline_translation",
+        "2612.22714": "rendered_inline_translation",
+        "2612.22756": "rendered_inline_translation",
+        "2612.22787": "rendered_inline_translation",
+        "2612.22794": "rendered_inline_translation",
+        "2612.22806": "rendered_inline_translation",
+        "2612.22864": "rendered_inline_translation",
+        "2612.22939": "rendered_inline_translation",
+        "2612.22959": "rendered_inline_translation"
+      },
+      "run_id": "20261216T015608Z-c7f803d5",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "papers": {
