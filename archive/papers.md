@@ -13,7 +13,7 @@
 | 2026-12-16 | ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution | LLM 代理的 ActiveTool 发现和检索：从相关性到执行（谷歌备用翻译） | [arXiv 2612.22756v1](https://arxiv.org/abs/2612.22756v1) |
 | 2026-12-16 | DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving | 缺陷：用于长上下文 LLM 服务的查询校准混合精度 KV 缓存压缩（谷歌备用翻译） | [arXiv 2612.22714v1](https://arxiv.org/abs/2612.22714v1) |
 | 2026-12-16 | Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading | Coda：通过无损 KV 缓存卸载实现高效的长上下文 LLM 服务（谷歌备用翻译） | [arXiv 2612.22688v1](https://arxiv.org/abs/2612.22688v1) |
-| 2026-12-16 | RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement | 待翻译 | [arXiv 2612.22670v1](https://arxiv.org/abs/2612.22670v1) |
+| 2026-12-16 | RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement | RSI-Audit：衡量前沿代理在审计 RL 环境中的递归自我改进（谷歌备用翻译） | [arXiv 2612.22670v1](https://arxiv.org/abs/2612.22670v1) |
 | 2026-12-15 | ArcheOne-3D: Grounding Any 3D Object in the Wild | ArcheOne-3D：让任何 3D 物体在野外接地（谷歌备用翻译） | [arXiv 2612.19038v1](https://arxiv.org/abs/2612.19038v1) |
 | 2026-12-15 | HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering | HarnessKG：用于 LLM 上下文工程的不断发展的超图内存（谷歌备用翻译） | [arXiv 2612.19018v1](https://arxiv.org/abs/2612.19018v1) |
 | 2026-12-15 | LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models | LesionCompass：在文本提示的 3D 医学模型中探测位置理解（谷歌备用翻译） | [arXiv 2612.18862v1](https://arxiv.org/abs/2612.18862v1) |
