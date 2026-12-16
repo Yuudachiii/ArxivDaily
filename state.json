@@ -99341,11 +99341,14 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-16T01:56:08.914590+00:00",
-        "run_id": "20261216T015608Z-c7f803d5",
-        "stage": "translation"
+      "title_zh": "Coda：通过无损 KV 缓存卸载实现高效的长上下文 LLM 服务",
+      "translation": {
+        "abstract_zh": "由于 KV 缓存随着序列长度而增长，长上下文 LLM 推理会迅速耗尽 GPU 内存容量。虽然KV缓存卸载可以使用主机内存扩展GPU内存容量（即分层KV缓存），但主机-GPU互连带宽是瓶颈。为了克服这个问题，现有的卸载系统建议通过有损稀疏性或量化来减少 KV 缓存加载流量。然而，这可能会严重损害代币生成的质量。\n  在本文中，我们提出了 Coda，一种将自推测解码与分层 KV 缓存共同设计的推理引擎，观察到具有稀疏注意力的自推测解码可以通过在起草期间在 GPU 内存中保留一个小的 KV 子集，并且每次验证通过时仅从主机内存加载一次完整的 KV 缓存来实现高效、无损的卸载。为了通过大型 KV 缓存传输充分利用主机-GPU 互连链路带宽，同时保持 KV 页面较小以确保绘图准确性，我们设计了一个日志结构的 KV 缓存，它将 GPU 内存组织为大型、页面对齐的段，以进行合并 DMA 传输。为了消除验证过程中突发的 KV 获取流量，Coda 开发了一种带宽感知请求调度程序，该调度程序将同一前向传递中的起草和验证请求与平衡的 GPU 计算和 KV 获取时间混合在一起。为了以最小的内存开销隐藏 KV 获取延迟，Coda 进一步引入了层流水线 KV 预取，它与层粒度的 KV 获取和计算重叠。我们在 vLLM 中实现了 Coda，并在 PCIe 连接的 H100 NVL GPU 和基于 NVLink-C2C 的 GH200 Superchip 上跨不同的 LLM 和长上下文工作负载对其进行评估。与 vLLM 相比，Coda 将 H100 NVL 上的代币生成吞吐量提高了 1.30$\\times$-2.79$\\times$，将 GH200 上的代币生成吞吐量提高了 2.16$\\times$-3.44$\\times$，同时比最先进的无损 KV 卸载系统提高了 23%-48%。",
+        "fallback_provider": "google_free",
+        "title_zh": "Coda：通过无损 KV 缓存卸载实现高效的长上下文 LLM 服务"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.22688v1"
       ]
