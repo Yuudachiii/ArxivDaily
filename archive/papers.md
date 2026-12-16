@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-16 | AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots | 待翻译 | [arXiv 2612.22959v1](https://arxiv.org/abs/2612.22959v1) |
+| 2026-12-16 | The Metacognitive Anatomy of Multi-Turn Failures in LLMs | 待翻译 | [arXiv 2612.22939v1](https://arxiv.org/abs/2612.22939v1) |
+| 2026-12-16 | Interpretability (Propositional and Mechanistic) Needs Behavior | 待翻译 | [arXiv 2612.22864v1](https://arxiv.org/abs/2612.22864v1) |
+| 2026-12-16 | Operator Language Model: a world model of PDEs with the precision of numerical solvers | 待翻译 | [arXiv 2612.22806v1](https://arxiv.org/abs/2612.22806v1) |
+| 2026-12-16 | PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs | 待翻译 | [arXiv 2612.22794v1](https://arxiv.org/abs/2612.22794v1) |
+| 2026-12-16 | LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback | 待翻译 | [arXiv 2612.22787v1](https://arxiv.org/abs/2612.22787v1) |
+| 2026-12-16 | ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution | 待翻译 | [arXiv 2612.22756v1](https://arxiv.org/abs/2612.22756v1) |
+| 2026-12-16 | DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving | 待翻译 | [arXiv 2612.22714v1](https://arxiv.org/abs/2612.22714v1) |
+| 2026-12-16 | Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading | 待翻译 | [arXiv 2612.22688v1](https://arxiv.org/abs/2612.22688v1) |
+| 2026-12-16 | RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement | 待翻译 | [arXiv 2612.22670v1](https://arxiv.org/abs/2612.22670v1) |
 | 2026-12-15 | ArcheOne-3D: Grounding Any 3D Object in the Wild | ArcheOne-3D：让任何 3D 物体在野外接地（谷歌备用翻译） | [arXiv 2612.19038v1](https://arxiv.org/abs/2612.19038v1) |
 | 2026-12-15 | HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering | HarnessKG：用于 LLM 上下文工程的不断发展的超图内存（谷歌备用翻译） | [arXiv 2612.19018v1](https://arxiv.org/abs/2612.19018v1) |
 | 2026-12-15 | LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models | LesionCompass：在文本提示的 3D 医学模型中探测位置理解（谷歌备用翻译） | [arXiv 2612.18862v1](https://arxiv.org/abs/2612.18862v1) |
