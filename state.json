@@ -99377,7 +99377,9 @@
       ]
     },
     "2612.22794": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-16T01:56:08.914590+00:00",
@@ -99403,6 +99405,11 @@
         "llm_reasoning"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-16T01:56:08.914590+00:00",
+        "run_id": "20261216T015608Z-c7f803d5",
+        "stage": "selection"
+      },
       "versions": [
         "2612.22794v1"
       ]
