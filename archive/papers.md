@@ -8,7 +8,7 @@
 | 2026-12-16 | The Metacognitive Anatomy of Multi-Turn Failures in LLMs | 法学硕士多轮失败的元认知解剖（谷歌备用翻译） | [arXiv 2612.22939v1](https://arxiv.org/abs/2612.22939v1) |
 | 2026-12-16 | Interpretability (Propositional and Mechanistic) Needs Behavior | 可解释性（命题和机械）需要行为（谷歌备用翻译） | [arXiv 2612.22864v1](https://arxiv.org/abs/2612.22864v1) |
 | 2026-12-16 | Operator Language Model: a world model of PDEs with the precision of numerical solvers | 算子语言模型：具有数值求解器精度的偏微分方程世界模型（谷歌备用翻译） | [arXiv 2612.22806v1](https://arxiv.org/abs/2612.22806v1) |
-| 2026-12-16 | PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs | 待翻译 | [arXiv 2612.22794v1](https://arxiv.org/abs/2612.22794v1) |
+| 2026-12-16 | PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs | PreferTripPlan：与法学硕士进行偏好感知规划基准测试（谷歌备用翻译） | [arXiv 2612.22794v1](https://arxiv.org/abs/2612.22794v1) |
 | 2026-12-16 | LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback | 待翻译 | [arXiv 2612.22787v1](https://arxiv.org/abs/2612.22787v1) |
 | 2026-12-16 | ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution | 待翻译 | [arXiv 2612.22756v1](https://arxiv.org/abs/2612.22756v1) |
 | 2026-12-16 | DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving | 待翻译 | [arXiv 2612.22714v1](https://arxiv.org/abs/2612.22714v1) |
