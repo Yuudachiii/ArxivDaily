@@ -11,7 +11,7 @@
 | 2026-12-16 | PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs | PreferTripPlan：与法学硕士进行偏好感知规划基准测试（谷歌备用翻译） | [arXiv 2612.22794v1](https://arxiv.org/abs/2612.22794v1) |
 | 2026-12-16 | LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback | LLM 推理作为学习规则：标量反馈的神经权重适应（谷歌备用翻译） | [arXiv 2612.22787v1](https://arxiv.org/abs/2612.22787v1) |
 | 2026-12-16 | ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution | LLM 代理的 ActiveTool 发现和检索：从相关性到执行（谷歌备用翻译） | [arXiv 2612.22756v1](https://arxiv.org/abs/2612.22756v1) |
-| 2026-12-16 | DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving | 待翻译 | [arXiv 2612.22714v1](https://arxiv.org/abs/2612.22714v1) |
+| 2026-12-16 | DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving | 缺陷：用于长上下文 LLM 服务的查询校准混合精度 KV 缓存压缩（谷歌备用翻译） | [arXiv 2612.22714v1](https://arxiv.org/abs/2612.22714v1) |
 | 2026-12-16 | Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading | 待翻译 | [arXiv 2612.22688v1](https://arxiv.org/abs/2612.22688v1) |
 | 2026-12-16 | RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement | 待翻译 | [arXiv 2612.22670v1](https://arxiv.org/abs/2612.22670v1) |
 | 2026-12-15 | ArcheOne-3D: Grounding Any 3D Object in the Wild | ArcheOne-3D：让任何 3D 物体在野外接地（谷歌备用翻译） | [arXiv 2612.19038v1](https://arxiv.org/abs/2612.19038v1) |

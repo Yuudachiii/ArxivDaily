@@ -99407,11 +99407,14 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-16T01:56:08.914590+00:00",
-        "run_id": "20261216T015608Z-c7f803d5",
-        "stage": "translation"
+      "title_zh": "缺陷：用于长上下文 LLM 服务的查询校准混合精度 KV 缓存压缩",
+      "translation": {
+        "abstract_zh": "长上下文 LLM 服务越来越受到存储和流式传输 KV 缓存所需的内存容量和带宽的限制。现有的低位 KV 缓存方法通常对键应用旋转或为每个键维度启发式分配精度，尽管键错误通过传入查询的分布影响注意力分数，并且 RoPE 将键维度耦合在固定的二维对中。我们推出 DEFECT，一种查询校准的混合精度 KV 缓存压缩系统，用于高效的长上下文 LLM 服务。 DEFECT使用每个预RoPE坐标对作为码本学习、精度分配、存储布局和融合解码的公共单元。在离线校准过程中，它会学习每个 RoPE 对的候选二维码本，并通过查询能量对其重建误差进行加权。然后，全局分配求解器在可配置的目标密钥缓存预算下为所有头分配混合精度。在运行时，DEFECT 存储主要标签带对并在融合的 Triton 注意力解码器内重建密钥。 KV 缓存的每个元素 (BPE) 为 2.13 位 (BPE)，在检索和推理任务中，DEFECT 与运行在 2.41--4.61 BPE 的压缩基线相比仍然具有竞争力，同时相对于 BF16 缓存将测量的 KV 缓存存储减少了 7.33 美元\\倍$。在单个 NVIDIA A800 上，端到端测量显示，在大批量大小下，速度提升高达 1.59 美元\\倍$，而 DEFECT 在相同内存预算内支持更长的上下文。总体而言，DEFECT 为 KV 缓存量化提供了有利的速率-质量边界。",
+        "fallback_provider": "google_free",
+        "title_zh": "缺陷：用于长上下文 LLM 服务的查询校准混合精度 KV 缓存压缩"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.22714v1"
       ]
