@@ -102372,6 +102372,13 @@
         "start": "2026-12-09T01:56:08.914590+00:00",
         "uncovered": []
       }
+    },
+    {
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "coverage_complete": false,
+      "day": "2026-12-17",
+      "run_id": "20261217T015600Z-20785203",
+      "started_at": "2026-12-17T01:56:00.006824+00:00"
     }
   ],
   "schema_version": 1,
