@@ -16217,8 +16217,15 @@
       "content_hash": "f1636c85b9b44e0066b2cb5d47812f871ec421797a72319909101517edbd25f6",
       "created_at": "2026-12-18T01:56:05.586212+00:00",
       "day": "2026-12-18",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "76300793",
+        "status": "confirmed"
+      },
       "digest_id": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "empty": false,
+      "finished_at": "2026-12-18T01:59:46.809208+00:00",
       "items": [
         {
           "modules": [
@@ -16663,7 +16670,7 @@
       },
       "run_id": "20261218T015605Z-2281ffcc",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -101042,7 +101049,6 @@
       ]
     },
     "2612.27012": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -101070,7 +101076,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -101095,7 +101101,6 @@
         "updated": "2026-12-16T17:29:03+00:00",
         "version_id": "2612.27012v1"
       },
-      "pending_digest": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -101111,7 +101116,7 @@
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "学习者洞察追踪：预测未来工作的自然语言知识状态",
       "translation": {
         "abstract_zh": "总结学生的理解是几乎所有教育任务的核心，但可靠地自动化这一过程仍然是一个巨大的挑战。大型语言模型提供了一个新的机会：它们可以吸收丰富的学生作业记录并生成简洁的自然语言摘要，这些摘要可由教师解释并可跨系统转移。但有效地使用这些摘要需要一种原则性的方法来衡量其质量。我们引入了学习者洞察追踪 (LIT)，这是一个框架，用于生成简短的自然语言洞察，描述学生的理解内容以及他们在哪里遇到困难，并对其进行零样本评估。我们通过预测未来学生作业的能力来评估见解，使用对比预测来比较非结构化的未来作业，而不依赖于代码或数学推理的精确字符串匹配。我们最好的方法，即循环结构化生成，优于许多基线，并保留了完整学生历史的大部分预测信号，同时将表示大小减少了一个数量级以上。我们对 2,240 名学生的三门课程的九项作业进行了评估，其中包括一个可重复性的开源数据集。我们还在大型在线编程课程中部署了 LIT，为 5,449 名学生和 451 名志愿者教师提供见解。我们发布所有提示和代码。",
@@ -101125,7 +101130,6 @@
       ]
     },
     "2612.27039": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -101153,7 +101157,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -101179,7 +101183,6 @@
         "updated": "2026-12-16T17:44:31+00:00",
         "version_id": "2612.27039v1"
       },
-      "pending_digest": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -101197,7 +101200,7 @@
         "llm_architecture",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "ExpertFetch：LLM 中用于预测预取和确定性缓存的自主引擎",
       "translation": {
         "abstract_zh": "专家混合 (MoE) 模型通过稀疏专家激活减少推理计算，但加载专家权重仍然是性能瓶颈。小型专家足迹和可预测的路由创造了在执行之前将权重预取到片上缓存的机会。然而，现有的软件预取主要针对 CPU-GPU 传输，导致这一片上机会未得到充分利用。我们提出了 ExpertFetch，这是一个与 GPU L2 一起的自主缓存单元，可协调专家预测、预取和驻留管理。紧凑的神经预测器可以预测未来的专家选择，并通过近内存计算支持在线适应。预取控制器限制预取流量和执行推理内核的内存访问之间的干扰，而内核元数据确保专家权重保持驻留，直到内核完成并在完成后触发缓存空间回收。对真实 BurstGPT 工作负载的跟踪驱动模拟显示，平均首次令牌时间 (TTFT)、每个输出令牌时间 (TPOT) 和端到端 (E2E) 延迟分别减少了 29.4%、40.2% 和 37.5%。",
@@ -101211,7 +101214,6 @@
       ]
     },
     "2612.27067": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -101239,7 +101241,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -101273,7 +101275,6 @@
         "updated": "2026-12-16T17:54:57+00:00",
         "version_id": "2612.27067v1"
       },
-      "pending_digest": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -101289,7 +101290,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "MolmoWeb2：通过强化学习推进开放式视觉网络代理",
       "translation": {
         "abstract_zh": "Web 代理通过直接操作 Web 浏览器来自动化复杂的在线工作流程。当今最强大的代理是建立在封闭 API 背后的专有模型之上的，少数开放替代方案没有发布其训练程序的完整细节，使从业者无法清楚了解驱动性能的因素。为了解决这一差距，我们推出了 MolmoWeb2，这是一系列完全开放的视觉网络代理，具有 2B、4B、9B 和 27B 参数，位于尺寸和性能的 Pareto 前沿。 MolmoWeb2-27B 与 GPT-6.2 Astra 和 Fable 5.2 具有竞争力，在 Online-Mind2Web 上达到 75.3%，并在 long-horizo​​n Odysseys 基准上完美解决 46.0% 的任务，而 MolmoWeb2-2B 是最小的已发布 Web 代理，需要 8GB GPU 内存并在消费级硬件上运行。我们分析配方的每个阶段：训练数据、线束设计、监督微调 (SFT)、强化学习 (RL) 和安全性。实时网站上的强化学习带来了最大的收益。以单次调用 LLM 判断作为奖励的异步训练循环使得每个 RL 步骤比其构建的同步 OpenWebRL 循环快约 3 倍，并且 RL 修复了 SFT 模型的主要故障模式：重复循环下降了 3.7 倍，代理完成答案的频率更高（在 DeepShop 上为 64.7% 到 84.2%），同时需要更少的步骤。 RL 还带来了 SFT 所没有的行为：智能体回溯以从错误中恢复，并每一步推理 3-4 倍，将 WebTailBench2 上的 27B 模型从 32.7% 提升到 41.6%。安全性的添加成本低廉，并且对 RL 来说很强大：SFT 中的少量拒绝数据足以让 2B 模型拒绝 WebTailBench-Refusals 上 96.7% 的有害任务，而仅奖励任务成功的 RL 仅略微降低了这一比率。我们发布了最终模型、中间检查点、数据和代码，以及用于直接在浏览器中运行 MolmoWeb2 的 Chrome 扩展。",
@@ -101303,7 +101304,6 @@
       ]
     },
     "2612.27075": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -101331,7 +101331,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -101357,7 +101357,6 @@
         "updated": "2026-12-16T18:00:29+00:00",
         "version_id": "2612.27075v1"
       },
-      "pending_digest": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -101373,7 +101372,7 @@
       "rule_hits": [
         "llm_safety"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "我们一致了吗？",
       "translation": {
         "abstract_zh": "大型语言模型 (LLM) 是第一个能够生成开放式、类人语言的工件。越来越多的研究表明，它们的激活模式可以预测人类的神经反应。这些发现越来越多地被视为法学硕士和大脑计算相似的证据。这种推论被一些人称为 LLMorphism，这是一种启发式方法，其中流利的语言被视为思维的证据。在这里，我们将脑-法学硕士一致性研究的主张分为四个强度不断增加的级别，从线性预测到作为认知理论的法学硕士，并表明更强的主张基于较弱的方法论基础。报告的对齐可能会因各种混杂因素而被夸大，并且高度依赖于相似性度量的选择。此外，在有针对性的、受控的测试下，共享机制的主张往往会失败。最后，我们提出了在根据法学硕士的观察得出有关人类认知的结论之前，对齐研究必须满足的设计原则。",
@@ -101387,7 +101386,6 @@
       ]
     },
     "2612.27085": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -101415,7 +101413,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -101441,7 +101439,6 @@
         "updated": "2026-12-16T18:04:13+00:00",
         "version_id": "2612.27085v1"
       },
-      "pending_digest": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -101457,7 +101454,7 @@
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "语言模型会引用他们所说的话吗？来自越南引文问答基准 ViOMuRe 的证据",
       "translation": {
         "abstract_zh": "问答系统越来越多地引用他们阅读的段落，但很少有资源可以检查每个陈述是否得到其引用的句子的支持，而且越南语也不存在。据我们所知，我们推出了 ViOMuRe，这是针对多个文档进行基于引文的问答的第一个越南基准。它将每个可回答的问题与句子级的黄金证据配对，并包括两个无答案状态，模型应在其中弃权。 ViOMuRe 包含 6 个领域的 5,452 个 LLM 生成的项目。所有分数均根据人工审核的 188 个项目（来自 53 个问题簇的 121 个可回答项目、29 个仅干扰项目和 38 个无上下文项目）计算，其余项目形成用于开发和培训的银版本。我们的结果还表明，我们测试的法学硕士验证程序本身不足以解决此类问题，因为它错过了大多数需要跨段落推理的错误。通过评估 13 个模型，我们发现正确答案通常不会逐条引用其支持声明。探索性分析表明，对于最准确的模型来说，这主要是引用位置的问题，引用每个陈述的指令在很大程度上可以纠正这一点，而不太准确的模型的更多失败是不受支持或缺少引用。因此，引文分数取决于引文规则和提示，我们建议基准报告两者。数据、标签和代码将在文章被接受时发布。",
@@ -101471,7 +101468,6 @@
       ]
     },
     "2612.27096": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -101499,7 +101495,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -101527,7 +101523,6 @@
         "updated": "2026-12-16T18:10:16+00:00",
         "version_id": "2612.27096v1"
       },
-      "pending_digest": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -101543,7 +101538,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "Cyber​​Maze：为 AI 代理自动制作多主机 CTF 场景",
       "translation": {
         "abstract_zh": "单目标基准测试对基于 LLM 的渗透测试代理如何跨主机结合探索和利用提供了有限的见解。我们推出了 Cyber​​Maze，这是一个框架，可以自动将现有的易受攻击的环境转换为可重复使用的夺旗 (CTF) 挑战。它将它们组装成具有可配置拓扑和访问依赖性的多主机场景，并从代理及其环境收集执行跟踪。我们使用 Cyber​​Maze 和 DeepSeek V4.1 Flash 从 50 个易受攻击的环境中生成 CTF 挑战。然后，我们在每次改变一个因素的受控场景中使用相同的模型评估 OpenCode。代理编写脚本来自动重复遍历和利用，避免循环，并在路线被阻塞时回溯。诱饵主机会增加探索工作量，并且在可到达相应主机之前发现凭据可能会阻碍脚本化遍历。为了测试代理如何很好地结合这些功能，我们选择了它始终能够单独解决的四个目标，并将它们嵌入到异构迷宫中。我们添加侧分支以增加迷宫大小，同时保留原始访问依赖性。标志检索从单独运行的 12 次中的 12 次下降到 10 主机迷宫中的 12 次运行中的 10 次和 30 主机迷宫中的 12 次运行中的 4 次。跨迷宫大小，执行跟踪显示代理在 20 次失败的 CTF 迷宫运行中的 13 次中到达了标记主机。因此，隔离的成功可能夸大了代理跨主机恢复标志的可靠性。",
@@ -101557,7 +101552,6 @@
       ]
     },
     "2612.27098": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -101585,7 +101579,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -101629,7 +101623,6 @@
         "updated": "2026-12-16T18:10:35+00:00",
         "version_id": "2612.27098v1"
       },
-      "pending_digest": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -101649,7 +101642,7 @@
         "llm_architecture",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "Skydive Duo：桥接，不要吞咽——用于 Frozen-LM 多模态和全双工语音的可微分潜在安全带",
       "translation": {
         "abstract_zh": "桥接方式很重要。它决定了大型语言模型 (LLM) 如何感知、推理和作用于连续的感官流，而不牺牲训练后的智能。然而，流行的设计要么迫使法学硕士通过强力对齐吞下原始令牌，这会降低推理能力，要么通过离散文本控制来链接冻结模型，这些文本控制会剥离副语言线索，切断梯度，并强制逐轮等待。观察到冻结的线性层反向传播精确的输入激活梯度，同时并发听和说在不同的因果历史中共享一个语言声学先验，我们引入了 Skydive Duo，一种可微的潜在工具。 Skydive Duo 通过逐层低秩加法投影将 100% 冻结的 LLM 与轻量级语音塔结合起来，并在四个状态隔离的锁步流上重复使用单个冻结的 LLM 和共享语音塔，这些流经过非破坏性静默门控的自然双轨对话训练。在冻结的 27B 和 313B 专家混合 (MoE) 主干中，它更新了不到 1% 的参数，文本路径漂移为零，实现 4.30 倍实时统一语音理解和合成，而全双工权重对称性将可训练参数减少了 44.7%，并提供 160 毫秒的第一声响应。即使在文本中继失败的聆听流文本发射关闭的情况下，潜在线束也会回答看不见的口头查询，桥接冻结的语音专家以超越 130B 整体 Chimera-130B，并将冻结的 Wan2.1 视频扩散与冻结的 pi0.5 策略结合起来（LIBERO 误差降低 15.0%），这表明当可微分的潜在线束可以生长并桥接冻结锚点周围的专业器官时，基础模型不需要吞并所有模态。",
@@ -101663,7 +101656,6 @@
       ]
     },
     "2612.27110": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -101691,7 +101683,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -101717,7 +101709,6 @@
         "updated": "2026-12-16T18:16:10+00:00",
         "version_id": "2612.27110v1"
       },
-      "pending_digest": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -101733,7 +101724,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "NIFTSy：将私有表格综合与上下文感知语言模型生成的 Tex 相结合",
       "translation": {
         "abstract_zh": "将结构化列（数字和分类）与自由文本列（长度不受限制的文本）合成表格数据集在保真度、隐私以及计算和货币成本方面提出了挑战。隐私风险通常会限制此类数据的共享或分析。现有的基于大语言模型 (LLM) 的方法无法解决这些风险，在训练或推理过程中会暴露敏感记录，而且本身对于结构化数据生成来说并不是最佳选择。我们引入了 Neighborhood-Informed Free-text Tabular Synthesis (NIFTSy)，这是一种隐私意识强、免训练的模块化框架，它将结构化合成与自由文本生成分开。差分私有非参数高斯联结函数独立生成结构化列，而法学硕士模块使用检索到的示例合成自由文本，这些示例充当少量上下文、整形长度、词汇、风格和内容，无需对每个数据集进行微调或访问敏感记录。 NIFTSy 支持使用本地或托管的 LLM 生成多种自由文本列类型。在九个数据集中，NIFTSy 通常比评估的微调 LLM 基线实现更高的结构化保真度。检索到的示例在分布和与结构化属性的一致性方面优于随机示例和无示例。我们的评估揭示了法学硕士法官之间指标之间的权衡和巨大差异，强调需要补充措施和多个法官来评估合成数据质量。",
@@ -101747,7 +101738,6 @@
       ]
     },
     "2612.27167": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -101775,7 +101765,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -101804,7 +101794,6 @@
         "updated": "2026-12-16T18:43:22+00:00",
         "version_id": "2612.27167v1"
       },
-      "pending_digest": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -101820,7 +101809,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "对象方表示工程：社会表示及其在大型语言模型中的功能",
       "translation": {
         "abstract_zh": "大型语言模型越来越多地与人类和其他人工智能主体交互，引发了对多主体安全性的担忧。然而，人们对他们在内部如何代表其社会同伴以及这些代表如何塑造他们的行为知之甚少。我们研究社会表征：模型对其他实体的内部社会印象。我们引入了对象方表示工程（ORepE），它提取激活空间中的线性方向，对模型如何感知给定对象进行编码。使用 ORepE，我们在三个开放模型（多达 70B 个参数）中恢复了 170 个特征的社会表征，例如乐于助人和能力。这些表征与人类对特定角色的印象相匹配，并共享由效价和支配性主导的类人结构。它们也是实体绑定的：对一个实体的干预会改变模型感知该实体的方式，同时使共存的其他实体基本上不受影响。我们的主要发现是这些表征因果性地塑造了行为。引导他们改变模型向谁寻求帮助，使法学硕士审计师的代码审查产生偏见，并可以维持或打破战略游戏中的默契共谋。因此，法学硕士保持了结构化的、可操纵的社会表征，对多主体安全具有直接影响。我们展示了 ORepE 作为人工智能透明度的新杠杆的潜力。",
@@ -101834,7 +101823,6 @@
       ]
     },
     "2612.27206": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -101862,7 +101850,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -101890,7 +101878,6 @@
         "updated": "2026-12-16T18:55:19+00:00",
         "version_id": "2612.27206v1"
       },
-      "pending_digest": "20261218T015605Z-2281ffcc-f1636c85b9b4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -101906,7 +101893,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "LidarCity：程序生成的世界中的 LiDAR 模拟",
       "translation": {
         "abstract_zh": "我们提出了 LidarCity，这是一种新的 LiDAR 生成方法，它利用前沿法学硕士来自动构建程序模拟器。现有的 LiDAR 生成方法通常依赖于端到端生成模型，这需要大量的训练预算、广泛的调整，并且故障模式不明确。相比之下，LidarCity 使用 LLM 代理来调整程序生成器，然后生成新场景，而无需任何进一步的 LLM 推理。我们的方法模仿人类构建模拟器的方式：(1) 将真实驾驶序列重建为 3D 场景，(2) 从这些重建中提取高质量资产，以及 (3) 针对每个区域自动调整程序生成器。为了生成 LiDAR 扫描，我们使用经过调整的程序模型生成静态场景，插入动画动态资源，并执行光线投射。我们在 KITTI-360 和 Waymo Open 数据集上验证了我们的结果，并证明我们的方法取得了有竞争力的结果，同时推理时间显着加快，并且使用的训练数据不到 4%。我们的源代码和视频可视化可在 https://zyrianov.org/lidarcity 获取。",
