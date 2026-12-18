@@ -100697,11 +100697,14 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-18T01:56:05.586212+00:00",
-        "run_id": "20261218T015605Z-2281ffcc",
-        "stage": "translation"
+      "title_zh": "ExpertFetch：LLM 中用于预测预取和确定性缓存的自主引擎",
+      "translation": {
+        "abstract_zh": "专家混合 (MoE) 模型通过稀疏专家激活减少推理计算，但加载专家权重仍然是性能瓶颈。小型专家足迹和可预测的路由创造了在执行之前将权重预取到片上缓存的机会。然而，现有的软件预取主要针对 CPU-GPU 传输，导致这一片上机会未得到充分利用。我们提出了 ExpertFetch，这是一个与 GPU L2 一起的自主缓存单元，可协调专家预测、预取和驻留管理。紧凑的神经预测器可以预测未来的专家选择，并通过近内存计算支持在线适应。预取控制器限制预取流量和执行推理内核的内存访问之间的干扰，而内核元数据确保专家权重保持驻留，直到内核完成并在完成后触发缓存空间回收。对真实 BurstGPT 工作负载的跟踪驱动模拟显示，平均首次令牌时间 (TTFT)、每个输出令牌时间 (TPOT) 和端到端 (E2E) 延迟分别减少了 29.4%、40.2% 和 37.5%。",
+        "fallback_provider": "google_free",
+        "title_zh": "ExpertFetch：LLM 中用于预测预取和确定性缓存的自主引擎"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.27039v1"
       ]
