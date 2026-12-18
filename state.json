@@ -101044,7 +101044,8 @@
     },
     "2612.27110": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
       "decision": {
@@ -101100,6 +101101,11 @@
         "llm_training"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-18T01:56:05.586212+00:00",
+        "run_id": "20261218T015605Z-2281ffcc",
+        "stage": "translation"
+      },
       "versions": [
         "2612.27110v1"
       ]
