@@ -101101,11 +101101,14 @@
         "llm_training"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-18T01:56:05.586212+00:00",
-        "run_id": "20261218T015605Z-2281ffcc",
-        "stage": "translation"
+      "title_zh": "NIFTSy：将私有表格综合与上下文感知语言模型生成的 Tex 相结合",
+      "translation": {
+        "abstract_zh": "将结构化列（数字和分类）与自由文本列（长度不受限制的文本）合成表格数据集在保真度、隐私以及计算和货币成本方面提出了挑战。隐私风险通常会限制此类数据的共享或分析。现有的基于大语言模型 (LLM) 的方法无法解决这些风险，在训练或推理过程中会暴露敏感记录，而且本身对于结构化数据生成来说并不是最佳选择。我们引入了 Neighborhood-Informed Free-text Tabular Synthesis (NIFTSy)，这是一种隐私意识强、免训练的模块化框架，它将结构化合成与自由文本生成分开。差分私有非参数高斯联结函数独立生成结构化列，而法学硕士模块使用检索到的示例合成自由文本，这些示例充当少量上下文、整形长度、词汇、风格和内容，无需对每个数据集进行微调或访问敏感记录。 NIFTSy 支持使用本地或托管的 LLM 生成多种自由文本列类型。在九个数据集中，NIFTSy 通常比评估的微调 LLM 基线实现更高的结构化保真度。检索到的示例在分布和与结构化属性的一致性方面优于随机示例和无示例。我们的评估揭示了法学硕士法官之间指标之间的权衡和巨大差异，强调需要补充措施和多个法官来评估合成数据质量。",
+        "fallback_provider": "google_free",
+        "title_zh": "NIFTSy：将私有表格综合与上下文感知语言模型生成的 Tex 相结合"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.27110v1"
       ]
