@@ -167,7 +167,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:42:00.481953+00:00",
-    "last_complete_end": "2026-12-16T01:56:08.914590+00:00"
+    "last_complete_end": "2026-12-18T01:56:05.586212+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -1002,6 +1002,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-18": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -100554,6 +100563,351 @@
       "versions": [
         "2612.22959v1"
       ]
+    },
+    "2612.27012": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "paper": {
+        "abstract": "Summarizing what a student understands is at the heart of nearly every task in education, yet reliably automating this process has remained a grand challenge. Large language models offer a new opportunity: they can ingest rich records of student work and produce concise natural-language summaries that are interpretable by teachers and transferable across systems. But using these summaries effectively requires a principled way to measure their quality. We introduce Learner Insight Tracing (LIT), a framework for generating short natural-language insights that describe what a student understands and where they are struggling, and for evaluating them zero-shot. We evaluate insights by their ability to predict future student work, using contrastive prediction to compare unstructured future work without relying on exact string matching over code or mathematical reasoning. Our best method, recurrent structured generation, outperforms many baselines and preserves much of the predictive signal of the full student history while reducing representation size by more than an order of magnitude. We evaluate across 2,240 students on nine assignments spanning three courses, including one open-source dataset for reproducibility. We also deploy LIT in a large online programming course, surfacing insights for 5,449 students to 451 volunteer teachers. We release all prompts and code.",
+        "authors": [
+          "Juliette Woodrow",
+          "Zikun Zhu",
+          "Chris Piech"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.27012v1",
+        "published": "2026-12-16T17:29:03+00:00",
+        "title": "Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work",
+        "updated": "2026-12-16T17:29:03+00:00",
+        "version_id": "2612.27012v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.27012v1"
+      ]
+    },
+    "2612.27039": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "paper": {
+        "abstract": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution. Yet existing software prefetching primarily targets CPU-GPU transfers, leaving this on-chip opportunity under-exploited. We propose ExpertFetch, an autonomous caching unit alongside GPU L2 that coordinates expert prediction, prefetching, and residency management. A compact neural predictor anticipates future expert selections and supports online adaptation through near-memory computation. A prefetch controller limits interference between prefetch traffic and memory accesses from executing inference kernels, while kernel metadata ensures that expert weights remain resident until the kernels finish and triggers cache-space reclamation upon completion. Trace-driven simulations of real BurstGPT workloads show reductions in mean time-to-first-token (TTFT), time-per-output-token (TPOT), and end-to-end (E2E) latency of 29.4%, 40.2%, and 37.5%, respectively.",
+        "authors": [
+          "Abhishek Tyagi",
+          "Bharadwaj Veeravalli",
+          "Xuanyao Fong"
+        ],
+        "categories": [
+          "cs.AR",
+          "cs.LG",
+          "cs.PF"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.27039v1",
+        "published": "2026-12-16T17:44:31+00:00",
+        "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+        "updated": "2026-12-16T17:44:31+00:00",
+        "version_id": "2612.27039v1"
+      },
+      "rule_hits": [
+        "llm_architecture",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.27039v1"
+      ]
+    },
+    "2612.27067": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "paper": {
+        "abstract": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address this gap, we present MolmoWeb2, a family of fully open visual web agents at 2B, 4B, 9B, and 27B parameters that sits on the Pareto frontier of size and performance. MolmoWeb2-27B is competitive with GPT-6.2 Astra and Fable 5.2, reaching 75.3% on Online-Mind2Web and perfectly solving 46.0% of tasks on the long-horizon Odysseys benchmark, while MolmoWeb2-2B, the smallest released web agent, needs 8GB of GPU memory and runs on consumer hardware. We analyze every stage of the recipe: training data, harness design, supervised fine-tuning (SFT), reinforcement learning (RL), and safety. RL on live websites drives the largest gains. An asynchronous training loop with a single-call LLM judge as reward makes each RL step about 3x faster than the synchronous OpenWebRL loop it builds on, and RL fixes the main failure modes of the SFT model: repetition loops drop by up to 3.7x, and the agent finishes with an answer far more often (64.7% to 84.2% on DeepShop) while requiring fewer steps. RL also brings out behaviors SFT does not: the agent backtracks to recover from mistakes and reasons 3-4x more per step, lifting the 27B model from 32.7% to 41.6% on WebTailBench2. Safety is cheap to add and robust to RL: a small amount of refusal data in SFT is enough for the 2B model to refuse 96.7% of harmful tasks on WebTailBench-Refusals, and RL, which rewards task success alone, lowers this rate only slightly. We release the final models, intermediate checkpoints, data, and code, along with a Chrome extension for running MolmoWeb2 directly in the browser.",
+        "authors": [
+          "Peter Sushko",
+          "Guang Yang",
+          "Mingqian Zheng",
+          "Shakti Senthil",
+          "Zixian Ma",
+          "Harsh Trivedi",
+          "Taylor Blanton",
+          "Taira Anderson",
+          "Ranjay Krishna",
+          "Noah A. Smith",
+          "Ashish Sabharwal",
+          "Pradeep Dasigi"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.27067v1",
+        "published": "2026-12-16T17:54:57+00:00",
+        "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+        "updated": "2026-12-16T17:54:57+00:00",
+        "version_id": "2612.27067v1"
+      },
+      "rule_hits": [
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.27067v1"
+      ]
+    },
+    "2612.27075": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "paper": {
+        "abstract": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brains compute similarly. This inference is called LLMorphism by some, a heuristic in which fluent language is treated as evidence of a mind. Here, we categorize the claims made by brain-LLM alignment studies into four levels of increasing strength, ranging from linear predictivity to LLMs as theories of cognition, and show that the stronger claims rest on weak methodological grounds. Reported alignment can be inflated by various confounds and is highly dependent on the choice of similarity measure. In addition, claims of a shared mechanism tend to fail under targeted, controlled testing. Finally, we present design principles that alignment studies must meet before drawing conclusions about human cognition based on observations from LLMs.",
+        "authors": [
+          "Shiyun Dong",
+          "Minh Vu Pham",
+          "Jie Mei"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "q-bio.NC"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.27075v1",
+        "published": "2026-12-16T18:00:29+00:00",
+        "title": "Are we aligned yet?",
+        "updated": "2026-12-16T18:00:29+00:00",
+        "version_id": "2612.27075v1"
+      },
+      "rule_hits": [
+        "llm_safety"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.27075v1"
+      ]
+    },
+    "2612.27085": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "paper": {
+        "abstract": "Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the best of our knowledge the first Vietnamese benchmark for citation-grounded question answering over multiple documents. It pairs every answerable question with sentence-level gold evidence and includes two no-answer regimes, in which the model should abstain. ViOMuRe contains 5,452 LLM-generated items in six domains. All scores are computed on a human-audited gold set of 188 items (121 answerable items from 53 question clusters, 29 distractor-only and 38 no-context items), and the remaining items form a silver release for development and training. Our results also suggest that the LLM verifier we tested is not sufficient on its own for such items, because it missed most errors that require reasoning across passages. Evaluating 13 models, we find that correct answers often do not cite their support statement by statement. Exploratory analyses suggest that, for the most accurate models, this is mainly a matter of where citations are placed, which an instruction to cite every statement largely corrects, whereas more of the failures of less accurate models are unsupported or missing citations. Citation scores therefore depend on both the citation rule and the prompt, and we recommend that benchmarks report both. The data, labels and code will be released when the article is accepted.",
+        "authors": [
+          "Dai Ba Nguyen",
+          "Tin Van Huynh",
+          "Kiet Van Nguyen",
+          "Ngan Luu-Thuy Nguyen"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.27085v1",
+        "published": "2026-12-16T18:04:13+00:00",
+        "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+        "updated": "2026-12-16T18:04:13+00:00",
+        "version_id": "2612.27085v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.27085v1"
+      ]
+    },
+    "2612.27096": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "paper": {
+        "abstract": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval falls from 12 of 12 runs in isolation to 10 of 12 in 10-host mazes and 4 of 12 in 30-host mazes. Across maze sizes, execution traces show that the agent reaches the flag host in 13 of the 20 failed CTF-maze runs. Success in isolation can therefore overstate how reliably an agent recovers flags across hosts.",
+        "authors": [
+          "Giovanni Dettori",
+          "Matteo Boffa",
+          "Danilo Giordano",
+          "Marco Mellia",
+          "Than Bui Minh",
+          "Dario Rossi"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CR"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.27096v1",
+        "published": "2026-12-16T18:10:16+00:00",
+        "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+        "updated": "2026-12-16T18:10:16+00:00",
+        "version_id": "2612.27096v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.27096v1"
+      ]
+    },
+    "2612.27098": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "paper": {
+        "abstract": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent harness. Skydive Duo couples a 100% frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, the latent harness answers unseen spoken queries, bridges frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when a differentiable latent harness can grow and bridge specialist organs around frozen anchors.",
+        "authors": [
+          "Qize Yu",
+          "Ziteng Cui",
+          "Yue Chen",
+          "Alex You",
+          "Haojun Zhang",
+          "Duyu Chen",
+          "Jiarui Lu",
+          "Yan Qin",
+          "Wenxuan Song",
+          "Minghua He",
+          "Zetian Song",
+          "Yuran Wang",
+          "Jade Yang",
+          "Bowen Ping",
+          "Zeyu Zhu",
+          "Xianming Liu",
+          "Haoang Li",
+          "Xiaofan Li",
+          "Ping Luo",
+          "Zijian Wang",
+          "Yi Zou",
+          "Shuchang Zhou"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.27098v1",
+        "published": "2026-12-16T18:10:35+00:00",
+        "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+        "updated": "2026-12-16T18:10:35+00:00",
+        "version_id": "2612.27098v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_architecture",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.27098v1"
+      ]
+    },
+    "2612.27110": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "paper": {
+        "abstract": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-based approaches do not resolve these risks, exposing sensitive records during training or inference, and are themselves suboptimal for structured-data generation. We introduce Neighborhood-Informed Free-text Tabular Synthesis (NIFTSy), a privacy-aware, training-free, modular framework that separates structured synthesis from free-text generation. A differentially private non-parametric Gaussian copula generates structured columns independently, while an LLM module synthesizes free text using retrieved examples that serve as few-shot context, shaping length, vocabulary, style, and content without fine-tuning on each data set or accessing sensitive records. NIFTSy supports the generation of diverse free-text column types with the use of local or hosted LLMs. Across nine data sets, NIFTSy generally achieves higher structured fidelity than the evaluated fine-tuned LLM baseline. Retrieved examples outperform random and no examples in distribution and consistency with the structured attributes. Our evaluation reveals trade-offs across metrics and substantial variation among LLM judges, highlighting the need for complementary measures and multiple judges to assess synthetic-data quality.",
+        "authors": [
+          "Gabriel D{í}az Ramos",
+          "Debshila Basu Mallick",
+          "Lorenzo Luzi",
+          "Richard G. Baraniuk"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.27110v1",
+        "published": "2026-12-16T18:16:10+00:00",
+        "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+        "updated": "2026-12-16T18:16:10+00:00",
+        "version_id": "2612.27110v1"
+      },
+      "rule_hits": [
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.27110v1"
+      ]
+    },
+    "2612.27167": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "paper": {
+        "abstract": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social representations, with direct implications for multi-agent safety. We illustrate the potential of ORepE as a general new lever for AI transparency.",
+        "authors": [
+          "Jiaxing Wu",
+          "Wenqi Zhang",
+          "Yucheng Wang",
+          "Rui Lin",
+          "Guancheng Zhou",
+          "Junping Zhang",
+          "Min Zhang",
+          "Xipeng Qiu"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.27167v1",
+        "published": "2026-12-16T18:43:22+00:00",
+        "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+        "updated": "2026-12-16T18:43:22+00:00",
+        "version_id": "2612.27167v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.27167v1"
+      ]
+    },
+    "2612.27206": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "paper": {
+        "abstract": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then creates new scenes without any further LLM inference. Our approach mimics how humans build simulators: (1) real driving sequences are reconstructed as 3D scenes, (2) high-quality assets are extracted from these reconstructions, and (3) the procedural generator is automatically tuned for each region. To produce a LiDAR scan, we generate a static scene with the tuned procedural model, insert animated dynamic assets, and perform raycasting. We validate our results on the KITTI-360 and Waymo Open datasets and demonstrate that our approach achieves competitive results while being significantly faster at inference time and using less than 4% of the training data. Our source code and video visualizations are available at https://zyrianov.org/lidarcity.",
+        "authors": [
+          "Anastasiia Lelekova",
+          "Alexandra Ovsyannikova",
+          "Anastasiia Leskova",
+          "Daniil Baryshev",
+          "Maksim Petukhov",
+          "Boris Kovalenko",
+          "Vlas Zyrianov"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.27206v1",
+        "published": "2026-12-16T18:55:19+00:00",
+        "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+        "updated": "2026-12-16T18:55:19+00:00",
+        "version_id": "2612.27206v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.27206v1"
+      ]
     }
   },
   "runs": [
@@ -102468,10 +102822,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-18",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261218T015605Z-2281ffcc",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-18T01:56:00+00:00",
+          "seen": 59,
+          "start": "2026-12-11T01:56:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-12-18T01:56:05.586212+00:00",
       "window": {
         "end": "2026-12-18T01:56:05.586212+00:00",

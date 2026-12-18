@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-18 | LidarCity: LiDAR Simulation in a Procedurally Generated World | 待翻译 | [arXiv 2612.27206v1](https://arxiv.org/abs/2612.27206v1) |
+| 2026-12-18 | Object-side Representation Engineering: Social Representations and their Function in Large Language Models | 待翻译 | [arXiv 2612.27167v1](https://arxiv.org/abs/2612.27167v1) |
+| 2026-12-18 | NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex | 待翻译 | [arXiv 2612.27110v1](https://arxiv.org/abs/2612.27110v1) |
+| 2026-12-18 | Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech | 待翻译 | [arXiv 2612.27098v1](https://arxiv.org/abs/2612.27098v1) |
+| 2026-12-18 | CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents | 待翻译 | [arXiv 2612.27096v1](https://arxiv.org/abs/2612.27096v1) |
+| 2026-12-18 | Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering | 待翻译 | [arXiv 2612.27085v1](https://arxiv.org/abs/2612.27085v1) |
+| 2026-12-18 | Are we aligned yet? | 待翻译 | [arXiv 2612.27075v1](https://arxiv.org/abs/2612.27075v1) |
+| 2026-12-18 | MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning | 待翻译 | [arXiv 2612.27067v1](https://arxiv.org/abs/2612.27067v1) |
+| 2026-12-18 | ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs | 待翻译 | [arXiv 2612.27039v1](https://arxiv.org/abs/2612.27039v1) |
+| 2026-12-18 | Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work | 待翻译 | [arXiv 2612.27012v1](https://arxiv.org/abs/2612.27012v1) |
 | 2026-12-16 | AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots | AtomHarness：高效代理机器人的原子级利用（谷歌备用翻译） | [arXiv 2612.22959v1](https://arxiv.org/abs/2612.22959v1) |
 | 2026-12-16 | The Metacognitive Anatomy of Multi-Turn Failures in LLMs | 法学硕士多轮失败的元认知解剖（谷歌备用翻译） | [arXiv 2612.22939v1](https://arxiv.org/abs/2612.22939v1) |
 | 2026-12-16 | Interpretability (Propositional and Mechanistic) Needs Behavior | 可解释性（命题和机械）需要行为（谷歌备用翻译） | [arXiv 2612.22864v1](https://arxiv.org/abs/2612.22864v1) |
