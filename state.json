@@ -101230,11 +101230,14 @@
         "llm_agent"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-18T01:56:05.586212+00:00",
-        "run_id": "20261218T015605Z-2281ffcc",
-        "stage": "translation"
+      "title_zh": "LidarCity：程序生成的世界中的 LiDAR 模拟",
+      "translation": {
+        "abstract_zh": "我们提出了 LidarCity，这是一种新的 LiDAR 生成方法，它利用前沿法学硕士来自动构建程序模拟器。现有的 LiDAR 生成方法通常依赖于端到端生成模型，这需要大量的训练预算、广泛的调整，并且故障模式不明确。相比之下，LidarCity 使用 LLM 代理来调整程序生成器，然后生成新场景，而无需任何进一步的 LLM 推理。我们的方法模仿人类构建模拟器的方式：(1) 将真实驾驶序列重建为 3D 场景，(2) 从这些重建中提取高质量资产，以及 (3) 针对每个区域自动调整程序生成器。为了生成 LiDAR 扫描，我们使用经过调整的程序模型生成静态场景，插入动画动态资源，并执行光线投射。我们在 KITTI-360 和 Waymo Open 数据集上验证了我们的结果，并证明我们的方法取得了有竞争力的结果，同时推理时间显着加快，并且使用的训练数据不到 4%。我们的源代码和视频可视化可在 https://zyrianov.org/lidarcity 获取。",
+        "fallback_provider": "google_free",
+        "title_zh": "LidarCity：程序生成的世界中的 LiDAR 模拟"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.27206v1"
       ]

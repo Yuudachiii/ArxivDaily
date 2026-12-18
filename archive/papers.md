@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-18 | LidarCity: LiDAR Simulation in a Procedurally Generated World | 待翻译 | [arXiv 2612.27206v1](https://arxiv.org/abs/2612.27206v1) |
+| 2026-12-18 | LidarCity: LiDAR Simulation in a Procedurally Generated World | LidarCity：程序生成的世界中的 LiDAR 模拟（谷歌备用翻译） | [arXiv 2612.27206v1](https://arxiv.org/abs/2612.27206v1) |
 | 2026-12-18 | Object-side Representation Engineering: Social Representations and their Function in Large Language Models | 待翻译 | [arXiv 2612.27167v1](https://arxiv.org/abs/2612.27167v1) |
 | 2026-12-18 | NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex | 待翻译 | [arXiv 2612.27110v1](https://arxiv.org/abs/2612.27110v1) |
 | 2026-12-18 | Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech | 待翻译 | [arXiv 2612.27098v1](https://arxiv.org/abs/2612.27098v1) |
