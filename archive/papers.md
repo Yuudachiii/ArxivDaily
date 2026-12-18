@@ -13,7 +13,7 @@
 | 2026-12-18 | Are we aligned yet? | 我们一致了吗？（谷歌备用翻译） | [arXiv 2612.27075v1](https://arxiv.org/abs/2612.27075v1) |
 | 2026-12-18 | MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning | MolmoWeb2：通过强化学习推进开放式视觉网络代理（谷歌备用翻译） | [arXiv 2612.27067v1](https://arxiv.org/abs/2612.27067v1) |
 | 2026-12-18 | ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs | ExpertFetch：LLM 中用于预测预取和确定性缓存的自主引擎（谷歌备用翻译） | [arXiv 2612.27039v1](https://arxiv.org/abs/2612.27039v1) |
-| 2026-12-18 | Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work | 待翻译 | [arXiv 2612.27012v1](https://arxiv.org/abs/2612.27012v1) |
+| 2026-12-18 | Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work | 学习者洞察追踪：预测未来工作的自然语言知识状态（谷歌备用翻译） | [arXiv 2612.27012v1](https://arxiv.org/abs/2612.27012v1) |
 | 2026-12-16 | AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots | AtomHarness：高效代理机器人的原子级利用（谷歌备用翻译） | [arXiv 2612.22959v1](https://arxiv.org/abs/2612.22959v1) |
 | 2026-12-16 | The Metacognitive Anatomy of Multi-Turn Failures in LLMs | 法学硕士多轮失败的元认知解剖（谷歌备用翻译） | [arXiv 2612.22939v1](https://arxiv.org/abs/2612.22939v1) |
 | 2026-12-16 | Interpretability (Propositional and Mechanistic) Needs Behavior | 可解释性（命题和机械）需要行为（谷歌备用翻译） | [arXiv 2612.22864v1](https://arxiv.org/abs/2612.22864v1) |
