@@ -100576,7 +100576,9 @@
       ]
     },
     "2612.27012": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-18T01:56:05.586212+00:00",
@@ -100601,6 +100603,11 @@
         "llm_reasoning"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-18T01:56:05.586212+00:00",
+        "run_id": "20261218T015605Z-2281ffcc",
+        "stage": "selection"
+      },
       "versions": [
         "2612.27012v1"
       ]
