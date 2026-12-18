@@ -100646,6 +100646,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-18T01:56:05.586212+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution. Yet existing software prefetching primarily targets CPU-GPU transfers, leaving this on-chip opportunity under-exploited. We propose ExpertFetch, an autonomous caching unit alongside GPU L2 that coordinates expert prediction, prefetching, and residency management. A compact neural predictor anticipates future expert selections and supports online adaptation through near-memory computation. A prefetch controller limits interference between prefetch traffic and memory accesses from executing inference kernels, while kernel metadata ensures that expert weights remain resident until the kernels finish and triggers cache-space reclamation upon completion. Trace-driven simulations of real BurstGPT workloads show reductions in mean time-to-first-token (TTFT), time-per-output-token (TPOT), and end-to-end (E2E) latency of 29.4%, 40.2%, and 37.5%, respectively.",
@@ -100665,12 +100666,24 @@
         "updated": "2026-12-16T17:44:31+00:00",
         "version_id": "2612.27039v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_architecture",
+        "llm_efficiency"
+      ],
       "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_architecture",
         "llm_efficiency"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.27039v1"
       ]
