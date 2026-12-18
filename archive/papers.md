@@ -8,7 +8,7 @@
 | 2026-12-18 | Object-side Representation Engineering: Social Representations and their Function in Large Language Models | 对象方表示工程：社会表示及其在大型语言模型中的功能（谷歌备用翻译） | [arXiv 2612.27167v1](https://arxiv.org/abs/2612.27167v1) |
 | 2026-12-18 | NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex | NIFTSy：将私有表格综合与上下文感知语言模型生成的 Tex 相结合（谷歌备用翻译） | [arXiv 2612.27110v1](https://arxiv.org/abs/2612.27110v1) |
 | 2026-12-18 | Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech | Skydive Duo：桥接，不要吞咽——用于 Frozen-LM 多模态和全双工语音的可微分潜在安全带（谷歌备用翻译） | [arXiv 2612.27098v1](https://arxiv.org/abs/2612.27098v1) |
-| 2026-12-18 | CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents | 待翻译 | [arXiv 2612.27096v1](https://arxiv.org/abs/2612.27096v1) |
+| 2026-12-18 | CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents | Cyber​​Maze：为 AI 代理自动制作多主机 CTF 场景（谷歌备用翻译） | [arXiv 2612.27096v1](https://arxiv.org/abs/2612.27096v1) |
 | 2026-12-18 | Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering | 待翻译 | [arXiv 2612.27085v1](https://arxiv.org/abs/2612.27085v1) |
 | 2026-12-18 | Are we aligned yet? | 待翻译 | [arXiv 2612.27075v1](https://arxiv.org/abs/2612.27075v1) |
 | 2026-12-18 | MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning | 待翻译 | [arXiv 2612.27067v1](https://arxiv.org/abs/2612.27067v1) |
