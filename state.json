@@ -100767,11 +100767,14 @@
         "llm_training"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-18T01:56:05.586212+00:00",
-        "run_id": "20261218T015605Z-2281ffcc",
-        "stage": "translation"
+      "title_zh": "MolmoWeb2：通过强化学习推进开放式视觉网络代理",
+      "translation": {
+        "abstract_zh": "Web 代理通过直接操作 Web 浏览器来自动化复杂的在线工作流程。当今最强大的代理是建立在封闭 API 背后的专有模型之上的，少数开放替代方案没有发布其训练程序的完整细节，使从业者无法清楚了解驱动性能的因素。为了解决这一差距，我们推出了 MolmoWeb2，这是一系列完全开放的视觉网络代理，具有 2B、4B、9B 和 27B 参数，位于尺寸和性能的 Pareto 前沿。 MolmoWeb2-27B 与 GPT-6.2 Astra 和 Fable 5.2 具有竞争力，在 Online-Mind2Web 上达到 75.3%，并在 long-horizo​​n Odysseys 基准上完美解决 46.0% 的任务，而 MolmoWeb2-2B 是最小的已发布 Web 代理，需要 8GB GPU 内存并在消费级硬件上运行。我们分析配方的每个阶段：训练数据、线束设计、监督微调 (SFT)、强化学习 (RL) 和安全性。实时网站上的强化学习带来了最大的收益。以单次调用 LLM 判断作为奖励的异步训练循环使得每个 RL 步骤比其构建的同步 OpenWebRL 循环快约 3 倍，并且 RL 修复了 SFT 模型的主要故障模式：重复循环下降了 3.7 倍，代理完成答案的频率更高（在 DeepShop 上为 64.7% 到 84.2%），同时需要更少的步骤。 RL 还带来了 SFT 所没有的行为：智能体回溯以从错误中恢复，并每一步推理 3-4 倍，将 WebTailBench2 上的 27B 模型从 32.7% 提升到 41.6%。安全性的添加成本低廉，并且对 RL 来说很强大：SFT 中的少量拒绝数据足以让 2B 模型拒绝 WebTailBench-Refusals 上 96.7% 的有害任务，而仅奖励任务成功的 RL 仅略微降低了这一比率。我们发布了最终模型、中间检查点、数据和代码，以及用于直接在浏览器中运行 MolmoWeb2 的 Chrome 扩展。",
+        "fallback_provider": "google_free",
+        "title_zh": "MolmoWeb2：通过强化学习推进开放式视觉网络代理"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.27067v1"
       ]

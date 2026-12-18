@@ -11,7 +11,7 @@
 | 2026-12-18 | CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents | Cyber​​Maze：为 AI 代理自动制作多主机 CTF 场景（谷歌备用翻译） | [arXiv 2612.27096v1](https://arxiv.org/abs/2612.27096v1) |
 | 2026-12-18 | Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering | 语言模型会引用他们所说的话吗？来自越南引文问答基准 ViOMuRe 的证据（谷歌备用翻译） | [arXiv 2612.27085v1](https://arxiv.org/abs/2612.27085v1) |
 | 2026-12-18 | Are we aligned yet? | 我们一致了吗？（谷歌备用翻译） | [arXiv 2612.27075v1](https://arxiv.org/abs/2612.27075v1) |
-| 2026-12-18 | MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning | 待翻译 | [arXiv 2612.27067v1](https://arxiv.org/abs/2612.27067v1) |
+| 2026-12-18 | MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning | MolmoWeb2：通过强化学习推进开放式视觉网络代理（谷歌备用翻译） | [arXiv 2612.27067v1](https://arxiv.org/abs/2612.27067v1) |
 | 2026-12-18 | ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs | 待翻译 | [arXiv 2612.27039v1](https://arxiv.org/abs/2612.27039v1) |
 | 2026-12-18 | Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work | 待翻译 | [arXiv 2612.27012v1](https://arxiv.org/abs/2612.27012v1) |
 | 2026-12-16 | AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots | AtomHarness：高效代理机器人的原子级利用（谷歌备用翻译） | [arXiv 2612.22959v1](https://arxiv.org/abs/2612.22959v1) |
