@@ -11,7 +11,7 @@
 | 2026-12-19 | Training Thermodynamic Language Models for Code by Semantic Mutational Learning | 通过语义突变学习训练代码热力学语言模型（谷歌备用翻译） | [arXiv 2612.29391v1](https://arxiv.org/abs/2612.29391v1) |
 | 2026-12-19 | Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving | 前缀缓存抖动：LLM 代理服务中的稳定性限制和准入控制（谷歌备用翻译） | [arXiv 2612.29390v1](https://arxiv.org/abs/2612.29390v1) |
 | 2026-12-19 | Self-Induced Livelock in LLM Agent Harnesses | LLM 代理安全带中的自致活锁（谷歌备用翻译） | [arXiv 2612.29384v1](https://arxiv.org/abs/2612.29384v1) |
-| 2026-12-19 | To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges | 待翻译 | [arXiv 2612.29341v1](https://arxiv.org/abs/2612.29341v1) |
+| 2026-12-19 | To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges | 愚弄法官，就是愚弄自己：CoT 和白盒监控器可能会错过通过 RL 与 LLM 法官学到的偏见（谷歌备用翻译） | [arXiv 2612.29341v1](https://arxiv.org/abs/2612.29341v1) |
 | 2026-12-19 | Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation | 待翻译 | [arXiv 2612.29327v1](https://arxiv.org/abs/2612.29327v1) |
 | 2026-12-19 | Negotiation-Based Attacks on Language Model Agents | 待翻译 | [arXiv 2612.29325v1](https://arxiv.org/abs/2612.29325v1) |
 | 2026-12-18 | LidarCity: LiDAR Simulation in a Procedurally Generated World | LidarCity：程序生成的世界中的 LiDAR 模拟（谷歌备用翻译） | [arXiv 2612.27206v1](https://arxiv.org/abs/2612.27206v1) |
