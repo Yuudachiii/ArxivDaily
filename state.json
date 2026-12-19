@@ -102436,11 +102436,14 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-19T01:56:11.404639+00:00",
-        "run_id": "20261219T015611Z-1b56e7a7",
-        "stage": "translation"
+      "title_zh": "DuplexKV：理解和学习全双工语音模型中的 KV 缓存驱逐",
+      "translation": {
+        "abstract_zh": "全双工口语对话模型同时听和说，两个说话者的每个音频帧都会将键值状态附加到缓存中，因此其内存会随着会话时间的流逝而增长，即使在静音期间也是如此，而不仅仅是随着交换的语音量而增长。我们首先分析该缓存在两个全双工模型 MiniCPM-o 4.5 和 Raon-SpeechChat 上的保存情况。丢失代币的成本不仅取决于其新近度和累积的关注度，还取决于其内容以及代币属于用户还是代理。预算下的驱逐还可能导致模型在回复丢失其内容时轮流进行，这是下一个令牌丢失跟踪效果不佳的故障，因为损失按令牌对给定回复令牌进行评分，而不是模型在驱逐下生成的回复。我们提出了 DuplexKV，一种轻量级的 $L_0$-Gate，在固定缓存预算下与主干网络联合训练，具有 $L_0$ 正则化目标，并结合推理时的注意力和新近度，以及判断驱逐调整 (JET)，它根据 LLM 法官对模型生成的回复的判决来调整门。在 Full-Duplex-Bench 的用户中断任务上，即使在预算很小的情况下，带有 JET 的 DuplexKV 在两个主干上的先前驱逐策略中也获得了最高的判断分数，几乎响应了每次中断，并且随着会话时间的延长，其优势越来越大。",
+        "fallback_provider": "google_free",
+        "title_zh": "DuplexKV：理解和学习全双工语音模型中的 KV 缓存驱逐"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.29415v1"
       ]
