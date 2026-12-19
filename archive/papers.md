@@ -13,7 +13,7 @@
 | 2026-12-19 | Self-Induced Livelock in LLM Agent Harnesses | LLM 代理安全带中的自致活锁（谷歌备用翻译） | [arXiv 2612.29384v1](https://arxiv.org/abs/2612.29384v1) |
 | 2026-12-19 | To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges | 愚弄法官，就是愚弄自己：CoT 和白盒监控器可能会错过通过 RL 与 LLM 法官学到的偏见（谷歌备用翻译） | [arXiv 2612.29341v1](https://arxiv.org/abs/2612.29341v1) |
 | 2026-12-19 | Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation | 经过专家评审的地下测井解释基准和领域专业法学硕士（谷歌备用翻译） | [arXiv 2612.29327v1](https://arxiv.org/abs/2612.29327v1) |
-| 2026-12-19 | Negotiation-Based Attacks on Language Model Agents | 待翻译 | [arXiv 2612.29325v1](https://arxiv.org/abs/2612.29325v1) |
+| 2026-12-19 | Negotiation-Based Attacks on Language Model Agents | 对语言模型代理的基于协商的攻击（谷歌备用翻译） | [arXiv 2612.29325v1](https://arxiv.org/abs/2612.29325v1) |
 | 2026-12-18 | LidarCity: LiDAR Simulation in a Procedurally Generated World | LidarCity：程序生成的世界中的 LiDAR 模拟（谷歌备用翻译） | [arXiv 2612.27206v1](https://arxiv.org/abs/2612.27206v1) |
 | 2026-12-18 | Object-side Representation Engineering: Social Representations and their Function in Large Language Models | 对象方表示工程：社会表示及其在大型语言模型中的功能（谷歌备用翻译） | [arXiv 2612.27167v1](https://arxiv.org/abs/2612.27167v1) |
 | 2026-12-18 | NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex | NIFTSy：将私有表格综合与上下文感知语言模型生成的 Tex 相结合（谷歌备用翻译） | [arXiv 2612.27110v1](https://arxiv.org/abs/2612.27110v1) |
