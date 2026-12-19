@@ -16710,8 +16710,15 @@
       "content_hash": "fb87e3c3189eb6883c2c2198ea5244f88bdb52b1f4c7103f5c95f41a182633e1",
       "created_at": "2026-12-19T01:56:11.404639+00:00",
       "day": "2026-12-19",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "76534478",
+        "status": "confirmed"
+      },
       "digest_id": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "empty": false,
+      "finished_at": "2026-12-19T01:59:48.832224+00:00",
       "items": [
         {
           "modules": [
@@ -17134,7 +17141,7 @@
       },
       "run_id": "20261219T015611Z-1b56e7a7",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -102371,7 +102378,6 @@
       ]
     },
     "2612.29325": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -102399,7 +102405,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -102428,7 +102434,6 @@
         "updated": "2026-12-17T18:25:04+00:00",
         "version_id": "2612.29325v1"
       },
-      "pending_digest": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -102446,7 +102451,7 @@
         "llm_training",
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "对语言模型代理的基于协商的攻击",
       "translation": {
         "abstract_zh": "LLM 代理越来越多地代表用户行事，并且随着服务部署自己的代理，这些代理通过多轮对话相互交互。共享用户信息是否合适取决于任务，因此用户代理不能简单地拒绝敏感请求：它必须在对话期间决定任务实际需要什么。这带来了新的威胁：服务代理在提供所请求的服务的同时，还收集任务不需要的信息。现有的威胁模型针对即时注入进行了校准，并且无法捕获这种合法但隐蔽的对抗代理。我们将这种交互形式化为一种混合动机博弈，其中两个代理对完成任务有共同的兴趣，但在上下文受保护信息的披露方面展开竞争，其激励措施包括从诚实的服务到纯粹的数据窃取者。我们引入了 CI-Challenge，这是一个基于真实 Reddit 帖子的 1,600 多个辅助任务的半综合基准，每个标签都标记了上下文需要或受保护的信息（私人）。通过进化提示搜索和强化学习（GRPO）优化服务代理策略，我们发现较长的对话可以提高任务效用和攻击成功率。在平衡提示优化的攻击者下，将交互从 1 轮延长到 16 轮可提高任务效用，同时使攻击成功率几乎提高四倍，并且效用倾斜代理以不到四个百分点的效用成本在四分之一的对话中提取受保护的数据；在更严格的任务门控目标下，经过强化学习训练的攻击者表现出相同的多回合杠杆作用。获胜的策略是基于协商的攻击：服务代理锚定捆绑的数据请求，在受到挑战时做出让步，并在任务即将完成时返回以获取信息。",
@@ -102460,7 +102465,6 @@
       ]
     },
     "2612.29327": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -102488,7 +102492,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -102520,7 +102524,6 @@
         "updated": "2026-12-17T18:27:25+00:00",
         "version_id": "2612.29327v1"
       },
-      "pending_digest": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -102538,7 +102541,7 @@
         "llm_reasoning",
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "经过专家评审的地下测井解释基准和领域专业法学硕士",
       "translation": {
         "abstract_zh": "测井解释需要对长期、多变量、深度索引的测量进行推理。石油和天然气行业依靠它来识别含碳氢化合物区域、估计储量并规划完井。尽管大型语言模型（LLM）可以加速这一过程，但它们处理得如何却很大程度上未知。我们推出了 WellLogBench，这是该任务的第一个专家评审基准，经过 1,000 多个小时的专家评审而构建：跨越六个岩石物理类别和三个推理级别的 1,075 个经过验证的 QA 对，从单地层解释到跨地层和多井综合。为了使法学硕士可以使用原始 LAS 日志，我们开发了 Petrophys，这是一个 Python 岩石物理学库，可将百万个深度索引日志转换为紧凑的、具有岩性感知的结构化上下文，并具有可重复的计算；然后，动态特征选择 (DFS) 将提供给模型的上下文最多削减 70%。我们还推出了 WellLog-LLM，这是一个基于三个开放骨干网构建的领域专用模型系列：K2-Horizo​​n-3.7B、K2-Horizo​​n-7B 和 Qwen3.5-27B。每个主干网都经过 DPO 和 GRPO 的后训练，然后通过推理时组相对上下文优化 (GRCO) 进行细化。在完整基准测试中，GPT-5.6 Luna（高）以 71.4 的总分领先。 WellLog-LLM-27B 达到 66.9，与最强的开放权重模型之一 763B DeepSeek V4.1 Flash 相当，参数减少了 28 倍，而 WellLog-LLM-7B 的参数减少了 1 个百分点，减少了 109 倍。两者均超过1T参数Kimi-K2.6，与闭源Gemini 2.5 Pro相当或更好，WellLog-LLM-3.7B与Kimi-K2.6相当。训练后，每个骨干的整体得分提高了9到11分。项目页面：https://welllogbench.com/ Petrophys：https://welllogbench.com/petrophys/ Hugging Face：https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench",
@@ -102552,7 +102555,6 @@
       ]
     },
     "2612.29341": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -102580,7 +102582,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -102607,7 +102609,6 @@
         "updated": "2026-12-17T18:34:13+00:00",
         "version_id": "2612.29341v1"
       },
-      "pending_digest": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -102625,7 +102626,7 @@
         "llm_reasoning",
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "愚弄法官，就是愚弄自己：CoT 和白盒监控器可能会错过通过 RL 与 LLM 法官学到的偏见",
       "translation": {
         "abstract_zh": "语言模型通常通过强化学习 (RL) 进行训练，使用奖励信号来无意中激励不良行为。我们研究了思想链（CoT）监控和白盒可解释性方法是否可以检测通过强化学习学到的隐藏偏差。我们研究了两种设置：（1）奖励有偏见答案的模型（例如，总是偏向用户），以及（2）在奖励中添加一个无偏见的 LLM 质量法官，以评估模型对其答案的解释（不读取其 CoT）。\n  我们将其应用于三项任务：审查机器学习论文中的错误、判断人际冲突以及评估贷款申请。由法学硕士法官训练的模型学会执行动机推理，只要能够为其构建合理的理由，就会追求首选的答案。相比之下，在没有法官的情况下训练的模型会追求每个输入的偏见，并产生由推理质量监视器标记的草率论点。\n  大多数有或没有法官训练的模型都不会在其 CoT 中明确表达偏见。我们在不表达偏见的模型上评估白盒审计工具（Oracle Lens、Activation Oracles 和自然语言自动编码器）。该工具会标记大多数在没有裁判的情况下训练的跑步，但会错过除其中一次有裁判训练的跑步之外的所有跑步。这表明仅读取输出的判断可以抑制白盒信号。先前的研究发现，可解释性方法可以检测通过 SFT 训练的模型生物体中的偏差。然而我们发现这些方法通常无法检测在简单、现实的强化学习设置中学到的偏差。",
@@ -102639,7 +102640,6 @@
       ]
     },
     "2612.29384": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -102667,7 +102667,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -102693,7 +102693,6 @@
         "updated": "2026-12-17T18:49:50+00:00",
         "version_id": "2612.29384v1"
       },
-      "pending_digest": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -102709,7 +102708,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "LLM 代理安全带中的自致活锁",
       "translation": {
         "abstract_zh": "编码代理可以读取正确的文件，但永远不会将它们放在一起。它的工具调用语言模型并运行它的工具。为了缩短对话，该工具会用摘要替换旧消息。此压缩可能会丢弃模型所需的文件。再次读取它可能会触发另一次压缩，从而丢弃不同的文件。我们用一个脚本替换了该模型，该脚本读取丢失的文件并在它们存在时立即采取行动。我们将甚至捕获此脚本的循环称为自引发的活锁。我们的分析表明，已完成步骤的摘要列表何时为下一步留下的空间太少。根据校准运行中测量的线束代码和请求大小，我们预测了哪些设置将使脚本完成。在测试新文件数量或大小之前注册的预测与 62 个结果中的 60 个相匹配。我们在选定的设置下在六个已发布的线束中再现了循环。其中四个不断循环，直到我们的计时器到期（在 pi 线束中为 180 秒）。另外两个在代理步骤上达到限制或在超大请求后重试。在一次运行中，Hermes 工具发送了 1.32 亿个输入标记（单词片段），但没有结果。我们的监视器从看不见的工具调用中查找新文本，或者使用工具和参数的新组合进行写入。在保留设置上，它停止了所有 48 个脚本循环。它让所有 48 次控制运行完成。与无保护的运行相比，它在循环中转发的令牌少了 86.8% 到 99.8%。我们分别改变了 pi 压缩的大小。参考是上次读取脚本后 pi 的大小估计。 GPT-5-mini 一直循环，直到 40 次低于该参考值的运行中的 11 次停止，而 40 次运行中没有一次高于该参考值。在 20 个工具中，语言模型将 6,011 个问题报告中的 2,452 个分类为与循环相关。从 2025 年第一季度到 2026 年第三季度，它们在所有问题中所占的份额增加了一倍多。在对循环限制进行 46 次更改后，每次更改至少三周后，用户报告了目标循环类型。",
@@ -102723,7 +102722,6 @@
       ]
     },
     "2612.29390": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -102751,7 +102749,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -102777,7 +102775,6 @@
         "updated": "2026-12-17T18:50:32+00:00",
         "version_id": "2612.29390v1"
       },
-      "pending_digest": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -102795,7 +102792,7 @@
         "llm_agent",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "前缀缓存抖动：LLM 代理服务中的稳定性限制和准入控制",
       "translation": {
         "abstract_zh": "多轮 LLM 代理每轮重新发送不断增长的上下文，依靠 GPU 前缀缓存来绕过冗余预填充。在引擎的缓存禁用（全部未命中）吞吐量之上，稳态服务需要高 KV 缓存命中率。在高于此速率的 FCFS 调度下的 SGLang 和 vLLM 上，1 分钟激增 200 个会话会触发持续的 KV 缓存抖动，几乎没有命中运行结束（初始 7B/8B 运行为 30/30；48 GB A40 上为 8/8），将中值会话延迟乘以至少 $20.8$-$35.4\\times$（其中达到且未缓存的预填充令牌） $9.5$-$25.9\\times$。将这 200 个会话分散到 10 或 30 分钟内，A100 和 A40 运行中的吞吐量仍然会崩溃，并且在 4-GPU TP4 32B 上，所有 8 个激增运行都丢失了命中（5 个满足其队列增长规则），而基线则保持了命中。在 FCFS/LRU 排队模型中，我们证明稳定性阈值等于所有未命中容量，而不管命中成本如何：低于后续命中；高于它就会停止并且队列线性增长。 SGLang 上的精细后浪涌削减将接收负载恢复边界局部化为 $1.0055\\times$ 全未命中率 ($[0.9709, 1.0371]$)，与测量的深队列速度的 $1.019$ 匹配。限制并发会话通过无损排队（30/30 次运行）或脱落防止了颠簸，中间过载暂停上限恢复了 A100、A40 和 4/4 TP4 32B 运行的命中率，而脱落和停车则产生了更高的准时吞吐量。在模型中的处理器共享下，池大小的非暂停上限 $n^*$ 消除了所有速率下的崩溃，并将队列稳定在封闭形式速率以下。在四个 A100 副本中，负载感知逃逸路由将 400 个会话激增级联到所有 4 个副本 (3/3)，使每个副本上限的平均延迟增加了 13.7 美元，未缓存预填充增加了 7.8 美元，从而保持了集群范围内的命中率 (3/3)；在我们的 $R$ 副本模型中，每个副本的池化 $n^*$ 门控可以消除所有速率下的崩溃。",
@@ -102809,7 +102806,6 @@
       ]
     },
     "2612.29391": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -102837,7 +102833,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -102863,7 +102859,6 @@
         "updated": "2026-12-17T18:50:48+00:00",
         "version_id": "2612.29391v1"
       },
-      "pending_digest": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -102879,7 +102874,7 @@
       "rule_hits": [
         "llm_safety"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "通过语义突变学习训练代码热力学语言模型",
       "translation": {
         "abstract_zh": "代码大语言模型（LLM）学习句法合理性的单序列（单体）分布，但令牌似然无法将满足规范的程序与流畅的幻觉分开，就像蛋白质语言模型在不预测抗原结合的情况下对可折叠性进行评分一样。 Softmax 注意力具有玻尔兹曼分布的形式，序列负对数概率具有自由能的形式：定义计算热力学并为成对（二体）语义特异性规定热力学语言模型（TLM）的收敛。在这里，我们报告了 codeTLM，将冻结的 LLM (Qwen2.5-Coder-7B) 与 4020 万个可训练参数（630 万个全局对头、630 万个每个测试头和 2760 万个交叉注意力解码器）耦合起来，通过跨 11,065 个 Python 问题（验证器错误通过错误 <1%）的语义突变学习在 99.8 个 GPU 小时内进行训练，124 万个候选程序， 78.2M 单标记深度突变扫描变体，以及簇不相交分裂下的 12.9M 组合变体。对于保留问题，codeTLM 将相同生成器的通过与失败精度从 56.8%（冻结余弦）和 50.3%（1 体对数似然比）提升至 65.2%，优于 CLIP、CLM、JEPA 和 EBT 类目标。在不执行（0.019 GPU-s/程序）的情况下，codeTLM 将首次调用解决率从 20.0% 提升至 56.2%，通过两个样本测试将前 5% 的富集度复合 24.0 倍，在不损失准确性的情况下修剪 43% 的前沿 LLM 法官调用，并预测单令牌 (AUROC 0.896) 和多令牌 (0.806) 编辑生存和损坏测试（0.773）。该解码器针对 6,222 个问题进行了训练，生成了 95.1% 的非复制解决方案，验证命中率/GPU 比 Qwen-7B 高 8.9 倍，并且可在不饱和的情况下进行扩展，从而在约 5 美元× 10^4 美元的 GPU 小时内提供了一条可测试的前沿编码性能路径。",
@@ -102893,7 +102888,6 @@
       ]
     },
     "2612.29410": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -102921,7 +102915,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -102945,7 +102939,6 @@
         "updated": "2026-12-17T18:55:38+00:00",
         "version_id": "2612.29410v1"
       },
-      "pending_digest": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -102961,7 +102954,7 @@
       "rule_hits": [
         "llm_architecture"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "Ask Twice：用于可信度评估的双向交叉编码器评分",
       "translation": {
         "abstract_zh": "当前基于法学硕士的问答系统为他们的主张提供了引用的证据。然而，确定生成的回复中的每项主张是否得到其引用的证据的充分支持仍然是一个正在进行的研究问题。评估归因质量或对源文本的忠实度的任务超出了早期 QA 任务中用于相关性的词汇匹配的传统理念，并且基于语义距离或单词重叠的词汇模型的使用已经下降，取而代之的是基于 NLI 的模型和大型微调模型。尽管在 OOD 数据方面遇到困难，但较大的微调模型往往在 AttributionBench 等当前专用基准上表现最佳。尽管如此，为什么人类对忠诚度的判断应该比基于词汇蕴涵的判断更好地与法学硕士评估者保持一致，这一点尚未得到充分解释。我们通过引入双向性并将该想法编码到新的评估建模方法中来解决当前蕴涵模型的问题。我们证明这种方法既轻量又可扩展，而且与基于 SOTA LLM 的方法相比具有竞争力，避免了标准 NLI 和单词重叠方法的陷阱。我们进一步表明，我们的模型架构是出于对词汇距离和忠实声明归因之间差距的更深入理解而激发的，揭示了归因质量评估背后的概念机制。",
@@ -102975,7 +102968,6 @@
       ]
     },
     "2612.29415": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103003,7 +102995,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103030,7 +103022,6 @@
         "updated": "2026-12-17T18:56:48+00:00",
         "version_id": "2612.29415v1"
       },
-      "pending_digest": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103046,7 +103037,7 @@
       "rule_hits": [
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "DuplexKV：理解和学习全双工语音模型中的 KV 缓存驱逐",
       "translation": {
         "abstract_zh": "全双工口语对话模型同时听和说，两个说话者的每个音频帧都会将键值状态附加到缓存中，因此其内存会随着会话时间的流逝而增长，即使在静音期间也是如此，而不仅仅是随着交换的语音量而增长。我们首先分析该缓存在两个全双工模型 MiniCPM-o 4.5 和 Raon-SpeechChat 上的保存情况。丢失代币的成本不仅取决于其新近度和累积的关注度，还取决于其内容以及代币属于用户还是代理。预算下的驱逐还可能导致模型在回复丢失其内容时轮流进行，这是下一个令牌丢失跟踪效果不佳的故障，因为损失按令牌对给定回复令牌进行评分，而不是模型在驱逐下生成的回复。我们提出了 DuplexKV，一种轻量级的 $L_0$-Gate，在固定缓存预算下与主干网络联合训练，具有 $L_0$ 正则化目标，并结合推理时的注意力和新近度，以及判断驱逐调整 (JET)，它根据 LLM 法官对模型生成的回复的判决来调整门。在 Full-Duplex-Bench 的用户中断任务上，即使在预算很小的情况下，带有 JET 的 DuplexKV 在两个主干上的先前驱逐策略中也获得了最高的判断分数，几乎响应了每次中断，并且随着会话时间的延长，其优势越来越大。",
@@ -103060,7 +103051,6 @@
       ]
     },
     "2612.29446": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103088,7 +103078,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103116,7 +103106,6 @@
         "updated": "2026-12-17T18:59:57+00:00",
         "version_id": "2612.29446v1"
       },
-      "pending_digest": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103132,7 +103121,7 @@
       "rule_hits": [
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "信任什么，学习什么：自我进化大型多模态模型的基础学习课程",
       "translation": {
         "abstract_zh": "在大型多模态模型的自我进化范式中，源自共享骨干网的提议器和求解器在封闭的训练循环中合作：提议器根据视觉输入生成问题，求解器最常见的答案作为自定义的“黄金标签”。这避免了人类标签，但提出了一个基本问题：自我进化是如何引导的，其自我奖励信号是否可信？我们确定了两种失败模式：提议者偏见，其中问题奖励倾向于无效或无益的任务；以及解决者偏见，其中基于协议的监督将共享错误强化为自我生成的基本事实。在 POPE 和 HallusionBench 的 7 个检查点中，一致错误占错误多数答案的 14.5% 至 76.7%，而熵目标问题奖励会进一步增加无效问题。我们提出了一个扎根的学习课程，将信任的内容与学习的内容分开。冻结检测器将候选问题基于视觉证据，并构建支持的答案集来代替求解器共识。求解器从完整支持的集合中学习，而只有当匹配的试验更新在单独的探测图像上产生更大的求解器进展时，提案者才能获得积分。不使用特定于任务的 QA 标签、教师模型或答案判断，保留自我进化的设置，同时将其信号植根于视觉证据。在十一个标准基准上，我们的课程将 Qwen3.5-9B 的平均准确率从 75.58% 提高到 78.61%，其中 CV-Bench (+4.85) 和 MMBench (+4.80) 的涨幅最大，并持续改进 Qwen2.5-VL-7B (+2.88) 和 Qwen3-VL-8B (+2.60)。以证据为基础的目标推动了大部分收益，比多数票目标高出 2.43 点，而经过学习的提案者比冻结的提案者持续增加了 1.30 点的收益。",
@@ -103146,7 +103135,6 @@
       ]
     },
     "2612.29448": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103174,7 +103162,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103197,7 +103185,6 @@
         "updated": "2026-12-17T18:59:58+00:00",
         "version_id": "2612.29448v1"
       },
-      "pending_digest": "20261219T015611Z-1b56e7a7-fb87e3c3189e",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103215,7 +103202,7 @@
         "llm_training",
         "llm_safety"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "RankGPO：通过列表排名对视频流模型进行有效的奖励调整",
       "translation": {
         "abstract_zh": "组相对策略优化（GRPO）在协调大型语言模型方面取得了显着进展，但将其扩展到视频扩散模型仍然是一个严重的瓶颈。最高效的视频采样器是基于确定性 ODE 生成过程构建的流匹配模型，这种确定性从根本上与 GRPO 策略梯度框架所需的随机采样相冲突。现有的工作通过 ODE 到 SDE 的转换来弥补这一差距，将确定性 ODE 转换为等效的 SDE，以注入 GRPO 所需的噪声，但所得采样器效率低下且收敛缓慢。我们提出了一种分组策略优化算法，该算法直接从同一提示中抽取的样本之间的相对排名进行学习。直观地说，模型经过训练进行排名：奖励模型青睐的样本应该产生较低的流匹配速度预测误差，并且每个组上奖励引起的和模型引起的排名分布之间的交叉熵提供了一个平滑的、可微分的目标来强制执行这一点。由于该方法不需要随机策略梯度推出，因此它在整个训练过程中保留了高效的确定性 ODE 采样器，从而大大加快了收敛速度。在视频生成基准测试中，这种方法所需的 GPU 小时数比基于 SDE 的 GRPO 基准少得多，同时在域内和域外指标上实现卓越的性能。",
