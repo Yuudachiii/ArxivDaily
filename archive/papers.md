@@ -8,7 +8,7 @@
 | 2026-12-19 | What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models | 信任什么，学习什么：自我进化大型多模态模型的基础学习课程（谷歌备用翻译） | [arXiv 2612.29446v1](https://arxiv.org/abs/2612.29446v1) |
 | 2026-12-19 | DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models | DuplexKV：理解和学习全双工语音模型中的 KV 缓存驱逐（谷歌备用翻译） | [arXiv 2612.29415v1](https://arxiv.org/abs/2612.29415v1) |
 | 2026-12-19 | Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation | Ask Twice：用于可信度评估的双向交叉编码器评分（谷歌备用翻译） | [arXiv 2612.29410v1](https://arxiv.org/abs/2612.29410v1) |
-| 2026-12-19 | Training Thermodynamic Language Models for Code by Semantic Mutational Learning | 待翻译 | [arXiv 2612.29391v1](https://arxiv.org/abs/2612.29391v1) |
+| 2026-12-19 | Training Thermodynamic Language Models for Code by Semantic Mutational Learning | 通过语义突变学习训练代码热力学语言模型（谷歌备用翻译） | [arXiv 2612.29391v1](https://arxiv.org/abs/2612.29391v1) |
 | 2026-12-19 | Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving | 待翻译 | [arXiv 2612.29390v1](https://arxiv.org/abs/2612.29390v1) |
 | 2026-12-19 | Self-Induced Livelock in LLM Agent Harnesses | 待翻译 | [arXiv 2612.29384v1](https://arxiv.org/abs/2612.29384v1) |
 | 2026-12-19 | To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges | 待翻译 | [arXiv 2612.29341v1](https://arxiv.org/abs/2612.29341v1) |
