@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-19 | RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking | RankGPO：通过列表排名对视频流模型进行有效的奖励调整（谷歌备用翻译） | [arXiv 2612.29448v1](https://arxiv.org/abs/2612.29448v1) |
-| 2026-12-19 | What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models | 待翻译 | [arXiv 2612.29446v1](https://arxiv.org/abs/2612.29446v1) |
+| 2026-12-19 | What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models | 信任什么，学习什么：自我进化大型多模态模型的基础学习课程（谷歌备用翻译） | [arXiv 2612.29446v1](https://arxiv.org/abs/2612.29446v1) |
 | 2026-12-19 | DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models | 待翻译 | [arXiv 2612.29415v1](https://arxiv.org/abs/2612.29415v1) |
 | 2026-12-19 | Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation | 待翻译 | [arXiv 2612.29410v1](https://arxiv.org/abs/2612.29410v1) |
 | 2026-12-19 | Training Thermodynamic Language Models for Code by Semantic Mutational Learning | 待翻译 | [arXiv 2612.29391v1](https://arxiv.org/abs/2612.29391v1) |
