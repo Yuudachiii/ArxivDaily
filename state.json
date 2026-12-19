@@ -171,7 +171,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:42:00.481953+00:00",
-    "last_complete_end": "2026-12-18T01:56:05.586212+00:00"
+    "last_complete_end": "2026-12-19T01:56:11.404639+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -1028,6 +1028,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-19": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -101905,6 +101914,329 @@
       "versions": [
         "2612.27206v1"
       ]
+    },
+    "2612.29325": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-19T01:56:11.404639+00:00",
+      "paper": {
+        "abstract": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. Existing threat models are calibrated for prompt injections and do not capture such a legitimate yet covert adversarial agent. We formalize this interaction as a mixed-motive game in which the two agents share an interest in completing the task but compete over the disclosure of contextually protected information, with incentives ranging from an honest service to a pure data exfiltrator. We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private). Optimizing service agent strategies via evolutionary prompt search and reinforcement learning (GRPO), we find that longer conversations raise both task utility and attack success. Under a balanced prompt-optimized attacker, extending the interaction from 1 to 16 turns improves task utility while nearly quadrupling attack success, and a utility-leaning agent extracts protected data in a quarter of conversations at a cost of under four percentage points of utility; an RL-trained attacker under a stricter task-gated objective shows the same multi-turn leverage. The winning strategies are negotiation-based attacks: the service agent anchors with bundled data requests, concedes when challenged, and returns for the information once the task is nearly done.",
+        "authors": [
+          "Abhimanyu Hans",
+          "Octavian Suciu",
+          "Kassem Fawaz",
+          "Tom Goldstein",
+          "Eugene Bagdasarian",
+          "Adrià Gascón"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29325v1",
+        "published": "2026-12-17T18:25:04+00:00",
+        "title": "Negotiation-Based Attacks on Language Model Agents",
+        "updated": "2026-12-17T18:25:04+00:00",
+        "version_id": "2612.29325v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29325v1"
+      ]
+    },
+    "2612.29327": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-19T01:56:11.404639+00:00",
+      "paper": {
+        "abstract": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is post-trained with DPO and GRPO, then refined through inference-time Group Relative Context Optimization (GRCO). On the full benchmark, GPT-5.6 Luna (high) leads with an Overall score of 71.4. WellLog-LLM-27B reaches 66.9, on par with one of the strongest open-weight models, the 763B DeepSeek V4.1 Flash, with 28x fewer parameters, and WellLog-LLM-7B comes within one point of it with 109x fewer. Both surpass the 1T-parameter Kimi-K2.6 and are on par with or better than the closed-source Gemini 2.5 Pro, and WellLog-LLM-3.7B is on par with Kimi-K2.6. Post-training raises the Overall score of every backbone by 9 to 11 points. Project page: https://welllogbench.com/ Petrophys: https://welllogbench.com/petrophys/ Hugging Face: https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench",
+        "authors": [
+          "Sambal Shikhar",
+          "Lee Ming Xiang",
+          "Zhaksylyk Kabashev",
+          "Jean Lahoud",
+          "Sandesh Bharadwaj",
+          "Sunil Kumar Sahu",
+          "Onkar Pandit",
+          "Martin Takáč",
+          "Rao Muhammad Anwer",
+          "Federico Castanedo",
+          "Hisham Cholakkal"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29327v1",
+        "published": "2026-12-17T18:27:25+00:00",
+        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+        "updated": "2026-12-17T18:27:25+00:00",
+        "version_id": "2612.29327v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29327v1"
+      ]
+    },
+    "2612.29341": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-19T01:56:11.404639+00:00",
+      "paper": {
+        "abstract": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study two setups: (1) rewarding the model for biased answers (e.g., for always favoring the user), and (2) adding an unbiased LLM quality judge to the reward that evaluates the model's explanation of its answer (without reading its CoT).\n  We apply this to three tasks: reviewing ML papers for errors, judging interpersonal conflicts, and evaluating loan applications. Models trained with an LLM judge learn to perform motivated reasoning, pursuing the favored answer whenever they can construct a plausible justification for it. By contrast, models trained without a judge pursue the bias on every input and produce sloppy arguments that are flagged by reasoning quality monitors.\n  Most models trained with or without a judge do not explicitly verbalize bias in their CoT. We evaluate white-box auditing tools (Oracle Lens, Activation Oracles, and Natural Language Autoencoders) on models that do not verbalize their bias. The tools flag most runs trained without a judge, but miss all but one of the runs trained with a judge. This suggests that a judge that only reads the outputs can suppress white-box signals. Prior work found that interpretability methods could detect biases in model organisms trained via SFT. Yet we find that these methods often fail to detect biases learned in simple, realistic RL setups.",
+        "authors": [
+          "Adam Karvonen",
+          "Johannes Treutlein",
+          "Jan Betley",
+          "Jorio Cocola",
+          "Owain Evans"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29341v1",
+        "published": "2026-12-17T18:34:13+00:00",
+        "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+        "updated": "2026-12-17T18:34:13+00:00",
+        "version_id": "2612.29341v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29341v1"
+      ]
+    },
+    "2612.29384": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-19T01:56:11.404639+00:00",
+      "paper": {
+        "abstract": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another compaction that discards a different file. We replaced the model with a script that reads missing files and acts as soon as they are present. We call a cycle that traps even this script a self-induced livelock. Our analysis shows when a summary's list of completed steps leaves too little space for the next step. From harness code and request sizes measured in a calibration run, we predicted which settings would let the script finish. Predictions registered before testing new file counts or sizes matched 60 of 62 outcomes. We reproduced loops in six released harnesses at selected settings. Four kept looping until our timers expired (180 seconds in the pi harness). The other two hit limits on agent steps or retries after oversized requests. In one run the Hermes harness sent 132 million input tokens (word fragments) without a result. Our monitor looks for new text from unseen tool calls or writes with a new combination of tool and arguments. On held-out settings it stopped all 48 scripted loops. It let all 48 control runs finish. It forwarded 86.8% to 99.8% fewer tokens on loops than unguarded runs. Separately, we varied the size at which pi compacts. The reference was pi's size estimate after the script's last read. GPT-5-mini looped until stopped in 11 of 40 runs below that reference and none of 40 above it. Across 20 harnesses, a language model classified 2,452 of 6,011 issue reports as loop-related. Their share of all issues more than doubled from 2025Q1 to 2026Q3. After each of 46 changes to loop limits with at least three weeks of follow-up, users reported the targeted loop type.",
+        "authors": [
+          "Xin Xu",
+          "Yuxiang Liu",
+          "Yang Liu",
+          "Jiayu Lu"
+        ],
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29384v1",
+        "published": "2026-12-17T18:49:50+00:00",
+        "title": "Self-Induced Livelock in LLM Agent Harnesses",
+        "updated": "2026-12-17T18:49:50+00:00",
+        "version_id": "2612.29384v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29384v1"
+      ]
+    },
+    "2612.29390": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-19T01:56:11.404639+00:00",
+      "paper": {
+        "abstract": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing almost devoid of hits to run end (30/30 initial 7B/8B runs; 8/8 on a 48 GB A40), multiplying median session latency by at least $20.8$-$35.4\\times$ where reached and uncached prefill tokens by $9.5$-$25.9\\times$. Spreading those 200 sessions over 10 or 30 minutes still collapsed throughput across A100 and A40 runs, and on 4-GPU TP4 32B all 8 surge runs lost hits (5 meeting its queue-growth rule), whereas baselines kept hits. In an FCFS/LRU queueing model, we prove the stability threshold equals all-miss capacity regardless of hit cost: below it follow-ups hit; above it hits cease and queues grow linearly. Fine post-surge cuts on SGLang localize the received-load recovery boundary to $1.0055\\times$ the all-miss rate ($[0.9709, 1.0371]$), matching $1.019$ from measured deep-queue speed. Bounding concurrent sessions prevented thrashing via lossless queuing (30/30 runs) or shedding, and a mid-overload pausing cap restored hits across A100, A40, and 4/4 TP4 32B runs, while shedding and parking yielded higher on-time goodput. Under processor sharing in the model, a pool-sized non-pausing cap $n^*$ eliminates collapse at all rates and stabilizes queues below a closed-form rate. Across four A100 replicas, load-aware escape routing cascaded a 400-session surge to all 4 replicas (3/3), inflating median latency $13.7\\times$ and uncached prefill $7.8\\times$ over per-replica caps that kept hits cluster-wide (3/3); in our $R$-replica model, pooled per-replica $n^*$ gating eliminates collapse at all rates.",
+        "authors": [
+          "Akshat Valse",
+          "Mahdi Samani",
+          "Ali Jannesari"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.DC",
+          "cs.PF"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29390v1",
+        "published": "2026-12-17T18:50:32+00:00",
+        "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+        "updated": "2026-12-17T18:50:32+00:00",
+        "version_id": "2612.29390v1"
+      },
+      "rule_hits": [
+        "llm_agent",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29390v1"
+      ]
+    },
+    "2612.29391": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-19T01:56:11.404639+00:00",
+      "paper": {
+        "abstract": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Here we report codeTLM, coupling a frozen LLM (Qwen2.5-Coder-7B) with 40.2M trainable parameters (6.3M Global Pair Head, 6.3M Per-Test Head, and 27.6M Cross-Attention Decoder) trained in 99.8 GPU-hours by semantic mutational learning across 11,065 Python problems (verifier false-pass error <1%), 1.24M candidate programs, 78.2M single-token deep mutational scanning variants, and 12.9M combinatorial variants under cluster-disjoint splits. On held-out problems, codeTLM lifts same-generator pass-versus-fail accuracy from 56.8% (frozen cosine) and 50.3% (1-body log-likelihood ratio) to 65.2%, outperforming CLIP-, CLM-, JEPA-, and EBT-like objectives. Without execution (0.019 GPU-s/program), codeTLM lifts first-call solving from 20.0% to 56.2%, compounds top-5% enrichment 24.0-fold with two sample tests, prunes 43% of frontier LLM-judge calls without accuracy loss, and predicts single-token (AUROC 0.896) and multi-token (0.806) edit survival and broken tests (0.773). Trained on 6,222 problems, the decoder generates 95.1% non-copied solutions at 8.9-fold higher verified hits/GPU-s than Qwen-7B and scales without saturation, motivating a testable path toward frontier coding performance within ~$5 \\times 10^4$ GPU-hours.",
+        "authors": [
+          "Sai T. Reddy",
+          "Evangelos Stamkopoulos",
+          "Théo Schifferli",
+          "Thomas Bikias"
+        ],
+        "categories": [
+          "cs.AI",
+          "q-bio.BM"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29391v1",
+        "published": "2026-12-17T18:50:48+00:00",
+        "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+        "updated": "2026-12-17T18:50:48+00:00",
+        "version_id": "2612.29391v1"
+      },
+      "rule_hits": [
+        "llm_safety"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29391v1"
+      ]
+    },
+    "2612.29410": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-19T01:56:11.404639+00:00",
+      "paper": {
+        "abstract": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the traditional idea of lexical matching used for relevance in early QA tasks, and the use of lexical models based on semantic distance or word overlap has declined in favor of NLI-based models and large fine-tuned models. The larger fine-tuned models tend to perform best on current special-purpose benchmarks such as AttributionBench despite struggling with OOD data. Still, exactly why human judgments of faithfulness should align better with LLM evaluators than those based on lexical entailment has never been fully explained. We address the problem with current entailment models by introducing bidirectionality and codifying that idea into a new evaluation modeling approach. We show that this approach is both lightweight and extensible yet competitive with SOTA LLM-based methods, avoiding the pitfalls of both standard NLI and word-overlap approaches. We further show that our model architecture is motivated by a deeper understanding of the gap between lexical distance and faithful claim attribution, exposing the conceptual mechanism behind attribution quality evaluation.",
+        "authors": [
+          "Arnav Mantro",
+          "Leslie Barrett"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29410v1",
+        "published": "2026-12-17T18:55:38+00:00",
+        "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+        "updated": "2026-12-17T18:55:38+00:00",
+        "version_id": "2612.29410v1"
+      },
+      "rule_hits": [
+        "llm_architecture"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29410v1"
+      ]
+    },
+    "2612.29415": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-19T01:56:11.404639+00:00",
+      "paper": {
+        "abstract": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer.",
+        "authors": [
+          "Jungwon Choi",
+          "Saehoon Kim",
+          "Byungseok Roh",
+          "Juho Lee"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.LG",
+          "cs.SD"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29415v1",
+        "published": "2026-12-17T18:56:48+00:00",
+        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+        "updated": "2026-12-17T18:56:48+00:00",
+        "version_id": "2612.29415v1"
+      },
+      "rule_hits": [
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29415v1"
+      ]
+    },
+    "2612.29446": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-19T01:56:11.404639+00:00",
+      "paper": {
+        "abstract": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B's average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.",
+        "authors": [
+          "Ritesh Thawkar",
+          "Sara Ghaboura",
+          "Omkar Thawakar",
+          "Salman Khan",
+          "Fahad Shahbaz Khan",
+          "Jorma Laaksonen",
+          "Rao Muhammad Anwer"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29446v1",
+        "published": "2026-12-17T18:59:57+00:00",
+        "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+        "updated": "2026-12-17T18:59:57+00:00",
+        "version_id": "2612.29446v1"
+      },
+      "rule_hits": [
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29446v1"
+      ]
+    },
+    "2612.29448": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-19T01:56:11.404639+00:00",
+      "paper": {
+        "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is trained to rank: samples favored by the reward model should incur lower flow-matching velocity prediction error, and a cross-entropy between the reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective that enforces this. Since the method does not need stochastic policy-gradient rollouts, it preserves the efficient deterministic ODE sampler throughout training, leading to substantially faster convergence. On video generation benchmarks, this approach requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior performance on both in-domain and out-of-domain metrics.",
+        "authors": [
+          "Connor Dunlop",
+          "Pinar Yanardag"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29448v1",
+        "published": "2026-12-17T18:59:58+00:00",
+        "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+        "updated": "2026-12-17T18:59:58+00:00",
+        "version_id": "2612.29448v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_safety"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29448v1"
+      ]
     }
   },
   "runs": [
@@ -103862,10 +104194,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-19",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261219T015611Z-1b56e7a7",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-19T01:56:00+00:00",
+          "seen": 47,
+          "start": "2026-12-12T01:56:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-12-19T01:56:11.404639+00:00",
       "window": {
         "end": "2026-12-19T01:56:11.404639+00:00",
