@@ -102000,7 +102000,9 @@
       ]
     },
     "2612.29341": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-19T01:56:11.404639+00:00",
@@ -102028,6 +102030,11 @@
         "llm_training"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-19T01:56:11.404639+00:00",
+        "run_id": "20261219T015611Z-1b56e7a7",
+        "stage": "selection"
+      },
       "versions": [
         "2612.29341v1"
       ]
