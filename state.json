@@ -102060,11 +102060,14 @@
         "llm_training"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-19T01:56:11.404639+00:00",
-        "run_id": "20261219T015611Z-1b56e7a7",
-        "stage": "translation"
+      "title_zh": "经过专家评审的地下测井解释基准和领域专业法学硕士",
+      "translation": {
+        "abstract_zh": "测井解释需要对长期、多变量、深度索引的测量进行推理。石油和天然气行业依靠它来识别含碳氢化合物区域、估计储量并规划完井。尽管大型语言模型（LLM）可以加速这一过程，但它们处理得如何却很大程度上未知。我们推出了 WellLogBench，这是该任务的第一个专家评审基准，经过 1,000 多个小时的专家评审而构建：跨越六个岩石物理类别和三个推理级别的 1,075 个经过验证的 QA 对，从单地层解释到跨地层和多井综合。为了使法学硕士可以使用原始 LAS 日志，我们开发了 Petrophys，这是一个 Python 岩石物理学库，可将百万个深度索引日志转换为紧凑的、具有岩性感知的结构化上下文，并具有可重复的计算；然后，动态特征选择 (DFS) 将提供给模型的上下文最多削减 70%。我们还推出了 WellLog-LLM，这是一个基于三个开放骨干网构建的领域专用模型系列：K2-Horizo​​n-3.7B、K2-Horizo​​n-7B 和 Qwen3.5-27B。每个主干网都经过 DPO 和 GRPO 的后训练，然后通过推理时组相对上下文优化 (GRCO) 进行细化。在完整基准测试中，GPT-5.6 Luna（高）以 71.4 的总分领先。 WellLog-LLM-27B 达到 66.9，与最强的开放权重模型之一 763B DeepSeek V4.1 Flash 相当，参数减少了 28 倍，而 WellLog-LLM-7B 的参数减少了 1 个百分点，减少了 109 倍。两者均超过1T参数Kimi-K2.6，与闭源Gemini 2.5 Pro相当或更好，WellLog-LLM-3.7B与Kimi-K2.6相当。训练后，每个骨干的整体得分提高了9到11分。项目页面：https://welllogbench.com/ Petrophys：https://welllogbench.com/petrophys/ Hugging Face：https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench",
+        "fallback_provider": "google_free",
+        "title_zh": "经过专家评审的地下测井解释基准和领域专业法学硕士"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.29327v1"
       ]
