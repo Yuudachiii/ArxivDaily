@@ -102531,7 +102531,9 @@
       ]
     },
     "2612.29081": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-20T01:56:03.270397+00:00",
@@ -102559,6 +102561,11 @@
         "llm_agent"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-20T01:56:03.270397+00:00",
+        "run_id": "20261220T015603Z-644d461d",
+        "stage": "selection"
+      },
       "versions": [
         "2612.29081v1"
       ]
