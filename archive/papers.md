@@ -10,7 +10,7 @@
 | 2026-12-20 | ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates | ClinTRACE：随着证据积累的临床推理基准测试 | [arXiv 2612.29148v1](https://arxiv.org/abs/2612.29148v1) |
 | 2026-12-20 | EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis | EvoSynth：通过能力诊断实现工具使用智能体的自我进化数据合成 | [arXiv 2612.29131v1](https://arxiv.org/abs/2612.29131v1) |
 | 2026-12-20 | From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents | 从相关性到决策价值：面向LLM代理的低开销轨迹基础记忆评估与选择 | [arXiv 2612.29081v1](https://arxiv.org/abs/2612.29081v1) |
-| 2026-12-20 | Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection | 待翻译 | [arXiv 2612.29076v1](https://arxiv.org/abs/2612.29076v1) |
+| 2026-12-20 | Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection | 指令竞赛：用于层级感知提示注入检测的行为引导注意信号 | [arXiv 2612.29076v1](https://arxiv.org/abs/2612.29076v1) |
 | 2026-12-20 | MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management | 待翻译 | [arXiv 2612.29028v1](https://arxiv.org/abs/2612.29028v1) |
 | 2026-12-20 | When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance | 待翻译 | [arXiv 2612.29021v1](https://arxiv.org/abs/2612.29021v1) |
 | 2026-12-20 | Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness | 待翻译 | [arXiv 2612.28946v1](https://arxiv.org/abs/2612.28946v1) |
