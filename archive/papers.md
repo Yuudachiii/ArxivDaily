@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-20 | TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery | 待翻译 | [arXiv 2612.29210v1](https://arxiv.org/abs/2612.29210v1) |
+| 2026-12-20 | TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery | TriLoupe：一种自我进化的多模态推理代理，用于分层分类识别与发现 | [arXiv 2612.29210v1](https://arxiv.org/abs/2612.29210v1) |
 | 2026-12-20 | EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production | 待翻译 | [arXiv 2612.29183v1](https://arxiv.org/abs/2612.29183v1) |
 | 2026-12-20 | Building Agentic Inference Platforms: The Case for Storage | 待翻译 | [arXiv 2612.29155v1](https://arxiv.org/abs/2612.29155v1) |
 | 2026-12-20 | ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates | 待翻译 | [arXiv 2612.29148v1](https://arxiv.org/abs/2612.29148v1) |
