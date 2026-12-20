@@ -12,7 +12,7 @@
 | 2026-12-20 | From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents | 从相关性到决策价值：面向LLM代理的低开销轨迹基础记忆评估与选择 | [arXiv 2612.29081v1](https://arxiv.org/abs/2612.29081v1) |
 | 2026-12-20 | Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection | 指令竞赛：用于层级感知提示注入检测的行为引导注意信号 | [arXiv 2612.29076v1](https://arxiv.org/abs/2612.29076v1) |
 | 2026-12-20 | MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management | MemDirector：用于自适应长期记忆管理的实例条件策略路由 | [arXiv 2612.29028v1](https://arxiv.org/abs/2612.29028v1) |
-| 2026-12-20 | When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance | 待翻译 | [arXiv 2612.29021v1](https://arxiv.org/abs/2612.29021v1) |
+| 2026-12-20 | When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance | 当语气重要时：在语义不变性下基于大语言模型的评估公平性研究 | [arXiv 2612.29021v1](https://arxiv.org/abs/2612.29021v1) |
 | 2026-12-20 | Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness | 待翻译 | [arXiv 2612.28946v1](https://arxiv.org/abs/2612.28946v1) |
 | 2026-12-19 | RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking | RankGPO：通过列表排名对视频流模型进行有效的奖励调整（谷歌备用翻译） | [arXiv 2612.29448v1](https://arxiv.org/abs/2612.29448v1) |
 | 2026-12-19 | What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models | 信任什么，学习什么：自我进化大型多模态模型的基础学习课程（谷歌备用翻译） | [arXiv 2612.29446v1](https://arxiv.org/abs/2612.29446v1) |
