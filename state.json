@@ -102634,9 +102634,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_efficiency",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_efficiency",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and that working set can exceed the aggregate HBM and DRAM of the GPU fleet serving it. Scaling that capacity by adding GPU servers ties a memory problem to an accelerator purchase. A storage tier breaks that coupling, and a distributed one scales capacity and bandwidth without touching the compute footprint. This allows an existing fleet of GPU servers to better serve their existing load by eliminating redundant KV Cache prefills. We develop a first-order capacity model for agentic inference and analyze upper and lower bounds on the storage performance such a deployment can usefully leverage. We conclude that an external shared tier for inference state such as KV Cache, with capacity that scales independently of compute, belongs in inference platform design as a first-class resource.",
         "authors": [
@@ -102656,15 +102672,11 @@
         "updated": "2026-12-17T17:06:47+00:00",
         "version_id": "2612.29155v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_efficiency"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-20T01:56:03.270397+00:00",
-        "run_id": "20261220T015603Z-644d461d",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.29155v1"
       ]
