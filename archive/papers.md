@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-20 | TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery | 待翻译 | [arXiv 2612.29210v1](https://arxiv.org/abs/2612.29210v1) |
+| 2026-12-20 | EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production | 待翻译 | [arXiv 2612.29183v1](https://arxiv.org/abs/2612.29183v1) |
+| 2026-12-20 | Building Agentic Inference Platforms: The Case for Storage | 待翻译 | [arXiv 2612.29155v1](https://arxiv.org/abs/2612.29155v1) |
+| 2026-12-20 | ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates | 待翻译 | [arXiv 2612.29148v1](https://arxiv.org/abs/2612.29148v1) |
+| 2026-12-20 | EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis | 待翻译 | [arXiv 2612.29131v1](https://arxiv.org/abs/2612.29131v1) |
+| 2026-12-20 | From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents | 待翻译 | [arXiv 2612.29081v1](https://arxiv.org/abs/2612.29081v1) |
+| 2026-12-20 | Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection | 待翻译 | [arXiv 2612.29076v1](https://arxiv.org/abs/2612.29076v1) |
+| 2026-12-20 | MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management | 待翻译 | [arXiv 2612.29028v1](https://arxiv.org/abs/2612.29028v1) |
+| 2026-12-20 | When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance | 待翻译 | [arXiv 2612.29021v1](https://arxiv.org/abs/2612.29021v1) |
+| 2026-12-20 | Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness | 待翻译 | [arXiv 2612.28946v1](https://arxiv.org/abs/2612.28946v1) |
 | 2026-12-19 | RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking | RankGPO：通过列表排名对视频流模型进行有效的奖励调整（谷歌备用翻译） | [arXiv 2612.29448v1](https://arxiv.org/abs/2612.29448v1) |
 | 2026-12-19 | What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models | 信任什么，学习什么：自我进化大型多模态模型的基础学习课程（谷歌备用翻译） | [arXiv 2612.29446v1](https://arxiv.org/abs/2612.29446v1) |
 | 2026-12-19 | DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models | DuplexKV：理解和学习全双工语音模型中的 KV 缓存驱逐（谷歌备用翻译） | [arXiv 2612.29415v1](https://arxiv.org/abs/2612.29415v1) |

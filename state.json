@@ -175,7 +175,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:42:00.481953+00:00",
-    "last_complete_end": "2026-12-19T01:56:11.404639+00:00"
+    "last_complete_end": "2026-12-20T01:56:03.270397+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -1054,6 +1054,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-20": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -102377,6 +102386,348 @@
         "2612.27206v1"
       ]
     },
+    "2612.28946": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "paper": {
+        "abstract": "Diffusion large language models (DLMs) have recently emerged as a promising alternative to autoregressive LLMs, yet hallucination in DLMs remains underexplored, with limited understanding of how factual errors emerge during the remasking process. Existing DLM-specific detectors exploit denoising trajectories through supervised models over selected sub-traces or structured token interactions, introducing additional training and trajectory modeling. In this work, we first identify an early factual commitment phenomenon in LLaDA, where factual responses tend to reveal answer-defining information earlier than hallucinated responses. This suggests that factuality-related evidence is concentrated in particular commitment events rather than distributed uniformly across the denoising trajectory. To capture this structure, we decompose each intermediate state into masked and generated regions and track predictive uncertainty over the unresolved content. Based on this view, we introduce Late Mask Entropy (LME), which summarizes masked-region uncertainty near the end of generation, and Token Informativeness (TI), which adaptively identifies sparse commitment events that most strongly reshape uncertainty over the remaining masked tokens. Across three DLMs, four QA benchmarks, and multiple decoding settings, our approach provides competitive hallucination detection using a single generation, without training an auxiliary detector or modeling the full denoising trajectory.",
+        "authors": [
+          "Jimmy Z. Di",
+          "Seongheon Park",
+          "Gavin Brown",
+          "Sharon Li"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28946v1",
+        "published": "2026-12-17T15:36:47+00:00",
+        "title": "Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness",
+        "updated": "2026-12-17T15:36:47+00:00",
+        "version_id": "2612.28946v1"
+      },
+      "rule_hits": [
+        "llm_safety"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28946v1"
+      ]
+    },
+    "2612.29021": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "paper": {
+        "abstract": "Large language models (LLMs) are increasingly deployed as automated evaluators in high-stakes applications such as candidate screening and content ranking, where assessment outcomes are expected to reflect semantic content alone. In this paper, we investigate whether LLM-based evaluators remain consistent when inputs convey identical meaning but differ in stylistic presentation. Using a controlled ranking task in which candidate profiles are expressed in neutral, polite, and assertive tones, we introduce prompt-level control strategies to regulate evaluator behavior and measure ranking stability across models. Our results reveal a consistent pattern: while LLMs reliably identify high-quality candidates, they exhibit substantial instability in global ranking order. Weak prompt-level control improves ranking consistency across all tested models, whereas strong control frequently degrades performance, exposing a fundamental trade-off between structural constraints and reasoning flexibility. We further show that controllability is highly model-dependent, and that certain models fail to satisfy basic ranking constraints under any control condition. These findings underscore both the risks of deploying LLM evaluators in consequential settings and the practical value of lightweight prompt design as a mitigation strategy. Core experimental prompts and scripts are publicly available at https://github.com/lianhirou/LLM-Based-Evaluation-under-Semantic-Invariance.",
+        "authors": [
+          "Zhuotao Lian",
+          "Weiyu Wang",
+          "Toru Nakanishi",
+          "Teruaki Kitasuka",
+          "Chunhua Su"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29021v1",
+        "published": "2026-12-17T16:03:49+00:00",
+        "title": "When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance",
+        "updated": "2026-12-17T16:03:49+00:00",
+        "version_id": "2612.29021v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29021v1"
+      ]
+    },
+    "2612.29028": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "paper": {
+        "abstract": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such designs require repeated policy engineering as memory characteristics and task requirements change. We therefore formulate long-term memory management as instance-conditioned policy specialization over a shared space of executable decisions. We present MemDirector, an adaptive memory-management framework that couples a shared memory execution pipeline with a learnable policy router. Conditioned on the memory context and downstream questions, the router selects a structured skill specifying the writing preference, conflict policy, topic policy, retrieval mode, fusion policy, and answer policy. Each skill component is then dispatched to its corresponding stage of the execution pipeline, enabling finite and verifiable control without relying on free-form instructions. The shared execution pipeline represents information as Faceted Memory Units and organizes related or conflicting units through persistent main and secondary topic links, providing a common substrate on which different skill configurations can be executed. Because optimal skills are not directly annotated, we initialize the router with utility-ranked teacher demonstrations and further optimize it with GRPO using end-to-end question-answering utility and format compliance as rewards. On the full 120-row MemoryAgentBench test set, MemDirector uses a unified, data-source-agnostic prompt to achieve the best performance on seven of ten data sources and a macro-average score of 0.450, 17.5 percentage points above the strongest reproduced system-level baseline.",
+        "authors": [
+          "Yukai Wu",
+          "Yunpeng Huan",
+          "Shuai Zheng",
+          "Hongguang Zhu",
+          "Zhenfeng Zhu",
+          "Chuangchuang Tan",
+          "Yao Zhao",
+          "Kunlun He"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29028v1",
+        "published": "2026-12-17T16:05:59+00:00",
+        "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+        "updated": "2026-12-17T16:05:59+00:00",
+        "version_id": "2612.29028v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29028v1"
+      ]
+    },
+    "2612.29076": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "paper": {
+        "abstract": "Large language model assistants increasingly process system instructions alongside lower-trust requests and data. When instructions conflict, wording alone is unreliable: the same request can be authorized, quoted as data, or actively redirecting the task. The final response shows which behavior won but not whether the losing instruction was discarded. A small perturbation in decoding offered a clue: the response switched from the system-specified task to a lower-priority request, exposing both as behaviorally available. We call this phenomenon Instruction Competition and use controlled competitions to rank each model's attention routes by how well they preserve behavioral shifts. Routes selected from the frozen ranking are used downstream to assess two factors: whether a candidate can act and whether following it would conflict with the system contract. Combining these factors enables hierarchy-aware prompt-injection detection. Our factorized detector distinguishes actionable conflicts from benign inputs with 0.983 balanced accuracy and no false positives on the test set. Behavior-guided signals also yield 0.946-0.978 balanced accuracy in standard prompt-injection detection across nine backbones. System-clause grounding, semantic-witness localization, and targeted intervention show that the signal points to and can influence the relation controlling the response. Instruction Competition thus reframes prompt-injection detection as reading how models resolve competing authority.",
+        "authors": [
+          "Wenxuan Li",
+          "Shuo Zhang",
+          "Jialei Fan",
+          "Geng Hong",
+          "Mi Wen",
+          "Hui Xue",
+          "Mi Zhang",
+          "Min Yang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CR"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29076v1",
+        "published": "2026-12-17T16:27:36+00:00",
+        "title": "Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection",
+        "updated": "2026-12-17T16:27:36+00:00",
+        "version_id": "2612.29076v1"
+      },
+      "rule_hits": [
+        "llm_safety"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29076v1"
+      ]
+    },
+    "2612.29081": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "paper": {
+        "abstract": "Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approximate memory value through relevance or novelty, while generative selectors and learned memory policies can require additional training and interaction. A practical observation is that many real-world agents operate repeatedly within bounded workflow domains, naturally accumulating execution histories over time. Motivated by this setting, we take a decision-centric view and define memory value by its query-conditioned contribution to downstream task utility. Based on this definition, we propose a practical trajectory-grounded Value-aware Memory (VAM) estimator, which directly induces a low-overhead Top-K memory selection method without additional learned selectors and rollouts. First, when does the estimated value meaningfully reflect downstream memory contribution? Second, how much trajectory evidence is enough to make the valuation reliable? We answer the first through an average marginal-contribution interpretation, and the second by deriving a Valuation Reliability Assessment (VRA) method to quantify how strongly the available trajectory evidence supports the reliability of the resulting valuation. Experiments on HotpotQA, ALFWorld, and ToolBench demonstrate a favorable performance-cost trade-off across tool use, multi-hop question answering, and interactive decision making. Cross-task evaluation on ALFWorld further shows that values estimated solely from training-task trajectories support effective memory selection for structurally matched, unseen test tasks, without using test-task trajectories for valuation. Additional analyses show that VRA characterizes trajectory-evidence sufficiency for reliable valuation and that VAM progressively improves downstream utility as execution history accumulates.",
+        "authors": [
+          "Hao Zhou",
+          "Yan Xin",
+          "Mandar Kulkarni",
+          "William Xia",
+          "Eyong Kim",
+          "Jianzhong",
+          "Zhang"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29081v1",
+        "published": "2026-12-17T16:29:48+00:00",
+        "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+        "updated": "2026-12-17T16:29:48+00:00",
+        "version_id": "2612.29081v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29081v1"
+      ]
+    },
+    "2612.29131": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "paper": {
+        "abstract": "Automated data synthesis helps improve LLMs on long-horizon tool-use tasks, yet existing methods often fail to target specific weaknesses while relying on costly executable environments. To address these limitations, we propose \\textsc{EvoSynth}, a self-evolving, execution-free data synthesis framework that can dynamically adjust the synthetic distribution of training data based on the current capabilities and weaknesses of the model. \\textsc{EvoSynth} maintains a hierarchical capability evolution tree (HCET), by analyzing the model's evaluation failures, refining the generalized capability nodes into more specific capability sub-nodes, and using these capability nodes to guide data synthesis, thereby specifically addressing the model's weaknesses. Additionally, we introduce an LLM-based World Simulator to directly simulate the observations from environment when model interacting with tools. By combining the synthesized target trajectories with historical datasets, \\textsc{EvoSynth} uses only supervised fine-tuning to train the Qwen3-8B model, achieving the highest performance improvements of +26.80\\%, +34.31\\%, +17.24\\%, and +5.91\\% on MCP-Universe, MCP-Atlas, Claw-Eval, and Toolathlon respectively. This model outperforms all 8B to 14B parameter-scale agent training baselines in multiple benchmark tests and achieves even better performance on some tasks than much larger foundation models.",
+        "authors": [
+          "Yifan Zhou",
+          "Wenhao Wang",
+          "Ruiwen Hu",
+          "Yaxin Du",
+          "Yijun Lu",
+          "Lifeng Fan",
+          "Siheng Chen"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29131v1",
+        "published": "2026-12-17T16:56:28+00:00",
+        "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
+        "updated": "2026-12-17T16:56:28+00:00",
+        "version_id": "2612.29131v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29131v1"
+      ]
+    },
+    "2612.29148": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "paper": {
+        "abstract": "AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely predict final diagnoses. However, existing benchmarks rarely provide expert reasoning traces aligned with the evidence available at each stage, making it difficult to assess how models reason and adapt to new information. To address this gap, we introduce ClinTRACE, a longitudinal clinical reasoning benchmark built from live, multi-expert discussions of real-world cases. Unlike retrospective rationales, these discussions capture physicians' reasoning before subsequent findings are revealed, providing a direct reference for evaluating how clinical reasoning evolves over time. Using a physician co-designed taxonomy and an audited data-extraction pipeline, we structure these discussions into time-aligned trajectories that link available evidence to expert interpretations, hypothesis updates, and proposed actions. The dataset includes 1,464 public cases with 84,044 atomic reasoning steps, plus 184 non-public cases reserved for evaluation. We formulate five complementary tasks to evaluate longitudinal clinical reasoning, covering progressive diagnosis and reasoning, action planning, hypothesis tracking, evidence--hypothesis relation prediction, and clinical statement typing. Evaluation of 11 general-purpose and medical LLMs reveals a substantial gap between diagnostic accuracy and the ability to capture expert reasoning. The leading model achieves 76.7% top-5 diagnostic accuracy but only 33.3% reasoning comprehensiveness. Supervised fine-tuning improves selected longitudinal reasoning capabilities and shows promising transfer beyond ClinTRACE, with diagnostic gains on two external benchmarks.",
+        "authors": [
+          "Zhiwen You",
+          "Austin C. Rezigh",
+          "Zihui Yun",
+          "Alec B. Rezigh",
+          "Saman Nematollahi",
+          "Yue Guo"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29148v1",
+        "published": "2026-12-17T17:04:41+00:00",
+        "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+        "updated": "2026-12-17T17:04:41+00:00",
+        "version_id": "2612.29148v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29148v1"
+      ]
+    },
+    "2612.29155": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "paper": {
+        "abstract": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and that working set can exceed the aggregate HBM and DRAM of the GPU fleet serving it. Scaling that capacity by adding GPU servers ties a memory problem to an accelerator purchase. A storage tier breaks that coupling, and a distributed one scales capacity and bandwidth without touching the compute footprint. This allows an existing fleet of GPU servers to better serve their existing load by eliminating redundant KV Cache prefills. We develop a first-order capacity model for agentic inference and analyze upper and lower bounds on the storage performance such a deployment can usefully leverage. We conclude that an external shared tier for inference state such as KV Cache, with capacity that scales independently of compute, belongs in inference platform design as a first-class resource.",
+        "authors": [
+          "Jonathan Terner",
+          "Lei Pan",
+          "Vasily Tarasov",
+          "Radu Stoica",
+          "Animesh Trivedi"
+        ],
+        "categories": [
+          "cs.DC",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29155v1",
+        "published": "2026-12-17T17:06:47+00:00",
+        "title": "Building Agentic Inference Platforms: The Case for Storage",
+        "updated": "2026-12-17T17:06:47+00:00",
+        "version_id": "2612.29155v1"
+      },
+      "rule_hits": [
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29155v1"
+      ]
+    },
+    "2612.29183": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "paper": {
+        "abstract": "Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research. Although large language model (LLM) agents have demonstrated success in automating a range of scientific tasks, their ability to produce research-quality Earth-science data remains insufficiently assessed. We introduce EarthDataBench, a benchmark of 40 executable, paper-derived tasks spanning seven Earth-science topics and diverse data sources, processing mechanisms, and product types. Tasks require agents to complete long-horizon scientific workflows, integrating heterogeneous data and implementing domain-specific methods to produce research-quality datasets. Unlike existing QA benchmarks that rely on matching reference answers, our evaluation combines comparisons with expert products and validation against independent observations, enabling assessment of whether agent-generated products match or surpass expert-reference quality. Across 11 LLMs and 17 model--harness configurations, 59.2\\% of outcomes pass scientific-consistency checks, but only 15.0\\% reach expert-reference quality or higher and 0.7\\% outperform expert references on independent validation. Our empirical results suggest that reliable execution remains a key bottleneck in scientific data production, even when methods are prescribed. EarthDataBench provides a testbed for advancing research-ready data production in Earth science and assessing improvements beyond expert references.",
+        "authors": [
+          "Hao Chen",
+          "Zhe Jiang",
+          "Jun Zhu",
+          "Feng Liu",
+          "Fenghua Ling",
+          "Peiqin Zhuang",
+          "Haobo Li",
+          "Xinyu Gu",
+          "Lei Bai"
+        ],
+        "categories": [
+          "cs.CV",
+          "physics.geo-ph"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29183v1",
+        "published": "2026-12-17T17:18:16+00:00",
+        "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
+        "updated": "2026-12-17T17:18:16+00:00",
+        "version_id": "2612.29183v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29183v1"
+      ]
+    },
+    "2612.29210": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "paper": {
+        "abstract": "Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine them. Existing automated methods compare a specimen with known species and make a taxonomic decision from similarity, confidence, or hierarchical scores, or from a multimodal large language model's comparison of retrieved references. However, these methods decide from evidence that is fixed in advance. They cannot reason over image, DNA, and taxonomic text evidence jointly or acquire further evidence when a known or an undescribed species closely resembles its known relatives. To address this limitation, we propose TriLoupe, a self-evolving multimodal agent for hierarchical taxonomic identification and discovery that takes image, DNA, or paired queries, reasons over image, DNA, and taxonomic text evidence jointly, and answers at the most specific rank that the evidence supports. TriLoupe consists of two components. First, progressive tri-modal evidence reasoning uses a taxonomic harness of tools and skills to retrieve reference evidence step by step and to combine whichever modalities are available, through the model's own comparison or through tools that compute on their features. Second, taxonomic harness self-improvement records harness versions with their reasoning traces and scores in an evolution history graph. Over this graph, it iterates Taxonomic Harness Analysis, Evolution, and Evaluation to improve the tools and skills on both identification and discovery. To evaluate both tasks, we build BIOSCAN-Nova on BIOSCAN-5M, the first multimodal benchmark for hierarchical taxonomic identification and discovery. Extensive experiments on BIOSCAN-Nova show that TriLoupe achieves the highest joint identification and discovery score with both image queries and DNA queries.",
+        "authors": [
+          "Jiawei Wang",
+          "Shenghao Wang",
+          "Zexin Huang",
+          "Peijie Ye",
+          "Chuanqi Wang",
+          "Qiwei Ma",
+          "Quanlin Chen",
+          "Zheqi Lv",
+          "Xueqi Li",
+          "Da Cao",
+          "Tat-Seng Chua"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV",
+          "cs.IR",
+          "cs.MM"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.29210v1",
+        "published": "2026-12-17T17:28:45+00:00",
+        "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+        "updated": "2026-12-17T17:28:45+00:00",
+        "version_id": "2612.29210v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.29210v1"
+      ]
+    },
     "2612.29325": {
       "attempts": {
         "selection": 1,
@@ -105214,10 +105565,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-20",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261220T015603Z-644d461d",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-20T01:56:00+00:00",
+          "seen": 155,
+          "start": "2026-12-13T01:56:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-12-20T01:56:03.270397+00:00",
       "window": {
         "end": "2026-12-20T01:56:03.270397+00:00",
