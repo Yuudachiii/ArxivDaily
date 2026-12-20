@@ -17181,8 +17181,15 @@
       "content_hash": "4cf266f67148aea61f175c0ade3a11dfbd7dd7fa5c9b038b273531019278ae4f",
       "created_at": "2026-12-20T01:56:03.270397+00:00",
       "day": "2026-12-20",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "76720622",
+        "status": "confirmed"
+      },
       "digest_id": "20261220T015603Z-644d461d-4cf266f67148",
       "empty": false,
+      "finished_at": "2026-12-20T02:00:16.310953+00:00",
       "items": [
         {
           "modules": [
@@ -17614,7 +17621,7 @@
       },
       "run_id": "20261220T015603Z-644d461d",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -102851,7 +102858,6 @@
       ]
     },
     "2612.28946": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -102879,7 +102885,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -102905,7 +102911,6 @@
         "updated": "2026-12-17T15:36:47+00:00",
         "version_id": "2612.28946v1"
       },
-      "pending_digest": "20261220T015603Z-644d461d-4cf266f67148",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -102921,7 +102926,7 @@
       "rule_hits": [
         "llm_safety"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "通过稀疏词元信息性检测扩散语言模型中的幻觉",
       "translation": {
         "abstract_zh": "扩散大语言模型（DLM）最近出现，作为自回归大语言模型（LLM）的有希望的替代方案，但DLM中的幻觉问题仍未被充分研究，对于在重掩码过程中文实错误如何产生了解有限。现有的DLM特定检测器通过对选定的子轨迹或结构化的令牌交互进行监督模型，利用去噪轨迹，从而引入了额外的训练和轨迹建模。在本工作中，我们首先在LLaDA中发现了早期事实承诺现象，即事实性回答往往比幻觉性回答更早地揭示定义答案的信息。这表明与事实性相关的证据集中在特定的承诺事件中，而不是在整个去噪轨迹中均匀分布。为了捕捉这一结构，我们将每个中间状态分解为掩码区域和生成区域，并跟踪未解决内容的预测不确定性。基于这一观点，我们引入了晚期掩码熵（LME），总结了生成结束附近的掩码区域不确定性，以及标记信息量（TI），自适应地识别最强烈重塑剩余掩码标记不确定性的稀疏承诺事件。在三个DLM、四个问答基准和多种解码设置中，我们的方法通过单次生成就能提供具有竞争力的幻觉检测，无需训练辅助检测器或建模完整的去噪轨迹。",
@@ -102934,7 +102939,6 @@
       ]
     },
     "2612.29021": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -102962,7 +102966,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -102988,7 +102992,6 @@
         "updated": "2026-12-17T16:03:49+00:00",
         "version_id": "2612.29021v1"
       },
-      "pending_digest": "20261220T015603Z-644d461d-4cf266f67148",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103004,7 +103007,7 @@
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "当语气重要时：在语义不变性下基于大语言模型的评估公平性研究",
       "translation": {
         "abstract_zh": "大型语言模型（LLM）正越来越多地被部署为高风险应用中的自动评估工具，例如候选人筛选和内容排序，其中评估结果应仅反映语义内容。在本文中，我们研究了当输入传达相同含义但在风格表现上有所不同时，基于LLM的评估器是否仍然保持一致性。通过一个受控的排序任务，其中候选人资料分别以中性、礼貌和自信的语气表达，我们引入了提示级控制策略来调节评估器的行为，并测量模型间的排序稳定性。我们的结果显示了一个一致的模式：虽然LLM能够可靠地识别高质量候选人，但它们在整体排序顺序上表现出显著的不稳定性。弱提示级控制提高了所有测试模型的排序一致性，而强控制则常常降低性能，暴露了结构约束与推理能力之间的基本权衡。灵活性。我们进一步表明，可控性高度依赖于模型，并且某些模型在任何控制条件下都无法满足基本的排序约束。这些发现强调了在关键环境中部署大型语言模型评估器的风险，以及将轻量级提示设计作为缓解策略的实际价值。核心实验提示和脚本可在 https://github.com/lianhirou/LLM-Based-Evaluation-under-Semantic-Invariance 公共获取。",
@@ -103017,7 +103020,6 @@
       ]
     },
     "2612.29028": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103045,7 +103047,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103074,7 +103076,6 @@
         "updated": "2026-12-17T16:05:59+00:00",
         "version_id": "2612.29028v1"
       },
-      "pending_digest": "20261220T015603Z-644d461d-4cf266f67148",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103094,7 +103095,7 @@
         "llm_training",
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "MemDirector：用于自适应长期记忆管理的实例条件策略路由",
       "translation": {
         "abstract_zh": "长期记忆系统使大型语言模型（LLM）代理能够在长时间交互中保留和重复使用信息。现有系统通常通过针对特定场景的提示工程和手动配置的工作流程来实现强大的性能，其中记忆操作根据特定任务进行调整。虽然在其目标环境中有效，但随着记忆特性和任务需求的变化，这类设计需要反复进行策略工程。因此，我们将长期记忆管理表述为基于实例条件的共享可执行决策空间上的策略专项化。我们提出了 MemDirector，一种自适应记忆管理框架，它将共享的记忆执行管道与可学习的策略路由器结合起来。根据记忆上下文和下游问题，路由器选择一个结构化技能，指定写入偏好、冲突策略、主题策略、检索模式、融合策略和回答策略。每个技能组件随后被派遣到其执行流水线的相应阶段，实现有限且可验证的控制，而无需依赖自由形式的指令。共享执行流水线将信息表示为分面记忆单元，并通过持久的主主题和次主题链接组织相关或冲突的单元，提供了一个通用基底，可在其上执行不同的技能配置。由于最优技能没有直接标注，我们使用按效用排序的教师示例初始化路由器，并进一步使用 GRPO 进行优化，以端到端的问答效用和格式合规性作为奖励。在完整的 120 行 MemoryAgentBench 测试集上，MemDirector 使用统一的、与数据源无关的提示，在十个数据源中有七个达到最佳性能，宏平均得分为 0.450，比最强重现的系统级基线高出 17.5 个百分点。",
@@ -103107,7 +103108,6 @@
       ]
     },
     "2612.29076": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103135,7 +103135,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103165,7 +103165,6 @@
         "updated": "2026-12-17T16:27:36+00:00",
         "version_id": "2612.29076v1"
       },
-      "pending_digest": "20261220T015603Z-644d461d-4cf266f67148",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103181,7 +103180,7 @@
       "rule_hits": [
         "llm_safety"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "指令竞赛：用于层级感知提示注入检测的行为引导注意信号",
       "translation": {
         "abstract_zh": "大型语言模型助手越来越多地在处理系统指令的同时处理低信任请求和数据。当指令发生冲突时，仅凭措辞是不可靠的：同一请求可能被授权、被引用为数据，或者主动重定向任务。最终响应显示了哪种行为获胜，但并未显示失败的指令是否被丢弃。解码中的一个小扰动提供了线索：响应从系统指定任务切换到低优先级请求，暴露了两者在行为上都是可用的。我们将这种现象称为指令竞争，并使用受控竞争来按模型保持行为转变的能力对每个模型的注意力路径进行排名。从被冻结的排名中选择的路径被用于下游评估两个因素：候选者是否能够执行操作，以及执行该操作是否会与系统协议冲突。结合这些因素可以实现面向层级的提示注入检测。我们因子化的检测器能够区分可操作的来自良性输入的冲突在测试集上取得了0.983的平衡准确率且没有误报。基于行为的信号在九种基础模型中进行标准提示注入检测时也能产生0.946-0.978的平衡准确率。系统条款锚定、语义证据定位和有针对性的干预表明，该信号指向并能够影响控制响应的关系。因此，指令竞争将提示注入检测重新定义为观察模型如何解决竞争权威的问题。",
@@ -103194,7 +103193,6 @@
       ]
     },
     "2612.29081": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103222,7 +103220,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103250,7 +103248,6 @@
         "updated": "2026-12-17T16:29:48+00:00",
         "version_id": "2612.29081v1"
       },
-      "pending_digest": "20261220T015603Z-644d461d-4cf266f67148",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103266,7 +103263,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "从相关性到决策价值：面向LLM代理的低开销轨迹基础记忆评估与选择",
       "translation": {
         "abstract_zh": "大型语言模型（LLM）代理的记忆选择取决于一个基本问题：记忆单元的价值应如何定义？现有方法通常通过相关性或新颖性来近似记忆价值，而生成选择器和学习到的记忆策略可能需要额外的训练和交互。一个实际的观察是，许多现实世界的代理在有限的工作流程领域中反复操作，自然地随着时间积累执行历史。受此背景启发，我们采取以决策为中心的视角，通过记忆在下游任务效用中基于查询的贡献来定义记忆价值。基于这一定义，我们提出了一种实用的基于轨迹的价值感知记忆（VAM）估算器，它无需额外的学习选择器和演算回滚，即可直接引导低开销的Top-K记忆选择方法。首先，估算的价值何时能有意义地反映下游记忆的贡献？其次，需要多少轨迹证据才能做到估值可靠吗？我们通过平均边际贡献解释来回答第一个问题，并通过推导估值可靠性评估（VRA）方法来回答第二个问题，以量化现有轨迹证据在多大程度上支持所得到估值的可靠性。在HotpotQA、ALFWorld和ToolBench上的实验表明，在工具使用、多跳问答和交互式决策方面，性能与成本之间具有良好的权衡。在ALFWorld上的跨任务评估进一步显示，仅从训练任务轨迹估计的数值能够支持针对结构匹配的未见测试任务进行有效的记忆选择，而无需使用测试任务轨迹进行估值。额外分析表明，VRA刻画了用于可靠估值的轨迹证据充分性，并且随着执行历史的积累，VAM能够逐步提升下游效用。",
@@ -103279,7 +103276,6 @@
       ]
     },
     "2612.29131": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103307,7 +103303,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103335,7 +103331,6 @@
         "updated": "2026-12-17T16:56:28+00:00",
         "version_id": "2612.29131v1"
       },
-      "pending_digest": "20261220T015603Z-644d461d-4cf266f67148",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103353,7 +103348,7 @@
         "llm_training",
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "EvoSynth：通过能力诊断实现工具使用智能体的自我进化数据合成",
       "translation": {
         "abstract_zh": "自动化数据合成有助于提高大语言模型在长时 horizon 工具使用任务中的表现，但现有方法往往无法针对特定薄弱环节，同时依赖昂贵的可执行环境。为了解决这些限制，我们提出了\\textsc{EvoSynth}，一个自我演化、无需执行的数据合成框架，可以根据模型当前的能力和薄弱环节动态调整训练数据的合成分布。\\textsc{EvoSynth}维护一个分层能力演化树 (HCET)，通过分析模型的评估失败，将通用能力节点细化为更具体的能力子节点，并利用这些能力节点指导数据合成，从而针对性地解决模型的薄弱环节。此外，我们引入了基于大语言模型的世界模拟器，用于在模型与工具交互时直接模拟环境中的观察。通过将合成的目标轨迹与历史数据集结合，\\textsc{EvoSynth}仅使用有监督微调来训练 Qwen3-8B 模型，在 MCP-Universe、MCP-Atlas、Claw-Eval 和 Toolathlon 上分别实现了最高性能提升 +26.80%、+34.31%、+17.24% 和 +5.91%。该模型在多个基准测试中优于所有 8B 至 14B 参数规模的代理训练基线，并在某些任务上的表现甚至超过了更大规模的基础模型。",
@@ -103366,7 +103361,6 @@
       ]
     },
     "2612.29148": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103394,7 +103388,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103421,7 +103415,6 @@
         "updated": "2026-12-17T17:04:41+00:00",
         "version_id": "2612.29148v1"
       },
-      "pending_digest": "20261220T015603Z-644d461d-4cf266f67148",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103439,7 +103432,7 @@
         "llm_reasoning",
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "ClinTRACE：随着证据积累的临床推理基准测试",
       "translation": {
         "abstract_zh": "AI 辅助的临床决策支持需要大型语言模型（LLM）随着证据的积累进行推理和决策，而不仅仅是预测最终诊断。然而，现有的基准测试很少提供与每个阶段可用证据相一致的专家推理轨迹，这使得评估模型如何推理和适应新信息变得困难。为了解决这一空白，我们推出了 ClinTRACE，这是一个从真实世界病例的实时多专家讨论中构建的纵向临床推理基准。不同于事后推理，这些讨论捕捉了医生在随后的发现被揭示之前的推理，为评估临床推理随时间演变提供了直接的参考。通过医生共同设计的分类法和经过审计的数据提取流程，我们将这些讨论结构化为时间对齐的轨迹，将可用证据与专家解释、假设更新和建议的行动联系起来。该数据集包括 1,464共有 84,044 个具有原子推理步骤的公开案例，另有 184 个保留用于评估的非公开案例。我们制定了五个互补任务来评估纵向临床推理，涵盖渐进式诊断与推理、行动计划、假设跟踪、证据-假设关系预测以及临床陈述类型分类。对 11 个通用和医疗大模型的评估显示，诊断准确性与捕捉专家推理能力之间存在显著差距。领先模型实现了 76.7% 的前五名诊断准确率，但推理全面性仅为 33.3%。监督微调提高了选定的纵向推理能力，并显示出超越 ClinTRACE 的有希望的迁移能力，在两个外部基准上实现了诊断提升。",
@@ -103452,7 +103445,6 @@
       ]
     },
     "2612.29155": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103480,7 +103472,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103507,7 +103499,6 @@
         "updated": "2026-12-17T17:06:47+00:00",
         "version_id": "2612.29155v1"
       },
-      "pending_digest": "20261220T015603Z-644d461d-4cf266f67148",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103523,7 +103514,7 @@
       "rule_hits": [
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "构建自主推理平台：存储的案例",
       "translation": {
         "abstract_zh": "自主工作负载改变了大型语言模型推理的内存特性：会话在多个回合中持续存在，并且大部分实际时间都在等待工具调用和人工输入。即使没有主动生成的会话，其键值状态仍需保留，而该工作集可能超过提供服务的 GPU 集群的总 HBM 和 DRAM。通过增加 GPU 服务器来扩展该容量，会将内存问题与加速器采购绑定在一起。存储层可以打破这种耦合，而分布式存储层可以在不影响计算占用的情况下扩展容量和带宽。这允许现有的 GPU 服务器集群通过消除冗余的 KV 缓存预填，更好地服务于现有负载。我们为自主推理开发了一阶容量模型，并分析了此类部署可以有效利用的存储性能上下界。我们得出结论，对于推理状态（如 KV 缓存），外部共享层的容量可以独立于计算作为一等资源属于推理平台设计的一部分。",
@@ -103536,7 +103527,6 @@
       ]
     },
     "2612.29183": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103564,7 +103554,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103595,7 +103585,6 @@
         "updated": "2026-12-17T17:18:16+00:00",
         "version_id": "2612.29183v1"
       },
-      "pending_digest": "20261220T015603Z-644d461d-4cf266f67148",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103611,7 +103600,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "EarthDataBench：用于长期科学数据生成的LLM代理基准测试",
       "translation": {
         "abstract_zh": "将异构的地球数据转化为可靠的科学产品需要复杂且劳动密集的处理，这限制了研究的速度和规模。尽管大型语言模型（LLM）代理在自动化多种科学任务方面已显示出成功，但它们生成研究质量的地球科学数据的能力仍未得到充分评估。我们引入了 EarthDataBench，这是一个涵盖七个地球科学主题和多样化数据源、处理机制及产品类型的 40 个可执行、来源于论文的任务基准。任务要求代理完成长周期的科学工作流程，整合异构数据并实施特定领域的方法以生成研究质量的数据集。与依赖匹配参考答案的现有问答基准不同，我们的评估结合了与专家产品的比较以及对独立观测数据的验证，使得能够评估代理生成的产品是否达到或超过专家参考水平。质量。在11个大型语言模型（LLM）和17种模型-工具配置下，59.2%的结果通过了科学一致性检查，但只有15.0%达到专家参考质量或更高水平，只有0.7%在独立验证中表现超越专家参考。我们的实证结果表明，即使方法被规定，可靠执行仍然是科学数据生产中的关键瓶颈。EarthDataBench 提供了一个测试平台，用于推进地球科学中可研究数据的生产，并评估超越专家参考的改进。",
@@ -103624,7 +103613,6 @@
       ]
     },
     "2612.29210": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -103652,7 +103640,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -103687,7 +103675,6 @@
         "updated": "2026-12-17T17:28:45+00:00",
         "version_id": "2612.29210v1"
       },
-      "pending_digest": "20261220T015603Z-644d461d-4cf266f67148",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -103705,7 +103692,7 @@
         "llm_reasoning",
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "TriLoupe：一种自我进化的多模态推理代理，用于分层分类识别与发现",
       "translation": {
         "abstract_zh": "分类鉴定与发现对于昆虫生物多样性调查至关重要，在这种调查中，标本的累积速度远快于专家的检查速度。现有的自动化方法通过将标本与已知物种进行比较，并根据相似性、置信度或层级评分，或根据多模态大型语言模型对检索参考文献的比较，作出分类决定。然而，这些方法是根据预先固定的证据作出判断的。它们无法对图像、DNA 和分类文本证据进行联合推理，也无法在已知物种或未描述物种与其已知近缘物种非常相似时获取更多证据。为了解决这一限制，我们提出了 TriLoupe，一种自我进化的多模态代理，用于层级分类鉴定和发现，它可以接受图像、DNA 或配对查询，联合推理图像、DNA 和分类文本证据，并在证据支持的最具体等级上作出回答。TriLoupe 包含两个组件。首先，渐进式三模态证据推理使用一套分类工具和技能的组合，逐步检索参考证据，并结合所有可用的模态，通过模型自身的比较或通过对其特征进行计算的工具实现。其次，分类工具自我改进会在进化历史图中记录工具版本及其推理轨迹和分数。在该图上，它迭代进行分类工具分析、进化和评估，以改善在识别和发现任务上的工具和技能。为了评估这两项任务，我们在BIOSCAN-5M基础上构建了BIOSCAN-Nova，这是首个用于分层分类识别和发现的多模态基准。在BIOSCAN-Nova上的大量实验表明，TriLoupe在图像查询和DNA查询中都取得了最高的联合识别和发现得分。",
