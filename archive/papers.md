@@ -8,7 +8,7 @@
 | 2026-12-20 | EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production | EarthDataBench：用于长期科学数据生成的LLM代理基准测试 | [arXiv 2612.29183v1](https://arxiv.org/abs/2612.29183v1) |
 | 2026-12-20 | Building Agentic Inference Platforms: The Case for Storage | 构建自主推理平台：存储的案例 | [arXiv 2612.29155v1](https://arxiv.org/abs/2612.29155v1) |
 | 2026-12-20 | ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates | ClinTRACE：随着证据积累的临床推理基准测试 | [arXiv 2612.29148v1](https://arxiv.org/abs/2612.29148v1) |
-| 2026-12-20 | EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis | 待翻译 | [arXiv 2612.29131v1](https://arxiv.org/abs/2612.29131v1) |
+| 2026-12-20 | EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis | EvoSynth：通过能力诊断实现工具使用智能体的自我进化数据合成 | [arXiv 2612.29131v1](https://arxiv.org/abs/2612.29131v1) |
 | 2026-12-20 | From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents | 待翻译 | [arXiv 2612.29081v1](https://arxiv.org/abs/2612.29081v1) |
 | 2026-12-20 | Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection | 待翻译 | [arXiv 2612.29076v1](https://arxiv.org/abs/2612.29076v1) |
 | 2026-12-20 | MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management | 待翻译 | [arXiv 2612.29028v1](https://arxiv.org/abs/2612.29028v1) |
