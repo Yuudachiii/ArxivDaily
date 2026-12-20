@@ -102432,9 +102432,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_reasoning",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_reasoning",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-20T01:56:03.270397+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "Large language models (LLMs) are increasingly deployed as automated evaluators in high-stakes applications such as candidate screening and content ranking, where assessment outcomes are expected to reflect semantic content alone. In this paper, we investigate whether LLM-based evaluators remain consistent when inputs convey identical meaning but differ in stylistic presentation. Using a controlled ranking task in which candidate profiles are expressed in neutral, polite, and assertive tones, we introduce prompt-level control strategies to regulate evaluator behavior and measure ranking stability across models. Our results reveal a consistent pattern: while LLMs reliably identify high-quality candidates, they exhibit substantial instability in global ranking order. Weak prompt-level control improves ranking consistency across all tested models, whereas strong control frequently degrades performance, exposing a fundamental trade-off between structural constraints and reasoning flexibility. We further show that controllability is highly model-dependent, and that certain models fail to satisfy basic ranking constraints under any control condition. These findings underscore both the risks of deploying LLM evaluators in consequential settings and the practical value of lightweight prompt design as a mitigation strategy. Core experimental prompts and scripts are publicly available at https://github.com/lianhirou/LLM-Based-Evaluation-under-Semantic-Invariance.",
         "authors": [
@@ -102453,15 +102469,11 @@
         "updated": "2026-12-17T16:03:49+00:00",
         "version_id": "2612.29021v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-20T01:56:03.270397+00:00",
-        "run_id": "20261220T015603Z-644d461d",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.29021v1"
       ]
