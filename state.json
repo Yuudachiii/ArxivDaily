@@ -103114,9 +103114,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_reasoning、llm_multimodal",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_reasoning",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "Self-supervised visual encoders like DINOv3 and V-JEPA 2.1 produce strong semantic representations on natural images and video, yet are a poor fit for user session recordings of web interfaces, where semantic content is sparse against flat backgrounds and visual changes are aperiodic and driven by actions. This limits their downstream use in multimodal LLMs that have to reason over long web recordings to understand user experience (UX). We introduce UX-JEPA, a self-supervised visual encoder trained on large-scale user web session recordings and webpage snapshots that learns dense spatio-temporal features aligned with web interfaces. UX-JEPA adapts joint-embedding predictive architectures through (a) a Dense Prototype-Predictive Loss replacing smooth L1 regression in which flat backgrounds dominate capacity, (b) native Variable-Rate handling via continuous spatio-temporal RoPE, (c) a shallow Strided Convolutional Tokenizer over 64x64 tiles, and (d) Patch-aligned Text-embedding Supervision. Across 24 frozen-backbone web benchmarks spanning extraction, visual grounding, screenshot-to-code, segmentation, and multistep agentic tasks, UX-JEPA outperforms both video encoders (V-JEPA 2.1, V-JEPA 2) and large-scale image encoders (SigLIP 2, DINOv3) on average at a matched token count. We also show that training an action-conditioned predictor over frozen UX-JEPA representations yields an action-discriminative latent world model of web interactions, a step towards long-horizon UX reasoning and browser-use agents.",
         "authors": [
@@ -103135,16 +103151,12 @@
         "updated": "2026-12-17T15:15:53+00:00",
         "version_id": "2612.28897v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_reasoning",
         "llm_multimodal"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-21T01:56:04.978788+00:00",
-        "run_id": "20261221T015604Z-88f89c94",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.28897v1"
       ]
