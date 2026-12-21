@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-21 | CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models | 待翻译 | [arXiv 2612.28943v1](https://arxiv.org/abs/2612.28943v1) |
+| 2026-12-21 | Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech | 待翻译 | [arXiv 2612.28911v1](https://arxiv.org/abs/2612.28911v1) |
+| 2026-12-21 | UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions | 待翻译 | [arXiv 2612.28897v1](https://arxiv.org/abs/2612.28897v1) |
+| 2026-12-21 | SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads | 待翻译 | [arXiv 2612.28884v1](https://arxiv.org/abs/2612.28884v1) |
+| 2026-12-21 | Geometric Decomposition of Reasoning Logic in Latent Spaces | 待翻译 | [arXiv 2612.28819v1](https://arxiv.org/abs/2612.28819v1) |
+| 2026-12-21 | Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair | 待翻译 | [arXiv 2612.28808v1](https://arxiv.org/abs/2612.28808v1) |
+| 2026-12-21 | KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay | 待翻译 | [arXiv 2612.28786v1](https://arxiv.org/abs/2612.28786v1) |
+| 2026-12-21 | Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs | 待翻译 | [arXiv 2612.28783v1](https://arxiv.org/abs/2612.28783v1) |
+| 2026-12-21 | LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education | 待翻译 | [arXiv 2612.28730v1](https://arxiv.org/abs/2612.28730v1) |
+| 2026-12-21 | RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments | 待翻译 | [arXiv 2612.28726v1](https://arxiv.org/abs/2612.28726v1) |
 | 2026-12-20 | TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery | TriLoupe：一种自我进化的多模态推理代理，用于分层分类识别与发现 | [arXiv 2612.29210v1](https://arxiv.org/abs/2612.29210v1) |
 | 2026-12-20 | EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production | EarthDataBench：用于长期科学数据生成的LLM代理基准测试 | [arXiv 2612.29183v1](https://arxiv.org/abs/2612.29183v1) |
 | 2026-12-20 | Building Agentic Inference Platforms: The Case for Storage | 构建自主推理平台：存储的案例 | [arXiv 2612.29155v1](https://arxiv.org/abs/2612.29155v1) |

@@ -179,7 +179,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:42:00.481953+00:00",
-    "last_complete_end": "2026-12-20T01:56:03.270397+00:00"
+    "last_complete_end": "2026-12-21T01:56:04.978788+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -1080,6 +1080,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-21": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -102857,6 +102866,349 @@
         "2612.27206v1"
       ]
     },
+    "2612.28726": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "paper": {
+        "abstract": "Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. We introduce RAC-Nav (Reach, Avoid, Comply), combining a closed-loop benchmark (RAC-NavBench) with a real-time safety harness (RAC-Harness). RAC-NavBench spans 32 indoor, outdoor, and transitional scenes (1,701,012 m$^2$), 269 routes (15.8 km), and 1,614 PointGoal and vision-and-language navigation (VLN) episodes across three nested crowd loads. Evaluating 25 specialized policies, two open-source vision-language models, four frontier large language models (LLMs), and human teleoperation yields three findings on the paired subset. (I) Crowds collapse safe arrivals despite high compliance: with a local planner, frontier LLMs average 78.1% PointGoal and 61.7% VLN arrival in moderate crowds, yet only 21.1% and 12.5% arrive without robot-initiated contact (SafeSR), trailing human VLN (28.1%). (II) Delegation cuts API costs by up to 62% compared with discrete control yet lowers PointGoal SafeSR across all four models, whereas a 10 Hz predictive guard raises SafeSR without LLM calls. (III) Under blocking execution, pooled GPT-6.2 Astra SafeSR falls from 17.2% with simulation paused during inference to 6.3% in real time. Accordingly, RAC-Harness pairs asynchronous buffering with this guard without retraining, raising pooled SafeSR $5.2\\times$ to 32.8% in real time (28.1% VLN, matching observed human SafeSR), $2.7\\times$ to 46.9% paused, and real-time RAC-SR@80 from 4.7% to 25.0%. On quadruped and humanoid robots, it deploys directly, avoids pedestrians, and keeps moving during cloud calls. Safe social navigation thus requires evaluating arrival, avoidance, and compliance in real time while supervising local motion between decisions.",
+        "authors": [
+          "Mengyang Li",
+          "Shengmin Song",
+          "Youquan Liu",
+          "Wenhui Wei",
+          "Alan Liang",
+          "Yu Yang",
+          "Runnan Chen",
+          "Yuexin Ma"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28726v1",
+        "published": "2026-12-17T14:05:36+00:00",
+        "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+        "updated": "2026-12-17T14:05:36+00:00",
+        "version_id": "2612.28726v1"
+      },
+      "rule_hits": [
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28726v1"
+      ]
+    },
+    "2612.28730": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "paper": {
+        "abstract": "Multimodal mathematical error diagnosis and instructional feedback remain challenging for frontier large language models: despite strong problem-solving accuracy, existing models struggle to ground error localization in visible handwritten work and diagrams, deliver targeted remediation, and undergo verifiable pedagogical evaluation. To address these gaps, we introduce PRECDU, a six-dimension, 18-criterion evaluation framework with full-score gates; MathTrace, a multimodal benchmark of 1,419 real-world K-12 student submissions; and LAM-MathDiag, a 27B multimodal model specialized for mathematical error diagnosis. LAM-MathDiag combines Evidence-First SFT to establish a fact-anchored five-field diagnostic schema, HG-PRECDU-GRPO to strengthen dual verification and transferable prevention rules via local symbolic and rubric verification without external APIs, and Harness-in-the-Loop Data RSI to mine and repair residual failures offline before distilling them into standalone weights. Across a six-benchmark, 8,718-problem dual-judge suite (GLM-5.3-Flash and DeepSeek-V4.1-Flash, validated by a 1,230-item human audit with over 95% approval for both judges), LAM-MathDiag achieves a 72.8 dual-judge average -- ranking second among 18 models and outperforming the strongest open-source baseline by 22.0 points -- sweeps first place across all four featured views under GLM-5.3-Flash (77.9 overall), and ranks first under both judges on DrawEduMath (63.0, +8.1 over second place) and MathTrace (81.1).",
+        "authors": [
+          "Hao Wu",
+          "Zhenhong Zhou",
+          "Zherui Li",
+          "Tianlong Xu",
+          "Haoyang Li",
+          "Xing Fan",
+          "Qingsong Wen"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28730v1",
+        "published": "2026-12-17T14:07:47+00:00",
+        "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
+        "updated": "2026-12-17T14:07:47+00:00",
+        "version_id": "2612.28730v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28730v1"
+      ]
+    },
+    "2612.28783": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "paper": {
+        "abstract": "A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agents. The case rests on a \"lossless\" intuition: passing continuous state preserves information that text serialization discards, so it should escape the information bottleneck of language. We ask whether, under matched configurations, latent communication actually buys accuracy. We answer with a reusable diagnostic, Latent Channel Utility (LCU), which reads three probes (causal ablation, decodability, and attention utilization) through a $\\mathcal{V}$-usable-information lens, together with a short principle that makes the intuition precise: Shannon-losslessness does not imply usable information. Across four channel types, two model families, and seven tasks, LCU reveals two regimes. Training-free channels are inert: ablating or shuffling them leaves accuracy unchanged, their contents decode to question-independent placeholders, and the receiver barely attends to them, so latent collaboration reduces to an expensive single agent. The only channel that carries decodable information is a trained one, and even it is fragile: within a single model pair its effect flips sign across tasks, it never beats simply using the stronger model, and its apparent gains vanish once the baseline is allowed a chain of thought. A single predictive law explains both regimes: latent communication helps only when the channel is trained to be decodable in the receiver's space and the donor supplies the information the receiver lacks. Lossless transmission of activations is not transmission of meaning.",
+        "authors": [
+          "Qinglin Zeng",
+          "Jusheng Zhang",
+          "Luozhang Xu",
+          "Jiangqi Huang",
+          "Ningyuan Liu",
+          "Jin Jiang",
+          "Wenhao Wang",
+          "Keze Wang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28783v1",
+        "published": "2026-12-17T14:29:36+00:00",
+        "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+        "updated": "2026-12-17T14:29:36+00:00",
+        "version_id": "2612.28783v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28783v1"
+      ]
+    },
+    "2612.28786": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "paper": {
+        "abstract": "Multi-bit LLM watermarking and linguistic steganography rely on sampler hooks that vanish when open-weight checkpoints ship as plain parameters. Prior weight-internalized methods embed zero-bit fingerprints or per-token vocabulary buckets that fail blind gating, hurt reasoning, break under edits, and trigger neural classifiers. We present KeySpec, a dual-key covert channel compiled into plain FP16/BF16 weights with zero hooks. KeySpec separates sender authorization ($κ_{\\mathrm{tx}}$) from blind spectral decoding ($κ_{\\mathrm{rx}}$), freezes middle-layer MLPs as a parameter-parsimonious partition, and trains rank-8 middle attention to relay Reed-Solomon-coded Hadamard symbols across 636 tokens under smooth entropy gating. With one frozen [BOS] proxy and no prompt access, KeySpec on Qwen2.5-7B reaches 87.3% gated 20-bit recovery (97.1% ZH, 65.2% EN; macro 81.2%; 0/250 FPR), matches short-answer base accuracy with a minor long-cover fluency drop ($Δ_{\\mathrm{fl}} = -0.150$), keeps black-box wardens near chance (0.52-0.53 AUC), and retains 85.0% in 4-bit NF4. Trading 636-token spreading against 20-60-token prefix coding sustains 60.0%-76.7% paraphrased and prefix-cropped recovery where converged bucket baselines fail gating and GSM8K; cross-family (Llama-3.1-8B, Gemma-2-9B) and 3B-14B audits reach 0.575 Tier-3 AUC (30.7% blind / 41.3% oracle) while documenting weight-diff, white-box, and SFT limits.",
+        "authors": [
+          "FeiYu Wu",
+          "Xu Zheng",
+          "YiMing Dai",
+          "Zhuocheng Wang",
+          "Hui Li"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28786v1",
+        "published": "2026-12-17T14:30:04+00:00",
+        "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay",
+        "updated": "2026-12-17T14:30:04+00:00",
+        "version_id": "2612.28786v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28786v1"
+      ]
+    },
+    "2612.28808": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "paper": {
+        "abstract": "Test-time compute scaling improves large language model performance by allocating more computation during inference. For diffusion large language models (dLLMs), sequential repair offers a natural instantiation: it iteratively remasks low-confidence tokens and regenerates them while retaining the surrounding completion. However, additional repair rounds often yield limited performance gains. While recent work has studied inference dynamics within individual trajectories, our focus is inter-trajectory dependence: whether successive repair candidates explore distinct answer states. We introduce a diagnostic framework that combines answer-level metrics, hyperparameter sweeps, and remasking interventions to characterize this dependence. We assess pairwise answer agreement, unique-answer counts, oracle pass@$k$, and correction/regression rates across four dLLMs and three verifiable tasks. We find that sequential local repair produces highly correlated candidates with substantially lower answer coverage than independent sampling. The gap persists when repair uses the independent sampler's blockwise kernel and denoising budget, and is not detected when states are pooled across independently initialized chains, which locates it in the dependence between successive states of one chain; our conclusions concern such post-completion repair chains used as candidate pools, not remasking during decoding. The evaluated local-remasking variants do not reliably close this gap. These findings suggest prioritizing trajectory-level diversification when allocating test-time compute for answer coverage, with local repair used for refinement. Our study adds an inter-trajectory perspective to the analysis of dLLM inference dynamics and provides practical guidance for allocating inference compute.",
+        "authors": [
+          "Lingshuai Lin",
+          "Xinye Li",
+          "Yuhui Yao",
+          "Hongcheng Guo",
+          "Na Zou"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28808v1",
+        "published": "2026-12-17T14:37:50+00:00",
+        "title": "Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair",
+        "updated": "2026-12-17T14:37:50+00:00",
+        "version_id": "2612.28808v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28808v1"
+      ]
+    },
+    "2612.28819": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "paper": {
+        "abstract": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reasoning space into the principal direction and the orthogonal subspace. We empirically connect the two geometric objects with different aspects of reasoning logic: the principal direction is associated with the core logical form, while the orthogonal subspace is associated with semantic transitional logic in reasoning. Furthermore, we propose a geometric decomposition-based auxiliary objective for distillation-based latent reasoning. It aligns the latent reasoning chain with the language CoT's principal direction, and uniformly expands the latent reasoning chain in the orthogonal subspace. We theoretically and empirically show that outcome-rewarding models can lead to ill-conditioned reasoning as intermediate states converge to an \"ideal exit\" in the reasoning space, which harms the reasoning ability on difficult problems. In contrast, our geometric decomposition-based objective alleviates the latent chain convergence, expands the orthogonal subspace and provides richer reasoning information for answer decoding. Experiments on Llama 3 and Qwen 3 models show 12.7%--35.5% average Pass@1 relative improvements over outcome-rewarding methods on difficult mathematical reasoning settings, validating its effectiveness and geometric interpretability. Code: https://github.com/Newiz430/Geometric-Decomposition",
+        "authors": [
+          "Ziwen Zhao",
+          "Haowei He",
+          "Shuangyong Song",
+          "Menglin Yang"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28819v1",
+        "published": "2026-12-17T14:41:16+00:00",
+        "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+        "updated": "2026-12-17T14:41:16+00:00",
+        "version_id": "2612.28819v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28819v1"
+      ]
+    },
+    "2612.28884": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "paper": {
+        "abstract": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-for-bit exact, sustain corpus-scale throughput, and encode megabyte prompts quickly. Existing tokenizers miss this triad: fast CPU engines saturate host memory channels, keep unbounded per-worker caches, and take milliseconds on megabyte prompts, while prior GPU tokenizers either alter regex splitting (changing IDs) or run slower than CPUs because hits and looping misses share lockstep warps.\n  We present SieveTok, a stateless, bit-for-bit exact GPU tokenizer serving bulk batches and low-latency requests side by side. SieveTok builds on two observations: over 90% of regex-split pieces are already single vocabulary tokens found in one lookup, and skipping merges makes a GPU tokenize text three times faster than PCIe can feed it, leaving two-thirds of its SMs free for online requests. SieveTok splits text with bit-parallel regex masks, resolves hits in one offline-verified L2 lookup, deduplicates misses per batch for length-grouped warp merges, and harvests feed-idle SMs into request lanes isolated across SMs, work queues, and copy engines. SieveTok matches plain-text reference IDs bit-for-bit across six BPE families. Its kernels exceed 100 GB/s on modern GPUs (13.5-19.5x faster than the prior exact GPU kernel across seven GPU models), with sub-millisecond median latency up to 1 MiB prompts. An eight-GPU server delivers 195-326 GB/s (42-71 billion tokens/s) host-to-host (8.1-13.5x a 128-core CPU node), while isolated request lanes on one GPU serve ~40,000 4 KiB requests/s at sub-millisecond p99 beside a full-rate batch stream.",
+        "authors": [
+          "Zhenyu Zhang",
+          "Zhichao Cao"
+        ],
+        "categories": [
+          "cs.DC",
+          "cs.CL",
+          "cs.LG",
+          "cs.PF"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28884v1",
+        "published": "2026-12-17T15:10:43+00:00",
+        "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+        "updated": "2026-12-17T15:10:43+00:00",
+        "version_id": "2612.28884v1"
+      },
+      "rule_hits": [
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28884v1"
+      ]
+    },
+    "2612.28897": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "paper": {
+        "abstract": "Self-supervised visual encoders like DINOv3 and V-JEPA 2.1 produce strong semantic representations on natural images and video, yet are a poor fit for user session recordings of web interfaces, where semantic content is sparse against flat backgrounds and visual changes are aperiodic and driven by actions. This limits their downstream use in multimodal LLMs that have to reason over long web recordings to understand user experience (UX). We introduce UX-JEPA, a self-supervised visual encoder trained on large-scale user web session recordings and webpage snapshots that learns dense spatio-temporal features aligned with web interfaces. UX-JEPA adapts joint-embedding predictive architectures through (a) a Dense Prototype-Predictive Loss replacing smooth L1 regression in which flat backgrounds dominate capacity, (b) native Variable-Rate handling via continuous spatio-temporal RoPE, (c) a shallow Strided Convolutional Tokenizer over 64x64 tiles, and (d) Patch-aligned Text-embedding Supervision. Across 24 frozen-backbone web benchmarks spanning extraction, visual grounding, screenshot-to-code, segmentation, and multistep agentic tasks, UX-JEPA outperforms both video encoders (V-JEPA 2.1, V-JEPA 2) and large-scale image encoders (SigLIP 2, DINOv3) on average at a matched token count. We also show that training an action-conditioned predictor over frozen UX-JEPA representations yields an action-discriminative latent world model of web interactions, a step towards long-horizon UX reasoning and browser-use agents.",
+        "authors": [
+          "Nicholas Waltz",
+          "Robbie Coomber",
+          "Marcus Hof",
+          "Alex Lebedev"
+        ],
+        "categories": [
+          "cs.CV",
+          "stat.ML"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28897v1",
+        "published": "2026-12-17T15:15:53+00:00",
+        "title": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+        "updated": "2026-12-17T15:15:53+00:00",
+        "version_id": "2612.28897v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28897v1"
+      ]
+    },
+    "2612.28911": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "paper": {
+        "abstract": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP).\n  On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one submitted trial averages 83.4% across domains on all 278 $τ$-Voice v1 tasks. Offline, adding a Qwen3-Omni-30B-A3B-Instruct branch (ALICE-Omni) averages 74.3% across MMAU, MMAR, and MMSU and reaches 52.2% on AudioMC.\n  ALICE Memory Fast runs on CPU with zero online LLM calls (26.5 ms p50), reaching 77.08% on LoCoMo10 with GPT-4o-mini and 81.23% with GPT-4.1-mini. In live trials, ALICE passes all 40 proactive cases compared with 45.0% for a matched ablation. ALICE TTS raises trilingual emotion2vec+ accuracy from 5.0-17.9% to 68.1-82.1% and lifts Chinese and English CV3-Eval Omni emotion accuracy by 12.7 and 8.7 pp, keeping untagged cloning similarity within 0.005 of stock. The Apache-2.0 runtime is on GitHub (https://github.com/kkcc-1/Alicization) and non-commercial speech weights are on Hugging Face (https://huggingface.co/kkcc-x/Alice-Live).",
+        "authors": [
+          "Project Alicization Team",
+          "Xiangxiang Ji",
+          "Chang Zeng",
+          "Xuan Shi",
+          "Junqing Ma",
+          "Chuanbo Hua",
+          "Xuehao Yang",
+          "Jun Liu",
+          "Xiaolong Lin"
+        ],
+        "categories": [
+          "cs.SD",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28911v1",
+        "published": "2026-12-17T15:24:26+00:00",
+        "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+        "updated": "2026-12-17T15:24:26+00:00",
+        "version_id": "2612.28911v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28911v1"
+      ]
+    },
+    "2612.28943": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-21T01:56:04.978788+00:00",
+      "paper": {
+        "abstract": "High-quality supervision for interleaved vision-language reasoning remains scarce because textual reasoning, intermediate visual states, and final answers must remain grounded in the same task semantics. We present CodeWeave, a code-driven framework that constructs such supervision from executable game environments. Game-specific generators instantiate tasks, derive reference answers and raw reasoning records, and render candidate visual states. A multimodal LLM then jointly restructures the analysis and selects image references from the candidate inventory, followed by structural and heuristic filtering. Using this pipeline, we build 81,808 refined training instances from 16 game environments and CodeWeave-Bench, a 1,760-question benchmark spanning 23 games, including seven environments held out from CodeWeave fine-tuning. The collection covers state-trace execution, goal-conditioned planning, and visual rule-constraint grounding. Experiments with a unified multimodal model show substantial gains on both in-domain and held-out games, while category-level results reveal that the benefit of intermediate images depends on the dominant reasoning bottleneck.",
+        "authors": [
+          "Jing Jin",
+          "Chenyang Ding",
+          "Yan Bai",
+          "Jun Zhuang",
+          "Zihan Su",
+          "Weichu Xie",
+          "Ziron Chen",
+          "Xuanyu Zhu",
+          "Yuying Li",
+          "Hangjie Yuan",
+          "Tao Feng",
+          "Jin Jiang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.28943v1",
+        "published": "2026-12-17T15:36:37+00:00",
+        "title": "CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models",
+        "updated": "2026-12-17T15:36:37+00:00",
+        "version_id": "2612.28943v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.28943v1"
+      ]
+    },
     "2612.28946": {
       "attempts": {
         "selection": 1,
@@ -106584,10 +106936,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-21",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261221T015604Z-88f89c94",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-21T01:56:00+00:00",
+          "seen": 237,
+          "start": "2026-12-14T01:56:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-12-21T01:56:04.978788+00:00",
       "window": {
         "end": "2026-12-21T01:56:04.978788+00:00",
