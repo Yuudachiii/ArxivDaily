@@ -9,7 +9,7 @@
 | 2026-12-21 | UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions | UX-JEPA：用于可变速用户网页会话的密集特征与世界建模 | [arXiv 2612.28897v1](https://arxiv.org/abs/2612.28897v1) |
 | 2026-12-21 | SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads | SieveTok：无状态、精确的 GPU 分词，适用于批处理和在线工作负载 | [arXiv 2612.28884v1](https://arxiv.org/abs/2612.28884v1) |
 | 2026-12-21 | Geometric Decomposition of Reasoning Logic in Latent Spaces | 潜在空间中推理逻辑的几何分解 | [arXiv 2612.28819v1](https://arxiv.org/abs/2612.28819v1) |
-| 2026-12-21 | Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair | 待翻译 | [arXiv 2612.28808v1](https://arxiv.org/abs/2612.28808v1) |
+| 2026-12-21 | Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair | 轨迹间依赖限制了本地 dLLM 修复中的答案覆盖范围 | [arXiv 2612.28808v1](https://arxiv.org/abs/2612.28808v1) |
 | 2026-12-21 | KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay | 待翻译 | [arXiv 2612.28786v1](https://arxiv.org/abs/2612.28786v1) |
 | 2026-12-21 | Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs | 待翻译 | [arXiv 2612.28783v1](https://arxiv.org/abs/2612.28783v1) |
 | 2026-12-21 | LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education | 待翻译 | [arXiv 2612.28730v1](https://arxiv.org/abs/2612.28730v1) |
