@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-21 | CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models | 待翻译 | [arXiv 2612.28943v1](https://arxiv.org/abs/2612.28943v1) |
+| 2026-12-21 | CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models | CodeWeave：用于统一多模态模型中交错推理的代码驱动数据合成 | [arXiv 2612.28943v1](https://arxiv.org/abs/2612.28943v1) |
 | 2026-12-21 | Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech | 待翻译 | [arXiv 2612.28911v1](https://arxiv.org/abs/2612.28911v1) |
 | 2026-12-21 | UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions | 待翻译 | [arXiv 2612.28897v1](https://arxiv.org/abs/2612.28897v1) |
 | 2026-12-21 | SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads | 待翻译 | [arXiv 2612.28884v1](https://arxiv.org/abs/2612.28884v1) |
