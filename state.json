@@ -175,6 +175,10 @@
     "20261220T015603Z-644d461d-4cf266f67148": {
       "attempts": 1,
       "created_at": "2026-12-20T01:56:03.270397+00:00"
+    },
+    "20261221T015604Z-88f89c94-eb0da62ab4c8": {
+      "attempts": 0,
+      "created_at": "2026-12-21T01:56:04.978788+00:00"
     }
   },
   "collection": {
@@ -17642,6 +17646,451 @@
       "run_id": "20261220T015603Z-644d461d",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261221T015604Z-88f89c94-eb0da62ab4c8": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/21/20261221T015604Z-88f89c94-eb0da62ab4c8.md",
+      "chain_root": "20261221T015604Z-88f89c94-eb0da62ab4c8",
+      "chain_roots": [
+        "20261221T015604Z-88f89c94-eb0da62ab4c8"
+      ],
+      "content_hash": "eb0da62ab4c8691adbaab31a78d1cdfb3626ecc9345f6540227a959b3655dce6",
+      "created_at": "2026-12-21T01:56:04.978788+00:00",
+      "day": "2026-12-21",
+      "digest_id": "20261221T015604Z-88f89c94-eb0da62ab4c8",
+      "empty": false,
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "High-quality supervision for interleaved vision-language reasoning remains scarce because textual reasoning, intermediate visual states, and final answers must remain grounded in the same task semantics. We present CodeWeave, a code-driven framework that constructs such supervision from executable game environments. Game-specific generators instantiate tasks, derive reference answers and raw reasoning records, and render candidate visual states. A multimodal LLM then jointly restructures the analysis and selects image references from the candidate inventory, followed by structural and heuristic filtering. Using this pipeline, we build 81,808 refined training instances from 16 game environments and CodeWeave-Bench, a 1,760-question benchmark spanning 23 games, including seven environments held out from CodeWeave fine-tuning. The collection covers state-trace execution, goal-conditioned planning, and visual rule-constraint grounding. Experiments with a unified multimodal model show substantial gains on both in-domain and held-out games, while category-level results reveal that the benefit of intermediate images depends on the dominant reasoning bottleneck.",
+            "authors": [
+              "Jing Jin",
+              "Chenyang Ding",
+              "Yan Bai",
+              "Jun Zhuang",
+              "Zihan Su",
+              "Weichu Xie",
+              "Ziron Chen",
+              "Xuanyu Zhu",
+              "Yuying Li",
+              "Hangjie Yuan",
+              "Tao Feng",
+              "Jin Jiang"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.28943v1",
+            "published": "2026-12-17T15:36:37+00:00",
+            "title": "CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models",
+            "updated": "2026-12-17T15:36:37+00:00",
+            "version_id": "2612.28943v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_training",
+            "llm_multimodal"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "高质量的交织视觉-语言推理监督仍然稀缺，因为文本推理、中间视觉状态和最终答案必须保持在相同的任务语义基础上。我们提出了 CodeWeave，一个由代码驱动的框架，可从可执行的游戏环境中构建这种监督。特定游戏生成器实例化任务，推导参考答案和原始推理记录，并渲染候选视觉状态。然后，一个多模态大语言模型联合重构分析，并从候选库存中选择图像参考，随后进行结构和启发式过滤。利用这一流程，我们从 16 个游戏环境中构建了 81,808 个精炼训练实例，并创建了 CodeWeave-Bench，一个覆盖 23 个游戏共 1,760 道问题的基准测试，其中包括七个在 CodeWeave 微调中未涉及的环境。该集合涵盖了状态追踪执行、目标条件规划以及视觉规则约束的落地。使用统一的多模态模型进行的实验显示在领域内和保留的游戏中都取得了实质性收益，而类别级的结果表明，中间图像的益处取决于主要的推理瓶颈。",
+            "title_zh": "CodeWeave：用于统一多模态模型中交错推理的代码驱动数据合成"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP).\n  On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one submitted trial averages 83.4% across domains on all 278 $τ$-Voice v1 tasks. Offline, adding a Qwen3-Omni-30B-A3B-Instruct branch (ALICE-Omni) averages 74.3% across MMAU, MMAR, and MMSU and reaches 52.2% on AudioMC.\n  ALICE Memory Fast runs on CPU with zero online LLM calls (26.5 ms p50), reaching 77.08% on LoCoMo10 with GPT-4o-mini and 81.23% with GPT-4.1-mini. In live trials, ALICE passes all 40 proactive cases compared with 45.0% for a matched ablation. ALICE TTS raises trilingual emotion2vec+ accuracy from 5.0-17.9% to 68.1-82.1% and lifts Chinese and English CV3-Eval Omni emotion accuracy by 12.7 and 8.7 pp, keeping untagged cloning similarity within 0.005 of stock. The Apache-2.0 runtime is on GitHub (https://github.com/kkcc-1/Alicization) and non-commercial speech weights are on Hugging Face (https://huggingface.co/kkcc-x/Alice-Live).",
+            "authors": [
+              "Project Alicization Team",
+              "Xiangxiang Ji",
+              "Chang Zeng",
+              "Xuan Shi",
+              "Junqing Ma",
+              "Chuanbo Hua",
+              "Xuehao Yang",
+              "Jun Liu",
+              "Xiaolong Lin"
+            ],
+            "categories": [
+              "cs.SD",
+              "cs.AI",
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.28911v1",
+            "published": "2026-12-17T15:24:26+00:00",
+            "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+            "updated": "2026-12-17T15:24:26+00:00",
+            "version_id": "2612.28911v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_agent"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "全双工语音代理需要在处理中断时实现亚秒级响应，同时支持多秒的推理和工具使用。Alicization 项目实现了 ALICE，一种模块化语音运行时，能够进行推测性语音草稿、在用户释放话语权前保持外部写入，并将较长任务委派给通过代理客户端协议（ACP）的 Claude Code 或 Codex。\n  在 Full-Duplex-Bench（FDB v1-v3）上，ALICE-Live 在中断响应（90.5%）、不流利工具 pass@1（72.0%）和实时对话（4.212/5，官方 Gemini-2.5-Flash 评判）上取得了最高报告分数，回答回合的首个音频 p50 为 0.589 秒。开启思考功能后，在 Big-Bench Audio 上得分 96.4%。在一次提交的试验中，用 DeepSeek API 替换后，在 278 个 $τ$-Voice v1 任务的各领域平均得分为 83.4%。离线状态下，添加 Qwen3-Omni-30B-A3B-Instruct 分支（ALICE-Omni）在 MMAU、MMAR 和 MMSU 上平均得分为 74.3%，在 AudioMC 上达到 52.2%。\n  ALICE Memory Fast 在 CPU 上运行，无需在线调用 LLM（p50 为 26.5 毫秒），达到在 LoCoMo10 上，GPT-4o-mini 的准确率为 77.08%，GPT-4.1-mini 的准确率为 81.23%。在实际测试中，ALICE 在所有 40 个主动案例中均通过，而相应的消融测试仅为 45.0%。ALICE TTS 将三语 emotion2vec+ 的准确率从 5.0-17.9% 提升到 68.1-82.1%，并使中文和英文 CV3-Eval Omni 情感准确率分别提高了 12.7 和 8.7 个百分点，同时保持未标记克隆相似度在原始值的 0.005 以内。该 Apache-2.0 运行时已在 GitHub 上开源 (https://github.com/kkcc-1/Alicization)，非商业语音模型权重可在 Hugging Face 上获取 (https://huggingface.co/kkcc-x/Alice-Live)。",
+            "title_zh": "Alicization 项目技术报告：构建 ALICE，一款具有长期记忆和富有表现力语言的模块化全双工 AI 伴侣"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Self-supervised visual encoders like DINOv3 and V-JEPA 2.1 produce strong semantic representations on natural images and video, yet are a poor fit for user session recordings of web interfaces, where semantic content is sparse against flat backgrounds and visual changes are aperiodic and driven by actions. This limits their downstream use in multimodal LLMs that have to reason over long web recordings to understand user experience (UX). We introduce UX-JEPA, a self-supervised visual encoder trained on large-scale user web session recordings and webpage snapshots that learns dense spatio-temporal features aligned with web interfaces. UX-JEPA adapts joint-embedding predictive architectures through (a) a Dense Prototype-Predictive Loss replacing smooth L1 regression in which flat backgrounds dominate capacity, (b) native Variable-Rate handling via continuous spatio-temporal RoPE, (c) a shallow Strided Convolutional Tokenizer over 64x64 tiles, and (d) Patch-aligned Text-embedding Supervision. Across 24 frozen-backbone web benchmarks spanning extraction, visual grounding, screenshot-to-code, segmentation, and multistep agentic tasks, UX-JEPA outperforms both video encoders (V-JEPA 2.1, V-JEPA 2) and large-scale image encoders (SigLIP 2, DINOv3) on average at a matched token count. We also show that training an action-conditioned predictor over frozen UX-JEPA representations yields an action-discriminative latent world model of web interactions, a step towards long-horizon UX reasoning and browser-use agents.",
+            "authors": [
+              "Nicholas Waltz",
+              "Robbie Coomber",
+              "Marcus Hof",
+              "Alex Lebedev"
+            ],
+            "categories": [
+              "cs.CV",
+              "stat.ML"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.28897v1",
+            "published": "2026-12-17T15:15:53+00:00",
+            "title": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+            "updated": "2026-12-17T15:15:53+00:00",
+            "version_id": "2612.28897v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_multimodal"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "像 DINOv3 和 V-JEPA 2.1 这样的自监督视觉编码器在自然图像和视频上能够产生强大的语义表示，但对于网页界面的用户会话记录来说却不太适用，因为这些记录中的语义内容相对稀少，背景平坦，视觉变化不规律且由用户操作驱动。这限制了它们在多模态大语言模型中的下游应用，而这些模型需要分析长时间的网页录屏以理解用户体验（UX）。我们提出了 UX-JEPA，这是一种在大规模用户网页会话记录和网页快照上训练的自监督视觉编码器，能够学习与网页界面对齐的密集时空特征。UX-JEPA 通过以下方式改进联合嵌入预测架构：（a）用密集原型预测损失替代以平坦背景为主导的平滑 L1 回归，（b）通过连续时空 RoPE 原生处理可变速率，（c）在 64x64 的瓦片上使用浅层步幅卷积分词器，以及（d）补丁对齐的文本嵌入。监督。在涵盖提取、视觉定位、屏幕截图到代码、分割以及多步骤智能体任务的24个冻结骨干网络网页基准测试中，UX-JEPA在相同的令牌数量下平均表现优于视频编码器（V-JEPA 2.1、V-JEPA 2）和大规模图像编码器（SigLIP 2、DINOv3）。我们还展示了，在冻结的UX-JEPA表示上训练动作条件预测器，可以生成网页交互的动作可区分潜在世界模型，这是迈向长期UX推理和浏览器使用智能体的一步。",
+            "title_zh": "UX-JEPA：用于可变速用户网页会话的密集特征与世界建模"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-for-bit exact, sustain corpus-scale throughput, and encode megabyte prompts quickly. Existing tokenizers miss this triad: fast CPU engines saturate host memory channels, keep unbounded per-worker caches, and take milliseconds on megabyte prompts, while prior GPU tokenizers either alter regex splitting (changing IDs) or run slower than CPUs because hits and looping misses share lockstep warps.\n  We present SieveTok, a stateless, bit-for-bit exact GPU tokenizer serving bulk batches and low-latency requests side by side. SieveTok builds on two observations: over 90% of regex-split pieces are already single vocabulary tokens found in one lookup, and skipping merges makes a GPU tokenize text three times faster than PCIe can feed it, leaving two-thirds of its SMs free for online requests. SieveTok splits text with bit-parallel regex masks, resolves hits in one offline-verified L2 lookup, deduplicates misses per batch for length-grouped warp merges, and harvests feed-idle SMs into request lanes isolated across SMs, work queues, and copy engines. SieveTok matches plain-text reference IDs bit-for-bit across six BPE families. Its kernels exceed 100 GB/s on modern GPUs (13.5-19.5x faster than the prior exact GPU kernel across seven GPU models), with sub-millisecond median latency up to 1 MiB prompts. An eight-GPU server delivers 195-326 GB/s (42-71 billion tokens/s) host-to-host (8.1-13.5x a 128-core CPU node), while isolated request lanes on one GPU serve ~40,000 4 KiB requests/s at sub-millisecond p99 beside a full-rate batch stream.",
+            "authors": [
+              "Zhenyu Zhang",
+              "Zhichao Cao"
+            ],
+            "categories": [
+              "cs.DC",
+              "cs.CL",
+              "cs.LG",
+              "cs.PF"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.28884v1",
+            "published": "2026-12-17T15:10:43+00:00",
+            "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+            "updated": "2026-12-17T15:10:43+00:00",
+            "version_id": "2612.28884v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_efficiency"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "分词将 UTF-8 文本映射到大语言模型（LLM）系统使用的令牌 ID，从语料管道到前缀感知路由器、基于令牌索引的 KV 缓存，以及长上下文预填充。因为路由器和 KV 缓存会对这些 ID 进行哈希，所以分词器必须一比一精确、保持语料级吞吐量，并能快速编码兆字节级的提示。现有分词器无法兼顾这三点：快速的 CPU 引擎会让主机内存通道饱和、保持无限制的每工作线程缓存，并且在兆字节级提示上需要毫秒级时间，而之前的 GPU 分词器要么改变正则分割（改变 ID），要么因为命中和循环未命中共享同步 warp 而比 CPU 更慢。\n\n我们提出了 SieveTok，一种无状态、一比一精确的 GPU 分词器，可以同时处理大批量任务和低延迟请求。SieveTok 基于两点观察：超过 90% 的正则分割片段已经是可以通过一次查找找到的单一词汇令牌，而跳过合并步骤使 GPU 分词文本的速度是 PCIe 提供速度的三倍，还留下三分之二的它的SM在在线请求时是免费的。SieveTok使用位并行正则掩码拆分文本，在一个离线验证的L2查找中解析匹配项，为按长度分组的warp合并去重每批未匹配项，并将空闲的SM收割到跨SM、工作队列和拷贝引擎隔离的请求通道中。SieveTok在六个BPE系列中逐位匹配明文参考ID。其内核在现代GPU上的吞吐量超过100 GB/s（比七种GPU型号上的先前精确GPU内核快13.5-19.5倍），在1 MiB提示下中值延迟低于毫秒级。一个八GPU服务器提供195-326 GB/s（420-710亿令牌/秒）的主机间传输速度（比128核CPU节点快8.1-13.5倍），而单GPU上的隔离请求通道以低于毫秒级的p99延迟处理约40,000个4 KiB请求/秒，同时还能保持全速批处理流。",
+            "title_zh": "SieveTok：无状态、精确的 GPU 分词，适用于批处理和在线工作负载"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reasoning space into the principal direction and the orthogonal subspace. We empirically connect the two geometric objects with different aspects of reasoning logic: the principal direction is associated with the core logical form, while the orthogonal subspace is associated with semantic transitional logic in reasoning. Furthermore, we propose a geometric decomposition-based auxiliary objective for distillation-based latent reasoning. It aligns the latent reasoning chain with the language CoT's principal direction, and uniformly expands the latent reasoning chain in the orthogonal subspace. We theoretically and empirically show that outcome-rewarding models can lead to ill-conditioned reasoning as intermediate states converge to an \"ideal exit\" in the reasoning space, which harms the reasoning ability on difficult problems. In contrast, our geometric decomposition-based objective alleviates the latent chain convergence, expands the orthogonal subspace and provides richer reasoning information for answer decoding. Experiments on Llama 3 and Qwen 3 models show 12.7%--35.5% average Pass@1 relative improvements over outcome-rewarding methods on difficult mathematical reasoning settings, validating its effectiveness and geometric interpretability. Code: https://github.com/Newiz430/Geometric-Decomposition",
+            "authors": [
+              "Ziwen Zhao",
+              "Haowei He",
+              "Shuangyong Song",
+              "Menglin Yang"
+            ],
+            "categories": [
+              "cs.LG"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.28819v1",
+            "published": "2026-12-17T14:41:16+00:00",
+            "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+            "updated": "2026-12-17T14:41:16+00:00",
+            "version_id": "2612.28819v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_efficiency"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "潜在链式思维（CoT）推理方法训练大型语言模型（LLM）使用连续潜在状态进行推理，从而将语言CoT标记减少到一个小的固定预算。然而，许多潜在推理方法仅依赖结果奖励目标，这些目标主要监督潜在链是否达到答案状态，而对推理空间本身几乎没有指导。在本文中，我们从全局推理几何的角度研究潜在推理。基于紧凑奇异值分解，我们引入了潜在推理链的几何分解，将推理空间分为主方向和正交子空间。我们通过实证将这两个几何对象与推理逻辑的不同方面联系起来：主方向与核心逻辑形式相关，而正交子空间与推理中的语义过渡逻辑相关。此外，我们提出了一种基于几何分解的辅助目标基于蒸馏的潜在推理。它将潜在推理链与语言 CoT 的主方向对齐，并在正交子空间中统一扩展潜在推理链。我们从理论和实证上表明，结果奖励模型可能导致病态的推理，因为中间状态在推理空间中会收敛到“理想出口”，从而损害在困难问题上的推理能力。相比之下，我们基于几何分解的目标函数缓解了潜在链的收敛，扩展了正交子空间，并为答案解码提供了更丰富的推理信息。对 Llama 3 和 Qwen 3 模型的实验表明，在困难的数学推理场景下，相对于结果奖励方法，平均 Pass@1 提升了 12.7%--35.5%，验证了其有效性和几何可解释性。代码：https://github.com/Newiz430/Geometric-Decomposition",
+            "title_zh": "潜在空间中推理逻辑的几何分解"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Test-time compute scaling improves large language model performance by allocating more computation during inference. For diffusion large language models (dLLMs), sequential repair offers a natural instantiation: it iteratively remasks low-confidence tokens and regenerates them while retaining the surrounding completion. However, additional repair rounds often yield limited performance gains. While recent work has studied inference dynamics within individual trajectories, our focus is inter-trajectory dependence: whether successive repair candidates explore distinct answer states. We introduce a diagnostic framework that combines answer-level metrics, hyperparameter sweeps, and remasking interventions to characterize this dependence. We assess pairwise answer agreement, unique-answer counts, oracle pass@$k$, and correction/regression rates across four dLLMs and three verifiable tasks. We find that sequential local repair produces highly correlated candidates with substantially lower answer coverage than independent sampling. The gap persists when repair uses the independent sampler's blockwise kernel and denoising budget, and is not detected when states are pooled across independently initialized chains, which locates it in the dependence between successive states of one chain; our conclusions concern such post-completion repair chains used as candidate pools, not remasking during decoding. The evaluated local-remasking variants do not reliably close this gap. These findings suggest prioritizing trajectory-level diversification when allocating test-time compute for answer coverage, with local repair used for refinement. Our study adds an inter-trajectory perspective to the analysis of dLLM inference dynamics and provides practical guidance for allocating inference compute.",
+            "authors": [
+              "Lingshuai Lin",
+              "Xinye Li",
+              "Yuhui Yao",
+              "Hongcheng Guo",
+              "Na Zou"
+            ],
+            "categories": [
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.28808v1",
+            "published": "2026-12-17T14:37:50+00:00",
+            "title": "Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair",
+            "updated": "2026-12-17T14:37:50+00:00",
+            "version_id": "2612.28808v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "测试时计算扩展通过在推理期间分配更多计算来提高大型语言模型的性能。对于扩散大型语言模型（dLLMs），顺序修复提供了一种自然的实例化方法：它迭代地重新掩码低置信度的标记并重新生成它们，同时保留周围的完成内容。然而，额外的修复轮次通常带来的性能提升有限。虽然近期的研究已经考察了单个轨迹内的推理动态，但我们的关注点是轨迹间依赖性：连续的修复候选是否探索了不同的答案状态。我们引入了一个诊断框架，结合答案级别指标、超参数扫描和重新掩码干预来刻画这种依赖性。我们评估了四个dLLMs和三个可验证任务中的成对答案一致性、唯一答案数量、oracle pass@$k$以及修正/回退率。我们发现，顺序的局部修复生成的候选高度相关，性能明显较低答案覆盖率比独立抽样更高。当修复使用独立采样器的分块内核和去噪预算时，这一差距仍然存在；而当状态在独立初始化的链之间合并时，这一差距则不再被检测到，这表明差距位于同一条链的连续状态之间；我们的结论涉及作为候选池使用的此类完成后修复链，而非解码过程中的重新掩码。评估的局部重新掩码变体无法可靠地弥合这一差距。这些发现建议在分配测试时计算资源以提高答案覆盖率时优先考虑轨迹级多样化，同时将局部修复用于精化。我们的研究为分析 dLLM 推理动态增加了一个跨轨迹的视角，并为分配推理计算提供了实际指导。",
+            "title_zh": "轨迹间依赖限制了本地 dLLM 修复中的答案覆盖范围"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Multi-bit LLM watermarking and linguistic steganography rely on sampler hooks that vanish when open-weight checkpoints ship as plain parameters. Prior weight-internalized methods embed zero-bit fingerprints or per-token vocabulary buckets that fail blind gating, hurt reasoning, break under edits, and trigger neural classifiers. We present KeySpec, a dual-key covert channel compiled into plain FP16/BF16 weights with zero hooks. KeySpec separates sender authorization ($κ_{\\mathrm{tx}}$) from blind spectral decoding ($κ_{\\mathrm{rx}}$), freezes middle-layer MLPs as a parameter-parsimonious partition, and trains rank-8 middle attention to relay Reed-Solomon-coded Hadamard symbols across 636 tokens under smooth entropy gating. With one frozen [BOS] proxy and no prompt access, KeySpec on Qwen2.5-7B reaches 87.3% gated 20-bit recovery (97.1% ZH, 65.2% EN; macro 81.2%; 0/250 FPR), matches short-answer base accuracy with a minor long-cover fluency drop ($Δ_{\\mathrm{fl}} = -0.150$), keeps black-box wardens near chance (0.52-0.53 AUC), and retains 85.0% in 4-bit NF4. Trading 636-token spreading against 20-60-token prefix coding sustains 60.0%-76.7% paraphrased and prefix-cropped recovery where converged bucket baselines fail gating and GSM8K; cross-family (Llama-3.1-8B, Gemma-2-9B) and 3B-14B audits reach 0.575 Tier-3 AUC (30.7% blind / 41.3% oracle) while documenting weight-diff, white-box, and SFT limits.",
+            "authors": [
+              "FeiYu Wu",
+              "Xu Zheng",
+              "YiMing Dai",
+              "Zhuocheng Wang",
+              "Hui Li"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.28786v1",
+            "published": "2026-12-17T14:30:04+00:00",
+            "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay",
+            "updated": "2026-12-17T14:30:04+00:00",
+            "version_id": "2612.28786v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_training"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "多位 LLM 水印和语言隐写依赖采样钩子，当开放权重检查点作为纯参数发送时，这些钩子会消失。此前权重内化方法嵌入了零位指纹或每个词汇桶，这些桶无法实现盲门限制、损害推理、编辑中断并触发神经分类器。我们介绍 KeySpec，这是一种双键隐蔽信道，编译为零钩子的纯 FP16/BF16 权重。KeySpec 将发送者授权（$κ_{\\mathrm{tx}}$）与盲谱解码（$κ_{\\mathrm{rx}$）分离，将中间层 MLP 冻结为参数简约分区，并训练第 8 级中间注意力，在平滑熵门控下将 Reed-Solomon 编码的 Hadamard 符号传递到 636 个令牌。在冻结一个[BOS]代理且无提示访问的情况下，Qwen2.5-7B的KeySpec可实现87.3%门控20位恢复（97.1% ZH，65.2% EN;宏81.2%;0/250 FPR），在长覆盖流畅度略有下降（$Δ_{\\mathrm{fl}} = -0.150$）的情况下，基本准确度与短答相当，保持在偶然情况下（0.52-0.53 AUC），黑箱监控器接近随机，并在4位 NF4 中保持 85.0%。在交易 636 令牌扩散与 20-60 令牌前缀编码时，保持了 60.0%-76.7% 的改写和前缀裁剪恢复，而收敛的桶基线在门控和 GSM8K 中失败；跨家族（Llama-3.1-8B、Gemma-2-9B）和 3B-14B 审计达到 0.575 Tier-3 AUC（30.7% 盲测 / 41.3% 神谕），同时记录权重差异、白箱和 SFT 限制。",
+            "title_zh": "KeySpec：通过中频编码和注意力中继，在开放权重大语言模型中实现内化双键隐蔽通道"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agents. The case rests on a \"lossless\" intuition: passing continuous state preserves information that text serialization discards, so it should escape the information bottleneck of language. We ask whether, under matched configurations, latent communication actually buys accuracy. We answer with a reusable diagnostic, Latent Channel Utility (LCU), which reads three probes (causal ablation, decodability, and attention utilization) through a $\\mathcal{V}$-usable-information lens, together with a short principle that makes the intuition precise: Shannon-losslessness does not imply usable information. Across four channel types, two model families, and seven tasks, LCU reveals two regimes. Training-free channels are inert: ablating or shuffling them leaves accuracy unchanged, their contents decode to question-independent placeholders, and the receiver barely attends to them, so latent collaboration reduces to an expensive single agent. The only channel that carries decodable information is a trained one, and even it is fragile: within a single model pair its effect flips sign across tasks, it never beats simply using the stronger model, and its apparent gains vanish once the baseline is allowed a chain of thought. A single predictive law explains both regimes: latent communication helps only when the channel is trained to be decodable in the receiver's space and the donor supplies the information the receiver lacks. Lossless transmission of activations is not transmission of meaning.",
+            "authors": [
+              "Qinglin Zeng",
+              "Jusheng Zhang",
+              "Luozhang Xu",
+              "Jiangqi Huang",
+              "Ningyuan Liu",
+              "Jin Jiang",
+              "Wenhao Wang",
+              "Keze Wang"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.CL"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.28783v1",
+            "published": "2026-12-17T14:29:36+00:00",
+            "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+            "updated": "2026-12-17T14:29:36+00:00",
+            "version_id": "2612.28783v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_reasoning",
+            "llm_agent"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "一项日益增长的工作线允许大型语言模型（LLM）代理通过潜信号（如KV缓存、隐藏状态、嵌入或融合缓存）而非文本进行通信，报告相较于基于文本的多智能体系统（MAS）和单智能体，实现了显著的加速和准确性提升。该观点基于“无损”直觉：连续传递状态保留文本序列化丢弃的信息，因此应能逃离语言信息瓶颈。我们问，在匹配配置下，潜在通信是否真的能换取准确性。我们用一种可重复使用的诊断工具——潜在信道工具（LCU）来回答，它通过 $\\mathcal{V}$ 可用信息的视角读取三个探针（因果消融、可解码性和注意力利用率），并附带一个简短的原则使直觉精确：香农无损性并不意味着可用信息。在四种通道类型、两个模型家族和七个任务中，LCU 揭示了两种模式。无训练通道包括惰性：切除或打乱它们不会改变准确性，它们的内容解码为与问题无关的占位符，接收者几乎不关注它们，因此潜在协作简化为一个昂贵的单体代理。唯一携带可解码信息的通道是经过训练的通道，即使如此，它也很脆弱：在单一模型对中，其效果在不同任务之间会反向，它从未超过仅使用更强模型的效果，一旦允许基线使用思路链，其表面上的收益就消失了。一个单一的预测法则解释了这两种情况：潜在通信只有在通道经过训练以使接收方能够解码，并且供体提供接收方缺失的信息时才有帮助。激活的无损传输并不是意义的传输。",
+            "title_zh": "无损但无意义：多智能体大型语言模型中潜在通信的诊断"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Multimodal mathematical error diagnosis and instructional feedback remain challenging for frontier large language models: despite strong problem-solving accuracy, existing models struggle to ground error localization in visible handwritten work and diagrams, deliver targeted remediation, and undergo verifiable pedagogical evaluation. To address these gaps, we introduce PRECDU, a six-dimension, 18-criterion evaluation framework with full-score gates; MathTrace, a multimodal benchmark of 1,419 real-world K-12 student submissions; and LAM-MathDiag, a 27B multimodal model specialized for mathematical error diagnosis. LAM-MathDiag combines Evidence-First SFT to establish a fact-anchored five-field diagnostic schema, HG-PRECDU-GRPO to strengthen dual verification and transferable prevention rules via local symbolic and rubric verification without external APIs, and Harness-in-the-Loop Data RSI to mine and repair residual failures offline before distilling them into standalone weights. Across a six-benchmark, 8,718-problem dual-judge suite (GLM-5.3-Flash and DeepSeek-V4.1-Flash, validated by a 1,230-item human audit with over 95% approval for both judges), LAM-MathDiag achieves a 72.8 dual-judge average -- ranking second among 18 models and outperforming the strongest open-source baseline by 22.0 points -- sweeps first place across all four featured views under GLM-5.3-Flash (77.9 overall), and ranks first under both judges on DrawEduMath (63.0, +8.1 over second place) and MathTrace (81.1).",
+            "authors": [
+              "Hao Wu",
+              "Zhenhong Zhou",
+              "Zherui Li",
+              "Tianlong Xu",
+              "Haoyang Li",
+              "Xing Fan",
+              "Qingsong Wen"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.CL",
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.28730v1",
+            "published": "2026-12-17T14:07:47+00:00",
+            "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
+            "updated": "2026-12-17T14:07:47+00:00",
+            "version_id": "2612.28730v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_training",
+            "llm_multimodal"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "多模态数学错误诊断和教学反馈对于前沿的大型语言模型仍然具有挑战性：尽管问题解决的准确性很高，但现有模型在将错误定位与可见的手写作业和图表结合、提供针对性的补救措施以及进行可验证的教学评估方面仍存在困难。为了解决这些问题，我们引入了PRECDU，这是一个具有全分门槛的六维18标准评估框架；MathTrace，这是一个包含1,419份真实K-12学生作业的多模态基准；以及LAM-MathDiag，一种专门用于数学错误诊断的27B多模态模型。LAM-MathDiag结合了Evidence-First SFT，以建立一个以事实为基础的五字段诊断模式，HG-PRECDU-GRPO，通过本地符号和评分标准验证而无需外部API，来强化双重验证和可迁移的预防规则，以及Harness-in-the-Loop 数据RSI，用于在离线挖掘和修复残余失败，然后将其提炼成独立权重。在整个过程中一个包含六项基准、8,718 个问题的双评审套件（GLM-5.3-Flash 和 DeepSeek-V4.1-Flash，由 1,230 项人工审核验证，两个评审的通过率均超过 95%），LAM-MathDiag 达到 72.8 的双评审平均分——在 18 个模型中排名第二，并且比最强的开源基线高出 22.0 分——在 GLM-5.3-Flash 下所有四个特色视图中全部位居第一（总分 77.9），并且在 DrawEduMath（63.0，领先第二名 8.1 分）和 MathTrace（81.1）两个评审标准下均排名第一。",
+            "title_zh": "LAM-MathDiag：一种用于数学教育中基于证据的错误诊断的大型多模态模型"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. We introduce RAC-Nav (Reach, Avoid, Comply), combining a closed-loop benchmark (RAC-NavBench) with a real-time safety harness (RAC-Harness). RAC-NavBench spans 32 indoor, outdoor, and transitional scenes (1,701,012 m$^2$), 269 routes (15.8 km), and 1,614 PointGoal and vision-and-language navigation (VLN) episodes across three nested crowd loads. Evaluating 25 specialized policies, two open-source vision-language models, four frontier large language models (LLMs), and human teleoperation yields three findings on the paired subset. (I) Crowds collapse safe arrivals despite high compliance: with a local planner, frontier LLMs average 78.1% PointGoal and 61.7% VLN arrival in moderate crowds, yet only 21.1% and 12.5% arrive without robot-initiated contact (SafeSR), trailing human VLN (28.1%). (II) Delegation cuts API costs by up to 62% compared with discrete control yet lowers PointGoal SafeSR across all four models, whereas a 10 Hz predictive guard raises SafeSR without LLM calls. (III) Under blocking execution, pooled GPT-6.2 Astra SafeSR falls from 17.2% with simulation paused during inference to 6.3% in real time. Accordingly, RAC-Harness pairs asynchronous buffering with this guard without retraining, raising pooled SafeSR $5.2\\times$ to 32.8% in real time (28.1% VLN, matching observed human SafeSR), $2.7\\times$ to 46.9% paused, and real-time RAC-SR@80 from 4.7% to 25.0%. On quadruped and humanoid robots, it deploys directly, avoids pedestrians, and keeps moving during cloud calls. Safe social navigation thus requires evaluating arrival, avoidance, and compliance in real time while supervising local motion between decisions.",
+            "authors": [
+              "Mengyang Li",
+              "Shengmin Song",
+              "Youquan Liu",
+              "Wenhui Wei",
+              "Alan Liang",
+              "Yu Yang",
+              "Runnan Chen",
+              "Yuexin Ma"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI",
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.28726v1",
+            "published": "2026-12-17T14:05:36+00:00",
+            "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+            "updated": "2026-12-17T14:05:36+00:00",
+            "version_id": "2612.28726v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "llm_multimodal"
+          ],
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "在人群中导航需要实现目标、避开行人并遵守空间规则，但到达率只捕捉了第一个方面。我们介绍了RAC-Nav（到达、避让、遵守），结合了闭环基准（RAC-NavBench）和实时安全防护（RAC-Harness）。RAC-NavBench涵盖32个室内、室外和过渡场景（1,701,012平方米）、269条路线（15.8公里）以及1,614个PointGoal和视觉与语言导航（VLN）任务，覆盖三种嵌套的拥挤程度。评估25种专用策略、两种开源视觉-语言模型、四种前沿大语言模型（LLM）以及人工远程操作，在配对子集上得出三点发现。(I) 即使高度遵守规则，人群仍会降低安全到达率：使用本地规划器时，前沿LLM在中等拥挤情况下的平均PointGoal到达率为78.1%，VLN为61.7%，但在无机器人发起接触（SafeSR）的情况下，仅有21.1%和12.5%到达，落后于人类VLN（28.1%）。(II) 委托可以将API成本最多减少62%，与离散控制虽然降低了四种模型的 PointGoal SafeSR，而 10 Hz 的预测保护在不调用 LLM 的情况下提高了 SafeSR。(III) 在阻塞执行下，池化的 GPT-6.2 Astra SafeSR 从推理过程中暂停仿真时的 17.2% 降至实时的 6.3%。因此，RAC-Harness 将异步缓冲与该保护配对，无需重新训练，使池化 SafeSR 在实时中提高 $5.2\times$ 至 32.8%（28.1% VLN，与观测到的人类 SafeSR 相匹配），在暂停时提高 $2.7\times$ 至 46.9%，实时 RAC-SR@80 从 4.7% 提升到 25.0%。在四足和人形机器人上，它可以直接部署，避开行人，并在云调用期间保持移动。因此，安全社交导航需要在实时评估到达、避让和合规性的同时监督决策之间的局部运动。",
+            "title_zh": "RAC-Nav：在动态人类环境中评估和改进社交机器人导航"
+          }
+        }
+      ],
+      "notification_hash": "f6ab77e3088c1691ffe76262f37a9a18b5eaac45c6fd9a344199780d277836c4",
+      "recovery_of": [],
+      "rendered": {
+        "2612.28726": "translation_archive_link_only",
+        "2612.28730": "rendered_inline_translation",
+        "2612.28783": "rendered_inline_translation",
+        "2612.28786": "rendered_inline_translation",
+        "2612.28808": "rendered_inline_translation",
+        "2612.28819": "rendered_inline_translation",
+        "2612.28884": "rendered_inline_translation",
+        "2612.28897": "rendered_inline_translation",
+        "2612.28911": "rendered_inline_translation",
+        "2612.28943": "rendered_inline_translation"
+      },
+      "run_id": "20261221T015604Z-88f89c94",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "papers": {
