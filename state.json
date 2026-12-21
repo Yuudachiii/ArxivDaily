@@ -103009,11 +103009,13 @@
         "llm_multimodal"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-21T01:56:04.978788+00:00",
-        "run_id": "20261221T015604Z-88f89c94",
-        "stage": "translation"
+      "title_zh": "LAM-MathDiag：一种用于数学教育中基于证据的错误诊断的大型多模态模型",
+      "translation": {
+        "abstract_zh": "多模态数学错误诊断和教学反馈对于前沿的大型语言模型仍然具有挑战性：尽管问题解决的准确性很高，但现有模型在将错误定位与可见的手写作业和图表结合、提供针对性的补救措施以及进行可验证的教学评估方面仍存在困难。为了解决这些问题，我们引入了PRECDU，这是一个具有全分门槛的六维18标准评估框架；MathTrace，这是一个包含1,419份真实K-12学生作业的多模态基准；以及LAM-MathDiag，一种专门用于数学错误诊断的27B多模态模型。LAM-MathDiag结合了Evidence-First SFT，以建立一个以事实为基础的五字段诊断模式，HG-PRECDU-GRPO，通过本地符号和评分标准验证而无需外部API，来强化双重验证和可迁移的预防规则，以及Harness-in-the-Loop 数据RSI，用于在离线挖掘和修复残余失败，然后将其提炼成独立权重。在整个过程中一个包含六项基准、8,718 个问题的双评审套件（GLM-5.3-Flash 和 DeepSeek-V4.1-Flash，由 1,230 项人工审核验证，两个评审的通过率均超过 95%），LAM-MathDiag 达到 72.8 的双评审平均分——在 18 个模型中排名第二，并且比最强的开源基线高出 22.0 分——在 GLM-5.3-Flash 下所有四个特色视图中全部位居第一（总分 77.9），并且在 DrawEduMath（63.0，领先第二名 8.1 分）和 MathTrace（81.1）两个评审标准下均排名第一。",
+        "title_zh": "LAM-MathDiag：一种用于数学教育中基于证据的错误诊断的大型多模态模型"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.28730v1"
       ]
