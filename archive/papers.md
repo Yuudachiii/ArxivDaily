@@ -13,7 +13,7 @@
 | 2026-12-21 | KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay | KeySpec：通过中频编码和注意力中继，在开放权重大语言模型中实现内化双键隐蔽通道 | [arXiv 2612.28786v1](https://arxiv.org/abs/2612.28786v1) |
 | 2026-12-21 | Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs | 无损但无意义：多智能体大型语言模型中潜在通信的诊断 | [arXiv 2612.28783v1](https://arxiv.org/abs/2612.28783v1) |
 | 2026-12-21 | LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education | LAM-MathDiag：一种用于数学教育中基于证据的错误诊断的大型多模态模型 | [arXiv 2612.28730v1](https://arxiv.org/abs/2612.28730v1) |
-| 2026-12-21 | RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments | 待翻译 | [arXiv 2612.28726v1](https://arxiv.org/abs/2612.28726v1) |
+| 2026-12-21 | RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments | RAC-Nav：在动态人类环境中评估和改进社交机器人导航 | [arXiv 2612.28726v1](https://arxiv.org/abs/2612.28726v1) |
 | 2026-12-20 | TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery | TriLoupe：一种自我进化的多模态推理代理，用于分层分类识别与发现 | [arXiv 2612.29210v1](https://arxiv.org/abs/2612.29210v1) |
 | 2026-12-20 | EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production | EarthDataBench：用于长期科学数据生成的LLM代理基准测试 | [arXiv 2612.29183v1](https://arxiv.org/abs/2612.29183v1) |
 | 2026-12-20 | Building Agentic Inference Platforms: The Case for Storage | 构建自主推理平台：存储的案例 | [arXiv 2612.29155v1](https://arxiv.org/abs/2612.29155v1) |

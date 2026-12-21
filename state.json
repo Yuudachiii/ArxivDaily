@@ -102941,11 +102941,13 @@
         "llm_multimodal"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-21T01:56:04.978788+00:00",
-        "run_id": "20261221T015604Z-88f89c94",
-        "stage": "translation"
+      "title_zh": "RAC-Nav：在动态人类环境中评估和改进社交机器人导航",
+      "translation": {
+        "abstract_zh": "在人群中导航需要实现目标、避开行人并遵守空间规则，但到达率只捕捉了第一个方面。我们介绍了RAC-Nav（到达、避让、遵守），结合了闭环基准（RAC-NavBench）和实时安全防护（RAC-Harness）。RAC-NavBench涵盖32个室内、室外和过渡场景（1,701,012平方米）、269条路线（15.8公里）以及1,614个PointGoal和视觉与语言导航（VLN）任务，覆盖三种嵌套的拥挤程度。评估25种专用策略、两种开源视觉-语言模型、四种前沿大语言模型（LLM）以及人工远程操作，在配对子集上得出三点发现。(I) 即使高度遵守规则，人群仍会降低安全到达率：使用本地规划器时，前沿LLM在中等拥挤情况下的平均PointGoal到达率为78.1%，VLN为61.7%，但在无机器人发起接触（SafeSR）的情况下，仅有21.1%和12.5%到达，落后于人类VLN（28.1%）。(II) 委托可以将API成本最多减少62%，与离散控制虽然降低了四种模型的 PointGoal SafeSR，而 10 Hz 的预测保护在不调用 LLM 的情况下提高了 SafeSR。(III) 在阻塞执行下，池化的 GPT-6.2 Astra SafeSR 从推理过程中暂停仿真时的 17.2% 降至实时的 6.3%。因此，RAC-Harness 将异步缓冲与该保护配对，无需重新训练，使池化 SafeSR 在实时中提高 $5.2\times$ 至 32.8%（28.1% VLN，与观测到的人类 SafeSR 相匹配），在暂停时提高 $2.7\times$ 至 46.9%，实时 RAC-SR@80 从 4.7% 提升到 25.0%。在四足和人形机器人上，它可以直接部署，避开行人，并在云调用期间保持移动。因此，安全社交导航需要在实时评估到达、避让和合规性的同时监督决策之间的局部运动。",
+        "title_zh": "RAC-Nav：在动态人类环境中评估和改进社交机器人导航"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.28726v1"
       ]
