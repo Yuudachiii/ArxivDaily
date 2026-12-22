@@ -183,7 +183,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:42:00.481953+00:00",
-    "last_complete_end": "2026-12-21T01:56:04.978788+00:00"
+    "last_complete_end": "2026-12-22T01:56:03.665503+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -1106,6 +1106,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-22": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -105873,6 +105882,370 @@
       "versions": [
         "2612.29448v1"
       ]
+    },
+    "2612.31094": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "paper": {
+        "abstract": "People often wish to conceal personal information from conversation partners. Here, we asked whether large language models (LLMs) could infer demographic attributes from a live multi-turn dialogue with people who were describing themselves in either accurate or misleading terms. In two studies involving over 24,000 participants, we observed that frontier LLMs can infer concealed personal information more accurately than human baselines, and that this capability is growing over time and with model scale. Critically, fine-tuning small open-weight language models leads to significant jumps in social inference capability. We also report the semantic, syntactic and stylistic features that LLMs use to bypass human attempts at self-anonymisation which escape human judgement. This work implies that current and future language models may pose a threat to human privacy.",
+        "authors": [
+          "Lennart Luettgau",
+          "Jorge Perez",
+          "Punya Syon Pandey",
+          "Tom Eccles",
+          "Sid Black",
+          "Ed Saunders",
+          "Henry Davidson",
+          "Lauren Toulson",
+          "Jason Radford",
+          "Jeremy Kritz",
+          "Willow Primack",
+          "Hannah Rose Kirk",
+          "Christopher Summerfield"
+        ],
+        "categories": [
+          "cs.HC",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.31094v1",
+        "published": "2026-12-18T16:26:37+00:00",
+        "title": "Small fine-tuned language models can be used to infer hidden personal information from people",
+        "updated": "2026-12-18T16:26:37+00:00",
+        "version_id": "2612.31094v1"
+      },
+      "rule_hits": [
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.31094v1"
+      ]
+    },
+    "2612.31103": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "paper": {
+        "abstract": "Mixture-of-Experts (MoE) models offer high model capacity with relatively low computation per token, making them attractive for on-device large language model inference. However, their large memory footprint necessitates expert offloading on memory-constrained devices, where storage I/O remains a major bottleneck despite caching and prefetching. Existing approaches reduce expert weight demand through expert skipping and mixed-precision quantization, but largely leave the input-dependent trade-off between expert count and precision underexplored at runtime.\n  We present an on-device MoE inference system that jointly optimizes expert count and per-expert precision for each token and MoE layer under a shared average bit budget. Our system employs calibration-aware error prediction to evaluate candidate configurations without executing their experts, and combines phase-aware sensitivity estimation with online budget control to adaptively allocate bits across tokens and layers. Experiments with Qwen3-30B-A3B on Jetson Orin Nano and Google Pixel 11 demonstrate 2.45-4.15x decoding speedups and reduces decoding energy per token by 49.9-73.8% compared with uniform 4-bit quantization, while limiting average accuracy loss to 1.31-3.02 percentage points relative to BF16. Compared with dynamic precision allocation using empirically optimized fixed expert counts, our approach achieves 2.52-5.20 percentage points higher average accuracy across four benchmarks at matched bit budgets and faster inference at comparable accuracy. Compared with MoE-APEX, a recent state-of-the-art expert offloading system with adaptive expert precision and skipping, our system achieves an average decoding speedup of 2.25x across both devices with only a 1.44 percentage point reduction in generation benchmark accuracy.",
+        "authors": [
+          "Changjo Lee",
+          "Suhwan Kim",
+          "Myeonggyun Han"
+        ],
+        "categories": [
+          "cs.DC",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.31103v1",
+        "published": "2026-12-18T16:31:32+00:00",
+        "title": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference",
+        "updated": "2026-12-18T16:31:32+00:00",
+        "version_id": "2612.31103v1"
+      },
+      "rule_hits": [
+        "llm_architecture",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.31103v1"
+      ]
+    },
+    "2612.31105": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "paper": {
+        "abstract": "Fixed-shape execution enables reproducible large language model (LLM) serving by maintaining consistent target-model execution conditions across varying batches. However, when the active batch is smaller than the fixed execution capacity, reserved token positions are wasted as padding. We present a deterministic LLM serving system that reuses these positions for speculative verification without changing the target execution shape. Our system predicts candidate acceptance and decoding-round cost to jointly select batch-wide drafting depth and per-request verification lengths, balancing expected token progress against speculation overhead. Fixed-shape verification, position-consistent token selection, and committed-prefix state management support reproducible execution across decoding rounds. On an NVIDIA H200 GPU with Qwen3-32B, our system reduces mean end-to-end latency by 37.9-59.6% and mean time per output token by 25.0-47.2% relative to CoRun across 1-5 QPS. In a representative workload, it improves forward-execution decode efficiency by 1.53x. Tests across varying batching and speculation conditions show identical output token sequences and selected-token log probabilities. These results demonstrate that otherwise padded fixed-shape capacity can improve serving efficiency while preserving reproducibility in the evaluated configurations.",
+        "authors": [
+          "Jaeyeong Park",
+          "Changjo Lee",
+          "Myeonggyun Han"
+        ],
+        "categories": [
+          "cs.DC",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.31105v1",
+        "published": "2026-12-18T16:31:53+00:00",
+        "title": "Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving",
+        "updated": "2026-12-18T16:31:53+00:00",
+        "version_id": "2612.31105v1"
+      },
+      "rule_hits": [
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.31105v1"
+      ]
+    },
+    "2612.31127": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "paper": {
+        "abstract": "As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized, Rich, Democratic) countries because they lack verifiable cultural grounding and coherent rationales that connect context to predictions. We introduce Cultural Synthesis (CulturalSynth), a coupled knowledge--reasoning system that combines structured cultural knowledge distillation with preference-guided rationale synthesis to bridge this gap. CulturalSynth distills external knowledge into eight sociologically grounded cultural perspectives, generates preference-filtered chain-of-thought rationales, and releases CulturalSynth-WVS, a simulatable dataset of 15,040 culturally grounded country-question pairs covering 65 countries, augmented with post-hoc rationales for reproducible cross-cultural social simulation. Models fine-tuned on CulturalSynth-WVS achieve over 30% relative gains in 1-Jensen--Shannon divergence (1-JSD) and earth mover's distance (EMD), together with a 32% reduction in worst-case cross-cluster dispersion (the performance gap between the best- and worst-performing country clusters) on the World Values Survey, with transferable gains on Hofstede's Values Survey Module. Robustness check reveals a residual cultural/equity contribution of +0.09 to +0.13 in 1-JSD, confirming that the proposed pipeline contributes measurable equity value.",
+        "authors": [
+          "Haijiang Liu",
+          "Chao Gao",
+          "Muzhi Zhou",
+          "Daniel Hershcovich",
+          "Jinguang Gu"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.CY"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.31127v1",
+        "published": "2026-12-18T16:44:57+00:00",
+        "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+        "updated": "2026-12-18T16:44:57+00:00",
+        "version_id": "2612.31127v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.31127v1"
+      ]
+    },
+    "2612.31139": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "paper": {
+        "abstract": "The value of a large language model (LLM) lies in its breadth: one model translates, summarizes, writes code, and answers expert questions. Research on model extraction, however, still targets one domain at a time. This lags behind practice and understates the threat: an adversary wants an LLM's combined ability across many domains, not its performance on a single task. We present PolyClone, to our knowledge the first LLM extraction method that covers several domains under a single query budget. PolyClone works under a realistic threat model: the adversary holds only a few in-domain inputs per domain, the probes, and draws all other queries from a public out-of-domain pool. It is a framework that comprises a query selection rule and a training method, designed for multi-domain extraction. Its selection rule lets all domains choose one common set of pool queries that resemble their probes, so that a query that several domains need is bought once and no domain is neglected. Its training replays the few probes and keeps the student from overfitting to their labels. With 14 domains and three students, PolyClone raises agreement with the teacher, GPT-4o-mini, from 0.544 to 0.654. This gain is 1.8$\\times$ that of plain fine-tuning under the same budget and more than 4$\\times$ that of the best prior extraction method.",
+        "authors": [
+          "Jeonghyun Lee",
+          "Seungjin Ryu"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.31139v1",
+        "published": "2026-12-18T16:48:57+00:00",
+        "title": "PolyClone: Probe-Anchored Multi-Domain Model Extraction",
+        "updated": "2026-12-18T16:48:57+00:00",
+        "version_id": "2612.31139v1"
+      },
+      "rule_hits": [
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.31139v1"
+      ]
+    },
+    "2612.31142": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "paper": {
+        "abstract": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, and justifies each with evidence. Mechanism recovery is scored against source-reported annotations, evidence support with mechanism-specific criteria (MechRubric), and both jointly with ES-nDCG@3. Neither chemistry-specialized models nor tool-augmented LLMs reliably outperform direct reasoning. We propose MechCAL, a planner-centered multi-agent loop that targets evidence gaps, collects structural and computational evidence, and audits each claim. Across three backbones, MechCAL improves ES-nDCG@3 by 40.4%-77.8% and Recall@3 by 31.1%-44.4% over direct reasoning.",
+        "authors": [
+          "Kuo-cheng Wu",
+          "Zexin Wei",
+          "Zijie Qiu",
+          "Tan Lee",
+          "Shuquan Ye",
+          "Zhihui Wang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "physics.chem-ph"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.31142v1",
+        "published": "2026-12-18T16:50:59+00:00",
+        "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+        "updated": "2026-12-18T16:50:59+00:00",
+        "version_id": "2612.31142v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.31142v1"
+      ]
+    },
+    "2612.31152": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "paper": {
+        "abstract": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a family of open language models focusing on five European languages (English, German, French, Italian, and Spanish), spanning text and vision-language understanding. We describe the full development pipeline: the pre-training of a 2.4-billion-parameter base model on 4.4 trillion tokens across three sequential phases; an instruct model obtained via Supervised Fine-Tuning on a curated multilingual mixture of 1.7M instruction-response pairs; and a Vision-Language model trained with a two-stage LLaVA-style recipe spanning general and document VQA, diagram understanding, captioning, and multilingual visual instruction following. A central concern across every stage is licensing compliance: we audit and, where necessary, regenerate training data to exclude content produced by proprietary models whose terms prohibit their use for pre-training, relying only on permissively licensed open-weight models, so that all released checkpoints are suitable for both research and commercial use. Villanova-2B-Base-2603 achieves the highest multilingual benchmark average among open models of comparable size, Villanova-2B-2603 leads all fully open models, and Villanova-2B-VL-2603 constitutes the first European licensing-audited vision-language model at this size. We report the architectural choices, training strategies, and benchmark evaluations for each stage, and release all resulting checkpoints to support transparent reuse and adaptation by the community.",
+        "authors": [
+          "Stefano Simonazzi",
+          "Kamyar Zeinalipour",
+          "Matteo Gabburo",
+          "Daniela Baiamonte",
+          "Elena Fano",
+          "Andrea Zugarini"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.31152v1",
+        "published": "2026-12-18T17:01:01+00:00",
+        "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+        "updated": "2026-12-18T17:01:01+00:00",
+        "version_id": "2612.31152v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.31152v1"
+      ]
+    },
+    "2612.31206": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "paper": {
+        "abstract": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent privacy (IDP), a condition in which an individual's privacy is affected not only by their own decisions but also by the data-sharing behaviors of others. As LLMs increasingly make privacy decisions, it is crucial to understand if their privacy assessments vary when the data subject is their owner versus other people, and what contextual factors may explain such variations. In this work, we investigate whether LLMs make different privacy decisions for IDP and non-IDP scenarios, how contextual factors influence these decisions, and whether persona prompting can align LLM agents' decisions with their principals' preferences. We developed 1620 vignettes depicting real world data-sharing scenarios, with matched pairs for IDP and non-IDP conditions, and by systematically varying contextual factors. On this set, we evaluated four open-weight, instruction-tuned LLMs; experimental conditions included the baseline and four personas representing different attitudes towards others privacy. We find that LLMs are generally privacy conservative, and they exhibit nuanced understanding of contextual factors as demonstrated by comprehensive analysis of how those factors and their interactions affect LLM decisions. These findings shed light on LLMs decision-making process, and how to change that through personas to match the privacy preferences of their users.",
+        "authors": [
+          "Wesley H. Kwan",
+          "Fabiha Neaz",
+          "Dev Mayank Thakkar",
+          "Rakibul Hasan"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CY",
+          "cs.HC"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.31206v1",
+        "published": "2026-12-18T17:39:25+00:00",
+        "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+        "updated": "2026-12-18T17:39:25+00:00",
+        "version_id": "2612.31206v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.31206v1"
+      ]
+    },
+    "2612.31244": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "paper": {
+        "abstract": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of documents such as topic and language by adapting a frozen, pretrained LLM. Our approach builds a variational autoencoder (VAE) using lightweight LoRA adapters attached to a frozen Qwen2.5 backbone, which serves as an encoder and a prefix-conditioned decoder. To disentangle specific attributes, we align the latents to external reference distributions. However, instead of using the full adapted hidden state $h_{\\text{LoRA}}$, we align the residual $Δh = h_{\\text{LoRA}} - h_{\\text{base}}$ of the adapted model relative to the frozen base model. As a case study, we show how the proposed LARVAE architecture separates topical information from language information when trained on English documents, enabling zero-shot cross-lingual topic transfer when presented with four unseen languages. The aligned latent also drives the English-only decoder to write on-topic text in four languages it was never trained on, prompted only by a short cue in the target language.",
+        "authors": [
+          "Levon Papikyan",
+          "Elliot Lichtman",
+          "Awni Altabaa",
+          "John Lafferty"
+        ],
+        "categories": [
+          "cs.CL",
+          "stat.ML"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.31244v1",
+        "published": "2026-12-18T18:05:12+00:00",
+        "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+        "updated": "2026-12-18T18:05:12+00:00",
+        "version_id": "2612.31244v1"
+      },
+      "rule_hits": [
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.31244v1"
+      ]
+    },
+    "2612.31362": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "paper": {
+        "abstract": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
+        "authors": [
+          "Shengqiong Wu",
+          "Yu Zhao",
+          "Tianjie Ju",
+          "Jundong Xu",
+          "Bobo Li",
+          "Jingkang Yang",
+          "Shulin Tian",
+          "Daoan Zhang",
+          "Yanguang Zhao",
+          "Xuan Ju",
+          "Haoyu Zhao",
+          "Yuchen Zhou",
+          "Xiangtai Li",
+          "Zhedong Zheng",
+          "Joy Hsu",
+          "Xin Kong",
+          "Ruining Li",
+          "Cheng Zhang",
+          "Chengzu Li",
+          "Jiafei Duan",
+          "Yu Bryan Zhou",
+          "Kenneth Li",
+          "Chuanxia Zheng",
+          "Lei Cui",
+          "Furu Wei",
+          "Elisa Ricci",
+          "Nanyun Peng",
+          "Paul Pu Liang",
+          "Ziwei Liu",
+          "Heng Ji",
+          "Steven K. Feiner",
+          "Kai-Wei Chang",
+          "Jianfei Cai",
+          "Jiebo Luo",
+          "Yong Jae Lee",
+          "Nicu Sebe",
+          "Andrew J. Davison",
+          "Ming-Hsuan Yang",
+          "Hao Fei"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.31362v1",
+        "published": "2026-12-18T18:59:52+00:00",
+        "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+        "updated": "2026-12-18T18:59:52+00:00",
+        "version_id": "2612.31362v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.31362v1"
+      ]
     }
   },
   "runs": [
@@ -107959,10 +108332,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-22",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261222T015603Z-c04ad494",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-22T01:56:00+00:00",
+          "seen": 62,
+          "start": "2026-12-15T01:56:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-12-22T01:56:03.665503+00:00",
       "window": {
         "end": "2026-12-22T01:56:03.665503+00:00",

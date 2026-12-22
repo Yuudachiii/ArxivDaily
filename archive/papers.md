@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-22 | Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges | 待翻译 | [arXiv 2612.31362v1](https://arxiv.org/abs/2612.31362v1) |
+| 2026-12-22 | LARVAE: Lightweight Aligned Residual Variational Autoencoders | 待翻译 | [arXiv 2612.31244v1](https://arxiv.org/abs/2612.31244v1) |
+| 2026-12-22 | LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions | 待翻译 | [arXiv 2612.31206v1](https://arxiv.org/abs/2612.31206v1) |
+| 2026-12-22 | Villanova-2B: European Open Multilingual and Multimodal Language Models | 待翻译 | [arXiv 2612.31152v1](https://arxiv.org/abs/2612.31152v1) |
+| 2026-12-22 | Evidence-Guided Scientific Agents for Molecular Photophysics | 待翻译 | [arXiv 2612.31142v1](https://arxiv.org/abs/2612.31142v1) |
+| 2026-12-22 | PolyClone: Probe-Anchored Multi-Domain Model Extraction | 待翻译 | [arXiv 2612.31139v1](https://arxiv.org/abs/2612.31139v1) |
+| 2026-12-22 | CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions | 待翻译 | [arXiv 2612.31127v1](https://arxiv.org/abs/2612.31127v1) |
+| 2026-12-22 | Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving | 待翻译 | [arXiv 2612.31105v1](https://arxiv.org/abs/2612.31105v1) |
+| 2026-12-22 | Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference | 待翻译 | [arXiv 2612.31103v1](https://arxiv.org/abs/2612.31103v1) |
+| 2026-12-22 | Small fine-tuned language models can be used to infer hidden personal information from people | 待翻译 | [arXiv 2612.31094v1](https://arxiv.org/abs/2612.31094v1) |
 | 2026-12-21 | CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models | CodeWeave：用于统一多模态模型中交错推理的代码驱动数据合成 | [arXiv 2612.28943v1](https://arxiv.org/abs/2612.28943v1) |
 | 2026-12-21 | Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech | Alicization 项目技术报告：构建 ALICE，一款具有长期记忆和富有表现力语言的模块化全双工 AI 伴侣 | [arXiv 2612.28911v1](https://arxiv.org/abs/2612.28911v1) |
 | 2026-12-21 | UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions | UX-JEPA：用于可变速用户网页会话的密集特征与世界建模 | [arXiv 2612.28897v1](https://arxiv.org/abs/2612.28897v1) |
