@@ -105970,9 +105970,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_efficiency",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_efficiency",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T01:56:03.665503+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "Fixed-shape execution enables reproducible large language model (LLM) serving by maintaining consistent target-model execution conditions across varying batches. However, when the active batch is smaller than the fixed execution capacity, reserved token positions are wasted as padding. We present a deterministic LLM serving system that reuses these positions for speculative verification without changing the target execution shape. Our system predicts candidate acceptance and decoding-round cost to jointly select batch-wide drafting depth and per-request verification lengths, balancing expected token progress against speculation overhead. Fixed-shape verification, position-consistent token selection, and committed-prefix state management support reproducible execution across decoding rounds. On an NVIDIA H200 GPU with Qwen3-32B, our system reduces mean end-to-end latency by 37.9-59.6% and mean time per output token by 25.0-47.2% relative to CoRun across 1-5 QPS. In a representative workload, it improves forward-execution decode efficiency by 1.53x. Tests across varying batching and speculation conditions show identical output token sequences and selected-token log probabilities. These results demonstrate that otherwise padded fixed-shape capacity can improve serving efficiency while preserving reproducibility in the evaluated configurations.",
         "authors": [
@@ -105991,15 +106007,11 @@
         "updated": "2026-12-18T16:31:53+00:00",
         "version_id": "2612.31105v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_efficiency"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-22T01:56:03.665503+00:00",
-        "run_id": "20261222T015603Z-c04ad494",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.31105v1"
       ]
