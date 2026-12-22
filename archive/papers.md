@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-22 | Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges | 待翻译 | [arXiv 2612.31362v1](https://arxiv.org/abs/2612.31362v1) |
+| 2026-12-22 | Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges | 空间智能：基础、架构、方法论、应用与挑战 | [arXiv 2612.31362v1](https://arxiv.org/abs/2612.31362v1) |
 | 2026-12-22 | LARVAE: Lightweight Aligned Residual Variational Autoencoders | 待翻译 | [arXiv 2612.31244v1](https://arxiv.org/abs/2612.31244v1) |
 | 2026-12-22 | LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions | 待翻译 | [arXiv 2612.31206v1](https://arxiv.org/abs/2612.31206v1) |
 | 2026-12-22 | Villanova-2B: European Open Multilingual and Multimodal Language Models | 待翻译 | [arXiv 2612.31152v1](https://arxiv.org/abs/2612.31152v1) |
