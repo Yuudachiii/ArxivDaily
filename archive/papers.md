@@ -10,7 +10,7 @@
 | 2026-12-22 | Villanova-2B: European Open Multilingual and Multimodal Language Models | Villanova-2B：欧洲开放多语言多模态语言模型 | [arXiv 2612.31152v1](https://arxiv.org/abs/2612.31152v1) |
 | 2026-12-22 | Evidence-Guided Scientific Agents for Molecular Photophysics | 基于证据指导的分子光物理科学代理 | [arXiv 2612.31142v1](https://arxiv.org/abs/2612.31142v1) |
 | 2026-12-22 | PolyClone: Probe-Anchored Multi-Domain Model Extraction | PolyClone：基于探针锚定的多域模型提取 | [arXiv 2612.31139v1](https://arxiv.org/abs/2612.31139v1) |
-| 2026-12-22 | CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions | 待翻译 | [arXiv 2612.31127v1](https://arxiv.org/abs/2612.31127v1) |
+| 2026-12-22 | CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions | CulturalSynth：弥合WEIRD差距，实现更公平的跨文化意见预测 | [arXiv 2612.31127v1](https://arxiv.org/abs/2612.31127v1) |
 | 2026-12-22 | Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving | 待翻译 | [arXiv 2612.31105v1](https://arxiv.org/abs/2612.31105v1) |
 | 2026-12-22 | Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference | 待翻译 | [arXiv 2612.31103v1](https://arxiv.org/abs/2612.31103v1) |
 | 2026-12-22 | Small fine-tuned language models can be used to infer hidden personal information from people | 待翻译 | [arXiv 2612.31094v1](https://arxiv.org/abs/2612.31094v1) |

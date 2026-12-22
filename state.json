@@ -106154,11 +106154,13 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-22T01:56:03.665503+00:00",
-        "run_id": "20261222T015603Z-c04ad494",
-        "stage": "translation"
+      "title_zh": "CulturalSynth：弥合WEIRD差距，实现更公平的跨文化意见预测",
+      "translation": {
+        "abstract_zh": "随着大型语言模型成为全球基础设施，预测平衡的跨文化人类意见分布对于公平的社会模拟至关重要。然而，目前的LLM在非WEIRD（西方、受教育、工业化、富裕、民主）国家的分布预测上表现不佳，因为它们缺乏可验证的文化基础和将上下文与预测连接的连贯推理。我们引入了文化合成（CulturalSynth），这是一种耦合的知识-推理系统，将结构化的文化知识提取与偏好引导的推理生成相结合，以弥合这一差距。CulturalSynth将外部知识提炼为八个社会学基础的文化视角，生成经过偏好过滤的链式思维推理，并发布了CulturalSynth-WVS，这是一个可模拟的数据集，包含15,040个基于文化的国家-问题对，覆盖65个国家，并附有事后生成的推理，用于可重复的跨文化社会模拟。在 CulturalSynth-WVS 上微调的模型在世界价值观调查（World Values Survey）中，在 1-詹森-香农散度（1-JSD）和地球移动者距离（EMD）上均取得超过 30% 的相对提升，并在最坏情况下的跨集群离散度（最佳和最差表现国家集群之间的性能差距）上降低了 32%，同时在霍夫斯泰德价值观调查模块（Hofstede's Values Survey Module）上也表现出可迁移的提升。稳健性检查显示，在 1-JSD 上残留的文化/公平贡献为 +0.09 至 +0.13，确认所提出的流程带来了可衡量的公平价值。",
+        "title_zh": "CulturalSynth：弥合WEIRD差距，实现更公平的跨文化意见预测"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.31127v1"
       ]
