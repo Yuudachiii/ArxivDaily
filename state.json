@@ -106194,7 +106194,9 @@
       ]
     },
     "2612.31362": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T01:56:03.665503+00:00",
@@ -106254,6 +106256,11 @@
         "llm_reasoning"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-22T01:56:03.665503+00:00",
+        "run_id": "20261222T015603Z-c04ad494",
+        "stage": "selection"
+      },
       "versions": [
         "2612.31362v1"
       ]
