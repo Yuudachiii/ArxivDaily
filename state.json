@@ -107902,11 +107902,13 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-23T01:56:02.869213+00:00",
-        "run_id": "20261223T015602Z-91baf518",
-        "stage": "translation"
+      "title_zh": "OmegaLoop：迈向可扩展的语言模型深度循环",
+      "translation": {
+        "abstract_zh": "环形变压器在不增加参数的情况下提高了大型语言模型（LLM）的有效深度。尽管先前的工作显示了有希望的结果，但循环深度（即迭代次数）尚未被证明是LLM的可靠且高效的扩展轴。控制研究表明，额外循环带来的收益迅速减小，而解码延迟则大致与循环深度成线性增长。为了使循环高效扩展，每增加一次循环都应可靠地提高准确性，同时不会产生过多延迟。为了解决这些挑战，我们提出了OmegaLoop，一种用于训练环形LLM的统一方案。OmegaLoop的构建基于这样一个洞察：跨循环的中间状态不仅可以为逐步精准的预测奠定基础，还可以被重复利用以加速解码。为了支持跨循环的渐进式优化，同时保持跨循环转换轻量化以加速解码，我们提出了跨循环残差（CLR）更新，它通过恒等残差流，将标准的前规范残差扩展到循环中。我们使用随机循环训练（Stochastic Loop Training）策略补充CLR，该策略在每个批次中将监督分布到所有循环深度，鼓励随着深度增加准确率单调提升。结合这些技术，能够实现一种激进的推测解码（Aggressive Speculative Decoding, ASD）方案，其中浅层循环作为早期验证器来指导后续的草稿生成。为了进一步降低解码延迟，我们引入了移位残差并行（Shift-Residual Parallel, SRP）解码，它将CLR扩展到并行循环变压器（Parallel Loop Transformer）的令牌移位机制。SRP在保持并行效率的同时，匹配了顺序循环的预测质量。我们在一个总参数量为48亿、活跃参数量为4.6亿、使用1000亿令牌预训练的混合专家（Mixture-of-Experts, MoE）模型上验证了OmegaLoop，并通过广泛的消融实验论证了我们的设计选择。",
+        "title_zh": "OmegaLoop：迈向可扩展的语言模型深度循环"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.35519v1"
       ]
