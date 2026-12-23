@@ -107578,11 +107578,13 @@
         "llm_rag"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-23T01:56:02.869213+00:00",
-        "run_id": "20261223T015602Z-91baf518",
-        "stage": "translation"
+      "title_zh": "基于已编译 LLM 维基的 RAG 与原始文档：每阶段失败归因与成本扩展",
+      "translation": {
+        "abstract_zh": "LLM-wiki 是由 LLM 代理从文档编制的一组交叉引用的主题页面。我们测试了从 LLM-wiki 中检索是否能够提高答案质量并降低查询成本。我们将答案质量衡量为声明召回率，即答案中存在的参考事实的比例。我们将每个缺失的事实归因于来源、编制、检索和答案生成这几个阶段中的首个失败环节。我们使用 Claude Sonnet 4.6 和 Qwen3-32B 从 150 到 600 份 EnterpriseRAG-Bench 文档中构建了 wiki。一个文件浏览代理回答了每个 wiki 及其原始来源中的 100 个单跳问题。声明召回率显示在不同语料规模下 wiki 并没有系统性的优势。在八组比较中只有两组是显著的，而且方向相反。Claude Sonnet 4.6 在 600 份文档的原始来源上召回率更高，而 Qwen3-32B 在 150 份文档的 wiki 上召回率更高。当输入超过我们 16K 标记输入预算时，Qwen3-32B 的编制损失增加。在多跳问题上，召回率没有显著差异在维基和原始来源之间。维基检索使用的查询令牌大约是原始检索的一半。然而，编译维基的一次性成本随着语料库规模呈超线性增长。归因方法可扩展到有序流程，其中一个代理将另一个代理的输出视为真实信息。",
+        "title_zh": "基于已编译 LLM 维基的 RAG 与原始文档：每阶段失败归因与成本扩展"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.35420v1"
       ]
