@@ -107385,11 +107385,13 @@
         "llm_safety"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-23T01:56:02.869213+00:00",
-        "run_id": "20261223T015602Z-91baf518",
-        "stage": "translation"
+      "title_zh": "Fusion.BiTab：二维表的可扩展集成",
+      "translation": {
+        "abstract_zh": "数据融合是数据管理中的一个基本挑战，其目标是协调来自不同数据源的异构信息表示，以实现对模式级和实例级数据的统一访问。传统方法通常针对特定领域、依赖监督且可扩展性有限。相比之下，大型语言模型（LLM）提供了一种与领域无关、无需监督的替代方案，但在处理复杂（半）结构化数据时，其准确性远低于文本。在此，我们介绍了Fusion.BiTab，一种新颖、可扩展、与领域无关的基于LLM的数据融合系统，适用于关系表和二维表。通过将新型融合操作符与人工智能驱动的多目标（准确性、成本或延迟）融合优化器相结合，该系统能够缓解LLM引发的幻觉问题，即使在利用新型分区优化的大型二维表上也能实现高准确性。我们在七个大规模数据集上评估了Fusion.BiTab，结果显示F1值最高可提升55.24%。在关键下游任务上优于普通的 vanilla LLM，包括实例级合并，并在模式匹配 F1 指标上比最先进（SOTA）系统提升高达 41.9%。",
+        "title_zh": "Fusion.BiTab：二维表的可扩展集成"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.35320v1"
       ]
