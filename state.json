@@ -107266,7 +107266,9 @@
       ]
     },
     "2612.35294": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-23T01:56:02.869213+00:00",
@@ -107290,6 +107292,11 @@
         "llm_reasoning"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-23T01:56:02.869213+00:00",
+        "run_id": "20261223T015602Z-91baf518",
+        "stage": "selection"
+      },
       "versions": [
         "2612.35294v1"
       ]
