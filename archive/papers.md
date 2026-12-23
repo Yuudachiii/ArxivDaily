@@ -8,7 +8,7 @@
 | 2026-12-23 | LLM Agents Can Beat Commercial EDA Tool from Scratch | LLM 代理可以从零开始击败商业 EDA 工具 | [arXiv 2612.35488v1](https://arxiv.org/abs/2612.35488v1) |
 | 2026-12-23 | When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space | 当模型掌握手术刀：在权重空间中破坏和锁定大型语言模型的对齐 | [arXiv 2612.35476v1](https://arxiv.org/abs/2612.35476v1) |
 | 2026-12-23 | Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs | 多智能体谈判：在大语言模型中从激励中解开基于角色的社会偏见 | [arXiv 2612.35473v1](https://arxiv.org/abs/2612.35473v1) |
-| 2026-12-23 | NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates | 待翻译 | [arXiv 2612.35468v1](https://arxiv.org/abs/2612.35468v1) |
+| 2026-12-23 | NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates | NutriMind：通过多模态大语言模型结合量化营养估算的个性化饮食分析 | [arXiv 2612.35468v1](https://arxiv.org/abs/2612.35468v1) |
 | 2026-12-23 | RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling | 待翻译 | [arXiv 2612.35420v1](https://arxiv.org/abs/2612.35420v1) |
 | 2026-12-23 | SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization | 待翻译 | [arXiv 2612.35415v1](https://arxiv.org/abs/2612.35415v1) |
 | 2026-12-23 | BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout | 待翻译 | [arXiv 2612.35410v1](https://arxiv.org/abs/2612.35410v1) |
