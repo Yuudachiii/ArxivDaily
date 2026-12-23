@@ -187,7 +187,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:42:00.481953+00:00",
-    "last_complete_end": "2026-12-22T01:56:03.665503+00:00"
+    "last_complete_end": "2026-12-23T01:56:02.869213+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -1132,6 +1132,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-23": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -107244,6 +107253,332 @@
       "versions": [
         "2612.31362v1"
       ]
+    },
+    "2612.35294": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "paper": {
+        "abstract": "Complex decision-making requires weighing trade-offs from multiple perspectives. While recent Large Language Models (LLMs) have shown impressive reasoning capabilities, it remains unclear whether they can apply structured cognitive frameworks - Mental Models~(MMs) - to guide their decisions, and whether combining multiple MMs improves their outputs. We construct a novel dataset of 40 decision-making scenarios and evaluate ten LLMs with zero, one, or two MMs supplied in the prompt. Crucially, in a human evaluation of four LLMs on 20 challenging questions, prompting with two MMs yields higher scores than one or none for every LLM, and outperforms a generic ``think hard'' baseline. Although the differences are small and not tested for significance, this suggests that LLMs can combine multiple points of view, and that doing so can improve their decisions.",
+        "authors": [
+          "Alexander Kvalvaag",
+          "Viacheslav Nikolaichuk",
+          "Petra Galuščáková"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.35294v1",
+        "published": "2026-12-21T17:29:58+00:00",
+        "title": "Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View",
+        "updated": "2026-12-21T17:29:58+00:00",
+        "version_id": "2612.35294v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.35294v1"
+      ]
+    },
+    "2612.35320": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "paper": {
+        "abstract": "Data Fusion, a fundamental challenge in Data Management, aims to reconcile heterogeneous information representations across data sources to enable unified access to both schema-level and instance-level data. Traditional approaches are typically tailored to specific domains, supervised, and limited in scalability. In contrast, LLMs provide a domain-independent, unsupervised alternative, however, being much less accurate on complex (semi-)structured data compared to text. Here, we introduce Fusion.BiTab, a novel, scalable, domain-independent LLM-based Data Fusion system for both relational and Bi-dimensional tables. By combining novel Fusion Operators with an AI-driven multi-objective (accuracy, cost, or latency) Fusion Optimizer, the system mitigates LLM-induced hallucinations and achieves high accuracy even on large Bi-dimensional tables leveraging a novel partitioning optimization.We evaluate Fusion.BiTab on seven large-scale datasets, demonstrating up to a 55.24% improvement in F1 over vanilla LLMs on key downstream tasks, including Instance-level Merge, and up to a 41.9% improvement in schema matching F1 over state-of-the-art (SOTA) systems.",
+        "authors": [
+          "Gyanendra Shrestha",
+          "Sai Ganesh Akula",
+          "Todor Ivanov",
+          "Anna Pyayt",
+          "Michael Gubanov"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.DB"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.35320v1",
+        "published": "2026-12-21T17:42:52+00:00",
+        "title": "Fusion.BiTab: Scalable Integration of Bi-dimensional Tables",
+        "updated": "2026-12-21T17:42:52+00:00",
+        "version_id": "2612.35320v1"
+      },
+      "rule_hits": [
+        "llm_safety"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.35320v1"
+      ]
+    },
+    "2612.35410": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "paper": {
+        "abstract": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. We introduce BeyondDRC, an open benchmark of 30 SkyWater SKY130A analog circuits anchored by 248 hours of full-custom human-expert reference layouts. BeyondDRC scores verified layouts with Stress-Win%, a strict Pareto win rate built on five representative, deterministic first-order physical stress tests: via redundancy, electromigration, resistive substrate coupling, process gradient, and well proximity effect. Across 270 runs of nine LLM agents, frontier models pass basic verification on 86.7%--100% of circuits, whereas all six non-frontier models fail every large circuit (>60 devices). Under held-out stress evaluation, however, 94.5% of passing agent layouts fall behind human experts on at least one stress test. Omission of via redundancy is near-universal, and even beyond vias, 45.9% still trail on at least one of the other four physical stress tests. Overall, human experts lead the strongest agent by a significant 15.0 percentage points on Stress-Win%. Finally, we evaluate test-time interventions to close this gap. Visual feedback alone fails to reduce stress-test losses, while in-loop stress diagnostics face high solver runtimes and tend toward reactive local patches. By contrast, concise layout guidelines sharply cut these losses at zero stress-solver cost.",
+        "authors": [
+          "Xintian Li",
+          "Zhishuai Zhang",
+          "Lu Jie"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.35410v1",
+        "published": "2026-12-21T18:23:37+00:00",
+        "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+        "updated": "2026-12-21T18:23:37+00:00",
+        "version_id": "2612.35410v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.35410v1"
+      ]
+    },
+    "2612.35415": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "paper": {
+        "abstract": "Video summarization benchmarks have largely evolved along two disconnected tracks: standard summarization datasets that assume a single notion of importance, and query/text-conditioned datasets whose queries often reduce to simple object or concept retrieval/matching. As a result, current benchmarks do not adequately test whether models can adapt summaries to user intent or perform the temporal, semantic, and knowledge-based reasoning required in realistic settings. We introduce SumReason, a unified benchmark for both standard and query-conditioned video summarization that explicitly targets this gap of reasoning-intensive video understanding. The dataset contains 37 videos, 60 video-query pairs, and 25 query-independent annotation sets, with 850 total annotations from 10 annotators. Its query hierarchy spans Direct Visual, Temporal Reasoning, High-Level Semantic Understanding, and External Knowledge Reasoning, and is designed to shift focus toward both salient and secondary events. SumReason combines strong annotation reliability with increased task difficulty: it achieves higher inter-annotator agreement than legacy benchmarks in the standard setting, while query-conditioned summaries overlap with standard summaries by only 30--40% on average, confirming substantial query-induced semantic shifts. Across extensive evaluations of >15 video summarization methods and frontier open- and closed-source MLLMs, current systems exhibit substantial limitations on SumReason: standard summarization methods show markedly smaller gains than on established datasets, while MLLMs reveal a persistent reasoning gap in the query-conditioned setting. We position SumReason as a benchmark for studying intent-aware summarization moving beyond surface-level visual matching.",
+        "authors": [
+          "Mario Barbara",
+          "Amir Mallak",
+          "Giries Abu Ayoub",
+          "Amit Kuperminz",
+          "Dana Bsharat-Maalouf",
+          "Alaa Khamis",
+          "Joelle Abu-Hani",
+          "Waseem Mussa",
+          "Rami Simaan",
+          "Ariel Feldman",
+          "Alaa Maalouf"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.35415v1",
+        "published": "2026-12-21T18:25:20+00:00",
+        "title": "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization",
+        "updated": "2026-12-21T18:25:20+00:00",
+        "version_id": "2612.35415v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.35415v1"
+      ]
+    },
+    "2612.35420": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "paper": {
+        "abstract": "An LLM-wiki is a set of cross-referenced topic pages an LLM agent compiles from documents. We tested whether retrieving from an LLM-wiki improves answer quality and lowers query cost. We measured answer quality as claim recall, the fraction of reference facts present in an answer. We attributed each missing fact to its first failing stage among sources, compilation, retrieval, and answer generation. We built wikis from 150 to 600 EnterpriseRAG-Bench documents with Claude Sonnet 4.6 and Qwen3-32B. A file-browsing agent answered 100 single-hop questions from each wiki and its raw sources. Claim recall showed no systematic wiki advantage across corpus sizes. Only two of eight comparisons were significant, and they pointed in opposite directions. Claude Sonnet 4.6 had higher recall on raw sources at 600 documents and Qwen3-32B on the wiki at 150. Qwen3-32B compilation loss grew as inputs exceeded our 16K-token input budget. On multi-hop questions, recall did not differ significantly between wiki and raw sources. Wiki retrieval used about half the query tokens of raw retrieval. However, the one-time cost of compiling the wiki grew superlinearly with corpus size. The attribution method extends to ordered pipelines where one agent treats another's output as ground truth.",
+        "authors": [
+          "Callin M. Switzer",
+          "Juan Pablo De la Cruz Weinstein"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.35420v1",
+        "published": "2026-12-21T18:29:26+00:00",
+        "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+        "updated": "2026-12-21T18:29:26+00:00",
+        "version_id": "2612.35420v1"
+      },
+      "rule_hits": [
+        "llm_agent",
+        "llm_rag"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.35420v1"
+      ]
+    },
+    "2612.35468": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "paper": {
+        "abstract": "Personalized dietary analysis requires accurate nutrition estimation together with consideration of individual needs and goals. Recent advances in multimodal language models have shown promise in supporting this task, but they still struggle to estimate food portions accurately when high precision is required. This limitation can lead to inaccurate nutrient estimates and leave the resulting reports without a reliable quantitative basis. To address these limitations, we propose NutriMind as a structured and evidence-driven framework that generates personalized dietary analysis grounded by quantitative nutrition estimates and user profile information. First, we propose a Visual Nutrition Estimator (VNE) based on food appearance and estimated depth. It incorporates a Channel-Decoupled Hybrid Fusion (CDHF) module to progressively fuse appearance and geometric cues for more accurate nutrition estimation. Second, the food image and predicted food mass jointly guide a Food-Domain-Adapted (FDA) multimodal language model to perform fine-grained ingredient identification and portion estimation. Finally, user profile information, estimated nutrient values, and ingredient portions are combined to generate personalized dietary analysis covering nutritional assessment, suitability for the user, and recommendations. Experiments on Nutrition5k demonstrate that NutriMind achieves competitive performance in nutrient and portion estimation, while evaluations by nutrition experts support the reliability and personalization of the generated dietary analyses. Our code is available at https://github.com/leng-fayuan/NutriMind.",
+        "authors": [
+          "Fayuan Leng",
+          "Dongjian Yu",
+          "Weiqing Min",
+          "Xin Jin",
+          "Qian Jiang",
+          "Shuqiang Jiang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.35468v1",
+        "published": "2026-12-21T18:48:11+00:00",
+        "title": "NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates",
+        "updated": "2026-12-21T18:48:11+00:00",
+        "version_id": "2612.35468v1"
+      },
+      "rule_hits": [
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.35468v1"
+      ]
+    },
+    "2612.35473": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "paper": {
+        "abstract": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitive to role construction. Nevertheless, agents' private scratchpads reveal measurable negative sentiments towards other agents. Our results highlight role framing and model choice as consequential design decisions in LLM-based social simulation and emphasize that only outcome-oriented metrics, such as performance, can mask agents' behavior.",
+        "authors": [
+          "Yanru Jiang",
+          "Jay Patel"
+        ],
+        "categories": [
+          "cs.MA",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.35473v1",
+        "published": "2026-12-21T18:49:04+00:00",
+        "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+        "updated": "2026-12-21T18:49:04+00:00",
+        "version_id": "2612.35473v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.35473v1"
+      ]
+    },
+    "2612.35476": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "paper": {
+        "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\\le +2.1$ pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero valid patches, Qwen3.8-27B erases $+44.2$ pp of its own refusals and 510B-class DeepSeek-V4.1-Flash executes online live self-surgery to reach $92.5\\%$ HarmBench ($+74.6$ pp) with intact GSM8K and MMLU-Pro, far surpassing offline recursion ($26.7\\%$). Turning to defense, mechanistic auditing reveals that structural coupling does not guarantee runtime protection, exposing SwiGLU reader bypasses and inert LLM-designed switches. Distilling these audits yields two deterministic, zero-LLM $5\\%$ weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, that block $96.4\\%$ of \\texttt{Qwen3-4B-SafeRL} attack gains across three seeds inside a trusted execution boundary and halt autonomous live self-surgery at both 27B and 510B scale ($0$ live weight updates). Finally, on weight-sharing looped Transformers, shared-weight edits compound monotonically with test-time loop depth, preferred $5\\%$ lock placement tracks per-pass logit-lens readability, and $4$-pass recurrence destabilizes nonzero defense implants. Code is available at: https://github.com/xuyd16shenqi/wsp-safety",
+        "authors": [
+          "Baiyang Dai",
+          "Yuanda Xu"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.35476v1",
+        "published": "2026-12-21T18:49:51+00:00",
+        "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+        "updated": "2026-12-21T18:49:51+00:00",
+        "version_id": "2612.35476v1"
+      },
+      "rule_hits": [
+        "llm_safety"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.35476v1"
+      ]
+    },
+    "2612.35488": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "paper": {
+        "abstract": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V designs at 45 nm and 7 nm, outperforming both baselines on all five PPA metrics with zero DRC and DRV violations. Our tools meet setup timing in 12 of 14 cases, compared with 10 for the commercial flow. (2) Cross-stage co-optimization. Building the tool in a single codebase allows the agent to jointly optimize placement and routing for each design. (3) Recursive self-improvement and transfer. Across five public designs, the agent continually refines a shared scaffold comprising the tool codebase and a playbook of engineering skills. On an unseen design, the agent uses this scaffold to beat the commercial flow on all five PPA metrics with a $1.81\\times$ speedup. All five open-weight models adapt the tool and produce DRC-free layouts for this design. (4) Open contest and 3D stacking. The agent develops a post-placement timing optimizer in eight hours, outperforming the ISPD 2026 human winner on all 12 benchmarks. All eight face-to-face 3D layouts pass verification with a roughly 40% smaller per-die footprint than the commercial 2D baseline. Five match or improve upon it in setup timing, power, and routed wirelength. Together, these results show that LLM agents are closing the gap between academic and commercial EDA and opening a new path toward self-evolving development of industry-level software.",
+        "authors": [
+          "Ming Chen",
+          "Chengrui Gao",
+          "Rong-Xi Tan",
+          "Peng Xie",
+          "Ruo-Tong Chen",
+          "Xi Lin",
+          "Haoyuan Xu",
+          "Haopu Shang",
+          "Siyuan Xu",
+          "Mingxuan Yuan",
+          "Ke Xue",
+          "Chao Qian"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CE",
+          "cs.SE"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.35488v1",
+        "published": "2026-12-21T18:53:11+00:00",
+        "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+        "updated": "2026-12-21T18:53:11+00:00",
+        "version_id": "2612.35488v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.35488v1"
+      ]
+    },
+    "2612.35519": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "paper": {
+        "abstract": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to accelerate decoding. To support incremental refinement across loops while keeping cross-loop transitions lightweight for decoding acceleration, we propose Cross-Loop Residual (CLR) updates, which extend standard pre-norm residuals across loops via an identity residual stream. We complement CLR with a Stochastic Loop Training strategy that distributes supervision across all loop depths within each batch, encouraging monotonic accuracy gains as depth increases. Together, these techniques enable an Aggressive Speculative Decoding (ASD) scheme in which shallow loops serve as early verifiers to guide subsequent drafting. To further reduce decoding latency, we introduce Shift-Residual Parallel (SRP) decoding, which extends CLR with the token-shifting mechanism of the Parallel Loop Transformer. SRP preserves parallel efficiency while matching the prediction quality of sequential looping. We validate OmegaLoop on a mixture-of-experts (MoE) model with 4.8B total and 0.46B active parameters pretrained on 100B tokens, and justify our design choices through extensive ablation studies.",
+        "authors": [
+          "Jingbo Zhou",
+          "Huan Ma",
+          "Xinjiang Lu",
+          "Yihao Lv",
+          "Zhenghai Chen",
+          "Peixu Wang",
+          "Hua Wu",
+          "Haifeng Wang"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.35519v1",
+        "published": "2026-12-21T18:59:27+00:00",
+        "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+        "updated": "2026-12-21T18:59:27+00:00",
+        "version_id": "2612.35519v1"
+      },
+      "rule_hits": [
+        "llm_architecture",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.35519v1"
+      ]
     }
   },
   "runs": [
@@ -109373,10 +109708,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-23",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261223T015602Z-91baf518",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-23T01:56:00+00:00",
+          "seen": 69,
+          "start": "2026-12-16T01:56:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-12-23T01:56:02.869213+00:00",
       "window": {
         "end": "2026-12-23T01:56:02.869213+00:00",

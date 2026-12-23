@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-23 | OmegaLoop: Towards Scalable Deep Looping in Language Models | 待翻译 | [arXiv 2612.35519v1](https://arxiv.org/abs/2612.35519v1) |
+| 2026-12-23 | LLM Agents Can Beat Commercial EDA Tool from Scratch | 待翻译 | [arXiv 2612.35488v1](https://arxiv.org/abs/2612.35488v1) |
+| 2026-12-23 | When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space | 待翻译 | [arXiv 2612.35476v1](https://arxiv.org/abs/2612.35476v1) |
+| 2026-12-23 | Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs | 待翻译 | [arXiv 2612.35473v1](https://arxiv.org/abs/2612.35473v1) |
+| 2026-12-23 | NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates | 待翻译 | [arXiv 2612.35468v1](https://arxiv.org/abs/2612.35468v1) |
+| 2026-12-23 | RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling | 待翻译 | [arXiv 2612.35420v1](https://arxiv.org/abs/2612.35420v1) |
+| 2026-12-23 | SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization | 待翻译 | [arXiv 2612.35415v1](https://arxiv.org/abs/2612.35415v1) |
+| 2026-12-23 | BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout | 待翻译 | [arXiv 2612.35410v1](https://arxiv.org/abs/2612.35410v1) |
+| 2026-12-23 | Fusion.BiTab: Scalable Integration of Bi-dimensional Tables | 待翻译 | [arXiv 2612.35320v1](https://arxiv.org/abs/2612.35320v1) |
+| 2026-12-23 | Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View | 待翻译 | [arXiv 2612.35294v1](https://arxiv.org/abs/2612.35294v1) |
 | 2026-12-22 | Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges | 空间智能：基础、架构、方法论、应用与挑战 | [arXiv 2612.31362v1](https://arxiv.org/abs/2612.31362v1) |
 | 2026-12-22 | LARVAE: Lightweight Aligned Residual Variational Autoencoders | 幼虫：轻量级对齐残差变分自编码器 | [arXiv 2612.31244v1](https://arxiv.org/abs/2612.31244v1) |
 | 2026-12-22 | LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions | 大型语言模型作为隐私代理：研究相互依赖的隐私决策 | [arXiv 2612.31206v1](https://arxiv.org/abs/2612.31206v1) |
