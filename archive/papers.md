@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-23 | OmegaLoop: Towards Scalable Deep Looping in Language Models | OmegaLoop：迈向可扩展的语言模型深度循环 | [arXiv 2612.35519v1](https://arxiv.org/abs/2612.35519v1) |
 | 2026-12-23 | LLM Agents Can Beat Commercial EDA Tool from Scratch | LLM 代理可以从零开始击败商业 EDA 工具 | [arXiv 2612.35488v1](https://arxiv.org/abs/2612.35488v1) |
-| 2026-12-23 | When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space | 待翻译 | [arXiv 2612.35476v1](https://arxiv.org/abs/2612.35476v1) |
+| 2026-12-23 | When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space | 当模型掌握手术刀：在权重空间中破坏和锁定大型语言模型的对齐 | [arXiv 2612.35476v1](https://arxiv.org/abs/2612.35476v1) |
 | 2026-12-23 | Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs | 待翻译 | [arXiv 2612.35473v1](https://arxiv.org/abs/2612.35473v1) |
 | 2026-12-23 | NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates | 待翻译 | [arXiv 2612.35468v1](https://arxiv.org/abs/2612.35468v1) |
 | 2026-12-23 | RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling | 待翻译 | [arXiv 2612.35420v1](https://arxiv.org/abs/2612.35420v1) |
