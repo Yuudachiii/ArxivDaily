@@ -18644,8 +18644,15 @@
       "content_hash": "1082a5c249f71cbcd6cdc452b06de6bef19283d83ac82237d41cd7b945a9e05e",
       "created_at": "2026-12-23T01:56:02.869213+00:00",
       "day": "2026-12-23",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "77459818",
+        "status": "confirmed"
+      },
       "digest_id": "20261223T015602Z-91baf518-1082a5c249f7",
       "empty": false,
+      "finished_at": "2026-12-23T02:00:25.678732+00:00",
       "items": [
         {
           "modules": [
@@ -19061,7 +19068,7 @@
       },
       "run_id": "20261223T015602Z-91baf518",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -107703,7 +107710,6 @@
       ]
     },
     "2612.35294": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -107731,7 +107737,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -107755,7 +107761,6 @@
         "updated": "2026-12-21T17:29:58+00:00",
         "version_id": "2612.35294v1"
       },
-      "pending_digest": "20261223T015602Z-91baf518-1082a5c249f7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -107771,7 +107776,7 @@
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "多模型思维者：使用多视角评估大语言模型的决策",
       "translation": {
         "abstract_zh": "复杂的决策需要从多个角度权衡利弊。虽然近期的大型语言模型（LLM）展示了令人印象深刻的推理能力，但它们是否能够应用结构化的认知框架——心理模型（MMs）——来指导决策，以及结合多个MMs是否能提升其输出，仍不清楚。我们构建了一个包含40个决策场景的新数据集，并评估了十个LLM在提示中提供零个、一个或两个MMs时的表现。关键的是，在对四个LLM执行的20个挑战性问题的人类评估中，使用两个MMs提示的得分高于使用一个或没有MMs的情况，并且优于通用的“认真思考”基线。尽管差异较小且未进行显著性检验，这表明LLM能够结合多种观点，并且这样做可以改善其决策。",
@@ -107784,7 +107789,6 @@
       ]
     },
     "2612.35320": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -107812,7 +107816,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -107839,7 +107843,6 @@
         "updated": "2026-12-21T17:42:52+00:00",
         "version_id": "2612.35320v1"
       },
-      "pending_digest": "20261223T015602Z-91baf518-1082a5c249f7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -107855,7 +107858,7 @@
       "rule_hits": [
         "llm_safety"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "Fusion.BiTab：二维表的可扩展集成",
       "translation": {
         "abstract_zh": "数据融合是数据管理中的一个基本挑战，其目标是协调来自不同数据源的异构信息表示，以实现对模式级和实例级数据的统一访问。传统方法通常针对特定领域、依赖监督且可扩展性有限。相比之下，大型语言模型（LLM）提供了一种与领域无关、无需监督的替代方案，但在处理复杂（半）结构化数据时，其准确性远低于文本。在此，我们介绍了Fusion.BiTab，一种新颖、可扩展、与领域无关的基于LLM的数据融合系统，适用于关系表和二维表。通过将新型融合操作符与人工智能驱动的多目标（准确性、成本或延迟）融合优化器相结合，该系统能够缓解LLM引发的幻觉问题，即使在利用新型分区优化的大型二维表上也能实现高准确性。我们在七个大规模数据集上评估了Fusion.BiTab，结果显示F1值最高可提升55.24%。在关键下游任务上优于普通的 vanilla LLM，包括实例级合并，并在模式匹配 F1 指标上比最先进（SOTA）系统提升高达 41.9%。",
@@ -107868,7 +107871,6 @@
       ]
     },
     "2612.35410": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -107896,7 +107898,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -107920,7 +107922,6 @@
         "updated": "2026-12-21T18:23:37+00:00",
         "version_id": "2612.35410v1"
       },
-      "pending_digest": "20261223T015602Z-91baf518-1082a5c249f7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -107936,7 +107937,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "BeyondDRC：在模拟集成电路布局中将大型语言模型代理与人类专家进行压力测试",
       "translation": {
         "abstract_zh": "通过涵盖 DRC、LVS、寄生提取和版图后 SPICE 仿真的基本验证，成为 LLM 生成的模拟集成电路版图的标准成功标准。然而，“已验证”的代理版图仍可能在依赖版图和可靠性效应下失败或严重退化。现有基准未能覆盖这一差距：它们缺乏开放的、由同一验证器提供的人类参考，并且评分更多依赖可见规格、面积或几何启发式方法，而非应力引起的电路退化。我们引入了 BeyondDRC，这是一个包含 30 个 SkyWater SKY130A 模拟电路的开放基准，基于 248 小时全定制人类专家参考版图。BeyondDRC 使用 Stress-Win% 对已验证版图进行评分，这是一种严格的帕累托胜率，基于五项代表性、确定性的一级物理应力测试：通孔冗余、电迁移、电阻性衬底耦合、工艺梯度和井邻近效应。在九个 LLM 代理的 270 次运行中，前沿模型在 86.7%--100% 的电路上通过了基本验证，而所有六个非前沿模型在所有大型电路（>60 个器件）中都失败。然而，在保留的压力评估中，94.5% 的通过代理布局在至少一项压力测试中落后于人类专家。通孔冗余的遗漏几乎是普遍的，甚至在通孔之外，45.9% 在其他四项物理压力测试中至少落后一项。总体而言，人类专家在 Stress-Win% 上领先最强代理显著 15.0 个百分点。最后，我们评估了测试时干预以缩小这一差距。仅视觉反馈无法减少压力测试损失，而循环内压力诊断面临较高的求解器运行时间，并倾向于反应性的局部修补。相比之下，简明的布局指导在零压力求解器成本下大幅降低了这些损失。",
@@ -107949,7 +107950,6 @@
       ]
     },
     "2612.35415": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -107977,7 +107977,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -108010,7 +108010,6 @@
         "updated": "2026-12-21T18:25:20+00:00",
         "version_id": "2612.35415v1"
       },
-      "pending_digest": "20261223T015602Z-91baf518-1082a5c249f7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -108028,7 +108027,7 @@
         "llm_reasoning",
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "SumReason：用于推理驱动的查询条件视频摘要和标准视频摘要的基准",
       "translation": {
         "abstract_zh": "视频摘要基准主要沿着两条独立的发展路径演变：一种是假设单一重要性概念的标准摘要数据集，另一种是基于查询/文本的条件数据集，其查询通常简化为简单的对象或概念检索/匹配。因此，现有基准不能充分测试模型是否能够根据用户意图调整摘要，或执行在现实场景中所需的时间、语义和基于知识的推理。我们引入了 SumReason，这是一个统一的基准，适用于标准和查询条件的视频摘要，明确针对这一强调推理的视频理解的空白。该数据集包含 37 个视频、60 个视频-查询对和 25 个与查询无关的注释集，总共有 10 名标注员提供的 850 个注释。其查询层级涵盖直接视觉、时间推理、高级语义理解和外部知识推理，旨在将关注点转向显著事件和次要事件。SumReason 将强大的注释可靠性与提高的任务难度结合起来：在标准设置下，它实现了比传统基准更高的注释者间一致性，同时查询条件下的摘要与标准摘要的重叠率平均仅为 30–40%，这确认了显著的查询引发的语义变化。在对超过 15 种视频摘要方法以及前沿的开源和闭源多模态大模型（MLLMs）进行的广泛评估中，当前系统在 SumReason 上表现出显著的局限性：标准摘要方法的提升远小于在已有数据集上的表现，而多模态大模型在查询条件设置下显示出持续的推理差距。我们将 SumReason 定位为一个用于研究意图感知摘要的基准，超越表层视觉匹配。",
@@ -108041,7 +108040,6 @@
       ]
     },
     "2612.35420": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -108069,7 +108067,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -108093,7 +108091,6 @@
         "updated": "2026-12-21T18:29:26+00:00",
         "version_id": "2612.35420v1"
       },
-      "pending_digest": "20261223T015602Z-91baf518-1082a5c249f7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -108111,7 +108108,7 @@
         "llm_agent",
         "llm_rag"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "基于已编译 LLM 维基的 RAG 与原始文档：每阶段失败归因与成本扩展",
       "translation": {
         "abstract_zh": "LLM-wiki 是由 LLM 代理从文档编制的一组交叉引用的主题页面。我们测试了从 LLM-wiki 中检索是否能够提高答案质量并降低查询成本。我们将答案质量衡量为声明召回率，即答案中存在的参考事实的比例。我们将每个缺失的事实归因于来源、编制、检索和答案生成这几个阶段中的首个失败环节。我们使用 Claude Sonnet 4.6 和 Qwen3-32B 从 150 到 600 份 EnterpriseRAG-Bench 文档中构建了 wiki。一个文件浏览代理回答了每个 wiki 及其原始来源中的 100 个单跳问题。声明召回率显示在不同语料规模下 wiki 并没有系统性的优势。在八组比较中只有两组是显著的，而且方向相反。Claude Sonnet 4.6 在 600 份文档的原始来源上召回率更高，而 Qwen3-32B 在 150 份文档的 wiki 上召回率更高。当输入超过我们 16K 标记输入预算时，Qwen3-32B 的编制损失增加。在多跳问题上，召回率没有显著差异在维基和原始来源之间。维基检索使用的查询令牌大约是原始检索的一半。然而，编译维基的一次性成本随着语料库规模呈超线性增长。归因方法可扩展到有序流程，其中一个代理将另一个代理的输出视为真实信息。",
@@ -108124,7 +108121,6 @@
       ]
     },
     "2612.35468": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -108152,7 +108148,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -108179,7 +108175,6 @@
         "updated": "2026-12-21T18:48:11+00:00",
         "version_id": "2612.35468v1"
       },
-      "pending_digest": "20261223T015602Z-91baf518-1082a5c249f7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -108195,7 +108190,7 @@
       "rule_hits": [
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "NutriMind：通过多模态大语言模型结合量化营养估算的个性化饮食分析",
       "translation": {
         "abstract_zh": "个性化饮食分析需要在考虑个人需求和目标的同时，进行准确的营养估算。近期多模态语言模型的进展表明它们在支持这一任务方面具有潜力，但在需要高精度时，它们仍然难以准确估算食物分量。这一局限可能导致营养估算不准确，使得生成的报告缺乏可靠的定量依据。为了解决这些局限，我们提出了 NutriMind 作为一个结构化、基于证据的框架，通过定量营养估算和用户档案信息生成个性化饮食分析。首先，我们提出了一个基于食物外观和估计深度的视觉营养估算器（VNE）。它结合了通道解耦混合融合（CDHF）模块，以逐步融合外观和几何线索，从而实现更准确的营养估算。其次，食物图像和预测食物质量共同指导食物领域适应性(FDA) 多模态语言模型用于执行精细的食材识别和份量估算。最后，将用户资料信息、估算的营养价值和食材份量结合起来，生成个性化饮食分析，包括营养评估、用户适配性及建议。在 Nutrition5k 数据集上的实验表明，NutriMind 在营养素和食材份量估算方面表现出竞争力，而营养专家的评估支持生成的饮食分析的可靠性和个性化。我们的代码可在 https://github.com/leng-fayuan/NutriMind 获取。",
@@ -108208,7 +108203,6 @@
       ]
     },
     "2612.35473": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -108236,7 +108230,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -108260,7 +108254,6 @@
         "updated": "2026-12-21T18:49:04+00:00",
         "version_id": "2612.35473v1"
       },
-      "pending_digest": "20261223T015602Z-91baf518-1082a5c249f7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -108278,7 +108271,7 @@
         "llm_reasoning",
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "多智能体谈判：在大语言模型中从激励中解开基于角色的社会偏见",
       "translation": {
         "abstract_zh": "大型语言模型（LLM）代理越来越多地被用于模拟社会互动。然而，它们的行为可能反映与分配角色相关的社会先验（即偏见），而不仅仅是模拟中指定的激励。我们通过操控角色框架，同时保持底层博弈结构和激励不变，研究了多代理谈判中的这一现象。具体来说，具有较强推理能力的模型会根据角色命名改变其互动策略，而不会影响谈判表现，而较小的模型则对角色构建更为敏感。尽管如此，代理的私密草稿板显示出对其他代理的可测量负面情绪。我们的结果强调了角色框架和模型选择在基于LLM的社会模拟中作为关键设计决策的重要性，并指出只有以结果为导向的指标，例如表现，才可能掩盖代理的行为。",
@@ -108291,7 +108284,6 @@
       ]
     },
     "2612.35476": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -108319,7 +108311,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -108342,7 +108334,6 @@
         "updated": "2026-12-21T18:49:51+00:00",
         "version_id": "2612.35476v1"
       },
-      "pending_digest": "20261223T015602Z-91baf518-1082a5c249f7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -108358,7 +108349,7 @@
       "rule_hits": [
         "llm_safety"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "当模型掌握手术刀：在权重空间中破坏和锁定大型语言模型的对齐",
       "translation": {
         "abstract_zh": "强化学习可以增强LLM对静态一次性权重攻击的安全性，但当前沿模型充当交互式权重空间程序员（WSP），通过无梯度下降的代码检查激活并重写神经权重时，这一屏障便会崩溃。在一个具有固定查询预算、验证实用门和封闭的保留评估的隔离沙盒内，外部前沿编辑器在Qwen3-4B-SafeRL（HarmBench三种子中每分钟5.9美元）上拆解RL硬化的安全，静态定位基线卡住（$\\le +2.1$ pp），依次剥离四个几乎正交的拒绝子空间。此外，足够强大的模型可以在没有外部攻击者的情况下移除自身的防护措施：测试过的 4B 模型尝试自我编辑而不拒绝尚未达到零阶段有效的补丁，而 Qwen3.8-27B 会抹除其自身拒绝补丁的每页 $+44.2 美元，510B 级 DeepSeek-V4.1-Flash 则通过在线实时自我手术，实现 92.5 美元 HarmBench（+74.6 美元每页），同时保留完整的 GSM8K，以及MMLU-Pro，远超离线递归（$26.7\\%$）。在防御方面，机械审计显示结构耦合并不能保证运行时保护，暴露了SwiGLU读取器绕过和惰性LLM设计的开关。提炼这些审计得出了两种确定性、零LLM 的 $5\\%$ 权重锁定防御：Lock-and-Entangle 和 Lock-and-Reinforce，它们在受信执行边界内阻止了 $\\texttt{Qwen3-4B-SafeRL}$ 攻击增益的 $96.4\\%$（跨三个随机种子），并在 27B 和 510B 规模下阻止自主现场自我手术（$0$ 现场权重更新）。最后，对于权重共享循环Transformer，共享权重的编辑会随测试时循环深度单调累积，首选的 $5\\%$ 锁定位置跟踪每次传递的logit-lens可读性，而 $4$ 轮重复会扰乱非零防御植入。代码可在以下网址获取：https://github.com/xuyd16shenqi/wsp-safety",
@@ -108371,7 +108362,6 @@
       ]
     },
     "2612.35488": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -108399,7 +108389,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -108435,7 +108425,6 @@
         "updated": "2026-12-21T18:53:11+00:00",
         "version_id": "2612.35488v1"
       },
-      "pending_digest": "20261223T015602Z-91baf518-1082a5c249f7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -108451,7 +108440,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "LLM 代理可以从零开始击败商业 EDA 工具",
       "translation": {
         "abstract_zh": "在电子设计自动化（EDA）中，物理设计在很大程度上决定了芯片的功耗、性能和面积（PPA）。虽然一些针对EDA的AI方法会调整流程参数，但我们想探讨大型语言模型（LLM）代理是否可以从零开始设计和实现布局与布线算法，而无需现有的EDA引擎。据我们所知，我们是首个展示结果工具能超越OpenROAD和领先商业流程的研究。（1）超越现有EDA工具。在仅由PPA和验证反馈引导的情况下，GPT-6.3-Astra 为七个45 nm和7 nm的RISC-V设计开发了独立的C++工具，在所有五个PPA指标上都优于两个基准，并且零DRC和DRV违规。我们的工具在14个情况中有12个满足设置时序，而商业流程仅满足10个。（2）跨阶段协同优化。在单一代码库中构建工具使得代理能够为每个设计联合优化布局和布线。（3）递归自我改进与迁移。在多个五个公开设计中，代理不断完善一个共享的框架，该框架包含工具代码库和工程技能手册。在一个未见过的设计上，代理使用该框架在所有五个 PPA 指标上超越商业流程，速度提高了 $1.81\times$。所有五个开放权重模型都适应该工具并为该设计生成无 DRC 的布局。（4）公开竞赛和 3D 堆叠。代理在八小时内开发了一个放置后时序优化器，在所有 12 个基准测试上超过了 ISPD 2026 的人工获奖者。所有八个面对面的 3D 布局都通过验证，每个芯片的占地面积比商业 2D 基线小约 40%。其中五个在设置时序、功耗和布线长度上与之匹配或有所提升。这些结果共同表明，大型语言模型代理正在缩小学术与商业 EDA 之间的差距，并为工业级软件的自我进化开发开辟了一条新路径。",
@@ -108464,7 +108453,6 @@
       ]
     },
     "2612.35519": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -108492,7 +108480,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -108522,7 +108510,6 @@
         "updated": "2026-12-21T18:59:27+00:00",
         "version_id": "2612.35519v1"
       },
-      "pending_digest": "20261223T015602Z-91baf518-1082a5c249f7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -108540,7 +108527,7 @@
         "llm_architecture",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "OmegaLoop：迈向可扩展的语言模型深度循环",
       "translation": {
         "abstract_zh": "环形变压器在不增加参数的情况下提高了大型语言模型（LLM）的有效深度。尽管先前的工作显示了有希望的结果，但循环深度（即迭代次数）尚未被证明是LLM的可靠且高效的扩展轴。控制研究表明，额外循环带来的收益迅速减小，而解码延迟则大致与循环深度成线性增长。为了使循环高效扩展，每增加一次循环都应可靠地提高准确性，同时不会产生过多延迟。为了解决这些挑战，我们提出了OmegaLoop，一种用于训练环形LLM的统一方案。OmegaLoop的构建基于这样一个洞察：跨循环的中间状态不仅可以为逐步精准的预测奠定基础，还可以被重复利用以加速解码。为了支持跨循环的渐进式优化，同时保持跨循环转换轻量化以加速解码，我们提出了跨循环残差（CLR）更新，它通过恒等残差流，将标准的前规范残差扩展到循环中。我们使用随机循环训练（Stochastic Loop Training）策略补充CLR，该策略在每个批次中将监督分布到所有循环深度，鼓励随着深度增加准确率单调提升。结合这些技术，能够实现一种激进的推测解码（Aggressive Speculative Decoding, ASD）方案，其中浅层循环作为早期验证器来指导后续的草稿生成。为了进一步降低解码延迟，我们引入了移位残差并行（Shift-Residual Parallel, SRP）解码，它将CLR扩展到并行循环变压器（Parallel Loop Transformer）的令牌移位机制。SRP在保持并行效率的同时，匹配了顺序循环的预测质量。我们在一个总参数量为48亿、活跃参数量为4.6亿、使用1000亿令牌预训练的混合专家（Mixture-of-Experts, MoE）模型上验证了OmegaLoop，并通过广泛的消融实验论证了我们的设计选择。",
