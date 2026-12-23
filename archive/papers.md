@@ -11,7 +11,7 @@
 | 2026-12-23 | NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates | NutriMind：通过多模态大语言模型结合量化营养估算的个性化饮食分析 | [arXiv 2612.35468v1](https://arxiv.org/abs/2612.35468v1) |
 | 2026-12-23 | RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling | 基于已编译 LLM 维基的 RAG 与原始文档：每阶段失败归因与成本扩展 | [arXiv 2612.35420v1](https://arxiv.org/abs/2612.35420v1) |
 | 2026-12-23 | SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization | SumReason：用于推理驱动的查询条件视频摘要和标准视频摘要的基准 | [arXiv 2612.35415v1](https://arxiv.org/abs/2612.35415v1) |
-| 2026-12-23 | BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout | 待翻译 | [arXiv 2612.35410v1](https://arxiv.org/abs/2612.35410v1) |
+| 2026-12-23 | BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout | BeyondDRC：在模拟集成电路布局中将大型语言模型代理与人类专家进行压力测试 | [arXiv 2612.35410v1](https://arxiv.org/abs/2612.35410v1) |
 | 2026-12-23 | Fusion.BiTab: Scalable Integration of Bi-dimensional Tables | 待翻译 | [arXiv 2612.35320v1](https://arxiv.org/abs/2612.35320v1) |
 | 2026-12-23 | Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View | 待翻译 | [arXiv 2612.35294v1](https://arxiv.org/abs/2612.35294v1) |
 | 2026-12-22 | Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges | 空间智能：基础、架构、方法论、应用与挑战 | [arXiv 2612.31362v1](https://arxiv.org/abs/2612.31362v1) |
