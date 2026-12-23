@@ -107322,11 +107322,13 @@
         "llm_reasoning"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-23T01:56:02.869213+00:00",
-        "run_id": "20261223T015602Z-91baf518",
-        "stage": "translation"
+      "title_zh": "多模型思维者：使用多视角评估大语言模型的决策",
+      "translation": {
+        "abstract_zh": "复杂的决策需要从多个角度权衡利弊。虽然近期的大型语言模型（LLM）展示了令人印象深刻的推理能力，但它们是否能够应用结构化的认知框架——心理模型（MMs）——来指导决策，以及结合多个MMs是否能提升其输出，仍不清楚。我们构建了一个包含40个决策场景的新数据集，并评估了十个LLM在提示中提供零个、一个或两个MMs时的表现。关键的是，在对四个LLM执行的20个挑战性问题的人类评估中，使用两个MMs提示的得分高于使用一个或没有MMs的情况，并且优于通用的“认真思考”基线。尽管差异较小且未进行显著性检验，这表明LLM能够结合多种观点，并且这样做可以改善其决策。",
+        "title_zh": "多模型思维者：使用多视角评估大语言模型的决策"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.35294v1"
       ]
