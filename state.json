@@ -107335,6 +107335,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-23T01:56:02.869213+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "Data Fusion, a fundamental challenge in Data Management, aims to reconcile heterogeneous information representations across data sources to enable unified access to both schema-level and instance-level data. Traditional approaches are typically tailored to specific domains, supervised, and limited in scalability. In contrast, LLMs provide a domain-independent, unsupervised alternative, however, being much less accurate on complex (semi-)structured data compared to text. Here, we introduce Fusion.BiTab, a novel, scalable, domain-independent LLM-based Data Fusion system for both relational and Bi-dimensional tables. By combining novel Fusion Operators with an AI-driven multi-objective (accuracy, cost, or latency) Fusion Optimizer, the system mitigates LLM-induced hallucinations and achieves high accuracy even on large Bi-dimensional tables leveraging a novel partitioning optimization.We evaluate Fusion.BiTab on seven large-scale datasets, demonstrating up to a 55.24% improvement in F1 over vanilla LLMs on key downstream tasks, including Instance-level Merge, and up to a 41.9% improvement in schema matching F1 over state-of-the-art (SOTA) systems.",
@@ -107355,11 +107356,22 @@
         "updated": "2026-12-21T17:42:52+00:00",
         "version_id": "2612.35320v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_safety"
+      ],
       "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_safety"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.35320v1"
       ]
