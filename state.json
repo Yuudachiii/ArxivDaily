@@ -109082,11 +109082,14 @@
         "llm_safety"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-24T01:56:05.953364+00:00",
-        "run_id": "20261224T015605Z-7870ad07",
-        "stage": "translation"
+      "title_zh": "PurpAgent：将安全推理集成到编码代理中",
+      "translation": {
+        "abstract_zh": "大型语言模型 (LLM) 代理日益自动化软件开发，但功能上正确的实现仍然可能引入安全漏洞。将安全审查集成到这些代理中需要反馈，以支持在有限的执行预算内成功修复。在本文中，我们介绍了 PurpAgent Harness，这是第一个将安全推理无缝集成到编码代理中的支架。其关键思想是将存储库证据转化为明确的安全义务，指导原始编码轨迹中的验证和修复。我们通过对合成编码和安全审查轨迹应用相互监督微调，进一步开发 PurpAgent 27B，配备单个模型来本地执行两个代理角色。在 SusVibes 上，PurpAgent Harness 将七个 LLM 后端的联合功能和安全通过率 (SecPass) 比迷你 SWE 代理提高了 2.15-14.52 个百分点，同时总体上保持或提高了功能通过率 (FuncPass)。在同一工具中，PurpAgent 27B 实现了 36.56% FuncPass 和 17.74% SecPass，分别比其基本模型提高了 11.29 和 6.99 个百分点，并且在这两个指标上领先于同等规模的开源模型。第三方红队进一步表明，PurpAgent Harness 使用 PurpAgent 27B 将安全应用程序的比例从 35.0% 提高到 55.0%，证明了针对自适应漏洞利用尝试的稳健性得到了提高。",
+        "fallback_provider": "google_free",
+        "title_zh": "PurpAgent：将安全推理集成到编码代理中"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.37651v1"
       ]
