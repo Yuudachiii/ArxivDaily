@@ -109015,7 +109015,8 @@
     },
     "2612.37651": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
       "decision": {
@@ -109081,6 +109082,11 @@
         "llm_safety"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-24T01:56:05.953364+00:00",
+        "run_id": "20261224T015605Z-7870ad07",
+        "stage": "translation"
+      },
       "versions": [
         "2612.37651v1"
       ]
