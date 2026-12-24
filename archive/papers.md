@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-24 | FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation | FARM：通过代理推理和 CPU 联合分配进行经济高效的编译器错误检测（谷歌备用翻译） | [arXiv 2612.37731v1](https://arxiv.org/abs/2612.37731v1) |
-| 2026-12-24 | Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games | 待翻译 | [arXiv 2612.37656v1](https://arxiv.org/abs/2612.37656v1) |
+| 2026-12-24 | Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games | 当然是理性的？ LLM不确定性量化可以在战略游戏中揭示什么（谷歌备用翻译） | [arXiv 2612.37656v1](https://arxiv.org/abs/2612.37656v1) |
 | 2026-12-24 | PurpAgent: Integrating Security Reasoning into Coding Agents | 待翻译 | [arXiv 2612.37651v1](https://arxiv.org/abs/2612.37651v1) |
 | 2026-12-24 | Do LLM Debaters Mention the Votes That Change Their Answers? | 待翻译 | [arXiv 2612.37633v1](https://arxiv.org/abs/2612.37633v1) |
 | 2026-12-24 | Quality- and Difficulty-Aware Data Selection for Multilingual Extraction | 待翻译 | [arXiv 2612.37620v1](https://arxiv.org/abs/2612.37620v1) |
