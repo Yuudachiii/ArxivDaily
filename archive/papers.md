@@ -8,7 +8,7 @@
 | 2026-12-24 | Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games | 当然是理性的？ LLM不确定性量化可以在战略游戏中揭示什么（谷歌备用翻译） | [arXiv 2612.37656v1](https://arxiv.org/abs/2612.37656v1) |
 | 2026-12-24 | PurpAgent: Integrating Security Reasoning into Coding Agents | PurpAgent：将安全推理集成到编码代理中（谷歌备用翻译） | [arXiv 2612.37651v1](https://arxiv.org/abs/2612.37651v1) |
 | 2026-12-24 | Do LLM Debaters Mention the Votes That Change Their Answers? | LLM 辩论者是否提到改变他们答案的投票？（谷歌备用翻译） | [arXiv 2612.37633v1](https://arxiv.org/abs/2612.37633v1) |
-| 2026-12-24 | Quality- and Difficulty-Aware Data Selection for Multilingual Extraction | 待翻译 | [arXiv 2612.37620v1](https://arxiv.org/abs/2612.37620v1) |
+| 2026-12-24 | Quality- and Difficulty-Aware Data Selection for Multilingual Extraction | 用于多语言提取的质量和难度感知数据选择（谷歌备用翻译） | [arXiv 2612.37620v1](https://arxiv.org/abs/2612.37620v1) |
 | 2026-12-24 | Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs | 待翻译 | [arXiv 2612.37618v1](https://arxiv.org/abs/2612.37618v1) |
 | 2026-12-24 | AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference | 待翻译 | [arXiv 2612.37607v1](https://arxiv.org/abs/2612.37607v1) |
 | 2026-12-24 | Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning | 待翻译 | [arXiv 2612.37570v1](https://arxiv.org/abs/2612.37570v1) |
