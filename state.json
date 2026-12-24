@@ -108734,7 +108734,9 @@
       ]
     },
     "2612.37620": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-24T01:56:05.953364+00:00",
@@ -108760,6 +108762,11 @@
         "llm_eval"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-24T01:56:05.953364+00:00",
+        "run_id": "20261224T015605Z-7870ad07",
+        "stage": "selection"
+      },
       "versions": [
         "2612.37620v1"
       ]
