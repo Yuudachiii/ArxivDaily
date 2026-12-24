@@ -19108,8 +19108,15 @@
       "content_hash": "26e72ef58c72f1c44ca57d0a3af6917af9112ade1db176a8d0e1f07b0f46bac6",
       "created_at": "2026-12-24T01:56:05.953364+00:00",
       "day": "2026-12-24",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "77730332",
+        "status": "confirmed"
+      },
       "digest_id": "20261224T015605Z-7870ad07-26e72ef58c72",
       "empty": false,
+      "finished_at": "2026-12-24T02:00:23.778110+00:00",
       "items": [
         {
           "modules": [
@@ -19542,7 +19549,7 @@
       },
       "run_id": "20261224T015605Z-7870ad07",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -109014,7 +109021,6 @@
       ]
     },
     "2612.37493": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -109042,7 +109048,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -109069,7 +109075,6 @@
         "updated": "2026-12-22T17:08:47+00:00",
         "version_id": "2612.37493v1"
       },
-      "pending_digest": "20261224T015605Z-7870ad07-26e72ef58c72",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -109085,7 +109090,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "抓住行动中的阴谋者：培训在线监控人员以检测隐蔽的偏差",
       "translation": {
         "abstract_zh": "由于法学硕士代理人的工作时间更长，监管更少，监督越来越依赖于监控者来发现阴谋。先前的工作通常采用在轨迹完成后异步运行的策划监视器，此时损害可能是不可逆转的。我们构建了在线黑盒、仅限行动的监视器，用于评估轨迹的展开。为此，我们构建了一个管道，通过每步标签来扩充数据集，并引入及时的指标，仅在仍然可以避免损害的情况下才对标志进行信用。此外，在线监测器必须准确、便宜且快速：提示性前沿监测器检测良好，但成本高昂且缓慢，而较小的提示模型虽然便宜，但会错过关键信息。我们训练开放重量监视器，其中一些在成本性能和延迟性能曲线上都是帕累托最优。根据我们的近似评估方法，我们训练的 Qwen3.8-27B 优于 GPT-5.6 Sol，成本降低了 14\\times$，延迟降低了一半，而 Gemini 3.7 Flash 和 Claude Opus 4.8 的成本降低了 2.7\\times$ 和 28\\times$，延迟也略低。只有 Gemini 3.1 Pro 稍强一些，成本为 10 美元\\倍，延迟为 2.6 美元\\倍。我们进一步分析了训练混合物的组成与 OOD 迁移之间的关系，发现许多残余失败来自于监视器错误地衡量了他们看到的证据，而不是遗漏了它。我们的每步标签、指标和训练有素的监控器共同为代理行为的低成本、低延迟监督提供了实用的方法。",
@@ -109099,7 +109104,6 @@
       ]
     },
     "2612.37536": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -109127,7 +109131,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -109158,7 +109162,6 @@
         "updated": "2026-12-22T17:26:59+00:00",
         "version_id": "2612.37536v1"
       },
-      "pending_digest": "20261224T015605Z-7870ad07-26e72ef58c72",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -109178,7 +109181,7 @@
         "llm_agent",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "学习要记住什么：长期人工智能代理的专用内存编写器",
       "translation": {
         "abstract_zh": "长期记忆系统依赖于记忆编写者从交互历史中提取和组织重要信息，而仅由提示引导的通用法学硕士很难同时控制信息完整性、结构一致性和输出成本。我们推出了 MemoraX-Text-Writer-1.0 (MemoraX W1)，这是一个基于 Qwen3.5-9B 构建的专用内存写入模型系列，以及 EvalFramework 端到端评估框架和 MemoraX-MemBench 私人基准测试。我们的模型使用统一的五字段协议来生成结构化、可追踪的记忆。内容驱动的多路径数据管道为两阶段训练提供监督。监督微调首先产生一个 SFT 模型，然后是两个连续的强化学习阶段，这些阶段使用相同的奖励公式，结合下游答案质量和输出长度惩罚。第一阶段更加注重答题质量，获得Quality Writer；第二个是Quality Writer的延续，更加强调输出长度控制以获得Efficient Writer。在三个内部监控集上，相对于 Quality Writer，Efficient Writer 将有效输出中的序列化内存令牌总数减少了 52.1%，而平均离线 QA 减少了 3.13 分。在评估过程中，我们固定答案模型和判断，并在私人基准和八个公共基准上评估性能。在私人和公共评估中，每个设置中的最高分是由使用 Quality Writer 或 Efficient Writer 的 MemorySystem 实例获得的。最后，质量效率统一的离线实验表明，定向偏好优化和双教师离线蒸馏可以使单个密集模型通过系统提示在质量和效率模式之间切换，为未来的部署提供了方向。",
@@ -109192,7 +109195,6 @@
       ]
     },
     "2612.37570": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -109220,7 +109222,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -109251,7 +109253,6 @@
         "updated": "2026-12-22T17:42:52+00:00",
         "version_id": "2612.37570v1"
       },
-      "pending_digest": "20261224T015605Z-7870ad07-26e72ef58c72",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -109267,7 +109268,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "超长视野代理强化学习的焦点信用分配",
       "translation": {
         "abstract_zh": "使用基于结果的强化学习来训练长期大语言模型 (LLM) 代理带来了信用分配挑战。 GRPO 为所有动作分配相同的轨迹级别优势，尽管它们对任务成功的贡献不同。通过政策梯度分析，我们确定了这种轨迹水平优势与理想的特定行动信用之间不匹配的两个来源：从先前历史继承的价值转移和后续互动中的随机性。实证分析进一步表明，急剧的价值变化集中在一小部分行动上。受这些观察的启发，我们提出了 FocalRL，它通过局部行动修复来解决长期信用分配问题。具体来说，基于 LLM 的定位器首先识别失败轨迹中的间接错误，并生成指定所需修正的规则。然后，我们恢复每个识别错误之前的交互状态，并对有界局部延续进行采样，并根据修复规则进行评估。我们将这些标题评分的本地群体与结果评分的全轨迹群体结合起来进行政策优化，提供有针对性的监督，减轻历史价值抵消并减少下游随机性的影响。实验结果表明，在具有代表性的代理搜索和编码基准（包括 BrowseComp、GAIA 和 SWE-bench Verified）上，FocalRL 在相同的部署预算下优于 GRPO 和大多数相关方法。值得注意的是，我们基于 Qwen3.5-9B 构建的深度研究代理在 BrowseComp 上实现了 57.9% 的准确率，在 10B 以下模型中树立了新的最先进水平。我们的代码可在 https://github.com/microsoft/FocalRL 获取。",
@@ -109281,7 +109282,6 @@
       ]
     },
     "2612.37607": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -109309,7 +109309,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -109337,7 +109337,6 @@
         "updated": "2026-12-22T18:01:23+00:00",
         "version_id": "2612.37607v1"
       },
-      "pending_digest": "20261224T015605Z-7870ad07-26e72ef58c72",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -109355,7 +109354,7 @@
         "llm_agent",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "AttuneKV：接收器感知的 KV 缓存切换，用于高效的多代理推理",
       "translation": {
         "abstract_zh": "多代理大语言模型 (LLM) 系统经常处理其他代理生成的消息。当代理共享模型时，可以传输发送者的键值 (KV) 缓存以避免冗余预填充，但导入的缓存是上下文相关的，可能与接收者的上下文不匹配。此外，接收方在解码期间可能只需要消息的一部分。因此，KV 切换提出了两个接收方资源决策：在哪里进行重新计算以及将哪些传输条目保留在内存中。我们提出了 AttuneKV，这是第一个 KV 切换方法，用于研究如何有效地将接收器时间带到第一个令牌 (TTFT) 和低于密集预填充的内存。 AttuneKV 在任何重新计算之前仅转发消息后的第一个接收方令牌。它的分层注意力对消息位置进行重新计算，而通过删除每个条目引起的注意力输出变化对保留位置进行排名。相同的观察结果支持这两种决策，而无需转发传入消息位置以进行选择或维护持久的 KV 参考池。在输入 12,288 个令牌时，AttuneKV 的 TTFT 加速比密集预填充提高了 2.92 倍，比 RelayCaching 提高了 1.45 倍，比 CacheBlend 提高了 1.12 倍。相对于密集预填充、CacheBlend 和 RelayCaching，它还减少了 2.0 倍的 KV 切换内存（消息 KV 为 0.75 GiB 与 1.50 GiB），并且避免了 KVCOMM 占用约 24 GiB 的持久锚点池。在大约 10K 输入标记的长消息工作负载上，它的准确率达到 76.95%，而密集预填充的准确率为 77.10%，并且在数学问题解决、广泛领域知识评估和代码生成方面，相对于密集预填充的最大下降为 3.56 pp。",
@@ -109369,7 +109368,6 @@
       ]
     },
     "2612.37618": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -109397,7 +109395,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -109426,7 +109424,6 @@
         "updated": "2026-12-22T18:08:57+00:00",
         "version_id": "2612.37618v1"
       },
-      "pending_digest": "20261224T015605Z-7870ad07-26e72ef58c72",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -109442,7 +109439,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "模拟民主协商：通过多代理法学硕士中的选举系统代表多元偏好",
       "translation": {
         "abstract_zh": "公民经常持有不同且相互冲突的观点，这使得忠实代表多元利益成为多党民主国家的核心挑战——对于多主体法学硕士来说，多元联盟也面临着核心挑战，目前尚不清楚哪种集体决策机制最能协调相互竞争的偏好。为了解决这个问题，我们提出了 VoteSim，这是一个模拟跨社会政治主题的广泛选举系统和一组多样化的个性化选民 LLM 代理的框架。我们利用丰富的角色建模数据集、一系列相关的社会政治主题和普遍的立法程序，通过审议制定社会政策。然后投票代理对他们的首选政策进行排名，以确定选举制度如何满足群体偏好。详细的实证分析表明，多主体法学硕士在重要社会政治问题上的多元化联盟最好通过比例选举代表制来实现，反映了人类社会多党制的结果。",
@@ -109456,7 +109453,6 @@
       ]
     },
     "2612.37620": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -109484,7 +109480,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -109508,7 +109504,6 @@
         "updated": "2026-12-22T18:09:46+00:00",
         "version_id": "2612.37620v1"
       },
-      "pending_digest": "20261224T015605Z-7870ad07-26e72ef58c72",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -109528,7 +109523,7 @@
         "llm_training",
         "llm_eval"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "用于多语言提取的质量和难度感知数据选择",
       "translation": {
         "abstract_zh": "翻译数据培训被广泛用于提高多语言能力，特别是对于资源匮乏的语言。然而，翻译后的数据可能包含噪音，因此有效的数据选择至关重要。虽然数据质量可以帮助识别嘈杂的实例，但它并不能表明实例对于学习的信息量有多大。因此，我们建议结合考虑数据质量和示例难度来选择翻译数据。我们在提取任务中研究这种方法，其中预测是对单词或短语进行的，并且必须精确地基于输入文本。此类任务对翻译提出了特殊的挑战：即使句子级翻译质量很高，标签注释也可能在翻译后变得无效。我们发现标准机器翻译指标无法捕获此类错误，从而激发了标签传输准确性的使用，我们使用法学硕士作为法官进行评估。我们通过对英语提取任务及其翻译成 20 种语言的法学硕士进行微调来评估我们的选择策略。我们的结果表明，仅基于质量的选择通常优于随机选择，同时额外优先考虑目标难度范围内的高质量实例可以在 8 个评估数据集上产生进一步的改进。最后，即使对于具有强大多语言能力的法学硕士来说，对翻译数据进行微调仍然是有益的，在 8 个数据集中的 6 个数据集上优于少量提示。",
@@ -109542,7 +109537,6 @@
       ]
     },
     "2612.37633": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -109570,7 +109564,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -109592,7 +109586,6 @@
         "updated": "2026-12-22T18:13:47+00:00",
         "version_id": "2612.37633v1"
       },
-      "pending_digest": "20261224T015605Z-7870ad07-26e72ef58c72",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -109608,7 +109601,7 @@
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "LLM 辩论者是否提到改变他们答案的投票？",
       "translation": {
         "abstract_zh": "当一个语言模型改变了对哪种论点更有说服力的看法时，它的解释是否提到了影响它的投票？模型的三个副本分别对 499 个参数对进行判断。经过二对一的分裂后，我们将异议者的决定重播了八次（有票）和八次无票。当我们隐藏投票时，切换的相对减少估计了需要该消息的最小份额。在三个模型中，这一界限超出了检测到的同行参考的解释份额 17.7 到 32.1 个百分点，即使我们询问是什么促使了这种转变并将缺失的标签计为提及。在与随机抽取的相同选择进行探索性比较时，DeepSeek 和 GLM 的差距仍然为正，但 Qwen 的差距尚无定论。在跨越 5 个模型的 872 个考试回复中，Gemma 在至少五分之四的推理痕迹中检测到同行引用，但在相同回复中的解释不到十分之一。",
@@ -109622,7 +109615,6 @@
       ]
     },
     "2612.37651": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -109650,7 +109642,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -109682,7 +109674,6 @@
         "updated": "2026-12-22T18:21:19+00:00",
         "version_id": "2612.37651v1"
       },
-      "pending_digest": "20261224T015605Z-7870ad07-26e72ef58c72",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -109702,7 +109693,7 @@
         "llm_training",
         "llm_safety"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "PurpAgent：将安全推理集成到编码代理中",
       "translation": {
         "abstract_zh": "大型语言模型 (LLM) 代理日益自动化软件开发，但功能上正确的实现仍然可能引入安全漏洞。将安全审查集成到这些代理中需要反馈，以支持在有限的执行预算内成功修复。在本文中，我们介绍了 PurpAgent Harness，这是第一个将安全推理无缝集成到编码代理中的支架。其关键思想是将存储库证据转化为明确的安全义务，指导原始编码轨迹中的验证和修复。我们通过对合成编码和安全审查轨迹应用相互监督微调，进一步开发 PurpAgent 27B，配备单个模型来本地执行两个代理角色。在 SusVibes 上，PurpAgent Harness 将七个 LLM 后端的联合功能和安全通过率 (SecPass) 比迷你 SWE 代理提高了 2.15-14.52 个百分点，同时总体上保持或提高了功能通过率 (FuncPass)。在同一工具中，PurpAgent 27B 实现了 36.56% FuncPass 和 17.74% SecPass，分别比其基本模型提高了 11.29 和 6.99 个百分点，并且在这两个指标上领先于同等规模的开源模型。第三方红队进一步表明，PurpAgent Harness 使用 PurpAgent 27B 将安全应用程序的比例从 35.0% 提高到 55.0%，证明了针对自适应漏洞利用尝试的稳健性得到了提高。",
@@ -109716,7 +109707,6 @@
       ]
     },
     "2612.37656": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -109744,7 +109734,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -109768,7 +109758,6 @@
         "updated": "2026-12-22T18:24:47+00:00",
         "version_id": "2612.37656v1"
       },
-      "pending_digest": "20261224T015605Z-7870ad07-26e72ef58c72",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -109784,7 +109773,7 @@
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "当然是理性的？ LLM不确定性量化可以在战略游戏中揭示什么",
       "translation": {
         "abstract_zh": "大型语言模型 (LLM) 越来越多地在最佳行动取决于其他决策者行为的环境中做出战略决策。虽然之前的工作已经检验了法学硕士的战略合理性，但人们对它们的不确定性揭示了战略博弈中的个人决策和集体结果的了解却少之又少。我们基于九个经典游戏系列和五个开放权重法学硕士的自我一致性、反思性评估和令牌概率来评估不确定性量化方法。策略空间的自我一致性预测对指定对手策略的最佳响应，平均 AUROC 为 0.89。当对两名玩家进行平均时，它可以预测他们在单回合游戏中是否达到平均 AUROC 为 0.81 的纳什均衡。在重复比赛中，这意味着 AUROC 从第一轮的 0.82 增加到第五轮的 0.89。然而，在共同价值拍卖中，随着投标人收到更多信息，自我一致性可能会降低。不知情的投标人比知情的投标人表现出更高的自我一致性，并且提供额外的公共信号进一步降低了自我一致性。在具有相同信息的 LLM 投标人中，自洽性仍然可以预测投标人是否根据其信息正确估计拍卖物品的预期价值，平均 AUROC 为 0.88。这些发现表明，法学硕士的不确定性可以揭示个人理性和集体战略结果，而更大的自我一致性并不意味着信息优势。",
@@ -109798,7 +109787,6 @@
       ]
     },
     "2612.37731": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -109826,7 +109814,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -109853,7 +109841,6 @@
         "updated": "2026-12-22T18:56:53+00:00",
         "version_id": "2612.37731v1"
       },
-      "pending_digest": "20261224T015605Z-7870ad07-26e72ef58c72",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -109871,7 +109858,7 @@
         "llm_reasoning",
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "FARM：通过代理推理和 CPU 联合分配进行经济高效的编译器错误检测",
       "translation": {
         "abstract_zh": "LLM 编码代理擅长编译器错误代码测试，其中没有未定义行为的确定性 C 程序在 -O0 和 -O3 处打印不同的输出。然而，扩展这些代理暴露了一个尖锐的吞吐量悖论：简单的 CPU 卸载大大降低了代币成本，并将候选数量提高了 3.6 倍，但发现的明显有效错误比独立的 Claude Code 少，因为有效性从 68% 下降到 22%。我们表明，这种悖论的出现是因为昂贵的 LLM 动态编写新的生成器，而 CPU 执行仍然是一项重要的物理检查，其反馈稀疏、延迟且带有未定义行为的噪声。我们制定了这个两级编排问题，并提出了 FARM，这是一个解耦的编译器测试框架，结合了软加倍 Thompson 采样、有效性门控调度、事件触发的构建器回调和四级惰性在线重复数据删除。在 28 个配对的双评估器 GCC 运行中，与独立的 Claude Code 相比，解耦的短上下文执行始终将每次运行的 LLM 成本降低了 42%-47%。在我们的 16 次运行端到端比较中，2-worker FARM 在平均产量、交叉运行 bug 联合和每个有效 bug 成本（独立 Claude 代码的 2.84 美元与 13.16 美元）方面领先于精确的单次提交二分法，尽管小样本方差仍然很大。在我们的项目中，我们的代理提交了 218 份真实错误报告（156 份已确认，68 份已修复），包括 107 份 GCC 错误代码报告（87 份已确认，36 份已修复）、71 份 LLVM 报告（44 份已确认，15 份已修复）以及跨 Solidity 编译器、SMT 求解器和正式验证的 C 编译器 CompCert 的 40 份报告（2 份已修复）。",
