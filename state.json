@@ -191,7 +191,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:42:00.481953+00:00",
-    "last_complete_end": "2026-12-23T01:56:02.869213+00:00"
+    "last_complete_end": "2026-12-24T01:56:05.953364+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -1158,6 +1158,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-24": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -108538,6 +108547,339 @@
       "versions": [
         "2612.35519v1"
       ]
+    },
+    "2612.37493": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "paper": {
+        "abstract": "As LLM agents work longer with less supervision, oversight increasingly depends on monitors to detect scheming. Prior work typically employs scheming monitors that run asynchronously after the trajectory has completed, at which point harm may be irreversible. We build online black-box, action-only monitors that assess trajectories as they unfold. For this purpose, we construct a pipeline to augment datasets with per-step labels, and introduce timely metrics that credit a flag only while the harm can still be averted. Additionally, an online monitor must be accurate, cheap, and fast: prompted frontier monitors detect well but are costly and slow, while smaller prompted models are cheap but miss critical information. We train open-weight monitors, several of which are Pareto-optimal on both cost-performance and latency-performance curves. Under our approximate evaluation method, our trained Qwen3.8-27B outperforms GPT-5.6 Sol at $14\\times$ lower cost and half the latency, as well as Gemini 3.7 Flash and Claude Opus 4.8 at $2.7\\times$ and $28\\times$ lower cost and slightly lower latency. Only Gemini 3.1 Pro is marginally stronger, at $10\\times$ the cost and $2.6\\times$ the latency. We further analyze the relationship between the composition of the training mixture and OOD transfer, and find that many residual failures come from monitors misweighing evidence they have seen, rather than missing it. Together, our per-step labels, metrics, and trained monitors offer a practical recipe for low-cost, low-latency oversight of agents as they act.",
+        "authors": [
+          "Akshat Naik",
+          "Thierry Blankenstein",
+          "Aditya Sinha",
+          "Rich Barton-Cooper",
+          "Marius Hobbhahn"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37493v1",
+        "published": "2026-12-22T17:08:47+00:00",
+        "title": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+        "updated": "2026-12-22T17:08:47+00:00",
+        "version_id": "2612.37493v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.37493v1"
+      ]
+    },
+    "2612.37536": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "paper": {
+        "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+        "authors": [
+          "Heng You",
+          "Jinyi Liu",
+          "Haoran Li",
+          "Yuanliang Zhu",
+          "Hao Wei",
+          "Xiaoyong Chen",
+          "Qiyu Wu",
+          "Dong Li",
+          "Yan Zheng",
+          "Jianye Hao"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37536v1",
+        "published": "2026-12-22T17:26:59+00:00",
+        "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+        "updated": "2026-12-22T17:26:59+00:00",
+        "version_id": "2612.37536v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_agent",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.37536v1"
+      ]
+    },
+    "2612.37570": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "paper": {
+        "abstract": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts inherited from preceding history and stochasticity in subsequent interactions. Empirical analysis further reveals that sharp value changes are concentrated at a small fraction of actions. Motivated by these observations, we propose FocalRL, which tackles long-horizon credit assignment through local action repair. Specifically, an LLM-based locator first identifies consequential errors in failed trajectories and generates rubrics specifying the desired corrections. Then, we restore the interaction state before each identified error and sample bounded local continuations, which are evaluated against the repair rubrics. We combine these rubric-scored local groups with outcome-scored full-trajectory groups for policy optimization, providing targeted supervision that mitigates history value offsets and reduces the influence of downstream stochasticity. Experimental results show that FocalRL outperforms GRPO and most related methods under same rollout budget on representative agentic search and coding benchmarks, including BrowseComp, GAIA, and SWE-bench Verified. Notably, our deep research agent built on Qwen3.5-9B achieves 57.9% accuracy on BrowseComp, setting a new state-of-the-art among sub-10B models. Our code is available at https://github.com/microsoft/FocalRL.",
+        "authors": [
+          "Shengda Fan",
+          "Zihao Tang",
+          "Shengze Huang",
+          "Murong Ma",
+          "Haizhen Huang",
+          "Weiwei Deng",
+          "Yeyun Gong",
+          "Jian Jiao",
+          "Yankai Lin"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37570v1",
+        "published": "2026-12-22T17:42:52+00:00",
+        "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+        "updated": "2026-12-22T17:42:52+00:00",
+        "version_id": "2612.37570v1"
+      },
+      "rule_hits": [
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.37570v1"
+      ]
+    },
+    "2612.37607": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "paper": {
+        "abstract": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses two receiver-side resource decisions: where to spend recomputation and which transferred entries to keep in memory. We present AttuneKV, the first KV handoff method to study how to efficiently bring both receiver time to first token (TTFT) and memory below dense prefill. AttuneKV forwards only the first receiver-side token after the message, before any recomputation. Its layerwise attention ranks message positions for recomputation, while the attention-output change induced by removing each entry ranks positions for retention. The same observation supports both decisions without forwarding the incoming message positions for selection or maintaining a persistent KV reference pool. At 12,288 incoming tokens, AttuneKV achieves a 2.92x TTFT speedup over dense prefill, 1.45x over RelayCaching, and 1.12x over CacheBlend. It also reduces KV-handoff memory by 2.0x relative to dense prefill, CacheBlend, and RelayCaching (0.75 vs. 1.50 GiB of message KV), and it avoids the persistent anchor pool of KVCOMM, which occupies about 24 GiB. On a long-message workload of about 10K input tokens, it reaches 76.95% accuracy against 77.10% for dense prefill, and across math problem solving, broad-domain knowledge evaluation, and code generation, the largest drop relative to dense prefill is 3.56 pp.",
+        "authors": [
+          "Hung-Chun Lin",
+          "Ching-Lun Tai",
+          "Cheng-Yeh Chen",
+          "Yuan-Hsiang Lu",
+          "Raghupathy Sivakumar"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37607v1",
+        "published": "2026-12-22T18:01:23+00:00",
+        "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+        "updated": "2026-12-22T18:01:23+00:00",
+        "version_id": "2612.37607v1"
+      },
+      "rule_hits": [
+        "llm_agent",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.37607v1"
+      ]
+    },
+    "2612.37618": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "paper": {
+        "abstract": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electoral systems across sociopolitical topics and a diverse set of personalized voter LLM agents. We draw on a rich persona modeling dataset, a range of relevant sociopolitical topics, and prevalent legislative procedure to generate social policy through deliberation. Voting agents then rank their preferred policy to determine how electoral systems can satisfy group preference. Detailed empirical analysis reveals that pluralistic alignment in multi-agent LLMs on important sociopolitical issues is best achieved through proportional electoral representation, reflecting outcomes among multi-party systems in human society.",
+        "authors": [
+          "Ryan Faulkner",
+          "Stanisław Szufa",
+          "Dan Hoyer",
+          "Terry Jingchen Zhang",
+          "Roland Bouffanais",
+          "Joel Z. Leibo",
+          "Zhijing Jin"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37618v1",
+        "published": "2026-12-22T18:08:57+00:00",
+        "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+        "updated": "2026-12-22T18:08:57+00:00",
+        "version_id": "2612.37618v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.37618v1"
+      ]
+    },
+    "2612.37620": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "paper": {
+        "abstract": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages. However, translated data can contain noise, making effective data selection crucial. While data quality can help identify noisy instances, it does not indicate how informative an instance is for learning. We therefore propose selecting translated data by jointly considering data quality and example difficulty. We study this approach in extraction tasks, where predictions are made over words or phrases and must be precisely grounded in the input text. Such tasks pose a particular challenge for translation: label annotations may become invalid after translation even when sentence-level translation quality is high. We find that standard machine translation metrics fail to capture such errors, motivating the use of label transfer accuracy, which we assess using an LLM-as-a-judge. We evaluate our selection strategies by fine-tuning an LLM on English extraction tasks and their translations into 20 languages. Our results show that selection based on quality alone generally outperforms random selection, while additionally prioritizing high-quality instances within a target difficulty range yields further improvements on 8 evaluation datasets. Finally, fine-tuning on translated data remains beneficial even for LLMs with strong multilingual capabilities, outperforming few-shot prompting on 6 of 8 datasets.",
+        "authors": [
+          "Duong Minh Le",
+          "Wei Xu",
+          "Alan Ritter"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37620v1",
+        "published": "2026-12-22T18:09:46+00:00",
+        "title": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
+        "updated": "2026-12-22T18:09:46+00:00",
+        "version_id": "2612.37620v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_eval"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.37620v1"
+      ]
+    },
+    "2612.37633": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "paper": {
+        "abstract": "When a language model changes its mind about which argument is more convincing, does its explanation mention the votes that swayed it? Three copies of a model judged each of 499 argument pairs. After a two-to-one split, we replayed the dissenter's decision eight times with the votes and eight times without them. The relative reduction in switches when we hid the votes estimates the minimum share that required the message. Across three models, this bound exceeded the share of explanations with a detected peer reference by 17.7 to 32.1 percentage points, even when we asked what prompted the switch and counted missing labels as mentions. In an exploratory comparison with the same choices presented as random draws, the gap remained positive for DeepSeek and GLM but was inconclusive for Qwen. In 872 exam replies across five models, Gemma detected peer references in at least four in five reasoning traces but fewer than one in ten explanations from the same replies.",
+        "authors": [
+          "Yaroslav Rogoza"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37633v1",
+        "published": "2026-12-22T18:13:47+00:00",
+        "title": "Do LLM Debaters Mention the Votes That Change Their Answers?",
+        "updated": "2026-12-22T18:13:47+00:00",
+        "version_id": "2612.37633v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.37633v1"
+      ]
+    },
+    "2612.37651": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "paper": {
+        "abstract": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develop PurpAgent 27B by applying mutual supervised fine-tuning on synthesized coding and security-review trajectories, equipping a single model to perform both agent roles natively. On SusVibes, PurpAgent Harness improves the joint functional and security pass rate (SecPass) by 2.15-14.52 percentage points over mini-SWE-agent across seven LLM backends, while maintaining or improving the functional pass rate (FuncPass) in general. Within the same harness, PurpAgent 27B achieves 36.56% FuncPass and 17.74% SecPass, improving over its base model by 11.29 and 6.99 percentage points, respectively, and leading open-source models of comparable size on both metrics. Third-party red-teaming further shows that PurpAgent Harness increases the proportion of Secure Apps from 35.0% to 55.0% with PurpAgent 27B, demonstrating improved robustness against adaptive exploitation attempts.",
+        "authors": [
+          "Yifeng Ding",
+          "Zhe Wang",
+          "Haoyu Zhai",
+          "Xinzhuo Li",
+          "Xiaona Zhou",
+          "Ismini Lourentzou",
+          "Lingming Zhang",
+          "Gang Wang"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.CL",
+          "cs.LG",
+          "cs.SE"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37651v1",
+        "published": "2026-12-22T18:21:19+00:00",
+        "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+        "updated": "2026-12-22T18:21:19+00:00",
+        "version_id": "2612.37651v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_safety"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.37651v1"
+      ]
+    },
+    "2612.37656": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "paper": {
+        "abstract": "Large language models (LLMs) increasingly make strategic decisions in settings where optimal actions depend on the behavior of other decision-makers. While prior work has examined the strategic rationality of LLMs, considerably less is known about what their uncertainty reveals about individual decisions and collective outcomes in strategic games. We evaluate uncertainty quantification methods based on self-consistency, reflexive assessment, and token-probabilities across nine classical game families and five open-weight LLMs. Self-consistency in strategy space predicts best responses to specified opponent strategies with a mean AUROC of 0.89. When averaged across the two players, it predicts whether they reach a Nash equilibrium with a mean AUROC of 0.81 in single-turn games. In repeated games, this mean AUROC increases from 0.82 in the first round to 0.89 in the fifth. In common-value auctions, however, self-consistency can decrease as bidders receive more information. Uninformed bidders exhibit higher self-consistency than informed bidders, and providing an additional public signal further reduces self-consistency. Among LLM bidders with the same information, self-consistency nonetheless predicts whether a bidder correctly estimates the expected value of the auctioned item given its information, with a mean AUROC of 0.88. These findings suggest that LLM uncertainty can reveal both individual rationality and collective strategic outcomes, while greater self-consistency need not imply an informational advantage.",
+        "authors": [
+          "Dylan Bouchard",
+          "Huiwen Hu"
+        ],
+        "categories": [
+          "cs.GT",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37656v1",
+        "published": "2026-12-22T18:24:47+00:00",
+        "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+        "updated": "2026-12-22T18:24:47+00:00",
+        "version_id": "2612.37656v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.37656v1"
+      ]
+    },
+    "2612.37731": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "paper": {
+        "abstract": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior. We formulate this two-level orchestration problem and present FARM, a decoupled compiler-testing framework combining soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired dual-rater GCC runs, decoupled short-context execution consistently cuts per-run LLM cost by 42%-47% compared to standalone Claude Code. In our 16-run end-to-end comparison, 2-worker FARM leads every arm under exact single-commit bisection in mean yield, cross-run bug union, and cost per valid bug (\\$2.84 vs. \\$13.16 for standalone Claude Code), though small-sample variance remains wide. Across our project, our agents filed 218 real-world bug reports (156 confirmed, 68 fixed), including 107 GCC wrong-code reports (87 confirmed, 36 fixed), 71 LLVM reports (44 confirmed, 15 fixed), and 40 reports across Solidity compilers, SMT solvers, and the formally verified C compiler CompCert (2 fixed).",
+        "authors": [
+          "Zhiyang Chen",
+          "Fan Long",
+          "Zhendong Su"
+        ],
+        "categories": [
+          "cs.PL",
+          "cs.AI",
+          "cs.CR",
+          "cs.SE"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37731v1",
+        "published": "2026-12-22T18:56:53+00:00",
+        "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+        "updated": "2026-12-22T18:56:53+00:00",
+        "version_id": "2612.37731v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.37731v1"
+      ]
     }
   },
   "runs": [
@@ -110710,10 +111052,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-24",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261224T015605Z-7870ad07",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-24T01:56:00+00:00",
+          "seen": 61,
+          "start": "2026-12-17T01:56:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-12-24T01:56:05.953364+00:00",
       "window": {
         "end": "2026-12-24T01:56:05.953364+00:00",

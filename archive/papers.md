@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-24 | FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation | 待翻译 | [arXiv 2612.37731v1](https://arxiv.org/abs/2612.37731v1) |
+| 2026-12-24 | Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games | 待翻译 | [arXiv 2612.37656v1](https://arxiv.org/abs/2612.37656v1) |
+| 2026-12-24 | PurpAgent: Integrating Security Reasoning into Coding Agents | 待翻译 | [arXiv 2612.37651v1](https://arxiv.org/abs/2612.37651v1) |
+| 2026-12-24 | Do LLM Debaters Mention the Votes That Change Their Answers? | 待翻译 | [arXiv 2612.37633v1](https://arxiv.org/abs/2612.37633v1) |
+| 2026-12-24 | Quality- and Difficulty-Aware Data Selection for Multilingual Extraction | 待翻译 | [arXiv 2612.37620v1](https://arxiv.org/abs/2612.37620v1) |
+| 2026-12-24 | Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs | 待翻译 | [arXiv 2612.37618v1](https://arxiv.org/abs/2612.37618v1) |
+| 2026-12-24 | AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference | 待翻译 | [arXiv 2612.37607v1](https://arxiv.org/abs/2612.37607v1) |
+| 2026-12-24 | Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning | 待翻译 | [arXiv 2612.37570v1](https://arxiv.org/abs/2612.37570v1) |
+| 2026-12-24 | Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents | 待翻译 | [arXiv 2612.37536v1](https://arxiv.org/abs/2612.37536v1) |
+| 2026-12-24 | Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment | 待翻译 | [arXiv 2612.37493v1](https://arxiv.org/abs/2612.37493v1) |
 | 2026-12-23 | OmegaLoop: Towards Scalable Deep Looping in Language Models | OmegaLoop：迈向可扩展的语言模型深度循环 | [arXiv 2612.35519v1](https://arxiv.org/abs/2612.35519v1) |
 | 2026-12-23 | LLM Agents Can Beat Commercial EDA Tool from Scratch | LLM 代理可以从零开始击败商业 EDA 工具 | [arXiv 2612.35488v1](https://arxiv.org/abs/2612.35488v1) |
 | 2026-12-23 | When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space | 当模型掌握手术刀：在权重空间中破坏和锁定大型语言模型的对齐 | [arXiv 2612.35476v1](https://arxiv.org/abs/2612.35476v1) |
