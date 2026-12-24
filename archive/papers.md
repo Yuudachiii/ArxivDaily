@@ -11,7 +11,7 @@
 | 2026-12-24 | Quality- and Difficulty-Aware Data Selection for Multilingual Extraction | 用于多语言提取的质量和难度感知数据选择（谷歌备用翻译） | [arXiv 2612.37620v1](https://arxiv.org/abs/2612.37620v1) |
 | 2026-12-24 | Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs | 模拟民主协商：通过多代理法学硕士中的选举系统代表多元偏好（谷歌备用翻译） | [arXiv 2612.37618v1](https://arxiv.org/abs/2612.37618v1) |
 | 2026-12-24 | AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference | AttuneKV：接收器感知的 KV 缓存切换，用于高效的多代理推理（谷歌备用翻译） | [arXiv 2612.37607v1](https://arxiv.org/abs/2612.37607v1) |
-| 2026-12-24 | Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning | 待翻译 | [arXiv 2612.37570v1](https://arxiv.org/abs/2612.37570v1) |
+| 2026-12-24 | Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning | 超长视野代理强化学习的焦点信用分配（谷歌备用翻译） | [arXiv 2612.37570v1](https://arxiv.org/abs/2612.37570v1) |
 | 2026-12-24 | Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents | 待翻译 | [arXiv 2612.37536v1](https://arxiv.org/abs/2612.37536v1) |
 | 2026-12-24 | Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment | 待翻译 | [arXiv 2612.37493v1](https://arxiv.org/abs/2612.37493v1) |
 | 2026-12-23 | OmegaLoop: Towards Scalable Deep Looping in Language Models | OmegaLoop：迈向可扩展的语言模型深度循环 | [arXiv 2612.35519v1](https://arxiv.org/abs/2612.35519v1) |

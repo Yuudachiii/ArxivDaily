@@ -108757,11 +108757,14 @@
         "llm_training"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-24T01:56:05.953364+00:00",
-        "run_id": "20261224T015605Z-7870ad07",
-        "stage": "translation"
+      "title_zh": "超长视野代理强化学习的焦点信用分配",
+      "translation": {
+        "abstract_zh": "使用基于结果的强化学习来训练长期大语言模型 (LLM) 代理带来了信用分配挑战。 GRPO 为所有动作分配相同的轨迹级别优势，尽管它们对任务成功的贡献不同。通过政策梯度分析，我们确定了这种轨迹水平优势与理想的特定行动信用之间不匹配的两个来源：从先前历史继承的价值转移和后续互动中的随机性。实证分析进一步表明，急剧的价值变化集中在一小部分行动上。受这些观察的启发，我们提出了 FocalRL，它通过局部行动修复来解决长期信用分配问题。具体来说，基于 LLM 的定位器首先识别失败轨迹中的间接错误，并生成指定所需修正的规则。然后，我们恢复每个识别错误之前的交互状态，并对有界局部延续进行采样，并根据修复规则进行评估。我们将这些标题评分的本地群体与结果评分的全轨迹群体结合起来进行政策优化，提供有针对性的监督，减轻历史价值抵消并减少下游随机性的影响。实验结果表明，在具有代表性的代理搜索和编码基准（包括 BrowseComp、GAIA 和 SWE-bench Verified）上，FocalRL 在相同的部署预算下优于 GRPO 和大多数相关方法。值得注意的是，我们基于 Qwen3.5-9B 构建的深度研究代理在 BrowseComp 上实现了 57.9% 的准确率，在 10B 以下模型中树立了新的最先进水平。我们的代码可在 https://github.com/microsoft/FocalRL 获取。",
+        "fallback_provider": "google_free",
+        "title_zh": "超长视野代理强化学习的焦点信用分配"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.37570v1"
       ]
