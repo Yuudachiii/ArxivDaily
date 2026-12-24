@@ -13,7 +13,7 @@
 | 2026-12-24 | AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference | AttuneKV：接收器感知的 KV 缓存切换，用于高效的多代理推理（谷歌备用翻译） | [arXiv 2612.37607v1](https://arxiv.org/abs/2612.37607v1) |
 | 2026-12-24 | Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning | 超长视野代理强化学习的焦点信用分配（谷歌备用翻译） | [arXiv 2612.37570v1](https://arxiv.org/abs/2612.37570v1) |
 | 2026-12-24 | Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents | 学习要记住什么：长期人工智能代理的专用内存编写器（谷歌备用翻译） | [arXiv 2612.37536v1](https://arxiv.org/abs/2612.37536v1) |
-| 2026-12-24 | Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment | 待翻译 | [arXiv 2612.37493v1](https://arxiv.org/abs/2612.37493v1) |
+| 2026-12-24 | Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment | 抓住行动中的阴谋者：培训在线监控人员以检测隐蔽的偏差（谷歌备用翻译） | [arXiv 2612.37493v1](https://arxiv.org/abs/2612.37493v1) |
 | 2026-12-23 | OmegaLoop: Towards Scalable Deep Looping in Language Models | OmegaLoop：迈向可扩展的语言模型深度循环 | [arXiv 2612.35519v1](https://arxiv.org/abs/2612.35519v1) |
 | 2026-12-23 | LLM Agents Can Beat Commercial EDA Tool from Scratch | LLM 代理可以从零开始击败商业 EDA 工具 | [arXiv 2612.35488v1](https://arxiv.org/abs/2612.35488v1) |
 | 2026-12-23 | When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space | 当模型掌握手术刀：在权重空间中破坏和锁定大型语言模型的对齐 | [arXiv 2612.35476v1](https://arxiv.org/abs/2612.35476v1) |
