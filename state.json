@@ -108690,11 +108690,14 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-24T01:56:05.953364+00:00",
-        "run_id": "20261224T015605Z-7870ad07",
-        "stage": "translation"
+      "title_zh": "学习要记住什么：长期人工智能代理的专用内存编写器",
+      "translation": {
+        "abstract_zh": "长期记忆系统依赖于记忆编写者从交互历史中提取和组织重要信息，而仅由提示引导的通用法学硕士很难同时控制信息完整性、结构一致性和输出成本。我们推出了 MemoraX-Text-Writer-1.0 (MemoraX W1)，这是一个基于 Qwen3.5-9B 构建的专用内存写入模型系列，以及 EvalFramework 端到端评估框架和 MemoraX-MemBench 私人基准测试。我们的模型使用统一的五字段协议来生成结构化、可追踪的记忆。内容驱动的多路径数据管道为两阶段训练提供监督。监督微调首先产生一个 SFT 模型，然后是两个连续的强化学习阶段，这些阶段使用相同的奖励公式，结合下游答案质量和输出长度惩罚。第一阶段更加注重答题质量，获得Quality Writer；第二个是Quality Writer的延续，更加强调输出长度控制以获得Efficient Writer。在三个内部监控集上，相对于 Quality Writer，Efficient Writer 将有效输出中的序列化内存令牌总数减少了 52.1%，而平均离线 QA 减少了 3.13 分。在评估过程中，我们固定答案模型和判断，并在私人基准和八个公共基准上评估性能。在私人和公共评估中，每个设置中的最高分是由使用 Quality Writer 或 Efficient Writer 的 MemorySystem 实例获得的。最后，质量效率统一的离线实验表明，定向偏好优化和双教师离线蒸馏可以使单个密集模型通过系统提示在质量和效率模式之间切换，为未来的部署提供了方向。",
+        "fallback_provider": "google_free",
+        "title_zh": "学习要记住什么：长期人工智能代理的专用内存编写器"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.37536v1"
       ]
