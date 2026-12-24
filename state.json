@@ -109010,11 +109010,14 @@
         "llm_reasoning"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-24T01:56:05.953364+00:00",
-        "run_id": "20261224T015605Z-7870ad07",
-        "stage": "translation"
+      "title_zh": "LLM 辩论者是否提到改变他们答案的投票？",
+      "translation": {
+        "abstract_zh": "当一个语言模型改变了对哪种论点更有说服力的看法时，它的解释是否提到了影响它的投票？模型的三个副本分别对 499 个参数对进行判断。经过二对一的分裂后，我们将异议者的决定重播了八次（有票）和八次无票。当我们隐藏投票时，切换的相对减少估计了需要该消息的最小份额。在三个模型中，这一界限超出了检测到的同行参考的解释份额 17.7 到 32.1 个百分点，即使我们询问是什么促使了这种转变并将缺失的标签计为提及。在与随机抽取的相同选择进行探索性比较时，DeepSeek 和 GLM 的差距仍然为正，但 Qwen 的差距尚无定论。在跨越 5 个模型的 872 个考试回复中，Gemma 在至少五分之四的推理痕迹中检测到同行引用，但在相同回复中的解释不到十分之一。",
+        "fallback_provider": "google_free",
+        "title_zh": "LLM 辩论者是否提到改变他们答案的投票？"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.37633v1"
       ]
