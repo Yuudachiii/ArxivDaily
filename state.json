@@ -108633,9 +108633,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_training",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_training",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-24T01:56:05.953364+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts inherited from preceding history and stochasticity in subsequent interactions. Empirical analysis further reveals that sharp value changes are concentrated at a small fraction of actions. Motivated by these observations, we propose FocalRL, which tackles long-horizon credit assignment through local action repair. Specifically, an LLM-based locator first identifies consequential errors in failed trajectories and generates rubrics specifying the desired corrections. Then, we restore the interaction state before each identified error and sample bounded local continuations, which are evaluated against the repair rubrics. We combine these rubric-scored local groups with outcome-scored full-trajectory groups for policy optimization, providing targeted supervision that mitigates history value offsets and reduces the influence of downstream stochasticity. Experimental results show that FocalRL outperforms GRPO and most related methods under same rollout budget on representative agentic search and coding benchmarks, including BrowseComp, GAIA, and SWE-bench Verified. Notably, our deep research agent built on Qwen3.5-9B achieves 57.9% accuracy on BrowseComp, setting a new state-of-the-art among sub-10B models. Our code is available at https://github.com/microsoft/FocalRL.",
         "authors": [
@@ -108659,15 +108675,11 @@
         "updated": "2026-12-22T17:42:52+00:00",
         "version_id": "2612.37570v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-24T01:56:05.953364+00:00",
-        "run_id": "20261224T015605Z-7870ad07",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.37570v1"
       ]
