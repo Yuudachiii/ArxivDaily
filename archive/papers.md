@@ -12,7 +12,7 @@
 | 2026-12-25 | Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs | 视频编辑是一个编码问题：通过三维场景程序编辑视频 | [arXiv 2612.39604v1](https://arxiv.org/abs/2612.39604v1) |
 | 2026-12-25 | Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning | 精度越低，遗忘越少：权重精度如何影响大型语言模型微调期间的技能保留 | [arXiv 2612.39602v1](https://arxiv.org/abs/2612.39602v1) |
 | 2026-12-25 | SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models | SIEVE：面向大型语言模型的模式自适应道德证据选择 | [arXiv 2612.39601v1](https://arxiv.org/abs/2612.39601v1) |
-| 2026-12-25 | Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness | 待翻译 | [arXiv 2612.39594v1](https://arxiv.org/abs/2612.39594v1) |
+| 2026-12-25 | Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness | 异步强化学习做对了：在限制陈旧性之前先平衡节点 | [arXiv 2612.39594v1](https://arxiv.org/abs/2612.39594v1) |
 | 2026-12-25 | ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning | 待翻译 | [arXiv 2612.39531v1](https://arxiv.org/abs/2612.39531v1) |
 | 2026-12-24 | FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation | FARM：通过代理推理和 CPU 联合分配进行经济高效的编译器错误检测（谷歌备用翻译） | [arXiv 2612.37731v1](https://arxiv.org/abs/2612.37731v1) |
 | 2026-12-24 | Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games | 当然是理性的？ LLM不确定性量化可以在战略游戏中揭示什么（谷歌备用翻译） | [arXiv 2612.37656v1](https://arxiv.org/abs/2612.37656v1) |
