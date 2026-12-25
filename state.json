@@ -109913,6 +109913,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs,\n  yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit\n  few-shot demos, while generic Transformers lack geometric reflection priors, cross-pair color equivariance, and\n  bidirectional verification. We introduce ChromaMirror-Hub + CycleARC, a pure-scratch (29.4M parameters; no\n  pretrained LLM, DSL, or puzzle-ID table) multi-pair Hub-and-Spoke looped autoregressive Transformer with three\n  hardware-native innovations: (1) 4D HeadSplit-MirrorRoPE (0 extra params), keeping full-resolution 2D translation\n  RoPE on H-2 heads while dedicating one head to Mirror Anti-RoPE (zero phase error on arbitrary-size reflections\n  and 180-degree rotations) and one to Scale-Normalized Fractional RoPE; (2) Cross-Pair FlashColor-QK (head dim\n  64), packing 10-dim color one-hot and tie-safe background/foreground indicators into Q and K inside native\n  FlashAttention-2 (O(L) memory) across self- and cross-attention for Layer-1 S10-equivariant matching; and (3)\n  CycleARC (0 extra params), reusing one direction token to train the same weights jointly on forward (X to Y) and\n  inverse (Y to X) synthesis and reranking via 8-view D4 CycleScore. Stripping 376 ARC-AGI-2 train / ARC-AGI-1 eval\n  overlaps, 30-min H100 ablations yield +7.5% from MirrorRoPE and +15.0% with FlashColor-QK (25.0% to 40.0% on\n  arc1-diag40). In 6.63 H100-hours, dual-checkpoint ChromaMirror-Hub + CycleARC reaches 71.50% pair pass@2 (71.25%\n  task, 285/400; 78.25% oracle) on ARC-AGI-1 and 11.81% pair (10.83% task, 13/120; 15.83% oracle) on ARC-AGI-2,\n  alongside negative results and cures for 67.3M scaling overfitting.",
@@ -109929,11 +109930,22 @@
         "updated": "2026-12-23T17:13:50+00:00",
         "version_id": "2612.39531v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_reasoning"
+      ],
       "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.39531v1"
       ]
