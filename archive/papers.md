@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-25 | Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation | 待翻译 | [arXiv 2612.39734v1](https://arxiv.org/abs/2612.39734v1) |
+| 2026-12-25 | A harness for evaluating coding agents that build surrogate models | 待翻译 | [arXiv 2612.39727v1](https://arxiv.org/abs/2612.39727v1) |
+| 2026-12-25 | Learning Efficient Linguistic Protocols for Agent Communication | 待翻译 | [arXiv 2612.39676v1](https://arxiv.org/abs/2612.39676v1) |
+| 2026-12-25 | Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability | 待翻译 | [arXiv 2612.39664v1](https://arxiv.org/abs/2612.39664v1) |
+| 2026-12-25 | Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence | 待翻译 | [arXiv 2612.39625v1](https://arxiv.org/abs/2612.39625v1) |
+| 2026-12-25 | Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs | 待翻译 | [arXiv 2612.39604v1](https://arxiv.org/abs/2612.39604v1) |
+| 2026-12-25 | Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning | 待翻译 | [arXiv 2612.39602v1](https://arxiv.org/abs/2612.39602v1) |
+| 2026-12-25 | SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models | 待翻译 | [arXiv 2612.39601v1](https://arxiv.org/abs/2612.39601v1) |
+| 2026-12-25 | Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness | 待翻译 | [arXiv 2612.39594v1](https://arxiv.org/abs/2612.39594v1) |
+| 2026-12-25 | ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning | 待翻译 | [arXiv 2612.39531v1](https://arxiv.org/abs/2612.39531v1) |
 | 2026-12-24 | FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation | FARM：通过代理推理和 CPU 联合分配进行经济高效的编译器错误检测（谷歌备用翻译） | [arXiv 2612.37731v1](https://arxiv.org/abs/2612.37731v1) |
 | 2026-12-24 | Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games | 当然是理性的？ LLM不确定性量化可以在战略游戏中揭示什么（谷歌备用翻译） | [arXiv 2612.37656v1](https://arxiv.org/abs/2612.37656v1) |
 | 2026-12-24 | PurpAgent: Integrating Security Reasoning into Coding Agents | PurpAgent：将安全推理集成到编码代理中（谷歌备用翻译） | [arXiv 2612.37651v1](https://arxiv.org/abs/2612.37651v1) |

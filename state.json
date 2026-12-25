@@ -195,7 +195,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:42:00.481953+00:00",
-    "last_complete_end": "2026-12-24T01:56:05.953364+00:00"
+    "last_complete_end": "2026-12-25T01:56:01.817286+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -1184,6 +1184,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-25": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -109870,6 +109879,395 @@
       "versions": [
         "2612.37731v1"
       ]
+    },
+    "2612.39531": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "paper": {
+        "abstract": "Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs,\n  yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit\n  few-shot demos, while generic Transformers lack geometric reflection priors, cross-pair color equivariance, and\n  bidirectional verification. We introduce ChromaMirror-Hub + CycleARC, a pure-scratch (29.4M parameters; no\n  pretrained LLM, DSL, or puzzle-ID table) multi-pair Hub-and-Spoke looped autoregressive Transformer with three\n  hardware-native innovations: (1) 4D HeadSplit-MirrorRoPE (0 extra params), keeping full-resolution 2D translation\n  RoPE on H-2 heads while dedicating one head to Mirror Anti-RoPE (zero phase error on arbitrary-size reflections\n  and 180-degree rotations) and one to Scale-Normalized Fractional RoPE; (2) Cross-Pair FlashColor-QK (head dim\n  64), packing 10-dim color one-hot and tie-safe background/foreground indicators into Q and K inside native\n  FlashAttention-2 (O(L) memory) across self- and cross-attention for Layer-1 S10-equivariant matching; and (3)\n  CycleARC (0 extra params), reusing one direction token to train the same weights jointly on forward (X to Y) and\n  inverse (Y to X) synthesis and reranking via 8-view D4 CycleScore. Stripping 376 ARC-AGI-2 train / ARC-AGI-1 eval\n  overlaps, 30-min H100 ablations yield +7.5% from MirrorRoPE and +15.0% with FlashColor-QK (25.0% to 40.0% on\n  arc1-diag40). In 6.63 H100-hours, dual-checkpoint ChromaMirror-Hub + CycleARC reaches 71.50% pair pass@2 (71.25%\n  task, 285/400; 78.25% oracle) on ARC-AGI-1 and 11.81% pair (10.83% task, 13/120; 15.83% oracle) on ARC-AGI-2,\n  alongside negative results and cures for 67.3M scaling overfitting.",
+        "authors": [
+          "Harish Santhanalakshmi Ganesan"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39531v1",
+        "published": "2026-12-23T17:13:50+00:00",
+        "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+        "updated": "2026-12-23T17:13:50+00:00",
+        "version_id": "2612.39531v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.39531v1"
+      ]
+    },
+    "2612.39594": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "paper": {
+        "abstract": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness ($W_{\\max}$), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing $W_{\\max}$ yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight $W_{\\max}$ settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by $1.80$--$2.15\\times$, reduces 300-step wall-clock time by $1.70$--$2.11\\times$, and accelerates time to target AIME accuracy by $1.47$--$2.24\\times$ at comparable or higher final accuracy, with staleness near 2--3 on the rollout-bound side of the balance point. Across all 59 runs, all eight collapses occur under train-bound allocations above staleness 15. Sample-level loss maintains stability at higher staleness than token-level loss, and train--rollout log-probability mismatch normalized by each run's early-step mean anticipates all eight observed collapses before training reward declines. Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness. We recommend balancing the node ratio first, then setting $W_{\\max}$ as an upper bound on staleness.",
+        "authors": [
+          "Kazuki Fujii",
+          "Hayate Iso",
+          "Yueying Li",
+          "Pavani Majety",
+          "Pantea Zardoshti",
+          "Zichao Yue",
+          "Shreya Gupta",
+          "Rahul Raman",
+          "Akash Mehra",
+          "Parth Mannan",
+          "Terry Kong",
+          "Jon Barker",
+          "Vitaly Kurin",
+          "Jorge Albericio Latorre",
+          "Preyesh Dalmia",
+          "Jonathan Raiman",
+          "Saurabh Mishra",
+          "Ashwath Aithal",
+          "Mohammad Shoeybi",
+          "Bita Darvish Rouhani"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.DC"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39594v1",
+        "published": "2026-12-23T17:41:03+00:00",
+        "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+        "updated": "2026-12-23T17:41:03+00:00",
+        "version_id": "2612.39594v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.39594v1"
+      ]
+    },
+    "2612.39601": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "paper": {
+        "abstract": "Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence Valuation and Exposure), which is a framework for scenario-adaptive selection of moral evidence. Grounded in Neo-Kohlbergian theory, SIEVE generates arguments from three complementary moral schemas, and a learned gate allocates how much of each argument a frozen target LLM observes. The gate is warm-started on a small set of LLM-labeled scenarios and then optimized with outcome rewards from human community judgments. Across three moral reasoning benchmarks and two target LLMs, SIEVE achieves the best average performance, outperforming prompting and reinforcement learning baselines. Human evaluation shows that the gate's schema selections become increasingly aligned with human judgments of schema appropriateness over training. Ablations further show that the gains stem from the direction of allocation: which moral lens is emphasized for each scenario matters more than the amount of evidence the target sees.",
+        "authors": [
+          "San Kim",
+          "Jihyun Lee",
+          "Yejin Jeon",
+          "Xiaoyuan Yi",
+          "Xing Xie"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39601v1",
+        "published": "2026-12-23T17:45:10+00:00",
+        "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+        "updated": "2026-12-23T17:45:10+00:00",
+        "version_id": "2612.39601v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.39601v1"
+      ]
+    },
+    "2612.39602": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "paper": {
+        "abstract": "Fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones. Existing approaches to reduce forgetting also come at a cost: low-rank adaptation and small learning rates can limit learning, while self-distillation fine-tuning (SDFT) reportedly requires about 2.5 times the FLOPs of supervised fine-tuning (SFT). Moreover, prior studies report substantially different benefits of SDFT: on the same model and task, one reports 11.1 points less forgetting than SFT, while another reports only 0.63 points. Both studies use bfloat16 computation. In this paper, we show that, perhaps surprisingly, the precision used to store the weights, gradients, and optimizer states during fine-tuning can substantially affect forgetting. Specifically, even when using the same precision for computation, storing these quantities in bfloat16 instead of float32 consistently reduced forgetting across all the full SFT configurations we tested, by up to 16.3 points on average, without necessarily compromising accuracy on the new task. A possible explanation is that many computed updates are too small to change the corresponding weights after rounding. We further show that storage precision can have a larger effect on forgetting than the choice of fine-tuning algorithm itself, and can even reverse which algorithm achieves higher accuracy on the new task. Finally, we show that the effect of the learning rate on both learning and forgetting depends on storage precision, suggesting that the two should be tuned jointly. Training precision is not merely an implementation detail. It can change the scientific conclusions we draw about how language models learn and forget.",
+        "authors": [
+          "Eran Nahum",
+          "Alaa Maalouf"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39602v1",
+        "published": "2026-12-23T17:46:12+00:00",
+        "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+        "updated": "2026-12-23T17:46:12+00:00",
+        "version_id": "2612.39602v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.39602v1"
+      ]
+    },
+    "2612.39604": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "paper": {
+        "abstract": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix. In contrast, our core idea is to shift video editing from pixels to executable 3D scene code. Because code is structured, exact to compute, and the native language of modern LLM coding agents, this interface unlocks long-horizon planning, geometric computation, and physics simulation with no video-editing training. We build a two-loop editing workflow driven by general coding agents. A reconstruction agent first lifts a source video into a reusable 3D scene program. In the inner loop, an editing agent rapidly tests and refines the 3D scene code and edits the first frame as needed, without costly video generation. In the outer loop, the agent evaluates the generated video against the editing instruction and uses visual feedback to guide further revisions in the inner loop. Ours ranks first among general-purpose video editors on all four public benchmarks, which test instruction following, compositional editing, reasoning, and physical consistency.",
+        "authors": [
+          "Zhengxuan Wei",
+          "Hanzhuo Huang",
+          "Xinghui Li",
+          "Xu Guo",
+          "Xunzhi Xiang",
+          "Zixuan Duan",
+          "Yucheng Wang",
+          "Qi Fan"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39604v1",
+        "published": "2026-12-23T17:47:33+00:00",
+        "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+        "updated": "2026-12-23T17:47:33+00:00",
+        "version_id": "2612.39604v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.39604v1"
+      ]
+    },
+    "2612.39625": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "paper": {
+        "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+        "authors": [
+          "Venus Team",
+          "Weizhi Chen",
+          "Sunhao Dai",
+          "Yong Deng",
+          "Jigang Ding",
+          "Changlong Gao",
+          "Xuanang Gao",
+          "Zhangxuan Gu",
+          "Yuan Guo",
+          "Weitong Huang",
+          "Jianrong Jiang",
+          "Runze Li",
+          "Changle Qu",
+          "Shuheng Shen",
+          "Xinyan Shi",
+          "Minghao Tang",
+          "Qiao Tong",
+          "Guoqing Wang",
+          "Wei Wang",
+          "Xiaofeng Wu",
+          "Hexiong Yang",
+          "Changshuo Zhang",
+          "Yunzhu Zhang",
+          "Beitong Zhou",
+          "Jing Zhou",
+          "Shiwen Cui",
+          "Xinhao Deng",
+          "Xiaohu Du",
+          "Yanrui Du",
+          "Yue Fang",
+          "Zichun Guo",
+          "Chunya Liu",
+          "Yuxuan Liu",
+          "Jianan Ma",
+          "Hongliang Mao",
+          "Yuqi Qing",
+          "Shuo Shao",
+          "Wujun Shi",
+          "Yuhao Sun",
+          "Qiwen Wang",
+          "Ming Wen",
+          "Jialin Wu",
+          "Zhuoer Xu",
+          "Zihan Yan",
+          "Kun Yang",
+          "Sibo Yi",
+          "Shenglin Yin",
+          "Yitong Zhang",
+          "Zhe Zhao",
+          "Jinzhen Lin",
+          "Nanjun Yu",
+          "Wenliang Zeng",
+          "Lianrun Zhang",
+          "Changhua Meng",
+          "Weiqiang Wang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39625v1",
+        "published": "2026-12-23T17:59:36+00:00",
+        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "updated": "2026-12-23T17:59:36+00:00",
+        "version_id": "2612.39625v1"
+      },
+      "rule_hits": [
+        "llm_training",
+        "llm_architecture",
+        "llm_agent",
+        "llm_efficiency",
+        "llm_safety"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.39625v1"
+      ]
+    },
+    "2612.39664": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "paper": {
+        "abstract": "LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this answer instability, sampling repeated generations across six models, five benchmarks, and a grid of temperature and top-$p$ values. Our analysis reveals a sharp disconnect between accuracy and stability: within the commonly used temperature range of $0 \\leq T \\leq 1$, benchmark accuracy stays nearly flat while the fraction of prompts with inconsistent answers rises by an average of 48 percentage points. We find that instability is structured: it concentrates on lower-accuracy prompts, persists across temperatures, and is associated with early divergence and consequential branching decisions. Finally, we show that future instability can be predicted from pre-generation features alone, without requiring ground-truth correctness annotation for training. We harness these predictions for a selective self-consistency policy, achieving accuracy competitive with existing adaptive sampling methods, while reducing wall-clock time by 27% on average. Our findings demonstrate that accuracy alone is an incomplete account of model behavior. Given its prevalence and magnitude, answer instability should be considered as a distinct aspect in both benchmarking and deployment.",
+        "authors": [
+          "Leon Swazinna",
+          "Elisabeth Kirsten",
+          "Bruno Demattos Nogueira",
+          "Asja Fischer",
+          "Muhammad Bilal Zafar"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39664v1",
+        "published": "2026-12-23T18:18:18+00:00",
+        "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+        "updated": "2026-12-23T18:18:18+00:00",
+        "version_id": "2612.39664v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.39664v1"
+      ]
+    },
+    "2612.39676": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "paper": {
+        "abstract": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimensions of communication efficiency: sender output length, receiver processing effort, and architecture-specific decoding efficiency. Through curriculum-based reflective optimization, ELPAC learns human-readable communication protocols across multiple tasks without updating model parameters. Across five communication-intensive tasks and five model configurations, ELPAC reduces output token usage by 64% on average while maintaining comparable overall task performance. Our ablations suggest that receiver reasoning feedback can improve cross-task generalization or token efficiency, depending on the model, even when reasoning is disabled at inference time. Beyond token savings, ELPAC increases the number of tokens generated per denoising step by 74% for DiffusionGemma and the mean number of tokens accepted per verification round by 8--22% for speculative decoding models. Together, our work highlights the potential of natural language protocols for efficient and human-auditable multi-agent communication.",
+        "authors": [
+          "Zheng Wei Lim",
+          "Ivan Titov"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.MA"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39676v1",
+        "published": "2026-12-23T18:26:43+00:00",
+        "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+        "updated": "2026-12-23T18:26:43+00:00",
+        "version_id": "2612.39676v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_agent",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.39676v1"
+      ]
+    },
+    "2612.39727": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "paper": {
+        "abstract": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensive scientific machine learning tasks. Evaluation of these agents needs careful consideration and formalism since an agent may choose to read its grader, reuse earlier work or score itself on data of its own choosing. Our contribution is a harness for agentic surrogate modeling, the fixed code around the agent, which we define mathematically using the category-theoretic formalism Harn. The definition states what is frozen for a fair evaluation and what may change. The task, the time limit, the isolation of each session and grading on a test set the agent never sees are frozen, and only the tooling given to the agent may change. We apply the harness to ten surrogate problems that range from tabular datasets to PDE solves. We use three levels of tooling, namely a bare coding agent, a guided agent with skills that encode surrogate modeling knowledge, and a planning agent that also has planning tools. Each problem is run ten times at each level, so that reliability is reported as a pass rate with a stated credibility. The agents deliver a passing surrogate model in 283 of the 300 sessions. Under this harness we find that coding agents are ready to take over the model-building part of the scientific machine learning expert's role on most of the problems we pose.",
+        "authors": [
+          "Maxwell Bolt",
+          "Maurice Reimer",
+          "Ilias Bilionis"
+        ],
+        "categories": [
+          "cs.CE",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39727v1",
+        "published": "2026-12-23T18:47:43+00:00",
+        "title": "A harness for evaluating coding agents that build surrogate models",
+        "updated": "2026-12-23T18:47:43+00:00",
+        "version_id": "2612.39727v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.39727v1"
+      ]
+    },
+    "2612.39734": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T01:56:01.817286+00:00",
+      "paper": {
+        "abstract": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-to-procedural 3D coding over 368 artist-authored assets across 11 categories, 40 subcategories, and diverse modeling styles, totaling 1,104 tasks with paired 3D ground truth under Multi-view-to-3D (MV-to-3D), Single-view-to-3D (SV-to-3D), and Clay-to-3D. Second, whereas existing metrics offer limited signals restricted to VLM judges or surface distances, we propose a multi-level evaluation suite (17 quality and 3 efficiency metrics) that cuts 3D coding into three capability levels (geometric fidelity, mesh quality, and execution-grounded code quality), providing fine-grained supervision and evaluation signals to guide frontier MLLMs and 3D coding research, and revealing that high fidelity ensures neither clean topology nor reliable semantic edits. Third, we develop Code2Object-Harness, an agentic workflow pairing MLLM modeling with critic-free geometric optimization, polygon-guided code repair, and an optional skill memory that distills modeling experience into reusable rules. On MV-to-3D with GPT-6.1 Sol and Claude Opus 5.5, it improves geometric fidelity by 1.32-2.87 points and mesh quality by 1.56-4.15 points over their native agents, using 41.86-64.00% fewer tokens.",
+        "authors": [
+          "Qinfeng Xiao",
+          "Chenhan Jiang",
+          "Wenyi Li",
+          "Xinyuan Zhang",
+          "Bo Yang",
+          "Kit-lun Yick",
+          "Yirui Guan",
+          "Lifu Wang",
+          "Xiaoxue Chen",
+          "Song Tang",
+          "Jiaxin Lin",
+          "Rui Chen"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39734v1",
+        "published": "2026-12-23T18:50:51+00:00",
+        "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+        "updated": "2026-12-23T18:50:51+00:00",
+        "version_id": "2612.39734v1"
+      },
+      "rule_hits": [
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.39734v1"
+      ]
     }
   },
   "runs": [
@@ -112085,10 +112483,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-25",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261225T015601Z-0600089d",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-25T01:56:00+00:00",
+          "seen": 59,
+          "start": "2026-12-18T01:56:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-12-25T01:56:01.817286+00:00",
       "window": {
         "end": "2026-12-25T01:56:01.817286+00:00",
