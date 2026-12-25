@@ -8,7 +8,7 @@
 | 2026-12-25 | A harness for evaluating coding agents that build surrogate models | 用于评估构建代理模型的编码代理的工具 | [arXiv 2612.39727v1](https://arxiv.org/abs/2612.39727v1) |
 | 2026-12-25 | Learning Efficient Linguistic Protocols for Agent Communication | 学习高效的智能体通信语言协议 | [arXiv 2612.39676v1](https://arxiv.org/abs/2612.39676v1) |
 | 2026-12-25 | Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability | 准确性稳定，但答案不稳定：表征和利用大型语言模型答案的不稳定性 | [arXiv 2612.39664v1](https://arxiv.org/abs/2612.39664v1) |
-| 2026-12-25 | Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence | 待翻译 | [arXiv 2612.39625v1](https://arxiv.org/abs/2612.39625v1) |
+| 2026-12-25 | Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence | Agent-Venus：推动高效智能体能力与安全的前沿 | [arXiv 2612.39625v1](https://arxiv.org/abs/2612.39625v1) |
 | 2026-12-25 | Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs | 待翻译 | [arXiv 2612.39604v1](https://arxiv.org/abs/2612.39604v1) |
 | 2026-12-25 | Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning | 待翻译 | [arXiv 2612.39602v1](https://arxiv.org/abs/2612.39602v1) |
 | 2026-12-25 | SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models | 待翻译 | [arXiv 2612.39601v1](https://arxiv.org/abs/2612.39601v1) |
