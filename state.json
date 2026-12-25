@@ -109947,11 +109947,13 @@
         "llm_reasoning"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-25T01:56:01.817286+00:00",
-        "run_id": "20261225T015601Z-0600089d",
-        "stage": "translation"
+      "title_zh": "ChromaMirrorHub 与 CycleARC：纯从零开始视觉抽象推理的几何、色彩和前向-反向归纳偏置",
+      "translation": {
+        "abstract_zh": "从零开始在 ARC-AGI-1 和 ARC-AGI-2 上训练的纯神经模型，为前沿大型语言模型提供了一种紧凑的替代方案，然而单网格任务-令牌模型隐藏了数亿每谜题嵌入参数，并且会过拟合少量示例，而通用 Transformer 缺乏几何反射先验、跨对颜色等变性以及双向验证。我们引入 ChromaMirror-Hub + CycleARC，一种从零开始（29.4M 参数；无预训练 LLM、DSL 或谜题 ID 表）的多对 Hub-and-Spoke 循环自回归 Transformer，具有三项硬件原生创新：（1）4D HeadSplit-MirrorRoPE（无额外参数），在 H-2 个头上保持全分辨率二维平移 RoPE，同时将一个头专用于镜像反 RoPE（对任意尺寸的反射和 180 度旋转零相位误差），另一个用于尺度归一化分数 RoPE；（2）Cross-Pair FlashColor-QK（头维度 64），将 10 维颜色一热向量以及安全绑定的背景/前景指示器打包到 Q 和 K 中在原生环境中  \nFlashAttention-2（O(L) 内存）跨 Layer-1 S10-等变匹配的自注意力和跨注意力；以及 (3)  \nCycleARC（无需额外参数），重用单向 token 来联合训练同一权重在前向（X 到 Y）和逆向（Y 到 X）的合成及通过 8 视图 D4 CycleScore 进行重新排序。在剔除 376 条 ARC-AGI-2 训练 / ARC-AGI-1 评估重叠后，30 分钟 H100 消融实验显示 MirrorRoPE 提升 +7.5%，FlashColor-QK 提升 +15.0%（arc1-diag40 从 25.0% 提升到 40.0%）。在 6.63 H100 小时内，双检查点 ChromaMirror-Hub + CycleARC 在 ARC-AGI-1 上达到 71.50% pair pass@2（任务 71.25%，285/400；oracle 78.25%），在 ARC-AGI-2 上达到 11.81% pair（任务 10.83%，13/120；oracle 15.83%），同时还包括负面结果及针对 6730 万规模过拟合的修正措施。",
+        "title_zh": "ChromaMirrorHub 与 CycleARC：纯从零开始视觉抽象推理的几何、色彩和前向-反向归纳偏置"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.39531v1"
       ]
