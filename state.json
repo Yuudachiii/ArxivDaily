@@ -110595,11 +110595,13 @@
         "llm_multimodal"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-25T01:56:01.817286+00:00",
-        "run_id": "20261225T015601Z-0600089d",
-        "stage": "translation"
+      "title_zh": "Code2Object：基准测试与利用代理式3D代码生成",
+      "translation": {
+        "abstract_zh": "前沿多模态大模型（MLLMs）在结构化机械CAD建模方面表现出色，但它们将任意、现实中的三维物体转录为艺术级程序化代码的能力尚不清楚。为弥合这一差距，我们提出了Code2Object，并在三个核心贡献上展开。首先，我们构建了Code2Object-Bench，用于跨368个艺术家创作资产的野生到程序化三维编码，涵盖11类、40个子类以及多样化建模风格，共计1,104个任务，并在多视图到三维（Multi-view-to-3D, MV-to-3D）、单视图到三维（Single-view-to-3D, SV-to-3D）和粘土到三维（Clay-to-3D）设置下提供配对的三维真实数据。其次，现有指标的信号有限，仅限于视觉语言模型（VLM）评判或表面距离，我们提出了一个多层次评估套件（17个质量指标和3个效率指标），将三维编码拆分为三个能力层级（几何保真度、网格质量和执行基础代码质量），为前沿MLLMs和三维编码研究提供细粒度的监督与评估信号，并揭示高保真度既不保证拓扑的干净，也不保证语义编辑的可靠性。第三，我们开发了 Code2Object-Harness，这是一种代理工作流程，将多模态大模型（MLLM）建模与无评论几何优化、基于多边形的代码修复以及可选的技能记忆相结合，技能记忆将建模经验提炼成可重复使用的规则。在使用 GPT-6.1 Sol 和 Claude Opus 5.5 的 MV-to-3D 任务中，它在几何保真度上较原生代理提高了 1.32-2.87 分，网格质量提高了 1.56-4.15 分，使用的 token 数量减少了 41.86-64.00%。",
+        "title_zh": "Code2Object：基准测试与利用代理式3D代码生成"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.39734v1"
       ]
