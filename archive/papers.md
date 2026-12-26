@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-26 | One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction | 一个原生多语言大型模型以统一流式空间推理与重建 | [arXiv 2612.41456v1](https://arxiv.org/abs/2612.41456v1) |
-| 2026-12-26 | Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure | 待翻译 | [arXiv 2612.41435v1](https://arxiv.org/abs/2612.41435v1) |
+| 2026-12-26 | Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure | Ramulus：一个用于持续研究的多代理系统，从最初构想到结束 | [arXiv 2612.41435v1](https://arxiv.org/abs/2612.41435v1) |
 | 2026-12-26 | Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning | 待翻译 | [arXiv 2612.41432v1](https://arxiv.org/abs/2612.41432v1) |
 | 2026-12-26 | Auditing LLM-as-a-Judge Biases in Decision Models | 待翻译 | [arXiv 2612.41429v1](https://arxiv.org/abs/2612.41429v1) |
 | 2026-12-26 | At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases | 待翻译 | [arXiv 2612.41423v1](https://arxiv.org/abs/2612.41423v1) |
