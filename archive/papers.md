@@ -7,7 +7,7 @@
 | 2026-12-26 | One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction | 一个原生多语言大型模型以统一流式空间推理与重建 | [arXiv 2612.41456v1](https://arxiv.org/abs/2612.41456v1) |
 | 2026-12-26 | Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure | Ramulus：一个用于持续研究的多代理系统，从最初构想到结束 | [arXiv 2612.41435v1](https://arxiv.org/abs/2612.41435v1) |
 | 2026-12-26 | Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning | 循环权重空间编程：用于长算法推理的 LLM 编写的变换器 | [arXiv 2612.41432v1](https://arxiv.org/abs/2612.41432v1) |
-| 2026-12-26 | Auditing LLM-as-a-Judge Biases in Decision Models | 待翻译 | [arXiv 2612.41429v1](https://arxiv.org/abs/2612.41429v1) |
+| 2026-12-26 | Auditing LLM-as-a-Judge Biases in Decision Models | 审计大型语言模型作为法官在决策模型中的偏见 | [arXiv 2612.41429v1](https://arxiv.org/abs/2612.41429v1) |
 | 2026-12-26 | At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases | 待翻译 | [arXiv 2612.41423v1](https://arxiv.org/abs/2612.41423v1) |
 | 2026-12-26 | Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses | 待翻译 | [arXiv 2612.41397v1](https://arxiv.org/abs/2612.41397v1) |
 | 2026-12-26 | RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents | 待翻译 | [arXiv 2612.41368v1](https://arxiv.org/abs/2612.41368v1) |
