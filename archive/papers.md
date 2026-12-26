@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-26 | One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction | 待翻译 | [arXiv 2612.41456v1](https://arxiv.org/abs/2612.41456v1) |
+| 2026-12-26 | Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure | 待翻译 | [arXiv 2612.41435v1](https://arxiv.org/abs/2612.41435v1) |
+| 2026-12-26 | Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning | 待翻译 | [arXiv 2612.41432v1](https://arxiv.org/abs/2612.41432v1) |
+| 2026-12-26 | Auditing LLM-as-a-Judge Biases in Decision Models | 待翻译 | [arXiv 2612.41429v1](https://arxiv.org/abs/2612.41429v1) |
+| 2026-12-26 | At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases | 待翻译 | [arXiv 2612.41423v1](https://arxiv.org/abs/2612.41423v1) |
+| 2026-12-26 | Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses | 待翻译 | [arXiv 2612.41397v1](https://arxiv.org/abs/2612.41397v1) |
+| 2026-12-26 | RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents | 待翻译 | [arXiv 2612.41368v1](https://arxiv.org/abs/2612.41368v1) |
+| 2026-12-26 | Allo3DLM: Video-Free Motion Captioning in the Context of Environment | 待翻译 | [arXiv 2612.41351v1](https://arxiv.org/abs/2612.41351v1) |
+| 2026-12-26 | DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support | 待翻译 | [arXiv 2612.41344v1](https://arxiv.org/abs/2612.41344v1) |
+| 2026-12-26 | CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps | 待翻译 | [arXiv 2612.41338v1](https://arxiv.org/abs/2612.41338v1) |
 | 2026-12-25 | Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation | Code2Object：基准测试与利用代理式3D代码生成 | [arXiv 2612.39734v1](https://arxiv.org/abs/2612.39734v1) |
 | 2026-12-25 | A harness for evaluating coding agents that build surrogate models | 用于评估构建代理模型的编码代理的工具 | [arXiv 2612.39727v1](https://arxiv.org/abs/2612.39727v1) |
 | 2026-12-25 | Learning Efficient Linguistic Protocols for Agent Communication | 学习高效的智能体通信语言协议 | [arXiv 2612.39676v1](https://arxiv.org/abs/2612.39676v1) |
