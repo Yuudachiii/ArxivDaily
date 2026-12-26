@@ -11,7 +11,7 @@
 | 2026-12-26 | At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases | 在医学理解的边缘：异常病例预测与洞察生成的基准 | [arXiv 2612.41423v1](https://arxiv.org/abs/2612.41423v1) |
 | 2026-12-26 | Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses | 跨运营商组合攻击：可插拔大型语言模型代理的新型攻击面 | [arXiv 2612.41397v1](https://arxiv.org/abs/2612.41397v1) |
 | 2026-12-26 | RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents | RSI-银河：为通用代理演化、扩展和内部化控制装置 | [arXiv 2612.41368v1](https://arxiv.org/abs/2612.41368v1) |
-| 2026-12-26 | Allo3DLM: Video-Free Motion Captioning in the Context of Environment | 待翻译 | [arXiv 2612.41351v1](https://arxiv.org/abs/2612.41351v1) |
+| 2026-12-26 | Allo3DLM: Video-Free Motion Captioning in the Context of Environment | Allo3DLM：环境背景下的视频无依赖动作字幕 | [arXiv 2612.41351v1](https://arxiv.org/abs/2612.41351v1) |
 | 2026-12-26 | DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support | 待翻译 | [arXiv 2612.41344v1](https://arxiv.org/abs/2612.41344v1) |
 | 2026-12-26 | CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps | 待翻译 | [arXiv 2612.41338v1](https://arxiv.org/abs/2612.41338v1) |
 | 2026-12-25 | Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation | Code2Object：基准测试与利用代理式3D代码生成 | [arXiv 2612.39734v1](https://arxiv.org/abs/2612.39734v1) |
