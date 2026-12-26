@@ -13,7 +13,7 @@
 | 2026-12-26 | RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents | RSI-银河：为通用代理演化、扩展和内部化控制装置 | [arXiv 2612.41368v1](https://arxiv.org/abs/2612.41368v1) |
 | 2026-12-26 | Allo3DLM: Video-Free Motion Captioning in the Context of Environment | Allo3DLM：环境背景下的视频无依赖动作字幕 | [arXiv 2612.41351v1](https://arxiv.org/abs/2612.41351v1) |
 | 2026-12-26 | DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support | DemenCare：以护理者为中心的指标及非正式痴呆症护理者支持的试点评估 | [arXiv 2612.41344v1](https://arxiv.org/abs/2612.41344v1) |
-| 2026-12-26 | CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps | 待翻译 | [arXiv 2612.41338v1](https://arxiv.org/abs/2612.41338v1) |
+| 2026-12-26 | CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps | CDLM 求解器：连续扩散语言模型可以在16步中生成一千个标记 | [arXiv 2612.41338v1](https://arxiv.org/abs/2612.41338v1) |
 | 2026-12-25 | Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation | Code2Object：基准测试与利用代理式3D代码生成 | [arXiv 2612.39734v1](https://arxiv.org/abs/2612.39734v1) |
 | 2026-12-25 | A harness for evaluating coding agents that build surrogate models | 用于评估构建代理模型的编码代理的工具 | [arXiv 2612.39727v1](https://arxiv.org/abs/2612.39727v1) |
 | 2026-12-25 | Learning Efficient Linguistic Protocols for Agent Communication | 学习高效的智能体通信语言协议 | [arXiv 2612.39676v1](https://arxiv.org/abs/2612.39676v1) |

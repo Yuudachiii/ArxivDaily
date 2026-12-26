@@ -111374,11 +111374,13 @@
         "llm_eval"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-26T01:56:05.640866+00:00",
-        "run_id": "20261226T015605Z-ba68edcd",
-        "stage": "translation"
+      "title_zh": "CDLM 求解器：连续扩散语言模型可以在16步中生成一千个标记",
+      "translation": {
+        "abstract_zh": "连续扩散语言模型（CDLMs）通过迭代去噪为并行文本生成提供了一种有前景的方法。在推断阶段，采样器将模型的预测转换为文本，通常通过模拟概率流常微分方程（ODE）实现。然而，即使是准确的积分在模型低估其依赖关系时，也可能产生单独合理的标记组合的冲突情况。我们引入了CDLM-Solver，这是一种无需训练的采样器，它可以从相同的预训练模型生成明显更好的文本，同时所需的函数评估次数（NFEs）大大减少。通过外推模型预测的变化，CDLM-Solver增强了各位置之间的反馈。在一个简单的双标记模型中，我们展示了这一反馈如何利用学习到的依赖关系。当模型仍未做出决定时，反馈可以增强对兼容组合的偏好，同时削弱对不匹配组合的偏好。通过测量各位置之间的影响强度，我们识别出一个狭窄的噪声水平范围用于集中网络评估以进行少步生成。在 LangFlow-OpenWebText 上，CDLM-Solver 仅用 16 次 NFE 就生成了 1024 个标记的段落，运行速度比 1024 步本地采样快 45 倍，同时在样本内部熵较高时生成困惑度降了一半以上。盲目 LLM 评估也显示 CDLM-Solver 在 OpenWebText 和 LM1B 上都优于本地采样。CDLM-Solver 还可以迁移到 FLM 以及另外两个内部 CDLM。",
+        "title_zh": "CDLM 求解器：连续扩散语言模型可以在16步中生成一千个标记"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.41338v1"
       ]
