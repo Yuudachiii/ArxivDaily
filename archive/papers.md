@@ -9,7 +9,7 @@
 | 2026-12-26 | Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning | 循环权重空间编程：用于长算法推理的 LLM 编写的变换器 | [arXiv 2612.41432v1](https://arxiv.org/abs/2612.41432v1) |
 | 2026-12-26 | Auditing LLM-as-a-Judge Biases in Decision Models | 审计大型语言模型作为法官在决策模型中的偏见 | [arXiv 2612.41429v1](https://arxiv.org/abs/2612.41429v1) |
 | 2026-12-26 | At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases | 在医学理解的边缘：异常病例预测与洞察生成的基准 | [arXiv 2612.41423v1](https://arxiv.org/abs/2612.41423v1) |
-| 2026-12-26 | Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses | 待翻译 | [arXiv 2612.41397v1](https://arxiv.org/abs/2612.41397v1) |
+| 2026-12-26 | Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses | 跨运营商组合攻击：可插拔大型语言模型代理的新型攻击面 | [arXiv 2612.41397v1](https://arxiv.org/abs/2612.41397v1) |
 | 2026-12-26 | RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents | 待翻译 | [arXiv 2612.41368v1](https://arxiv.org/abs/2612.41368v1) |
 | 2026-12-26 | Allo3DLM: Video-Free Motion Captioning in the Context of Environment | 待翻译 | [arXiv 2612.41351v1](https://arxiv.org/abs/2612.41351v1) |
 | 2026-12-26 | DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support | 待翻译 | [arXiv 2612.41344v1](https://arxiv.org/abs/2612.41344v1) |
