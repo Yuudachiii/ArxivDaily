@@ -111316,7 +111316,9 @@
       ]
     },
     "2612.41338": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-26T01:56:05.640866+00:00",
@@ -111342,6 +111344,11 @@
         "llm_eval"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-26T01:56:05.640866+00:00",
+        "run_id": "20261226T015605Z-ba68edcd",
+        "stage": "selection"
+      },
       "versions": [
         "2612.41338v1"
       ]
