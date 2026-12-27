@@ -111828,9 +111828,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_multimodal",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_multimodal",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-27T01:56:00.754411+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "Video Anomaly Detection (VAD) in streaming settings must identify rare, open-ended, and scene-dependent events while operating online and at frame rate. Training-based VAD methods assume fixed distributions and predefined anomaly categories, limiting generalization to unseen events. In contrast, training-free approaches based on Multimodal Large Language Models (MLLMs) are more flexible but often rely on global temporal context or lack real-time throughput. We propose CHAD (Contextualized Hypotheses for Anomaly Detection), a training-free VAD framework supporting online inference, real-time throughput, and scene-adaptive anomaly detection. CHAD detects anomalies by matching frames against a per-video bank of contextualized hypotheses: short textual conjectures describing plausible normal scene continuations and anomalous deviations grounded in them. CHAD separates hypothesis formation from anomaly scoring into two asynchronous branches sharing a Hypothesis Bank. A slow Hypothesis Generator periodically prompts a frozen MLLM on the latest frame to update the Hypothesis Bank with scene-grounded normal and anomalous hypotheses. In parallel, a fast Evidence Matching branch encodes incoming frames with a frozen video encoder and matches them against the Hypothesis Bank to produce frame-level anomaly scores. This design avoids future frames, temporal smoothing, and autoregressive computation in the decision branch. Experiments on UCF-Crime and XD-Violence show that CHAD achieves state-of-the-art performance among online training-free methods while maintaining real-time inference, with an average end-to-end runtime of 13.4 ms per frame on a single RTX 3090. CHAD also remains competitive with offline training-free approaches relying on future context or batch processing.",
         "authors": [
@@ -111850,15 +111866,11 @@
         "updated": "2026-12-24T15:38:49+00:00",
         "version_id": "2612.41140v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_multimodal"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-27T01:56:00.754411+00:00",
-        "run_id": "20261227T015600Z-77283d45",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.41140v1"
       ]
