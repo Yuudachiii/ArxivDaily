@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-27 | NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale | NumericBridge：在大规模现有 GPU 和 NPU 堆栈中缓解数值差异 | [arXiv 2612.41334v1](https://arxiv.org/abs/2612.41334v1) |
 | 2026-12-27 | CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows | CADFlow：通过专业 CAD 工作流程评估多模态智能体在生产力任务中的表现 | [arXiv 2612.41332v1](https://arxiv.org/abs/2612.41332v1) |
-| 2026-12-27 | Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers | 待翻译 | [arXiv 2612.41316v1](https://arxiv.org/abs/2612.41316v1) |
+| 2026-12-27 | Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers | 可扩展的确定性与自主性FAERS药物监测安全信号在血液系统癌症中的研究 | [arXiv 2612.41316v1](https://arxiv.org/abs/2612.41316v1) |
 | 2026-12-27 | Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It | 待翻译 | [arXiv 2612.41276v1](https://arxiv.org/abs/2612.41276v1) |
 | 2026-12-27 | Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | 待翻译 | [arXiv 2612.41272v1](https://arxiv.org/abs/2612.41272v1) |
 | 2026-12-27 | SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model | 待翻译 | [arXiv 2612.41259v1](https://arxiv.org/abs/2612.41259v1) |
