@@ -112447,11 +112447,13 @@
         "llm_training"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-27T01:56:00.754411+00:00",
-        "run_id": "20261227T015600Z-77283d45",
-        "stage": "translation"
+      "title_zh": "NumericBridge：在大规模现有 GPU 和 NPU 堆栈中缓解数值差异",
+      "translation": {
+        "abstract_zh": "将大型语言模型在现有 GPU 和 NPU 堆栈之间迁移可能会改变它们的预测和参数更新。对于 AI 基础设施工程师来说，在不同软件版本间重现、诊断和修复这些差异可能非常耗时。对于 NPU 经验有限的用户，当他们的结果与 GPU 基线不同步时，可能不确定应当做出哪些更改。我们推出了 NumericBridge，这是一个开源框架，用于诊断和减轻推理、监督微调和强化学习中的数值差异。给定一个自然语言请求，代理能够自主地调整两个环境、运行实验、识别原因、实施并验证修复，并起草一个上游拉取请求。我们还建立了一个开放社区，开发者可以在共享案例中扩展新的测量、测试和修复，这些内容可以在后续调查中被代理重用。到 2026 年 12 月，NumericBridge 社区已记录了 1,109 个案例、677 个问题和 279 个已验证的记录。修复。贡献者还向21个上游项目提交了45个拉取和合并请求，其中已有三个被合并。",
+        "title_zh": "NumericBridge：在大规模现有 GPU 和 NPU 堆栈中缓解数值差异"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.41334v1"
       ]
