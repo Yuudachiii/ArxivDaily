@@ -111889,7 +111889,9 @@
       ]
     },
     "2612.41241": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-27T01:56:00.754411+00:00",
@@ -111915,6 +111917,11 @@
         "llm_efficiency"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-27T01:56:00.754411+00:00",
+        "run_id": "20261227T015600Z-77283d45",
+        "stage": "selection"
+      },
       "versions": [
         "2612.41241v1"
       ]
