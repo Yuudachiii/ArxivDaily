@@ -112043,11 +112043,13 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-27T01:56:00.754411+00:00",
-        "run_id": "20261227T015600Z-77283d45",
-        "stage": "translation"
+      "title_zh": "DuetQ：联合优化码本和分配以实现低位后训练量化",
+      "translation": {
+        "abstract_zh": "训练后量化（PTQ）显著降低了大语言模型（LLM）的部署成本，但在极低比特宽度下保持模型质量仍然具有挑战性。在本文中，我们提出了 DuetQ，一种高效的优化框架，可联合优化 PTQ 的码本和分配。其核心思想是通过等效重构，将连续的按层重建损失与离散量化解耦。重要的是，所得的量化子问题对仿射量化器和非均匀标量码本均可得到精确解。我们建立了 DuetQ 方法在 PTQ 上的收敛性。此外，我们还建立了 DuetQ 生成序列的渐近 R 线性收敛速率，从理论角度证明了其在 PTQ 中的高效性。在三个模型参数从 1B 到 14B 的 LLM 上进行的大量实验表明，DuetQ 在困惑度和平均零样本任务上均持续优于竞争的 PTQ 基线。准确性。我们还将 DuetQ 扩展到扩散变换器，在 4 位权重量化下实现比全精度图像生成更高的保真度。我们在 https://huggingface.co/Pi-y 发布了 Mistral-7B 和 PixArt-$Σ$ 的量化检查点。",
+        "title_zh": "DuetQ：联合优化码本和分配以实现低位后训练量化"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.41241v1"
       ]

@@ -10,7 +10,7 @@
 | 2026-12-27 | Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It | 审计饥饿：当受预算限制的LLM代理监督忽视违规类型及其解决方法 | [arXiv 2612.41276v1](https://arxiv.org/abs/2612.41276v1) |
 | 2026-12-27 | Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | 面向语义引导的动态度量学习用于零样本城市交通状态推断：利用大型语言模型增强的知识图谱 | [arXiv 2612.41272v1](https://arxiv.org/abs/2612.41272v1) |
 | 2026-12-27 | SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model | SocietyFold：具有社会世界模型的自适应多尺度仿真 | [arXiv 2612.41259v1](https://arxiv.org/abs/2612.41259v1) |
-| 2026-12-27 | DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization | 待翻译 | [arXiv 2612.41241v1](https://arxiv.org/abs/2612.41241v1) |
+| 2026-12-27 | DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization | DuetQ：联合优化码本和分配以实现低位后训练量化 | [arXiv 2612.41241v1](https://arxiv.org/abs/2612.41241v1) |
 | 2026-12-27 | Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization | 待翻译 | [arXiv 2612.41160v1](https://arxiv.org/abs/2612.41160v1) |
 | 2026-12-27 | Contextualized Hypotheses for Real-Time Online Video Anomaly Detection | 待翻译 | [arXiv 2612.41140v1](https://arxiv.org/abs/2612.41140v1) |
 | 2026-12-27 | FactorLLM1.0 Technical Report | 待翻译 | [arXiv 2612.41077v1](https://arxiv.org/abs/2612.41077v1) |
