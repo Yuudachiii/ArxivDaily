@@ -111802,6 +111802,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-27T01:56:00.754411+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "We introduce FactorLLM1.0, an effort to build a high-performing large language model for the specialized task of quantitative factor mining. We construct diverse reasoning-oriented training data from three complementary sources: financial research reports, public factor libraries with operator documentation, and backtest-screened distillation from strong language models. We use supervised fine-tuning (SFT) to adapt Qwen3.8-27B. To evaluate both factor-mining knowledge and the quality of generated factors, we present FactorLLM-Benchmark, built from our data and our Alpha-Kernel backtesting engine. The benchmark measures basic knowledge, answer completeness and explainability, and factor performance under full, incremental, and standalone evaluation. Small-data experiments show that several 200-example variants improve over the base model on important benchmark dimensions, although the strongest API model remains ahead on the reported aggregate metrics. These results motivate broader controlled experiments on data composition and post-training. We release the fine-tuned model weights and FactorLLM-Benchmark.",
@@ -111832,13 +111833,26 @@
         "updated": "2026-12-24T14:48:38+00:00",
         "version_id": "2612.41077v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_efficiency"
+      ],
       "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_reasoning",
         "llm_training",
         "llm_efficiency"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.41077v1"
       ]
