@@ -111854,11 +111854,13 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-27T01:56:00.754411+00:00",
-        "run_id": "20261227T015600Z-77283d45",
-        "stage": "translation"
+      "title_zh": "FactorLLM1.0 技术报告",
+      "translation": {
+        "abstract_zh": "我们推出了 FactorLLM1.0，这是一个旨在为量化因子挖掘这一专门任务构建高性能大语言模型的尝试。我们从三个互补的来源构建了多样化、以推理为导向的训练数据：金融研究报告、带操作文档的公共因子库，以及通过强大语言模型筛选回测得到的蒸馏数据。我们使用监督微调（SFT）来适配 Qwen3.8-27B。为了评估因子挖掘知识和生成因子的质量，我们提出了 FactorLLM-Benchmark，该基准基于我们的数据和 Alpha-Kernel 回测引擎构建。该基准衡量基本知识、答案完整性和可解释性，以及在全量、增量和独立评估下的因子表现。小数据实验显示，几个200个示例的变体在重要基准维度上优于基础模型，尽管在报告的综合指标上最强 API 模型仍然领先。这些结果激发了更广泛的研究兴趣。关于数据组成和训练后阶段的受控实验。我们发布了微调后的模型权重和 FactorLLM-Benchmark。",
+        "title_zh": "FactorLLM1.0 技术报告"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.41077v1"
       ]

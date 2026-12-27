@@ -13,7 +13,7 @@
 | 2026-12-27 | DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization | DuetQ：联合优化码本和分配以实现低位后训练量化 | [arXiv 2612.41241v1](https://arxiv.org/abs/2612.41241v1) |
 | 2026-12-27 | Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization | 通过大规模具体化探索大型语言模型中的论证性知识 | [arXiv 2612.41160v1](https://arxiv.org/abs/2612.41160v1) |
 | 2026-12-27 | Contextualized Hypotheses for Real-Time Online Video Anomaly Detection | 用于实时在线视频异常检测的情境化假设 | [arXiv 2612.41140v1](https://arxiv.org/abs/2612.41140v1) |
-| 2026-12-27 | FactorLLM1.0 Technical Report | 待翻译 | [arXiv 2612.41077v1](https://arxiv.org/abs/2612.41077v1) |
+| 2026-12-27 | FactorLLM1.0 Technical Report | FactorLLM1.0 技术报告 | [arXiv 2612.41077v1](https://arxiv.org/abs/2612.41077v1) |
 | 2026-12-26 | One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction | 一个原生多语言大型模型以统一流式空间推理与重建 | [arXiv 2612.41456v1](https://arxiv.org/abs/2612.41456v1) |
 | 2026-12-26 | Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure | Ramulus：一个用于持续研究的多代理系统，从最初构想到结束 | [arXiv 2612.41435v1](https://arxiv.org/abs/2612.41435v1) |
 | 2026-12-26 | Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning | 循环权重空间编程：用于长算法推理的 LLM 编写的变换器 | [arXiv 2612.41432v1](https://arxiv.org/abs/2612.41432v1) |
