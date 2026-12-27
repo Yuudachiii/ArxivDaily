@@ -11,7 +11,7 @@
 | 2026-12-27 | Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | 面向语义引导的动态度量学习用于零样本城市交通状态推断：利用大型语言模型增强的知识图谱 | [arXiv 2612.41272v1](https://arxiv.org/abs/2612.41272v1) |
 | 2026-12-27 | SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model | SocietyFold：具有社会世界模型的自适应多尺度仿真 | [arXiv 2612.41259v1](https://arxiv.org/abs/2612.41259v1) |
 | 2026-12-27 | DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization | DuetQ：联合优化码本和分配以实现低位后训练量化 | [arXiv 2612.41241v1](https://arxiv.org/abs/2612.41241v1) |
-| 2026-12-27 | Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization | 待翻译 | [arXiv 2612.41160v1](https://arxiv.org/abs/2612.41160v1) |
+| 2026-12-27 | Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization | 通过大规模具体化探索大型语言模型中的论证性知识 | [arXiv 2612.41160v1](https://arxiv.org/abs/2612.41160v1) |
 | 2026-12-27 | Contextualized Hypotheses for Real-Time Online Video Anomaly Detection | 待翻译 | [arXiv 2612.41140v1](https://arxiv.org/abs/2612.41140v1) |
 | 2026-12-27 | FactorLLM1.0 Technical Report | 待翻译 | [arXiv 2612.41077v1](https://arxiv.org/abs/2612.41077v1) |
 | 2026-12-26 | One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction | 一个原生多语言大型模型以统一流式空间推理与重建 | [arXiv 2612.41456v1](https://arxiv.org/abs/2612.41456v1) |
