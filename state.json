@@ -112381,7 +112381,8 @@
     },
     "2612.41334": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
       "decision": {
@@ -112446,6 +112447,11 @@
         "llm_training"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-27T01:56:00.754411+00:00",
+        "run_id": "20261227T015600Z-77283d45",
+        "stage": "translation"
+      },
       "versions": [
         "2612.41334v1"
       ]
