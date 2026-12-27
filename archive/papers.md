@@ -8,7 +8,7 @@
 | 2026-12-27 | CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows | CADFlow：通过专业 CAD 工作流程评估多模态智能体在生产力任务中的表现 | [arXiv 2612.41332v1](https://arxiv.org/abs/2612.41332v1) |
 | 2026-12-27 | Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers | 可扩展的确定性与自主性FAERS药物监测安全信号在血液系统癌症中的研究 | [arXiv 2612.41316v1](https://arxiv.org/abs/2612.41316v1) |
 | 2026-12-27 | Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It | 审计饥饿：当受预算限制的LLM代理监督忽视违规类型及其解决方法 | [arXiv 2612.41276v1](https://arxiv.org/abs/2612.41276v1) |
-| 2026-12-27 | Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | 待翻译 | [arXiv 2612.41272v1](https://arxiv.org/abs/2612.41272v1) |
+| 2026-12-27 | Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | 面向语义引导的动态度量学习用于零样本城市交通状态推断：利用大型语言模型增强的知识图谱 | [arXiv 2612.41272v1](https://arxiv.org/abs/2612.41272v1) |
 | 2026-12-27 | SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model | 待翻译 | [arXiv 2612.41259v1](https://arxiv.org/abs/2612.41259v1) |
 | 2026-12-27 | DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization | 待翻译 | [arXiv 2612.41241v1](https://arxiv.org/abs/2612.41241v1) |
 | 2026-12-27 | Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization | 待翻译 | [arXiv 2612.41160v1](https://arxiv.org/abs/2612.41160v1) |
