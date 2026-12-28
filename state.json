@@ -112347,9 +112347,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_reasoning、llm_agent",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_reasoning",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "Multi-agent debate (MAD) has emerged as a promising paradigm for improving the reasoning capabilities of large language models. However, final decisions in existing MAD may be influenced by arguments presented with greater fluency or confidence rather than the actual correctness of reasoning. Moreover, intermediate reasoning errors are often embedded within plausible complete reasoning trajectories, making it difficult to identify which specific steps are responsible for an incorrect conclusion. To address these limitations, we propose \\method{}, a structured multi-agent debate framework that shifts debate from exchanging complete reasoning trajectories to reasoning about verifiable epistemic components. Specifically, outputs from agents with complementary roles are organized into structured fields, such as an answer, assumptions, or skeptical points or boundary conditions, with each populated field represented as one epistemic component node. Based on these components, a graph-construction agent organizes potential relationships among these components into an Epistemic Conflict Graph, where conflict edges are associated with explicit rationales describing their underlying causes. Guided by this graph, \\method{} identifies conflict-related edges and their associated components, enabling targeted verification only within these regions rather than re-verifying complete reasoning trajectories. Experiments across six reasoning benchmarks and two backbone models show that \\method{} consistently improves reasoning performance and supports more reliable answer correction through localized verification.",
         "authors": [
@@ -112372,16 +112388,12 @@
         "updated": "2026-12-24T14:06:39+00:00",
         "version_id": "2612.41017v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_reasoning",
         "llm_agent"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-28T01:56:20.945980+00:00",
-        "run_id": "20261228T015620Z-346be3ab",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.41017v1"
       ]
