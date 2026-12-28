@@ -112403,6 +112403,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "Multi-agent debate (MAD) has emerged as a promising paradigm for improving the reasoning capabilities of large language models. However, final decisions in existing MAD may be influenced by arguments presented with greater fluency or confidence rather than the actual correctness of reasoning. Moreover, intermediate reasoning errors are often embedded within plausible complete reasoning trajectories, making it difficult to identify which specific steps are responsible for an incorrect conclusion. To address these limitations, we propose \\method{}, a structured multi-agent debate framework that shifts debate from exchanging complete reasoning trajectories to reasoning about verifiable epistemic components. Specifically, outputs from agents with complementary roles are organized into structured fields, such as an answer, assumptions, or skeptical points or boundary conditions, with each populated field represented as one epistemic component node. Based on these components, a graph-construction agent organizes potential relationships among these components into an Epistemic Conflict Graph, where conflict edges are associated with explicit rationales describing their underlying causes. Guided by this graph, \\method{} identifies conflict-related edges and their associated components, enabling targeted verification only within these regions rather than re-verifying complete reasoning trajectories. Experiments across six reasoning benchmarks and two backbone models show that \\method{} consistently improves reasoning performance and supports more reliable answer correction through localized verification.",
@@ -112426,12 +112427,24 @@
         "updated": "2026-12-24T14:06:39+00:00",
         "version_id": "2612.41017v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_reasoning",
+        "llm_agent"
+      ],
       "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_reasoning",
         "llm_agent"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.41017v1"
       ]
