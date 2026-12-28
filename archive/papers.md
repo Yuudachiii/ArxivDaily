@@ -8,7 +8,7 @@
 | 2026-12-28 | Plan Where You Can Predict: Continuous Visual Semantics for Video Generation | 可预测的计划：用于视频生成的连续视觉语义 | [arXiv 2612.41068v1](https://arxiv.org/abs/2612.41068v1) |
 | 2026-12-28 | Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding | 将采样不确定性转化为基于多模态大模型的视频时间定位风险保证 | [arXiv 2612.41065v1](https://arxiv.org/abs/2612.41065v1) |
 | 2026-12-28 | Nesterov Policy Optimization | 内斯特罗夫策略优化 | [arXiv 2612.41057v1](https://arxiv.org/abs/2612.41057v1) |
-| 2026-12-28 | Manicraft: Agentic Manipulation of Articulated Objects | 待翻译 | [arXiv 2612.41040v1](https://arxiv.org/abs/2612.41040v1) |
+| 2026-12-28 | Manicraft: Agentic Manipulation of Articulated Objects | Manicraft：可动作体的能动操控 | [arXiv 2612.41040v1](https://arxiv.org/abs/2612.41040v1) |
 | 2026-12-28 | Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast | 待翻译 | [arXiv 2612.41034v1](https://arxiv.org/abs/2612.41034v1) |
 | 2026-12-28 | Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making | 待翻译 | [arXiv 2612.41022v1](https://arxiv.org/abs/2612.41022v1) |
 | 2026-12-28 | GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate | 待翻译 | [arXiv 2612.41017v1](https://arxiv.org/abs/2612.41017v1) |
