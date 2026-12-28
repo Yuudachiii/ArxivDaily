@@ -112561,11 +112561,13 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-28T01:56:20.945980+00:00",
-        "run_id": "20261228T015620Z-346be3ab",
-        "stage": "translation"
+      "title_zh": "自我决策蒸馏：从令牌预测到类似Jev的类型化决策制定",
+      "translation": {
+        "abstract_zh": "TypeSafe 的 System-1 模型 Jev 在 System-1 决策任务上以更低的成本和延迟匹配前沿大型语言模型（LLM）。我们研究 LLM2Jev —— 如何将预训练的 LLM 在标注任务上适配为单次通过的 Jev 模型，以在无需自回归解码的情况下最大化类型化决策质量。由于 LLM 的准确性通常依赖于逐 token 的自回归推理，我们想知道这种推理是否可以被提炼为快速直觉，即 Jev 如何作出决策。为此，我们提出了自决策提炼（SDD），在该方法中，LLM 将自身的推理提炼到由其自身初始化的 Jev 学生模型中，并进行最小且有效的架构修改。SDD 使用以下方式训练学生模型：(i) 通过轻量级评分头对选项进行交叉熵损失，以及 (ii) 通过原预训练语言建模头（在推理时被舍弃）监督自生成推理理由的选项条件下的下一个 token 预测辅助损失。此外，还有一个信息瓶颈通过注意力掩码，将推理监督与决策输出结合起来，从而比仅有标签的监督提供了更适合决策的表示。在多个System-1基准测试中，SDD在数据效率和最终性能上都优于仅有标签的微调以及其他推理蒸馏基线。值得注意的是，我们经SDD微调的Qwen3-4B-Jev在LLM游戏基准Orak上超越了规模更大的零样本前沿LLM，同时在端到端服务中平均比第二名GPT-6.2 Sol快约40倍，成本约低284倍。",
+        "title_zh": "自我决策蒸馏：从令牌预测到类似Jev的类型化决策制定"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.41022v1"
       ]

@@ -10,7 +10,7 @@
 | 2026-12-28 | Nesterov Policy Optimization | 内斯特罗夫策略优化 | [arXiv 2612.41057v1](https://arxiv.org/abs/2612.41057v1) |
 | 2026-12-28 | Manicraft: Agentic Manipulation of Articulated Objects | Manicraft：可动作体的能动操控 | [arXiv 2612.41040v1](https://arxiv.org/abs/2612.41040v1) |
 | 2026-12-28 | Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast | 对于 Whisper 来说，明确的语音知识值得吗？韩国语轻音-送气音-紧音对立中的提示加权与知识注入 | [arXiv 2612.41034v1](https://arxiv.org/abs/2612.41034v1) |
-| 2026-12-28 | Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making | 待翻译 | [arXiv 2612.41022v1](https://arxiv.org/abs/2612.41022v1) |
+| 2026-12-28 | Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making | 自我决策蒸馏：从令牌预测到类似Jev的类型化决策制定 | [arXiv 2612.41022v1](https://arxiv.org/abs/2612.41022v1) |
 | 2026-12-28 | GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate | 待翻译 | [arXiv 2612.41017v1](https://arxiv.org/abs/2612.41017v1) |
 | 2026-12-28 | OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL | 待翻译 | [arXiv 2612.40984v1](https://arxiv.org/abs/2612.40984v1) |
 | 2026-12-28 | ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation | 待翻译 | [arXiv 2612.40959v1](https://arxiv.org/abs/2612.40959v1) |
