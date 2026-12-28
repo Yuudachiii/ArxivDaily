@@ -112310,7 +112310,9 @@
       ]
     },
     "2612.40984": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
@@ -112339,6 +112341,11 @@
         "llm_multimodal"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-28T01:56:20.945980+00:00",
+        "run_id": "20261228T015620Z-346be3ab",
+        "stage": "selection"
+      },
       "versions": [
         "2612.40984v1"
       ]
