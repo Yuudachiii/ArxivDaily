@@ -21073,8 +21073,15 @@
       "content_hash": "f1e83006ef441a0c31eb5592a4b10001cf342e4cb27e0086e14d0e1c5d29eecc",
       "created_at": "2026-12-28T01:56:20.945980+00:00",
       "day": "2026-12-28",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "78637590",
+        "status": "confirmed"
+      },
       "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
       "empty": false,
+      "finished_at": "2026-12-28T02:01:21.797770+00:00",
       "items": [
         {
           "modules": [
@@ -21523,7 +21530,7 @@
       },
       "run_id": "20261228T015620Z-346be3ab",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -112743,7 +112750,6 @@
       ]
     },
     "2612.40959": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -112771,7 +112777,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -112802,7 +112808,6 @@
         "updated": "2026-12-24T13:17:36+00:00",
         "version_id": "2612.40959v1"
       },
-      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -112820,7 +112825,7 @@
         "llm_reasoning",
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "ComplexLU：一种用于复杂土地利用分割的证据辅助多模态数据集",
       "translation": {
         "abstract_zh": "复杂土地利用类别的专题制图对于区域规划和可持续发展至关重要。然而，复杂功能区呈现出多样的空间格局，通常由多个组成要素构成，仅依靠全局视觉特征难以识别和划定。我们提出了 ComplexLU，这是一个高分辨率、证据辅助的多模态数据集，涵盖 12 个前景功能土地利用类别。每个域内正样本都标注了区域级语义掩码、本地化关键要素标注以及推理描述。基于这些标注，我们建立了六个评估协议，涵盖仅视觉分割、多任务分割、类别条件语义分割、引用式分割、推理分割以及证据辅助引用分割。大量实验揭示了三个关键发现。首先，在有限标注设置下，基于 LLM 的分割模型通常优于评估的传统视觉分割基线。其次，对于具有明确定义目标类别的功能区域分割，在评估的协议下，生成明确的推理描述或中间元素掩码预测并不能始终提高最终的分割性能。第三，对局部关键元素进行显式监督可以进一步增强基于大型语言模型的分割性能。基于这一发现，我们提出了一种元素辅助的基于大型语言模型的分割方法，该方法无需显式的推理文本监督即可联合预测局部元素掩码和整体功能区域掩码。这一方法提高了分割精度和跨区域泛化能力。ComplexLU 提供了一个统一的基准，用于开发更精确且可推广的遥感主题制图视觉-语言模型。",
@@ -112833,7 +112838,6 @@
       ]
     },
     "2612.40984": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -112861,7 +112865,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -112890,7 +112894,6 @@
         "updated": "2026-12-24T13:45:31+00:00",
         "version_id": "2612.40984v1"
       },
-      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -112906,7 +112909,7 @@
       "rule_hits": [
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "OneCritic：通过自我进化挂钩和可验证强化学习的统一视频生成评估",
       "translation": {
         "abstract_zh": "为全模态视频生成（从文本、参考图像、参考视频和音频合成多镜头片段）构建统一的评判器面临双重非平稳性：不断发展的扩散生成器会改变缺陷模式，而下游应用会改变评估规则。基于提示的工作流受限于固定的多模态大语言模型（MLLM）感知，并膨胀成脚手架式结构。按标准建立的奖励模型会产生高昂的标注成本，并随着标注系统的变化而过时。我们提出了 OneCritic，一种围绕双向 harness-RL 飞轮构建的自演化评估系统。在 harness 方面，OneCritic 以代理式上下文提取、分区路由、全局时间回忆、工具增强验证和在单一可审计证据格式上的策略解耦裁定取代了单片评判。将运行时强制执行的编排与可编辑知识分离，实现了双沙箱控制的递归自我优化（RSI），以演化拓扑、工具和边界。通过首个失败步骤归因。在强化学习（RL）方面，通过证据集匹配实现的统一可验证RL可以抵消奖励黑客行为和长时程梯度噪声：联合语义和时空验证会拒绝由漂移证据支持的正确判决，而来自冻结共享锚前缀的组相对优化则将梯度集中在召回和验证上。共进化是非对称的：周期1中的RSI在冻结骨干下增加防御性条款、工具和少量样本支架，而一旦RL内化了缺陷感知和决策边界，周期2则反转RSI以简化提示、精简调用并减少令牌使用。在21项生产视觉和音频标准中，OneCritic在不进行训练的情况下缩小了跨骨干的差距，在七项经过RL训练的视觉标准上使我们的基础模型超越封闭的前沿骨干，并在KlingAI的数据和评估管线中进行大规模运行。",
@@ -112919,7 +112922,6 @@
       ]
     },
     "2612.41017": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -112947,7 +112949,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -112977,7 +112979,6 @@
         "updated": "2026-12-24T14:06:39+00:00",
         "version_id": "2612.41017v1"
       },
-      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -112995,7 +112996,7 @@
         "llm_reasoning",
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "GCL-MAD：用于大型语言模型多智能体辩论的图引导冲突定位",
       "translation": {
         "abstract_zh": "多智能体辩论（MAD）已成为提升大型语言模型推理能力的一个有前景的范式。然而，现有MAD中的最终决策可能会受到以更流利或更自信的方式提出的论点的影响，而不是基于推理的实际正确性。此外，中间推理错误常常嵌入在看似合理的完整推理轨迹中，使得很难识别具体哪些步骤导致了错误结论。为了解决这些局限性，我们提出了\\method{}，一个结构化的多智能体辩论框架，将辩论重心从交换完整推理轨迹转向对可验证的认知成分进行推理。具体来说，具有互补角色的智能体输出被组织到结构化字段中，例如答案、假设、怀疑点或边界条件，每个填充的字段表示为一个认知成分节点。基于这些成分，图构建代理将这些组件之间的潜在关系组织成一个认知冲突图，其中冲突边与描述其潜在原因的明确理由相关联。在该图的指导下，\\method{}识别与冲突相关的边及其关联组件，从而只在这些区域进行针对性的验证，而不是重新验证完整的推理路径。在六个推理基准和两个主干模型上的实验表明，\\method{}能够持续提升推理性能，并通过局部化验证支持更可靠的答案修正。",
@@ -113008,7 +113009,6 @@
       ]
     },
     "2612.41022": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113036,7 +113036,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -113086,7 +113086,6 @@
         "updated": "2026-12-24T14:09:50+00:00",
         "version_id": "2612.41022v1"
       },
-      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113106,7 +113105,7 @@
         "llm_training",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "自我决策蒸馏：从令牌预测到类似Jev的类型化决策制定",
       "translation": {
         "abstract_zh": "TypeSafe 的 System-1 模型 Jev 在 System-1 决策任务上以更低的成本和延迟匹配前沿大型语言模型（LLM）。我们研究 LLM2Jev —— 如何将预训练的 LLM 在标注任务上适配为单次通过的 Jev 模型，以在无需自回归解码的情况下最大化类型化决策质量。由于 LLM 的准确性通常依赖于逐 token 的自回归推理，我们想知道这种推理是否可以被提炼为快速直觉，即 Jev 如何作出决策。为此，我们提出了自决策提炼（SDD），在该方法中，LLM 将自身的推理提炼到由其自身初始化的 Jev 学生模型中，并进行最小且有效的架构修改。SDD 使用以下方式训练学生模型：(i) 通过轻量级评分头对选项进行交叉熵损失，以及 (ii) 通过原预训练语言建模头（在推理时被舍弃）监督自生成推理理由的选项条件下的下一个 token 预测辅助损失。此外，还有一个信息瓶颈通过注意力掩码，将推理监督与决策输出结合起来，从而比仅有标签的监督提供了更适合决策的表示。在多个System-1基准测试中，SDD在数据效率和最终性能上都优于仅有标签的微调以及其他推理蒸馏基线。值得注意的是，我们经SDD微调的Qwen3-4B-Jev在LLM游戏基准Orak上超越了规模更大的零样本前沿LLM，同时在端到端服务中平均比第二名GPT-6.2 Sol快约40倍，成本约低284倍。",
@@ -113119,7 +113118,6 @@
       ]
     },
     "2612.41034": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113147,7 +113145,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -113171,7 +113169,6 @@
         "updated": "2026-12-24T14:15:02+00:00",
         "version_id": "2612.41034v1"
       },
-      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113187,7 +113184,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "对于 Whisper 来说，明确的语音知识值得吗？韩国语轻音-送气音-紧音对立中的提示加权与知识注入",
       "translation": {
         "abstract_zh": "大型语音识别器在没有明确语音知识的情况下进行训练。我们测试了这些知识是否能补充 Whisper 从数据中学到的内容，使用的是韩语中轻音-送气音-紧音的对比在阅读语音中的表现。在首尔韩语中，轻音-送气音的区分正在从声门起始时间（VOT），即许多语言中区分塞音类别的线索，向随后的元音的基频（F0）转移。在这一系列中的混淆最多占 Whisper 字符错误的 1.01%，因此纠正它们所有错误最多只能将字符错误率降低 0.13 个百分点。一种在没有音频情况下修正转录的大型语言模型修正了其中大约一半。在对再合成语音的强制选择任务中，三个预训练 Whisper 模型比首尔听众报告的顺序更重视 F0 而非 VOT。在对 ten 小时语音进行 fine-tuning 的 whisper-small 训练中，将类别作为辅助任务或将 F0 作为输入都没有显著降低目标错误率错误率；在每种条件下的三次训练运行中，决策区间排除了超过4.6%的相对减少，因此预先设定的20%减少作为最小感兴趣效应。强制选择评分不需要训练也不需要听众；应用于任何为转录分配概率的识别器，它衡量识别器在提示作为知识提供之前，对提示赋予了多少权重。",
@@ -113200,7 +113197,6 @@
       ]
     },
     "2612.41040": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113228,7 +113224,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -113252,7 +113248,6 @@
         "updated": "2026-12-24T14:20:46+00:00",
         "version_id": "2612.41040v1"
       },
-      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113268,7 +113263,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "Manicraft：可动作体的能动操控",
       "translation": {
         "abstract_zh": "学习操作关节物体需要多样化的数据，这些数据将手部动作、接触和部件关节结合在一起。捕获这些数据需要物理对象、人类示范以及3D标注或重建，并且捕获的动作必须被重新定位和追踪，才能在物理模拟中执行。代理编码正在作为合成数据生成的一种方法出现，最近的方法将关节3D资产构建为可执行程序，代理可以迭代运行和修正这些程序。我们提出了Manicraft，这是一种代理框架，将这种方法从资产构建扩展到手-物体交互，从可用于模拟的关节资产和任务指令中合成操纵过程。大型语言模型（LLM）代理从资产几何形状中选择接触候选对象，调整可重用的手部模板，分配手部角色，并编写可执行的动作程序。它在物理模拟中测试这些程序并进行修正。关于接触、关节运动进展和物体基础运动的反馈，而无需每个物体的演示或手动标注的可操作性关键点。使用 Manicraft，我们构建了 Manicraft-20K 数据集，该数据集包含 23,316 个可用于模拟的操作场景，覆盖 7,914 个物体实例，来自 240 个类别。实验表明，Manicraft 在关节操作任务上优于基线方法，并且在 Manicraft-20K 数据上进行预训练可以提高手-物体运动生成任务的性能。",
@@ -113281,7 +113276,6 @@
       ]
     },
     "2612.41057": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113309,7 +113303,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -113342,7 +113336,6 @@
         "updated": "2026-12-24T14:32:00+00:00",
         "version_id": "2612.41057v1"
       },
-      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113360,7 +113353,7 @@
         "llm_reasoning",
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "内斯特罗夫策略优化",
       "translation": {
         "abstract_zh": "具有可验证奖励的强化学习（RL）显著提高了大型语言模型（LLM）的推理能力，但现实的离策略训练，其特征为异步 rollout、策略陈旧和训练-推理不匹配，暴露出在提升任务特定能力与保持通用能力（通过通用预训练文本的困惑度衡量）之间的尖锐权衡。在这种情况下，广泛使用的算法如 GRPO 和 Score Centering 变体会出现严重的不稳定性：任务精度崩溃，而通用文本困惑度显著漂移。为了在保持通用能力的同时最大化任务特定收益，我们提出了 Nesterov 策略优化（NPO），这是一种离策略 RL 算法，源自带有 Nesterov 更新锚策略的策略镜像下降。该锚策略使用慢参数平均来抑制短期漂移，并通过前瞻跟踪当前策略。通过将更新正则化向这个移动锚策略，我们的无比率镜面下降目标稳定了来自过时、不匹配探索的学习。在 FP4 异步训练下的推理和多环境智能体强化学习基准测试中，NPO 可防止崩溃，相对于强大的离策略基线显著提高任务准确性，并保持通用文本困惑度接近基础模型，为现实离策略环境下的高奖励、低遗忘大语言模型强化学习提供了一条简单、原则性的路径。代码可在 https://github.com/callsys/NPO 获取。",
@@ -113373,7 +113366,6 @@
       ]
     },
     "2612.41065": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113401,7 +113393,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -113429,7 +113421,6 @@
         "updated": "2026-12-24T14:42:37+00:00",
         "version_id": "2612.41065v1"
       },
-      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113445,7 +113436,7 @@
       "rule_hits": [
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "将采样不确定性转化为基于多模态大模型的视频时间定位风险保证",
       "translation": {
         "abstract_zh": "多模态大型语言模型现在是视频时间定位的主要方法，它们通过文本响应描述查询时刻的时间戳。无论时间戳是准确还是错误，这种响应都同样流畅，因此无法提供关于估计可靠性的校准指标。在本文中，我们将可靠时间定位形式化为风险控制问题，并将点估计转化为带有错过事件风险界限的区间。使这些区间适应每个查询的难度通常需要估计每个边界可能向外偏离的程度，通常通过训练辅助回归器。我们展示了生成型定位器已经携带了这一信号。对同一查询进行多次采样会生成时间戳分布，其每个边界的扩展估计了所需的向外扩展范围。在此观察的基础上，我们提出了共形时间定位（ConfTG），一个无需训练且分布自由的框架，有限样本风险保证。具体来说，ConfTG 通过一致性风险控制在校准数据上调整扩展，使期望召回率超过规定水平。该保证的有效性完全依赖于校准步骤，差的扩展估计可能会扩大区间，但不会破坏界限。实验结果表明，实现的风险在每次分割间的变化范围内都符合规定水平，并且生成的区间在适度开销下仍然具有实际信息量。",
@@ -113458,7 +113449,6 @@
       ]
     },
     "2612.41068": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113486,7 +113476,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -113516,7 +113506,6 @@
         "updated": "2026-12-24T14:43:31+00:00",
         "version_id": "2612.41068v1"
       },
-      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113534,7 +113523,7 @@
         "llm_efficiency",
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "可预测的计划：用于视频生成的连续视觉语义",
       "translation": {
         "abstract_zh": "文本到视频扩散模型依赖提示，这些提示往往导致场景布局和运动未被明确说明。我们提出了 Prax，这是一种框架，多模态大型语言模型（MLLM）通过自回归方式预测连续视觉符号，作为视频扩散变换器的直接条件。这种直接接口既避免了量化误差，也避免了二次 MLLM 重编码。我们的关键观察是，高维视觉特征提供强的预言指引，但当通过文本预测时，这种优势会大减。因此，我们学习到一个紧凑的通道瓶颈，以牺牲极低的预言忠实度换取更强的可预测性。在此空间内，教师强制训练参考历史，而推理依赖采样预测。扰动训练历史缩小了这一差距，但固定参考目标可能与修改历史中的有效选择发生冲突。因此，我们引入了历史适应性监督（HAS），将下一组目标调整为前述群组的特征残差，保留局部参考增量。我们进一步引入时序语义对齐（TSA），以在群组间耦合采样噪声，并将时序位置信息注入交叉注意力，同时在合成视频上通过奖励进行预测器的后训练。使用5B合成器，Prax在VBench上达到82.83的语义分数和27.93的整体一致性。它还自然扩展到指令引导的视频编辑，在OpenVE-Bench上达到3.26，并且与几个更大的统一模型保持竞争力。",
@@ -113547,7 +113536,6 @@
       ]
     },
     "2612.41075": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113575,7 +113563,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -113599,7 +113587,6 @@
         "updated": "2026-12-24T14:47:52+00:00",
         "version_id": "2612.41075v1"
       },
-      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113615,7 +113602,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "分解代理记忆中删除请求的残留",
       "translation": {
         "abstract_zh": "基于大型语言模型代理构建的助手会长期记住用户告诉它们的信息，并不断将其重写为摘要、实体索引和推断结论。当用户要求助手删除某条记录时，只有在记忆中无法再恢复该被删除的事实时，这一请求才会被执行。最近的审计显示，这种情况往往可以被恢复，无论是从从被删除条目衍生出的项目，还是从支持同一事实的保留条目中。是否需要更完整的依赖追踪，或者更广泛的删除范围，这是每个记忆系统必须做出的决定。然而，现有审计是在支持被删除事实的数据固定的存储上进行恢复测量的，因此尚不清楚完整依赖级联操作能移除多少残余。在本工作中，我们提出了 Remnant，这是一种受控审计，通过设计设置每个被删除事实的独立支持，并应用仅在某些方面不同的删除策略。他们接触的物品，并将恢复情况与完整和空空如也的存储进行比较，这将剩余物分为复制、血统和推理剩余。在对200名虚构用户使用一个27B开放权重模型的测试中，完整的级联删除移除了所有复制内容，而没有独立支持时，被删除的值永远不会被恢复。即使保留了一个条目，该条目命名了一个知名地标（设计上几乎能识别出城市），被删除的城市仍然在98.5%的请求中被恢复，当读者被告知尽力猜测时。重新计算的摘要有时会将城市写回，并且对每个保留条目只问一个是或否问题的LLM审计不会降低城市恢复率。我们的研究结果还为超越依赖跟踪的代理记忆删除语义提供了见解，并且代码、完整实现和结果将会发布。",
