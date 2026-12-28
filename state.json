@@ -112408,7 +112408,8 @@
     },
     "2612.41017": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
       "decision": {
@@ -112470,6 +112471,11 @@
         "llm_agent"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-28T01:56:20.945980+00:00",
+        "run_id": "20261228T015620Z-346be3ab",
+        "stage": "translation"
+      },
       "versions": [
         "2612.41017v1"
       ]
