@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-28 | Decomposing the Residue of Deletion Requests in Agent Memory | 分解代理记忆中删除请求的残留 | [arXiv 2612.41075v1](https://arxiv.org/abs/2612.41075v1) |
-| 2026-12-28 | Plan Where You Can Predict: Continuous Visual Semantics for Video Generation | 待翻译 | [arXiv 2612.41068v1](https://arxiv.org/abs/2612.41068v1) |
+| 2026-12-28 | Plan Where You Can Predict: Continuous Visual Semantics for Video Generation | 可预测的计划：用于视频生成的连续视觉语义 | [arXiv 2612.41068v1](https://arxiv.org/abs/2612.41068v1) |
 | 2026-12-28 | Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding | 待翻译 | [arXiv 2612.41065v1](https://arxiv.org/abs/2612.41065v1) |
 | 2026-12-28 | Nesterov Policy Optimization | 待翻译 | [arXiv 2612.41057v1](https://arxiv.org/abs/2612.41057v1) |
 | 2026-12-28 | Manicraft: Agentic Manipulation of Articulated Objects | 待翻译 | [arXiv 2612.41040v1](https://arxiv.org/abs/2612.41040v1) |
