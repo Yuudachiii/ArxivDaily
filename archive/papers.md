@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-28 | Decomposing the Residue of Deletion Requests in Agent Memory | 待翻译 | [arXiv 2612.41075v1](https://arxiv.org/abs/2612.41075v1) |
+| 2026-12-28 | Plan Where You Can Predict: Continuous Visual Semantics for Video Generation | 待翻译 | [arXiv 2612.41068v1](https://arxiv.org/abs/2612.41068v1) |
+| 2026-12-28 | Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding | 待翻译 | [arXiv 2612.41065v1](https://arxiv.org/abs/2612.41065v1) |
+| 2026-12-28 | Nesterov Policy Optimization | 待翻译 | [arXiv 2612.41057v1](https://arxiv.org/abs/2612.41057v1) |
+| 2026-12-28 | Manicraft: Agentic Manipulation of Articulated Objects | 待翻译 | [arXiv 2612.41040v1](https://arxiv.org/abs/2612.41040v1) |
+| 2026-12-28 | Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast | 待翻译 | [arXiv 2612.41034v1](https://arxiv.org/abs/2612.41034v1) |
+| 2026-12-28 | Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making | 待翻译 | [arXiv 2612.41022v1](https://arxiv.org/abs/2612.41022v1) |
+| 2026-12-28 | GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate | 待翻译 | [arXiv 2612.41017v1](https://arxiv.org/abs/2612.41017v1) |
+| 2026-12-28 | OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL | 待翻译 | [arXiv 2612.40984v1](https://arxiv.org/abs/2612.40984v1) |
+| 2026-12-28 | ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation | 待翻译 | [arXiv 2612.40959v1](https://arxiv.org/abs/2612.40959v1) |
 | 2026-12-27 | NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale | NumericBridge：在大规模现有 GPU 和 NPU 堆栈中缓解数值差异 | [arXiv 2612.41334v1](https://arxiv.org/abs/2612.41334v1) |
 | 2026-12-27 | CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows | CADFlow：通过专业 CAD 工作流程评估多模态智能体在生产力任务中的表现 | [arXiv 2612.41332v1](https://arxiv.org/abs/2612.41332v1) |
 | 2026-12-27 | Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers | 可扩展的确定性与自主性FAERS药物监测安全信号在血液系统癌症中的研究 | [arXiv 2612.41316v1](https://arxiv.org/abs/2612.41316v1) |

@@ -207,7 +207,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:42:00.481953+00:00",
-    "last_complete_end": "2026-12-27T01:56:00.754411+00:00"
+    "last_complete_end": "2026-12-28T01:56:20.945980+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -1262,6 +1262,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-28": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -112252,6 +112261,365 @@
         "2612.39734v1"
       ]
     },
+    "2612.40959": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "paper": {
+        "abstract": "Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent elements, making their identification and delineation challenging using global visual features alone. We introduce ComplexLU, a high-resolution, evidence-assisted multimodal dataset covering 12 foreground functional land-use categories. Each in-domain positive sample is annotated with a region-level semantic mask, localized key-element annotations, and a reasoning description. Based on these annotations, we establish six evaluation protocols covering visual-only segmentation, multi-task segmentation, category-conditioned semantic segmentation, referring-style segmentation, reasoning segmentation, and evidence-assisted referring segmentation. Extensive experiments reveal three key findings. First, under the limited-annotation setting, LLM-based segmentation models generally outperform the evaluated conventional visual segmentation baselines. Second, for functional-region segmentation with explicitly defined target categories, generating explicit reasoning descriptions or intermediate element-mask predictions does not consistently improve final segmentation performance under the evaluated protocols. Third, explicitly supervising local key elements further enhances LLM-based segmentation. Based on this finding, we introduce an element-assisted LLM-based segmentation approach that jointly predicts local element masks and holistic functional-region masks without requiring explicit reasoning-text supervision. This approach improves both segmentation accuracy and cross-region generalization. ComplexLU provides a unified benchmark for developing more accurate and generalizable vision-language models for remote-sensing thematic mapping.",
+        "authors": [
+          "Guanjun Zhou",
+          "Jienan Lyu",
+          "Keyang Zhang",
+          "Yihao Gu",
+          "Junfei Gou",
+          "Yiwen Hu",
+          "Miao Yang",
+          "Jiyao Zhao",
+          "Weihuan Zheng",
+          "Runmin Dong"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40959v1",
+        "published": "2026-12-24T13:17:36+00:00",
+        "title": "ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation",
+        "updated": "2026-12-24T13:17:36+00:00",
+        "version_id": "2612.40959v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.40959v1"
+      ]
+    },
+    "2612.40984": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "paper": {
+        "abstract": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
+        "authors": [
+          "Hongyi Fu",
+          "Bin Wen",
+          "Kai Cheng",
+          "Haonan Fan",
+          "Changyi Liu",
+          "Zeyu Wang",
+          "Xuanyu Zheng"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40984v1",
+        "published": "2026-12-24T13:45:31+00:00",
+        "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+        "updated": "2026-12-24T13:45:31+00:00",
+        "version_id": "2612.40984v1"
+      },
+      "rule_hits": [
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.40984v1"
+      ]
+    },
+    "2612.41017": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "paper": {
+        "abstract": "Multi-agent debate (MAD) has emerged as a promising paradigm for improving the reasoning capabilities of large language models. However, final decisions in existing MAD may be influenced by arguments presented with greater fluency or confidence rather than the actual correctness of reasoning. Moreover, intermediate reasoning errors are often embedded within plausible complete reasoning trajectories, making it difficult to identify which specific steps are responsible for an incorrect conclusion. To address these limitations, we propose \\method{}, a structured multi-agent debate framework that shifts debate from exchanging complete reasoning trajectories to reasoning about verifiable epistemic components. Specifically, outputs from agents with complementary roles are organized into structured fields, such as an answer, assumptions, or skeptical points or boundary conditions, with each populated field represented as one epistemic component node. Based on these components, a graph-construction agent organizes potential relationships among these components into an Epistemic Conflict Graph, where conflict edges are associated with explicit rationales describing their underlying causes. Guided by this graph, \\method{} identifies conflict-related edges and their associated components, enabling targeted verification only within these regions rather than re-verifying complete reasoning trajectories. Experiments across six reasoning benchmarks and two backbone models show that \\method{} consistently improves reasoning performance and supports more reliable answer correction through localized verification.",
+        "authors": [
+          "Qiqi Wan",
+          "Jingyun Zhang",
+          "Hao Peng",
+          "Li Sun",
+          "Zhenhao Huang",
+          "Na Han",
+          "Cunli Mao",
+          "Min He",
+          "Hui Lin"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41017v1",
+        "published": "2026-12-24T14:06:39+00:00",
+        "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+        "updated": "2026-12-24T14:06:39+00:00",
+        "version_id": "2612.41017v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.41017v1"
+      ]
+    },
+    "2612.41022": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "paper": {
+        "abstract": "TypeSafe's System-1 model, Jev, matches frontier large language models (LLMs) on System-1 decision tasks at much lower cost and latency. We study LLM2Jev -- how to adapt a pretrained LLM on labeled tasks into a single-pass Jev model to maximize typed decision quality without autoregressive decoding. Since an LLM's accuracy often relies on autoregressive token-by-token reasoning, we ask whether such reasoning can be distilled into fast intuition, i.e., how Jev makes decisions. To this end, we propose Self Decision Distillation (SDD), where an LLM distills its own reasoning into a Jev student initialized from itself with minimal and effective architectural changes. SDD trains the student with (i) a cross-entropy loss over options via a lightweight scoring head and (ii) an auxiliary, option-conditioned next-token prediction loss supervised by self-generated reasoning rationales via the original pretrained language modeling head (discarded at inference). Moreover, an information bottleneck via an attention mask couples rationale supervision with decision readout, leading to better representations for decision making than label-only supervision. Across multiple System-1 benchmarks, SDD improves data efficiency and final performance over label-only fine-tuning and alternative reasoning distillation baselines. Notably, our SDD-fine-tuned Qwen3-4B-Jev surpasses much larger zero-shot frontier LLMs on the LLM game benchmark Orak, while being on average $\\sim 40\\times$ faster and $\\sim 284\\times$ cheaper in end-to-end serving than the second-best, GPT-6.2 Sol.",
+        "authors": [
+          "Haobo Fu",
+          "Weiming Liu",
+          "Zhengcheng Wang",
+          "Hanlin Yang",
+          "Xinzhe Ni",
+          "Liang Zhu",
+          "Zhe Ni",
+          "Wentao Zhou",
+          "Baofeng Zhang",
+          "Liwen Zhu",
+          "Wenkai Fang",
+          "Yingsha Xie",
+          "Xiliang Zhang",
+          "Xianliang Wang",
+          "Jiahao Wu",
+          "Zihang Ma",
+          "Xincheng Yao",
+          "Haitong Ma",
+          "Stefano V. Albrecht",
+          "Shumin Deng",
+          "Li Shen",
+          "Shuai Li",
+          "Jialin Liu",
+          "Kai Li",
+          "Junliang Xing",
+          "Fangyun Zhou",
+          "Minwen Deng",
+          "Qiang Fu",
+          "Wei Yang"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41022v1",
+        "published": "2026-12-24T14:09:50+00:00",
+        "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
+        "updated": "2026-12-24T14:09:50+00:00",
+        "version_id": "2612.41022v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.41022v1"
+      ]
+    },
+    "2612.41034": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "paper": {
+        "abstract": "Large speech recognizers are trained without explicit phonetic knowledge. We test whether such knowledge adds to what Whisper has learned from data, using the Korean lenis-aspirated-fortis contrast in read speech. In Seoul Korean, the lenis-aspirated distinction is shifting from voice onset time (VOT), the cue that separates stop categories in many languages, to the fundamental frequency (F0) of the following vowel. Confusions within this series made up at most 1.01% of Whisper's character errors, so correcting all of them would lower the character error rate by at most 0.13 percentage points. A large language model that corrects the transcript without the audio fixed about half of them. In a forced-choice task on resynthesized speech, three pretrained Whisper models gave F0 more weight than VOT, the order reported for Seoul listeners. Supplying the category as an auxiliary task or F0 as an input in fine-tuning whisper-small on 10 hours of speech did not detectably lower the targeted error rates; in three training runs per condition, the decision intervals excluded relative reductions above 4.6%, and thus the 20% reduction set in advance as the smallest effect of interest. Forced-choice scoring needs no training and no listeners; applied to any recognizer that assigns probabilities to transcripts, it measures how much weight the recognizer gives a cue before the cue is supplied as knowledge.",
+        "authors": [
+          "Joon Park",
+          "Geonhwi Hwang"
+        ],
+        "categories": [
+          "cs.CL",
+          "eess.AS"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41034v1",
+        "published": "2026-12-24T14:15:02+00:00",
+        "title": "Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast",
+        "updated": "2026-12-24T14:15:02+00:00",
+        "version_id": "2612.41034v1"
+      },
+      "rule_hits": [
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.41034v1"
+      ]
+    },
+    "2612.41040": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "paper": {
+        "abstract": "Learning to manipulate articulated objects requires diverse data that couple hand motion, contact, and part articulation. Capturing such data requires physical objects, human demonstrations, and 3D annotation or reconstruction, and the captured motion must be retargeted and tracked before it can be executed in physics simulation. Agentic coding is emerging as an approach to synthetic data generation, with recent methods constructing articulated 3D assets as executable programs that an agent iteratively runs and revises. We present Manicraft, an agentic framework that extends this approach from asset construction to hand-object interaction, synthesizing manipulation episodes from simulation-ready articulated assets and task instructions. A large language model (LLM) agent selects contact candidates derived from asset geometry, adapts reusable hand templates, assigns hand roles, and writes executable motion programs. It tests these programs in physics simulation and revises them using feedback on contact, articulation progress, and object base motion, without per-object demonstrations or manually annotated affordance keypoints. Using Manicraft, we construct Manicraft-20K, a dataset of 23,316 simulation-ready manipulation episodes over 7,914 object instances from 240 categories. Experiments show that Manicraft outperforms baseline methods on articulated manipulation tasks, and that pretraining on Manicraft-20K data improves performance on hand-object motion generation tasks.",
+        "authors": [
+          "Fernando Julio Cendra",
+          "Shangzhe Wu",
+          "Gül Varol"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41040v1",
+        "published": "2026-12-24T14:20:46+00:00",
+        "title": "Manicraft: Agentic Manipulation of Articulated Objects",
+        "updated": "2026-12-24T14:20:46+00:00",
+        "version_id": "2612.41040v1"
+      },
+      "rule_hits": [
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.41040v1"
+      ]
+    },
+    "2612.41057": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "paper": {
+        "abstract": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.",
+        "authors": [
+          "Yuzhong Zhao",
+          "Lingjie Jiang",
+          "Yilin Jia",
+          "Xun Wu",
+          "Daixuan Cheng",
+          "Tengchao Lv",
+          "Zhiliang Peng",
+          "Shaohan Huang",
+          "Li Dong",
+          "Lei Cui",
+          "Furu Wei"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41057v1",
+        "published": "2026-12-24T14:32:00+00:00",
+        "title": "Nesterov Policy Optimization",
+        "updated": "2026-12-24T14:32:00+00:00",
+        "version_id": "2612.41057v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.41057v1"
+      ]
+    },
+    "2612.41065": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "paper": {
+        "abstract": "Multimodal large language models are now the prevailing approach to video temporal grounding, verbalizing the timestamps of a queried moment in a textual response. Such a response is equally fluent whether its timestamps are accurate or erroneous, providing no calibrated indication of how reliable the estimate is. In this paper, we formalize reliable temporal grounding as a risk control problem and turn the point estimate into an interval with a bound on the risk of missing the event. Making such intervals adapt to per-query difficulty requires estimating how far each boundary may deviate outward, typically by training an auxiliary regressor. We show that generative grounders already carry this signal. Sampling the same query multiple times produces a distribution over timestamps whose per-boundary spread estimates the required outward expansion. Building on this observation, we propose Conformal Temporal Grounding (ConfTG), a training-free framework with distribution-free, finite-sample risk guarantees. Specifically, ConfTG calibrates the expansion on calibration data via conformal risk control so that the expected recall exceeds a prescribed level. The validity of this guarantee rests entirely on the calibration step, and a poor spread estimate may widen the intervals but cannot compromise the bound. Experiments confirm that the realized risk matches every prescribed level within split-to-split variation and that the resulting intervals remain practically informative at modest overhead.",
+        "authors": [
+          "Ao Li",
+          "Yongxin Ge",
+          "Huijun Liu",
+          "Shuanghong Huang",
+          "Heng Zhao",
+          "Joey Tianyi Zhou"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41065v1",
+        "published": "2026-12-24T14:42:37+00:00",
+        "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+        "updated": "2026-12-24T14:42:37+00:00",
+        "version_id": "2612.41065v1"
+      },
+      "rule_hits": [
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.41065v1"
+      ]
+    },
+    "2612.41068": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "paper": {
+        "abstract": "Text-to-video diffusion models rely on prompts that often leave scene layout and motion underspecified. We propose Prax, a framework where a multimodal large language model (MLLM) autoregressively predicts continuous visual tokens as direct conditioning for a video diffusion transformer. This direct interface avoids both quantization error and secondary MLLM re-encoding. Our key observation is that high-dimensional vision features provide strong oracle guidance, yet lose much of that benefit when predicted from text. We therefore learn a compact channel bottleneck to trade minimal oracle fidelity for much stronger predictability. Within this space, teacher forcing trains on reference histories, whereas inference relies on sampled predictions. Perturbing training histories narrows this gap, but fixed reference targets may conflict with valid choices in the altered history. We therefore introduce History-Adaptive Supervision (HAS), which shifts the next-group target by the preceding group's feature residual, preserving the local reference increment. We further introduce Temporal Semantic Alignment (TSA) to couple sampling noise across groups and inject temporal positions into cross-attention, and post-train the predictor with rewards on synthesized videos. With a 5B synthesizer, Prax reaches 82.83 Semantic Score and 27.93 Overall Consistency on VBench. It also extends naturally to instruction-guided video editing, achieving 3.26 on OpenVE-Bench and remaining competitive with several larger unified models.",
+        "authors": [
+          "Ye Tian",
+          "Chao Tang",
+          "Qingyu Shi",
+          "Wanggui He",
+          "Mushui Liu",
+          "Aixi Zhang",
+          "Jason Li",
+          "Hao Jiang",
+          "Yunhai Tong"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41068v1",
+        "published": "2026-12-24T14:43:31+00:00",
+        "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",
+        "updated": "2026-12-24T14:43:31+00:00",
+        "version_id": "2612.41068v1"
+      },
+      "rule_hits": [
+        "llm_efficiency",
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.41068v1"
+      ]
+    },
+    "2612.41075": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-28T01:56:20.945980+00:00",
+      "paper": {
+        "abstract": "Assistants built on large language model agents keep a long-term memory of what users tell them and keep rewriting it into summaries, entity indexes and inferred conclusions. When a user asks the assistant to delete an entry, the request is honoured only if the deleted fact can no longer be recovered from what the memory retains. Recent audits show that it often can, both from items derived from the deleted entry and from retained entries that support the same fact. Whether this residue calls for more complete dependency tracking or for a broader deletion scope is a decision every memory system has to make. Yet existing audits measure recovery on stores in which the support for the deleted fact is fixed by the data, so it remains unclear how much of the residue a complete cascade over the dependencies can remove. In this work, we present Remnant, a controlled audit that sets the independent support of each deleted fact by design, applies deletion policies that differ only in which items they touch, and compares recovery with the full and the empty store, which splits the residue into copy, lineage and inferential residue. On 200 fictional users with one 27B open-weight model, a complete cascade removes every copy, and without independent support the deleted value is never recovered. With a single retained entry that names a well-known landmark, which almost identifies the city by design, the deleted city is still recovered in 98.5% of requests by a reader told to give its best guess. Recomputed summaries sometimes write the city back, and an LLM audit that asks one yes-or-no question per retained item does not lower city recovery. Our findings also provide insights into deletion semantics for agent memory beyond dependency tracking, and code, full implementation and results will be released.",
+        "authors": [
+          "Zhimei Chen",
+          "Mu Chen"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.CR"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41075v1",
+        "published": "2026-12-24T14:47:52+00:00",
+        "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+        "updated": "2026-12-24T14:47:52+00:00",
+        "version_id": "2612.41075v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.41075v1"
+      ]
+    },
     "2612.41077": {
       "attempts": {
         "selection": 1,
@@ -116288,10 +116656,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-28",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20261228T015620Z-346be3ab",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2026-12-28T01:56:00+00:00",
+          "seen": 148,
+          "start": "2026-12-21T01:56:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2026-12-28T01:56:20.945980+00:00",
       "window": {
         "end": "2026-12-28T01:56:20.945980+00:00",
