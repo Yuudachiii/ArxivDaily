@@ -205,7 +205,7 @@
       "created_at": "2026-12-27T01:56:00.754411+00:00"
     },
     "20261228T015620Z-346be3ab-f1e83006ef44": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-28T01:56:20.945980+00:00"
     }
   },
@@ -1270,7 +1270,9 @@
     "2026-12-28": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261228T015620Z-346be3ab-f1e83006ef44"
+      ],
       "paper_ids": [
         "2612.41075",
         "2612.41068",
@@ -1285,7 +1287,7 @@
       ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -21062,6 +21064,8 @@
     "20261228T015620Z-346be3ab-f1e83006ef44": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/28/20261228T015620Z-346be3ab-f1e83006ef44.md",
+      "attempt_run": "20261228T015620Z-346be3ab",
+      "attempt_started": "2026-12-28T02:01:15.329703+00:00",
       "chain_root": "20261228T015620Z-346be3ab-f1e83006ef44",
       "chain_roots": [
         "20261228T015620Z-346be3ab-f1e83006ef44"
@@ -21503,6 +21507,7 @@
         }
       ],
       "notification_hash": "508436e1d6cd966f71c5662c93349bf327ca516f4f838f7aa7a20898579a29c6",
+      "quota_day": "2026-12-28",
       "recovery_of": [],
       "rendered": {
         "2612.40959": "translation_archive_link_only",
@@ -21518,7 +21523,7 @@
       },
       "run_id": "20261228T015620Z-346be3ab",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "papers": {
@@ -112738,6 +112743,7 @@
       ]
     },
     "2612.40959": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -112757,7 +112763,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261228T015620Z-346be3ab-f1e83006ef44",
+      "events": [
+        {
+          "at": "2026-12-28T02:01:15.329703+00:00",
+          "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "translation_archive_link_only",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
       "intended_tier": "translation",
@@ -112785,6 +112802,7 @@
         "updated": "2026-12-24T13:17:36+00:00",
         "version_id": "2612.40959v1"
       },
+      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -112815,6 +112833,7 @@
       ]
     },
     "2612.40984": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -112834,7 +112853,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261228T015620Z-346be3ab-f1e83006ef44",
+      "events": [
+        {
+          "at": "2026-12-28T02:01:15.329703+00:00",
+          "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
       "intended_tier": "translation",
@@ -112860,6 +112890,7 @@
         "updated": "2026-12-24T13:45:31+00:00",
         "version_id": "2612.40984v1"
       },
+      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -112888,6 +112919,7 @@
       ]
     },
     "2612.41017": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -112907,7 +112939,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261228T015620Z-346be3ab-f1e83006ef44",
+      "events": [
+        {
+          "at": "2026-12-28T02:01:15.329703+00:00",
+          "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
       "intended_tier": "translation",
@@ -112934,6 +112977,7 @@
         "updated": "2026-12-24T14:06:39+00:00",
         "version_id": "2612.41017v1"
       },
+      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -112964,6 +113008,7 @@
       ]
     },
     "2612.41022": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -112983,7 +113028,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261228T015620Z-346be3ab-f1e83006ef44",
+      "events": [
+        {
+          "at": "2026-12-28T02:01:15.329703+00:00",
+          "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
       "intended_tier": "translation",
@@ -113030,6 +113086,7 @@
         "updated": "2026-12-24T14:09:50+00:00",
         "version_id": "2612.41022v1"
       },
+      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113062,6 +113119,7 @@
       ]
     },
     "2612.41034": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113081,7 +113139,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261228T015620Z-346be3ab-f1e83006ef44",
+      "events": [
+        {
+          "at": "2026-12-28T02:01:15.329703+00:00",
+          "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
       "intended_tier": "translation",
@@ -113102,6 +113171,7 @@
         "updated": "2026-12-24T14:15:02+00:00",
         "version_id": "2612.41034v1"
       },
+      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113130,6 +113200,7 @@
       ]
     },
     "2612.41040": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113149,7 +113220,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261228T015620Z-346be3ab-f1e83006ef44",
+      "events": [
+        {
+          "at": "2026-12-28T02:01:15.329703+00:00",
+          "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
       "intended_tier": "translation",
@@ -113170,6 +113252,7 @@
         "updated": "2026-12-24T14:20:46+00:00",
         "version_id": "2612.41040v1"
       },
+      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113198,6 +113281,7 @@
       ]
     },
     "2612.41057": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113217,7 +113301,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261228T015620Z-346be3ab-f1e83006ef44",
+      "events": [
+        {
+          "at": "2026-12-28T02:01:15.329703+00:00",
+          "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
       "intended_tier": "translation",
@@ -113247,6 +113342,7 @@
         "updated": "2026-12-24T14:32:00+00:00",
         "version_id": "2612.41057v1"
       },
+      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113277,6 +113373,7 @@
       ]
     },
     "2612.41065": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113296,7 +113393,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261228T015620Z-346be3ab-f1e83006ef44",
+      "events": [
+        {
+          "at": "2026-12-28T02:01:15.329703+00:00",
+          "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
       "intended_tier": "translation",
@@ -113321,6 +113429,7 @@
         "updated": "2026-12-24T14:42:37+00:00",
         "version_id": "2612.41065v1"
       },
+      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113349,6 +113458,7 @@
       ]
     },
     "2612.41068": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113368,7 +113478,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261228T015620Z-346be3ab-f1e83006ef44",
+      "events": [
+        {
+          "at": "2026-12-28T02:01:15.329703+00:00",
+          "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
       "intended_tier": "translation",
@@ -113395,6 +113516,7 @@
         "updated": "2026-12-24T14:43:31+00:00",
         "version_id": "2612.41068v1"
       },
+      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -113425,6 +113547,7 @@
       ]
     },
     "2612.41075": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -113444,7 +113567,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261228T015620Z-346be3ab-f1e83006ef44",
+      "events": [
+        {
+          "at": "2026-12-28T02:01:15.329703+00:00",
+          "digest_id": "20261228T015620Z-346be3ab-f1e83006ef44",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-28T01:56:20.945980+00:00",
       "intended_tier": "translation",
@@ -113465,6 +113599,7 @@
         "updated": "2026-12-24T14:47:52+00:00",
         "version_id": "2612.41075v1"
       },
+      "pending_digest": "20261228T015620Z-346be3ab-f1e83006ef44",
       "presentation_modules": [
         "title",
         "title_translation",
