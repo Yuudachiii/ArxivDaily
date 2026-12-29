@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-29 | CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training | 待翻译 | [arXiv 2612.40958v1](https://arxiv.org/abs/2612.40958v1) |
+| 2026-12-29 | CREMA: Stable RL in LLMs without importance ratios or router replay | 待翻译 | [arXiv 2612.40955v1](https://arxiv.org/abs/2612.40955v1) |
+| 2026-12-29 | Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design | 待翻译 | [arXiv 2612.40937v1](https://arxiv.org/abs/2612.40937v1) |
+| 2026-12-29 | Higher-Order Confidence Intervals for Large Language Model Evaluation | 待翻译 | [arXiv 2612.40927v1](https://arxiv.org/abs/2612.40927v1) |
+| 2026-12-29 | How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips | 待翻译 | [arXiv 2612.40897v1](https://arxiv.org/abs/2612.40897v1) |
+| 2026-12-29 | TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities | 待翻译 | [arXiv 2612.40836v1](https://arxiv.org/abs/2612.40836v1) |
+| 2026-12-29 | Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing | 待翻译 | [arXiv 2612.40817v1](https://arxiv.org/abs/2612.40817v1) |
+| 2026-12-29 | Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs | 待翻译 | [arXiv 2612.40806v1](https://arxiv.org/abs/2612.40806v1) |
+| 2026-12-29 | ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | 待翻译 | [arXiv 2612.40796v1](https://arxiv.org/abs/2612.40796v1) |
+| 2026-12-29 | A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution | 待翻译 | [arXiv 2612.40763v1](https://arxiv.org/abs/2612.40763v1) |
 | 2026-12-28 | Decomposing the Residue of Deletion Requests in Agent Memory | 分解代理记忆中删除请求的残留 | [arXiv 2612.41075v1](https://arxiv.org/abs/2612.41075v1) |
 | 2026-12-28 | Plan Where You Can Predict: Continuous Visual Semantics for Video Generation | 可预测的计划：用于视频生成的连续视觉语义 | [arXiv 2612.41068v1](https://arxiv.org/abs/2612.41068v1) |
 | 2026-12-28 | Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding | 将采样不确定性转化为基于多模态大模型的视频时间定位风险保证 | [arXiv 2612.41065v1](https://arxiv.org/abs/2612.41065v1) |
