@@ -113240,7 +113240,8 @@
     },
     "2612.40937": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
       "decision": {
@@ -113300,6 +113301,11 @@
         "llm_rag"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-29T01:55:59.380524+00:00",
+        "run_id": "20261229T015559Z-ab97b5d5",
+        "stage": "translation"
+      },
       "versions": [
         "2612.40937v1"
       ]
