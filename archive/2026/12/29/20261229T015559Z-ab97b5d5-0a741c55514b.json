@@ -1,0 +1,440 @@
+{
+  "alert": false,
+  "archive_url": "https://raw.githubusercontent.com/Yuudachiii/ArxivDaily/arxivdaily-state-microsoft/archive/2026/12/29/20261229T015559Z-ab97b5d5-0a741c55514b.md",
+  "chain_roots": [
+    "20261229T015559Z-ab97b5d5-0a741c55514b"
+  ],
+  "content_hash": "0a741c55514bf07617207792aa87f990bcd397431ae7f008e52acffe66e94980",
+  "day": "2026-12-29",
+  "digest_id": "20261229T015559Z-ab97b5d5-0a741c55514b",
+  "empty": false,
+  "items": [
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Large language models (LLMs) must continually acquire new capabilities during post-training without eroding prior ones. However, current continual learning benchmarks often rely on limited training data and narrow task formulations, leaving the post-training dynamics of complex capabilities poorly understood. To bridge this gap, we introduce \\textbf{CoLES}, a continual learning evaluation suite spanning six heterogeneous tasks with 520K curated training examples. Building on CoLES, we investigate forgetting and plasticity across four LLMs, evaluating both classical continual learning methods and modern post-training paradigms. Our experiments yield four main findings: (i) shared LoRA learns less and forgets more than full fine-tuning; (ii) sequential full fine-tuning can yield positive backward transfer and outperform joint training by 1.31 points on Qwen3-4B; (iii) \\emph{format hijacking} can mask retained capabilities, causing apparent forgetting without knowledge loss; and (iv) our proposed update-free, length-normalized gradient-based metric for task-specific plasticity exhibits an overall negative correlation with task performance.",
+        "authors": [
+          "Peng Mi",
+          "Zhaoqing Wang",
+          "Enneng Yang",
+          "Li Shen",
+          "Tongliang Liu"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40958v1",
+        "published": "2026-12-24T13:17:20+00:00",
+        "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+        "updated": "2026-12-24T13:17:20+00:00",
+        "version_id": "2612.40958v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_training"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "大型语言模型（LLMs）在后训练阶段必须持续获取新能力，同时不能削弱已有能力。然而，目前的持续学习基准通常依赖有限的训练数据和狭窄的任务设计，使得复杂能力的后训练动态尚不清楚。为弥合这一差距，我们引入了\\textbf{CoLES}，一个涵盖六个异构任务的持续学习评估套件，包含52万精心挑选的训练样本。在此基础上，我们研究了四种LLM的遗忘和可塑性，同时评估了经典持续学习方法与现代后训练范式。我们的实验得出四个主要发现：(i) 共享LoRA学习能力较低且遗忘更多，而全量微调效果更好；(ii) 顺序全量微调可以产生正向反向迁移，并在Qwen3-4B上比联合训练高出1.31分；(iii) \\emph{格式劫持}可能掩盖已保留的能力，导致表面上的遗忘而实际知识未丢失；以及(iv) 我们的提出的无更新、长度标准化的基于梯度的任务特定可塑性度量与任务表现总体呈负相关。",
+        "title_zh": "CoLES：用于评估大语言模型后训练中遗忘与可塑性的持续学习评估套件"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "In LLM RL, trainer/generator mismatch and staleness causes a loss of performance and often complete collapse of RL runs. Here, we investigate how to stabilise RL without two common tricks: importance ratios and router replay. We find that if we have three different policies: trainer, a fixed generator, and a fixed reference, and train using score-centering with a token-level KL penalty to a fixed reference, then the trained distribution converges to a fixed, known target distribution, formed by tilting the reference policy towards the action-value for the generator. We therefore consider an asynchronous variant of this algorithm, in which the reference is formed by an EMA of the trainer, and the generator is updated periodically. We call our recipe CREMA (Score-Centred REINFORCE with KL-to-EMA). On a six-family Reasoning Gym mix with Mistral 5 Nano, CREMA trains smoothly to 93.2 $\\pm$ 0.7% held-out Pass@1 (96.7% terminated normally) over 200 steps, and 91.0 $\\pm$ 0.8% without the KL baseline. In the same setting, removing either component breaks stability: score centring alone drops to 63.5 $\\pm$ 1.6% (79.4% terminated), REINFORCE with KL but no score centring collapses to 1.4% by step 96, plain REINFORCE collapses to 0.0%, and CISPO with router replay degrades to 47.1 $\\pm$ 1.6% (73.7% terminated).",
+        "authors": [
+          "Laurence Aitchison"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40955v1",
+        "published": "2026-12-24T13:13:50+00:00",
+        "title": "CREMA: Stable RL in LLMs without importance ratios or router replay",
+        "updated": "2026-12-24T13:13:50+00:00",
+        "version_id": "2612.40955v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "在 LLM RL 中，训练器与生成器不匹配和停滞会导致性能损失，甚至经常导致强化学习运行完全崩溃。在这里，我们探讨如何在不使用两个常见技巧——重要性比和路由器重放——的情况下稳定 RL。我们发现，如果有三种不同的策略：训练器、固定生成器和固定参考，并且使用积分中心化训练并对固定参考施加标记级 KL 惩罚，那么训练好的分布会收敛到一个固定的、已知的目标分布，这种分布是通过将参考策略倾斜到生成器的动作值而形成的。因此，我们考虑该算法的一个异步变体，其中参考由训练器的 EMA 形成，生成元定期更新。我们将我们的方案称为 CREMA（以 KL 到 EMA 为中心的得分中心 REINFORCE）。在配备Mistral 5 Nano的六家族Reasoning Gym混合车上，CREMA在200步中保持Pass@1 93.2美元/pm$ 0.7%（正常终止率96.7%），在不使用KL时为91.0 $\\pm$ 0.8%基线。在同一设置下，移除任一组件都会破坏稳定性：仅分数集中化降至63.5，$\\pm$ 1.6%（79.4%已终止），使用KL进行REINFORCE但未进行分数中心化，到第96步时降至1.4%，普通REINFORCE崩溃至0.0%，CISPO带路由器重放后降至47.1 $\\pm$ 1.6%（终止73.7%）。",
+        "title_zh": "CREMA：在大型语言模型中实现稳定的强化学习，无需重要性比率或路由器回放"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Aircraft conceptual design requires deriving a consistent set of design variables from partly qualitative stakeholder requirements. Existing sizing and multidisciplinary design frameworks generally assume that this derivation is complete, leaving the process insufficiently structured and difficult to trace. This study presents a large language model (LLM) multi-agent framework employing the house of quality (HoQ) to explicitly assess requirement-to-design relationships and prioritize design decisions. The framework integrates an aircraft reference library and engineering knowledge retrieved from a knowledge graph (KG) to sequentially determine quantitative design variables. An anonymized leave-one-out cross-validation protocol with aircraft-family exclusion is adopted to mitigate information leakage without requiring control over LLM pretraining. Evaluations cover in-distribution (ID) business jets, commercial and military transports, and out-of-distribution (OOD) unmanned aircraft. Under ID conditions, the framework achieves a median prediction error of 9.6%, outperforming Raymer based methods and remaining competitive with the data driven method. Under OOD conditions, the framework achieves a median prediction error of 43%, compared with 102% for the data driven method. Its relative advantages become more apparent when suitable reference aircraft are scarce or underlying design relationships differ. Ablation studies highlight the complementary roles of individual components, with the HoQ supporting prediction completeness and KG retrieval enhancing engineering design reasoning. Evaluations using commercial LLMs demonstrate applicability across different models. The framework establishes a systematic, traceable, and repeatable design procedure for translating stakeholder requirements into aircraft design specifications with reduced reliance on manual engineering effort.",
+        "authors": [
+          "Jinsu Ra",
+          "Sunwoong Yang",
+          "Namwoo Kang"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40937v1",
+        "published": "2026-12-24T12:59:18+00:00",
+        "title": "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design",
+        "updated": "2026-12-24T12:59:18+00:00",
+        "version_id": "2612.40937v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_training",
+        "llm_agent",
+        "llm_rag"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "飞机概念设计需要从部分定性的利益相关者需求中推导出一致的设计变量集。现有的尺寸设计和多学科设计框架通常假设这种推导已经完成，使得该过程结构不足且难以追踪。本研究提出了一种采用质量屋（HoQ）的多代理大语言模型（LLM）框架，以明确评估需求与设计之间的关系并优先考虑设计决策。该框架整合了飞机参考库和从知识图（KG）中检索的工程知识，以顺序确定定量设计变量。采用带有飞机系列排除的匿名留一交叉验证协议，以在不需要控制LLM预训练的情况下减轻信息泄露。评估覆盖了分布内（ID）的商务喷气机、民用和军用运输机，以及分布外（OOD）的无人机。在 ID 条件下，该框架实现了中位预测误差为 9.6%，优于基于 Raymer 的方法，并且在数据驱动方法中仍具有竞争力。在 OOD 条件下，该框架实现了中位预测误差为 43%，而数据驱动方法为 102%。当适当的参考飞机稀缺或基础设计关系不同的时候，其相对优势更加明显。消融研究突出了各个组成部分的互补作用，HoQ 支持预测的完整性，而 KG 检索增强了工程设计推理能力。使用商业大型语言模型（LLM）的评估表明该方法适用于不同模型。该框架建立了一个系统化、可追踪且可重复的设计流程，用于将利益相关者的需求转化为飞机设计规范，同时减少对人工工程工作的依赖。",
+        "title_zh": "飞机概念设计聊天（ACDC）：一个连接需求与设计的智能GraphRAG框架"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Large language models (LLMs) are routinely evaluated on fixed benchmarks to understand their capabilities. Since LLM outputs are stochastic, standard errors across repeated runs of the full benchmark are often reported to quantify this variation, but they are costly and their coverage error is not quantified. In this paper, we propose Higher-Order Confidence Intervals (HOCI), a principled framework that quantifies how much the mean performance difference between LLMs varies across evaluation runs, at a small fraction of this cost. Concretely, HOCI repeats the evaluation only on a small random subset of benchmark problems and estimates the within-problem variance and skewness to refine the normal approximation with higher-order corrections, yielding simultaneous confidence intervals for these differences. We show that only \\(O(\\sqrt{N})\\) additional evaluations per model suffice to achieve an \\(O(N^{-1})\\) simultaneous coverage deficiency for a fixed confidence level and comparison set, provided that the within-problem variances are bounded away from zero. Extensive experiments on synthetic data and three real-world applications demonstrate that HOCI attains coverage close to the nominal level with narrower confidence intervals than baselines at a matched evaluation budget.",
+        "authors": [
+          "Hongfu Gao",
+          "Yiming Liu",
+          "Wang Zhou"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40927v1",
+        "published": "2026-12-24T12:49:23+00:00",
+        "title": "Higher-Order Confidence Intervals for Large Language Model Evaluation",
+        "updated": "2026-12-24T12:49:23+00:00",
+        "version_id": "2612.40927v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_eval"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "大型语言模型（LLM）通常会在固定基准测试上进行评估，以了解其能力。由于 LLM 输出是随机的，通常会报告对完整基准测试进行多次运行的标准误来量化这种变异，但这些模型代价高昂，且其覆盖误差无法被量化。本文提出了高阶置信区间（HOCI）这一原则性框架，用于量化各 LLM 在不同评估运行中平均性能差异的差异，且成本仅为该成本的一小部分。具体而言，HOCI 仅对少数随机基准问题重复评估，并估计问题内部的方差和偏度，通过高阶修正细化正态近似，从而同时获得这些差异的置信区间。我们表明，每个模型只需 \\（O（\\sqrt{N}）\\） 额外评估，即可在固定置信水平和对照集下同时实现 \\（O（N^{-1}）\\） 覆盖率不足，前提是问题内部的方差远离零。在合成数据和三个真实世界应用上的大量实验表明，HOCI 在覆盖率上接近标称水平，并且在匹配的评估预算下具有比基线更窄的置信区间。",
+        "title_zh": "用于大型语言模型评估的高阶置信区间"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Low-bit LLM quantization faces two confounded obstacles: non-associative floating-point accumulation drifts across batch sizes, parallel splits, and hardware, while aggregate accuracy masks 5%--15% per-sample decision flips even when |Delta Acc| < 1 pp. We decouple computation drift from representation loss via associative fixed-point integer accumulation (Q32, KL_compute = 0) over columnar, hole-free Radix-16 INT4 bit-planes, deriving a closed-form Three-Term Master Law for the minimum average bit-width b*(M, eps) bounding correctness flips by eps: b*(M, eps) = (1/2) log_2 C_fmt + (1/2) log_2(N \\tildeλ(M)) + log_2(κ_corr(M) / eps). This unifies: (i) encoding efficiency C_fmt (FP4_E2M1 leads INT4 by 0.8--3.3 dB on 1-slice Gaussians, whereas hole-free 2-slice INT4 beats 2-slice FP4 by +4.8--12.3 dB and holey symmetric INT4 by +1.1--3.1 dB); (ii) Fisher curvature \\tildeλ(M) with KKT water-filling over zero-copy S in {1, 2} planes; and (iii) margin geometry κ_corr(M) (accuracy converges as O(KL) under Lipschitz balance while flips decay as O(KL^{1/2})). With zero fitted parameters: (1) a pre-registered N=80,000 blind test hits 0.486% and 0.483% flips vs. 0.500% target, saving 1.193 bits/param; (2) across 6 open LLMs x full 14,042 MMLU x 7 bit-widths (1.26M arm evals), 6/6 models obey KL^{1/2} (R^2_log = 0.994--0.9997, flip drop 8.77x = sqrt(76.9x)), and exact diagonal Fisher water-filling raises strictly held-out end-to-end R^2_e2e from negative (-1.20 to +0.41) to 0.986--0.9975 on 4/6 models (0.849 on 0.8B; shape 0.964 on Qwen3-8B), cutting KL 4.7x--22.0x at lower bit-width; (3) paired GSM8K (2,638 items) confirms 1-slice degrades accuracy (p < 0.04) while 2-slice removes detectable loss (p > 0.24). A 1-file CPU script reproduces core checks in 6s.",
+        "authors": [
+          "Keyao Zhang"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AR",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40897v1",
+        "published": "2026-12-24T12:30:26+00:00",
+        "title": "How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips",
+        "updated": "2026-12-24T12:30:26+00:00",
+        "version_id": "2612.40897v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_efficiency"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "低比特 LLM 量化面临两个混杂的障碍：非结合浮点累加在不同批量大小、并行拆分和硬件上会产生漂移，而整体精度掩盖了每个样本 5%--15% 的决策翻转，即使 |Delta Acc| < 1 个百分点。我们通过对无孔、列状 Radix-16 INT4 位平面进行结合的固定点整数累加（Q32, KL_compute = 0）来将计算漂移与表示损失解耦，从而得出最小平均比特宽 b*(M, eps) 的闭式三项主定律，以 eps 为界限约束正确性翻转：b*(M, eps) = (1/2) log_2 C_fmt + (1/2) log_2(N \tildeλ(M)) + log_2(κ_corr(M) / eps)。这统一了：(i) 编码效率 C_fmt（FP4_E2M1 在单片高斯上比 INT4 高 0.8--3.3 dB，而无孔双片 INT4 超过双片 FP4 +4.8--12.3 dB，超过有孔对称 INT4 +1.1--3.1 dB）；(ii) 通过零拷贝 S ∈ {1, 2} 平面上的 KKT 水填充得到的 Fisher 曲率 \tildeλ(M)；以及 (iii) 边际几何 κ_corr(M)（精度收敛在Lipschitz平衡下为O(KL)，而翻转衰减为O(KL^{1/2}))。在没有拟合参数的情况下：(1) 一个预先注册的N=80,000盲测达到0.486%和0.483%的翻转率，而目标为0.500%，节省1.193比特/参数；(2) 在6个公开的LLM × 完整的14,042 MMLU × 7种位宽（共1.26M次ARM评估）中，6/6模型均遵循KL^{1/2}（R^2_log = 0.994--0.9997，翻转下降8.77倍 = sqrt(76.9倍)），而精确的对角斜率Fisher水填充严格将保留的端到端R^2_e2e从负值（-1.20到+0.41）提升至4/6模型的0.986--0.9975（0.8B模型为0.849；Qwen3-8B模型形状为0.964），在较低位宽下KL降低4.7倍--22.0倍；(3) 配对的GSM8K（2,638项）验证1切片会降低准确率（p < 0.04），而2切片则消除了可检测的损失（p > 0.24）。一个单文件CPU脚本在6秒内复现核心检查。",
+        "title_zh": "智能需要多少比特？一个连接比特平面算术、费舍尔水填充和决策翻转的三项第一性原理法则"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances in Data-to-Text generation have improved multilingual coverage, little attention has been paid to potential biases in the verbalization of rare entities, frequently known as long-tail entities. In this work, we present the first systematic study of long-tail entities in Data-to-Text generation. We introduce TailNLG, a new multilingual benchmark in English, Italian, and Spanish, built from Wikidata and covering entities with varying levels of popularity. We evaluated three different families of large language models in zero-shot and few-shot settings and compared their performance on rare versus common entities. Our results show that large language models (LLMs) tend to produce lower-quality verbalizations for data units containing long-tail entities, highlighting the need for benchmarks that cover entities across a diverse range of popularity levels.",
+        "authors": [
+          "Lia Draetta",
+          "Michael Oliverio",
+          "Virginia Ramón-Ferrer",
+          "Pier Felice Balestrucci",
+          "Flaviana Corallo",
+          "Carlos Badenes-Olmedo",
+          "Alessandro Mazzei",
+          "Marco Antonio Stranisci",
+          "Rossana Damiano"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40836v1",
+        "published": "2026-12-24T11:46:06+00:00",
+        "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
+        "updated": "2026-12-24T11:46:06+00:00",
+        "version_id": "2612.40836v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_rag"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "结构化知识的自动口头化是使知识图谱对非专业用户可访问以及支持增强检索生成系统的关键任务。尽管数据到文本生成的最新进展提高了多语言覆盖率，但对稀有实体（通常称为长尾实体）口头化中的潜在偏见关注甚少。在本工作中，我们提出了对数据到文本生成中长尾实体的首次系统性研究。我们引入了TailNLG，这是一个新的多语言基准测试，涵盖英语、意大利语和西班牙语，由Wikidata构建，并涵盖不同受欢迎程度的实体。我们在零样本和少样本设置下评估了三种不同类别的大型语言模型，并比较了它们在稀有实体与常见实体上的性能。我们的研究结果表明，大型语言模型（LLM）倾向于为包含长尾实体的数据单元生成质量较低的口头化内容，这突显了对基准测试的需求。涵盖各种不同受欢迎程度的实体。",
+        "title_zh": "TailNLG：一个针对长尾实体口头化的多语言基准"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Large language models (LLMs) exhibit anchoring-like effects in negotiation, but do they open negotiations as humans do? And how do reasoning and anchoring warnings affect their behavior? We replicate and extend three published human negotiation experiments using eight LLMs, comprising 10,080 individual-decision runs and 8,640 autonomous negotiations. We examine how LLMs initiate negotiations, respond to opening offers and counteroffers, and make subsequent concessions. We compare these behaviors with human benchmarks and investigate the effects of reasoning configurations and explicit anchoring warnings. LLMs reproduce several established patterns of human negotiation behavior, including relationships between opening offers, counteroffers, and final agreements. Yet their opening behavior differs substantially. When instructed to make a first offer, LLMs often adopt more ambitious positions than humans, whereas in conversational negotiations they frequently avoid naming a price. Anchoring warnings are associated with more ambitious opening offers in car negotiations but weaker relationships between opening offers and final agreements in pharmaceutical-plant negotiations. These findings highlight the importance of distinguishing between the strategic use of anchors, susceptibility to others' anchors, and the influence of opening exchanges on negotiated outcomes.",
+        "authors": [
+          "Remigiusz Smolinski",
+          "Wolfram E. Lipp",
+          "Adrian Bauer",
+          "Peter Kesting"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40817v1",
+        "published": "2026-12-24T11:32:52+00:00",
+        "title": "Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing",
+        "updated": "2026-12-24T11:32:52+00:00",
+        "version_id": "2612.40817v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "大型语言模型（LLM）在谈判中表现出类似锚定的效应，但它们是否像人类一样开启谈判？推理和锚定警告又如何影响它们的行为？我们使用八个LLM复现并扩展了三项已发表的人类谈判实验，总计10,080次个体决策运行和8,640次自主谈判。我们研究LLM如何发起谈判、回应开盘报价和还盘，以及如何做出后续让步。我们将这些行为与人类基准进行比较，并研究推理配置和明确锚定警告的影响。LLM再现了若干已知的人类谈判行为模式，包括开盘报价、还盘和最终协议之间的关系。然而，它们的开盘行为差异显著。当被指示提出首次报价时，LLM往往采取比人类更雄心勃勃的立场，而在对话式谈判中，它们则经常避免直接报出价格。定锚警告与汽车谈判中更有野心的开价相关，但与制药厂谈判中开价与最终协议之间的关系较弱相关。这些发现强调了区分锚定的战略使用、对他人锚点的易感性以及开盘交换对谈判结果影响的重要性。",
+        "title_zh": "大型语言模型像人类一样开启谈判吗？开启行为、锚定与去偏"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely committing to the option with the highest estimated value despite substantial remaining uncertainty. To investigate the underlying mechanisms, we adapt a computational model to quantify LLM choice behavior across three bandit settings with human reference. Across ten LLMs, we find that markedly greater sensitivity to value is what most distinguishes LLMs from humans, who engage in exploration more frequently. Moreover, native reasoning (i.e., Thinking mode) is generally found to give rise to or exacerbate this difference, suggesting that humans and LLMs differ substantially in their cognitive and decision-making processes. We therefore conduct further analysis of reasoning traces, revealing that LLMs frequently translate value comparisons directly into choices. This ``value-to-action'' shortcut suggests insufficient engagement in metacognition$\\unicode{x2014}$evaluating the reliability of one's own judgments and regulating the extent to which they guide choice$\\unicode{x2014}$which has been linked to exploration in humans. Motivated by this finding, we introduce lightweight prompts to scaffold metacognitive monitoring (e.g., assessing confidence) and control within LLMs' own reasoning. Experiments show that these prompts trigger metacognitive processes and systematically reshape LLMs' EE behavior. Specifically, LLMs engage in early uncertainty-directed exploration and adaptively shift to better-informed exploitation as uncertainty declines and the potential gains from further exploration diminish. This adaptive strategy persists in the tested four- and five-arm tasks and, over these longer horizons, yields substantial gains in optimal-arm selection rates and cumulative reward.",
+        "authors": [
+          "Guilong Li",
+          "Qionghua Liao",
+          "Yihong Tang",
+          "Junlin He",
+          "Binyu Yang",
+          "Chunyu Wei",
+          "Yuhuan Lu",
+          "Lijun Sun",
+          "Wei Ma"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40806v1",
+        "published": "2026-12-24T11:23:54+00:00",
+        "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+        "updated": "2026-12-24T11:23:54+00:00",
+        "version_id": "2612.40806v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "即使在推理能力最近取得进展的情况下，大型语言模型（LLM）在面对探索–利用（EE）困境时仍常表现出贪婪行为，尽管存在大量剩余不确定性，却会过早地选择估值最高的选项。为了研究其潜在机制，我们调整了一个计算模型，以量化LLM在三种赌博机环境下的选择行为，并以人类表现作为参考。在十种LLM中，我们发现，对价值的显著敏感性是最能区分LLM与人类的特征，而人类则更频繁地进行探索。此外，原生推理（即思维模式）通常会导致或加剧这种差异，这表明人类与LLM在认知和决策过程上存在显著差异。因此，我们进一步分析了推理轨迹，发现LLM常常将价值比较直接转化为决策。这种“价值到行动”的模式捷径表明元认知参与不足——评估自身判断的可靠性并调节其对选择的指导程度——这一点已被证明与人类探索行为相关。受这一发现的启发，我们引入轻量级提示，以支持LLM自身推理中的元认知监控（例如评估信心）和控制。实验表明，这些提示能够触发元认知过程，并系统地重塑LLM的探索-利用（EE）行为。具体来说，LLM在初期会进行以不确定性为导向的探索，并随着不确定性下降及进一步探索的潜在收益减少，自适应地转向更有信息的利用。这一自适应策略在所测试的四臂和五臂任务中持续有效，并且在这些较长的任务时间范围内，显著提升了最优选择臂的选择率和累计奖励。",
+        "title_zh": "用元认知思考：大语言模型中的探索-利用再平衡"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning. Through self-supervised next-latent prediction over physical interaction sequences while decoding actions alone without pixel generation, a self-contained objective unifies representation learning, world modeling, and policy pretraining in latent space---a paradigm we term Representation-Action-World (RAW) learning. Realizing this principle demands a physics-native architecture beyond the abstractions of Digital AI. We introduce World Transformer (WoT), a space-time-action backbone featuring native 4D modeling across arbitrary sensors, ViT-free multimodal latent fusion towards scalable encoding, and arbitrary-dimensional, variable-length action chunk generation for heterogeneous embodiments. Together, they give rise to ORIGIN-0, the first physics-native foundation model pretrained in a truly end-to-end regime---entirely from scratch, without knowledge distillation, and in a single stage---powered by a universal data engine unifying 28,000 hours of driving, manipulation, navigation, and egocentric data. At a compact 1B-parameter scale, ORIGIN-0 transfers seamlessly across autonomous driving and embodied applications. To our knowledge, it is the first end-to-end Joint-Embedding Predictive Architecture (JEPA) to achieve frontier performance on non-toy, multi-domain Physical AI benchmarks, establishing a shared foundation across diverse tasks and embodiments.",
+        "authors": [
+          "Zikang Zhou",
+          "Chantong Wang",
+          "Hongxin Chen",
+          "Liang Zhong",
+          "Yangxin Wu",
+          "Yiming Wan",
+          "Bin Zhang",
+          "Ruixiang Sun",
+          "Yi Sun",
+          "Kai Liang",
+          "Ruoyu Chen",
+          "Hua Hu",
+          "Xingtai Gui",
+          "Chuangrong Chen",
+          "Jianming Li",
+          "Hao Sun",
+          "Haokun Wang",
+          "Linjunhao Xiao",
+          "Lu Zhang",
+          "Wei Zhang",
+          "Zhaoyuan Zou",
+          "Zichao Guo",
+          "Peiliang Li",
+          "Xiaozhi Chen"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV",
+          "cs.RO"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40796v1",
+        "published": "2026-12-24T11:18:07+00:00",
+        "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+        "updated": "2026-12-24T11:18:07+00:00",
+        "version_id": "2612.40796v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_training",
+        "llm_efficiency",
+        "llm_multimodal"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "虽然多模态大型语言模型（MLLMs）在数字世界中实现了规模化，但通向物理智能的路径仍然在视觉-语言-动作模型、世界-动作模型和动作条件世界模型之间零散分布。在这种碎片化背后隐藏着一个基础性问题：什么样的学习目标和架构可以使物理人工智能具备可扩展性？就像以语言为中心的下一个词预测支撑着MLLMs一样，本研究探讨了同样的原理在物理智能中的应用，即以动作为中心的学习。通过在物理交互序列上进行自监督的下一个潜变量预测，同时仅解码动作而不生成像素，一个自包含的目标在潜空间中统一了表示学习、世界建模和策略预训练——这一范式我们称之为表示-动作-世界（RAW）学习。实现这一原则需要超越数字人工智能抽象的物理原生架构。我们引入了世界变换器（World Transformer, WoT），一个时空动作骨干，具有跨任意传感器的原生4D建模、面向可扩展编码的无ViT多模态潜在融合，以及用于异构化身的任意维度、可变长度动作块生成。它们共同催生了ORIGIN-0，这是首个在真正端到端模式下进行预训练的物理原生基础模型——完全从零开始，无需知识蒸馏，并且在单阶段完成——由统一的通用数据引擎驱动，该引擎整合了28,000小时的驾驶、操作、导航和第一人称数据。在紧凑的10亿参数规模下，ORIGIN-0能够在自动驾驶和具身应用中实现无缝迁移。据我们所知，它是首个在非玩具、多领域物理AI基准上实现前沿性能的端到端联合嵌入预测架构（JEPA），在多样化任务和具身对象间建立了共享基础。",
+        "title_zh": "ORIGIN-0：拥抱以行动为中心的物理人工智能预训练"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "The evolution of LLM-based agents is essential, as it enables sustained improvement in their problem-solving abilities. Prior work has focused on leveraging training data derived either from an agent's own behavior, such as refining decision sequences, or from stronger external agents, including expert or teacher models, to improve performance on agent tasks. However, when exploring candidate trajectories, these methods allocate their sampling budget uniformly across all decision steps, overlooking that individual actions contribute unequally to the final task outcome. To overcome this limitation, we propose A$^{4}$, a theoretically grounded framework that models the decision process as a tree and decomposes trajectory-level variance into per-step contributions, enabling adaptive allocation of the sampling budget toward high-uncertainty decision points. Extensive experiments across three representative interactive environments demonstrate that A$^{4}$ achieves 11.7% relative improvement over the strongest baseline. For reproducibility and future research, we release our code at https://anonymous.4open.science/r/A4-1674.",
+        "authors": [
+          "Han Ding",
+          "Jianing Hao",
+          "Yuanjian Xu",
+          "Yongyao Duan",
+          "Ran Chen",
+          "Changwei Xu",
+          "Tianze Sun",
+          "Peng Luo",
+          "Da Lei",
+          "Guang Zhang"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40763v1",
+        "published": "2026-12-24T10:59:31+00:00",
+        "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+        "updated": "2026-12-24T10:59:31+00:00",
+        "version_id": "2612.40763v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "基于大型语言模型（LLM）的智能体进化是至关重要的，因为它能够持续提升其问题解决能力。以往的研究主要集中于利用来自智能体自身行为的数据，例如优化决策序列，或者来自更强外部智能体的数据，包括专家或教师模型，以提高智能体任务的性能。然而，在探索候选轨迹时，这些方法会将采样预算均匀分配到所有决策步骤上，而忽略了各个动作对最终任务结果的贡献是不均等的。为克服这一限制，我们提出了A$^{4}$，一个理论上有依据的框架，将决策过程建模为树状结构，并将轨迹级别的方差分解为每一步的贡献，从而实现对高不确定性决策点的采样预算自适应分配。在三个具有代表性的交互环境中进行的广泛实验表明，A$^{4}$在相对性能上实现了11.7%的提升。相较于最强的基线模型有所改进。为了可复现性和未来的研究，我们在 https://anonymous.4open.science/r/A4-1674 发布了我们的代码。",
+        "title_zh": "A$^{4}$：用于大语言模型代理演化的基于树的自适应动作预测与分配"
+      }
+    }
+  ],
+  "notification_hash": "ae458b9373516b5f7abae9cca912f966edd7a924bdf6d7255c652f4283f22789",
+  "recovery_of": [],
+  "rendered": {
+    "2612.40763": "rendered_inline_translation",
+    "2612.40796": "rendered_inline_translation",
+    "2612.40806": "rendered_inline_translation",
+    "2612.40817": "rendered_inline_translation",
+    "2612.40836": "rendered_inline_translation",
+    "2612.40897": "rendered_inline_translation",
+    "2612.40927": "rendered_inline_translation",
+    "2612.40937": "rendered_inline_translation",
+    "2612.40955": "rendered_inline_translation",
+    "2612.40958": "rendered_inline_translation"
+  },
+  "run_id": "20261229T015559Z-ab97b5d5",
+  "schema_version": 1
+}
