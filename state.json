@@ -113225,6 +113225,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-29T01:55:59.380524+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "In LLM RL, trainer/generator mismatch and staleness causes a loss of performance and often complete collapse of RL runs. Here, we investigate how to stabilise RL without two common tricks: importance ratios and router replay. We find that if we have three different policies: trainer, a fixed generator, and a fixed reference, and train using score-centering with a token-level KL penalty to a fixed reference, then the trained distribution converges to a fixed, known target distribution, formed by tilting the reference policy towards the action-value for the generator. We therefore consider an asynchronous variant of this algorithm, in which the reference is formed by an EMA of the trainer, and the generator is updated periodically. We call our recipe CREMA (Score-Centred REINFORCE with KL-to-EMA). On a six-family Reasoning Gym mix with Mistral 5 Nano, CREMA trains smoothly to 93.2 $\\pm$ 0.7% held-out Pass@1 (96.7% terminated normally) over 200 steps, and 91.0 $\\pm$ 0.8% without the KL baseline. In the same setting, removing either component breaks stability: score centring alone drops to 63.5 $\\pm$ 1.6% (79.4% terminated), REINFORCE with KL but no score centring collapses to 1.4% by step 96, plain REINFORCE collapses to 0.0%, and CISPO with router replay degrades to 47.1 $\\pm$ 1.6% (73.7% terminated).",
@@ -113240,11 +113241,22 @@
         "updated": "2026-12-24T13:13:50+00:00",
         "version_id": "2612.40955v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_reasoning"
+      ],
       "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.40955v1"
       ]
