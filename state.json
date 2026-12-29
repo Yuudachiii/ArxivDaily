@@ -113052,7 +113052,9 @@
       ]
     },
     "2612.40955": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-29T01:55:59.380524+00:00",
@@ -113074,6 +113076,11 @@
         "llm_reasoning"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-29T01:55:59.380524+00:00",
+        "run_id": "20261229T015559Z-ab97b5d5",
+        "stage": "selection"
+      },
       "versions": [
         "2612.40955v1"
       ]
