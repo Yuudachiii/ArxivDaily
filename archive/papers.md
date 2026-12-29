@@ -9,7 +9,7 @@
 | 2026-12-29 | Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design | 飞机概念设计聊天（ACDC）：一个连接需求与设计的智能GraphRAG框架 | [arXiv 2612.40937v1](https://arxiv.org/abs/2612.40937v1) |
 | 2026-12-29 | Higher-Order Confidence Intervals for Large Language Model Evaluation | 用于大型语言模型评估的高阶置信区间 | [arXiv 2612.40927v1](https://arxiv.org/abs/2612.40927v1) |
 | 2026-12-29 | How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips | 智能需要多少比特？一个连接比特平面算术、费舍尔水填充和决策翻转的三项第一性原理法则 | [arXiv 2612.40897v1](https://arxiv.org/abs/2612.40897v1) |
-| 2026-12-29 | TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities | 待翻译 | [arXiv 2612.40836v1](https://arxiv.org/abs/2612.40836v1) |
+| 2026-12-29 | TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities | TailNLG：一个针对长尾实体口头化的多语言基准 | [arXiv 2612.40836v1](https://arxiv.org/abs/2612.40836v1) |
 | 2026-12-29 | Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing | 待翻译 | [arXiv 2612.40817v1](https://arxiv.org/abs/2612.40817v1) |
 | 2026-12-29 | Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs | 待翻译 | [arXiv 2612.40806v1](https://arxiv.org/abs/2612.40806v1) |
 | 2026-12-29 | ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | 待翻译 | [arXiv 2612.40796v1](https://arxiv.org/abs/2612.40796v1) |
