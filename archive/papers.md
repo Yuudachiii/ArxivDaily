@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-29 | CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training | 待翻译 | [arXiv 2612.40958v1](https://arxiv.org/abs/2612.40958v1) |
+| 2026-12-29 | CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training | CoLES：用于评估大语言模型后训练中遗忘与可塑性的持续学习评估套件 | [arXiv 2612.40958v1](https://arxiv.org/abs/2612.40958v1) |
 | 2026-12-29 | CREMA: Stable RL in LLMs without importance ratios or router replay | 待翻译 | [arXiv 2612.40955v1](https://arxiv.org/abs/2612.40955v1) |
 | 2026-12-29 | Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design | 待翻译 | [arXiv 2612.40937v1](https://arxiv.org/abs/2612.40937v1) |
 | 2026-12-29 | Higher-Order Confidence Intervals for Large Language Model Evaluation | 待翻译 | [arXiv 2612.40927v1](https://arxiv.org/abs/2612.40927v1) |
