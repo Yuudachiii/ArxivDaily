@@ -12,7 +12,7 @@
 | 2026-12-29 | TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities | TailNLG：一个针对长尾实体口头化的多语言基准 | [arXiv 2612.40836v1](https://arxiv.org/abs/2612.40836v1) |
 | 2026-12-29 | Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing | 大型语言模型像人类一样开启谈判吗？开启行为、锚定与去偏 | [arXiv 2612.40817v1](https://arxiv.org/abs/2612.40817v1) |
 | 2026-12-29 | Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs | 用元认知思考：大语言模型中的探索-利用再平衡 | [arXiv 2612.40806v1](https://arxiv.org/abs/2612.40806v1) |
-| 2026-12-29 | ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | 待翻译 | [arXiv 2612.40796v1](https://arxiv.org/abs/2612.40796v1) |
+| 2026-12-29 | ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | ORIGIN-0：拥抱以行动为中心的物理人工智能预训练 | [arXiv 2612.40796v1](https://arxiv.org/abs/2612.40796v1) |
 | 2026-12-29 | A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution | 待翻译 | [arXiv 2612.40763v1](https://arxiv.org/abs/2612.40763v1) |
 | 2026-12-28 | Decomposing the Residue of Deletion Requests in Agent Memory | 分解代理记忆中删除请求的残留 | [arXiv 2612.41075v1](https://arxiv.org/abs/2612.41075v1) |
 | 2026-12-28 | Plan Where You Can Predict: Continuous Visual Semantics for Video Generation | 可预测的计划：用于视频生成的连续视觉语义 | [arXiv 2612.41068v1](https://arxiv.org/abs/2612.41068v1) |
