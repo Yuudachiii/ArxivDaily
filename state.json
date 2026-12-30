@@ -117162,11 +117162,14 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-30T01:56:12.114724+00:00",
-        "run_id": "20261230T015612Z-b5c31342",
-        "stage": "translation"
+      "title_zh": "RoPE-Filter：识别长上下文数据选择的长范围依赖性",
+      "translation": {
+        "abstract_zh": "长上下文建模是大型语言模型的核心能力。对长上下文数据的持续预训练是扩展模型上下文窗口的标准方法。有效的长上下文扩展需要具有强远程依赖性的数据，但简单地增加训练序列的长度并不能可靠地提高长上下文能力。在这项工作中，我们引入了频段选择增益 (FSG)，这是一种距离解析的度量，可量化各个 RoPE 频段如何有助于区分相同相对距离的有人值守的按键和其他按键。在多个 LLM 中，我们发现低频频段在长距离上始终表现出占主导地位的 FSG，并且可以从 RoPE 配置和距离尺度近似预测分隔活跃低频和高频区域的边界。基于这一观察，我们提出了 RoPE-Filter，它利用这种依赖于频率的远程行为来进行长上下文数据选择。具体来说，RoPE-Filter 仅在长程交互中削弱对注意力逻辑的低频贡献，并使用相对于原始模型产生的预测损伤来识别具有更强长程依赖性的文档。广泛使用的长上下文基准测试表明，根据 RoPE-Filter 选择的数据训练的模型比根据现有开源方法选择的数据训练的模型具有更好的性能。",
+        "fallback_provider": "google_free",
+        "title_zh": "RoPE-Filter：识别长上下文数据选择的长范围依赖性"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.45342v1"
       ]
