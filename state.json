@@ -116746,9 +116746,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_efficiency",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_efficiency",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T01:56:12.114724+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "LLM serving can benefit from low-precision data formats that reduce memory requirements and accelerate computation, but reducing precision can degrade model quality. To maintain model quality while capturing these benefits, we introduce MXpand(4,6), a weight format that expands the choice of codewords while preserving compact storage and native low-precision execution. The design capitalizes on two opportunities: the AMD Instinct$^{\\mathrm{TM}}$ MI355X GPU offers the same peak throughput for MXFP4 and MXFP6 arithmetic, and LLM weight groups use only part of the E8M0 scale range. MXpand uses an available scale bit to select between 4-bit codebooks drawn from the FP6 lattice, preserving the 4.25 bits-per-value (BPV) of MXFP4. The 4-bit indices are unpacked into FP6 operands and executed using native MXFP6 arithmetic. We construct codebooks through lattice-constrained search and evaluate groupwise codebook and scale selection with offline quantization methods, including GPTQ. We explore two unpacking strategies: tile-local expansion unpacks weight tiles as they are consumed, and decode-once expansion unpacks 4-bit codewords into MXFP6 operands once for reuse across the matrix multiplication. In serving experiments on MI355X GPUs, MXpand enables single-GPU execution of Llama 3.1 405B and delivers 1.74x the output throughput per GPU of an existing optimized two-GPU FP8 reference at concurrency one. Microbenchmarks that include weight decoding achieve 1.05-1.41x speedup over MXFP8 in prefill and 1.29-1.96x in decode across the evaluated Llama 3.1 405B projection shapes. Finally, across six Llama3 and Qwen3 models quantized with GPTQ, MXpand raises mean BF16 accuracy recovery from 97.6% to 98.2% relative to MXFP4 weights at the same weight footprint and FP6 activation precision. These results establish a practical trade-off between model quality, model residency, and serving efficiency.",
         "authors": [
@@ -116769,15 +116785,11 @@
         "updated": "2026-12-28T18:04:44+00:00",
         "version_id": "2612.45276v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_efficiency"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-30T01:56:12.114724+00:00",
-        "run_id": "20261230T015612Z-b5c31342",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.45276v1"
       ]
