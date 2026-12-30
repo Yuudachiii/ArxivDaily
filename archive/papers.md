@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-30 | RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded | 待翻译 | [arXiv 2612.45376v1](https://arxiv.org/abs/2612.45376v1) |
+| 2026-12-30 | RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded | RL 可以解读：LLM 检查点显示真正获得的奖励是什么（谷歌备用翻译） | [arXiv 2612.45376v1](https://arxiv.org/abs/2612.45376v1) |
 | 2026-12-30 | SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs | 待翻译 | [arXiv 2612.45349v1](https://arxiv.org/abs/2612.45349v1) |
 | 2026-12-30 | RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection | 待翻译 | [arXiv 2612.45342v1](https://arxiv.org/abs/2612.45342v1) |
 | 2026-12-30 | Probabilistic Reasoning Over Visual Evidence for Compositional VQA | 待翻译 | [arXiv 2612.45335v1](https://arxiv.org/abs/2612.45335v1) |
