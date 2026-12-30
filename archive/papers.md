@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-30 | RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded | 待翻译 | [arXiv 2612.45376v1](https://arxiv.org/abs/2612.45376v1) |
+| 2026-12-30 | SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs | 待翻译 | [arXiv 2612.45349v1](https://arxiv.org/abs/2612.45349v1) |
+| 2026-12-30 | RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection | 待翻译 | [arXiv 2612.45342v1](https://arxiv.org/abs/2612.45342v1) |
+| 2026-12-30 | Probabilistic Reasoning Over Visual Evidence for Compositional VQA | 待翻译 | [arXiv 2612.45335v1](https://arxiv.org/abs/2612.45335v1) |
+| 2026-12-30 | Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions | 待翻译 | [arXiv 2612.45306v1](https://arxiv.org/abs/2612.45306v1) |
+| 2026-12-30 | FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines | 待翻译 | [arXiv 2612.45300v1](https://arxiv.org/abs/2612.45300v1) |
+| 2026-12-30 | Extracting a Bit More from Microscaling Formats | 待翻译 | [arXiv 2612.45276v1](https://arxiv.org/abs/2612.45276v1) |
+| 2026-12-30 | Decorum: Rule Evolution in Multi-Agent Forums | 待翻译 | [arXiv 2612.45269v1](https://arxiv.org/abs/2612.45269v1) |
+| 2026-12-30 | LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming | 待翻译 | [arXiv 2612.45266v1](https://arxiv.org/abs/2612.45266v1) |
+| 2026-12-30 | SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala | 待翻译 | [arXiv 2612.45263v1](https://arxiv.org/abs/2612.45263v1) |
 | 2026-12-29 | CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training | CoLES：用于评估大语言模型后训练中遗忘与可塑性的持续学习评估套件 | [arXiv 2612.40958v1](https://arxiv.org/abs/2612.40958v1) |
 | 2026-12-29 | CREMA: Stable RL in LLMs without importance ratios or router replay | CREMA：在大型语言模型中实现稳定的强化学习，无需重要性比率或路由器回放 | [arXiv 2612.40955v1](https://arxiv.org/abs/2612.40955v1) |
 | 2026-12-29 | Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design | 飞机概念设计聊天（ACDC）：一个连接需求与设计的智能GraphRAG框架 | [arXiv 2612.40937v1](https://arxiv.org/abs/2612.40937v1) |
