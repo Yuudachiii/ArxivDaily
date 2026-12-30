@@ -116771,11 +116771,14 @@
         "llm_training"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-30T01:56:12.114724+00:00",
-        "run_id": "20261230T015612Z-b5c31342",
-        "stage": "translation"
+      "title_zh": "LARGE-TRE：通过大语言模型微调和遗传编程使用行为树进行机器人任务规划",
+      "translation": {
+        "abstract_zh": "在不可预测的环境中运行的自主机器人需要快速生成有效的任务计划。然而，自动为复杂任务生成高质量的计划仍然具有挑战性。本文提出了 LARGE-TRE，这是一个结合了大型语言模型 (LLM) 和遗传编程 (GP) 的框架，可根据自然语言指令生成基于行为树 (BT) 的机器人任务计划，并通过微调提高计划性能。该框架集成并自动化任务计划生成、评估、细化、高适应性任务计划的收集以及后续任务的 LLM 微调。 LARGE-TRE 在复杂性不断增加的模拟移动操作任务上进行评估，并与基线方法进行比较。结果表明，LARGE-TRE 在几秒钟内生成更高适应度的任务计划，而基线方法需要长达数百秒。微调 LLM 使该框架能够推广到更复杂、未见过的场景，并在各种不确定的条件下可靠地执行。 LARGE-TRE 生成的任务计划在基于物理的模拟中成功执行，完成了分配的任务。",
+        "fallback_provider": "google_free",
+        "title_zh": "LARGE-TRE：通过大语言模型微调和遗传编程使用行为树进行机器人任务规划"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.45266v1"
       ]

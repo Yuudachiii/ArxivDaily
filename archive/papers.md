@@ -12,7 +12,7 @@
 | 2026-12-30 | FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines | FastRSI 技术报告：生产推理引擎的快速、非侵入式递归自我改进（谷歌备用翻译） | [arXiv 2612.45300v1](https://arxiv.org/abs/2612.45300v1) |
 | 2026-12-30 | Extracting a Bit More from Microscaling Formats | 从微尺度格式中提取更多内容（谷歌备用翻译） | [arXiv 2612.45276v1](https://arxiv.org/abs/2612.45276v1) |
 | 2026-12-30 | Decorum: Rule Evolution in Multi-Agent Forums | Decorum：多代理论坛中的规则演变（谷歌备用翻译） | [arXiv 2612.45269v1](https://arxiv.org/abs/2612.45269v1) |
-| 2026-12-30 | LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming | 待翻译 | [arXiv 2612.45266v1](https://arxiv.org/abs/2612.45266v1) |
+| 2026-12-30 | LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming | LARGE-TRE：通过大语言模型微调和遗传编程使用行为树进行机器人任务规划（谷歌备用翻译） | [arXiv 2612.45266v1](https://arxiv.org/abs/2612.45266v1) |
 | 2026-12-30 | SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala | 待翻译 | [arXiv 2612.45263v1](https://arxiv.org/abs/2612.45263v1) |
 | 2026-12-29 | CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training | CoLES：用于评估大语言模型后训练中遗忘与可塑性的持续学习评估套件 | [arXiv 2612.40958v1](https://arxiv.org/abs/2612.40958v1) |
 | 2026-12-29 | CREMA: Stable RL in LLMs without importance ratios or router replay | CREMA：在大型语言模型中实现稳定的强化学习，无需重要性比率或路由器回放 | [arXiv 2612.40955v1](https://arxiv.org/abs/2612.40955v1) |
