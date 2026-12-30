@@ -116772,6 +116772,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T01:56:12.114724+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. Automated multi-agent system design aims to resolve such challenges by searching over possible organizational structures and agent personas, which define communication. However, current methods of defining possible configurations make the search space intractable and obscure the effects of any given design choice. To address these shortcomings, we propose Decorum, which evolves the rules by which agents communicate. We apply this method to search over forum-based topologies using a rulebook of enforceable runtime constraints. We show that on software engineering tasks as well as distributed algorithm solving tasks, Decorum with no evolution outperforms baseline multi-agent system topologies, and Decorum with rule evolution beats out performs using prompt-based evolution. These results suggest that enforceable rules are a tractable and interpretable space for designing how agents collaborate.",
@@ -116790,11 +116791,22 @@
         "updated": "2026-12-28T18:00:38+00:00",
         "version_id": "2612.45269v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_agent"
+      ],
       "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.45269v1"
       ]
