@@ -8,7 +8,7 @@
 | 2026-12-30 | SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs | SWWC-BNF：中文词级形态学的可计算六书写形式主义，从情境学习到法学硕士的微调内化（谷歌备用翻译） | [arXiv 2612.45349v1](https://arxiv.org/abs/2612.45349v1) |
 | 2026-12-30 | RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection | RoPE-Filter：识别长上下文数据选择的长范围依赖性（谷歌备用翻译） | [arXiv 2612.45342v1](https://arxiv.org/abs/2612.45342v1) |
 | 2026-12-30 | Probabilistic Reasoning Over Visual Evidence for Compositional VQA | 组合 VQA 的视觉证据的概率推理（谷歌备用翻译） | [arXiv 2612.45335v1](https://arxiv.org/abs/2612.45335v1) |
-| 2026-12-30 | Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions | 待翻译 | [arXiv 2612.45306v1](https://arxiv.org/abs/2612.45306v1) |
+| 2026-12-30 | Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions | 不要让代理选择证据：用于防止超出范围的操作的 AgentBounds（谷歌备用翻译） | [arXiv 2612.45306v1](https://arxiv.org/abs/2612.45306v1) |
 | 2026-12-30 | FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines | 待翻译 | [arXiv 2612.45300v1](https://arxiv.org/abs/2612.45300v1) |
 | 2026-12-30 | Extracting a Bit More from Microscaling Formats | 待翻译 | [arXiv 2612.45276v1](https://arxiv.org/abs/2612.45276v1) |
 | 2026-12-30 | Decorum: Rule Evolution in Multi-Agent Forums | 待翻译 | [arXiv 2612.45269v1](https://arxiv.org/abs/2612.45269v1) |
