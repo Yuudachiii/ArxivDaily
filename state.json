@@ -116881,9 +116881,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_training、llm_efficiency",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_training",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T01:56:12.114724+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context capabilities. In this work, we introduce the Frequency-band Selection Gain (FSG), a distance-resolved measure that quantifies how individual RoPE frequency bands contribute to distinguishing attended keys from other keys at the same relative distance. Across multiple LLMs, we find that low-frequency bands consistently exhibit dominant FSG at long distances, and that the boundary separating the active low-frequency and high-frequency regions can be approximately predicted from the RoPE configuration and the distance scale. Based on this observation, we propose RoPE-Filter, which exploits this frequency-dependent long-range behavior for long-context data selection. Specifically, RoPE-Filter weakens the low-frequency contributions to attention logits only in long-range interactions and uses the resulting prediction damage relative to the original model to identify documents with stronger long-range dependencies. Experiments across widely used long-context benchmarks show that models trained on data selected by RoPE-Filter achieve better performance than those trained on data selected by existing open-source methods.",
         "authors": [
@@ -116907,16 +116923,12 @@
         "updated": "2026-12-28T18:43:22+00:00",
         "version_id": "2612.45342v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_training",
         "llm_efficiency"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-30T01:56:12.114724+00:00",
-        "run_id": "20261230T015612Z-b5c31342",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.45342v1"
       ]
