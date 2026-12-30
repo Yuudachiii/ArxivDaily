@@ -116915,7 +116915,9 @@
       ]
     },
     "2612.45349": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T01:56:12.114724+00:00",
@@ -116944,6 +116946,11 @@
         "llm_training"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-30T01:56:12.114724+00:00",
+        "run_id": "20261230T015612Z-b5c31342",
+        "stage": "selection"
+      },
       "versions": [
         "2612.45349v1"
       ]
