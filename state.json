@@ -117093,11 +117093,14 @@
         "llm_multimodal"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-30T01:56:12.114724+00:00",
-        "run_id": "20261230T015612Z-b5c31342",
-        "stage": "translation"
+      "title_zh": "组合 VQA 的视觉证据的概率推理",
+      "translation": {
+        "abstract_zh": "免训练组合方法通过链接预先训练的视觉和语言模型来收集中间证据并组合答案来回答视觉问题。执行程序来回答问题的方法对每个感知做出艰难的决定，丢弃其不确定性，而保持感知不确定的方法遵循固定的证据收集策略。我们引入了 PROVE（基于视觉证据的概率推理），这是一种无需训练的神经符号框架，用于组合视觉问答，可自适应地收集不确定的视觉证据。 PROVE 使用定义贝叶斯网络的校准概率逻辑事实保留感知不确定性，然后通过 ProbLog 进行精确推理来回答查询。在五个基准的匹配组件下，PROVE 比六种免训练合成方法中最好的方法高出 21.2 分，并且比它所构建的非思考 VLM 提高了 34.6 分。将每个感知四舍五入为真或假的确定性消融表明，保留不确定性总计可达 6.8 分，而在具有最边缘感知的问题上，增益上升至 8.3 分。 PROVE还继承了LLM推理方面的收获，仅思维模式就加起来26.0分。",
+        "fallback_provider": "google_free",
+        "title_zh": "组合 VQA 的视觉证据的概率推理"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.45335v1"
       ]
