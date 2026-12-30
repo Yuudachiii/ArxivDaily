@@ -116710,11 +116710,14 @@
         "llm_architecture"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-30T01:56:12.114724+00:00",
-        "run_id": "20261230T015612Z-b5c31342",
-        "stage": "translation"
+      "title_zh": "SinhalaLM：从头开始为僧伽罗语训练的计算高效语言模型",
+      "translation": {
+        "abstract_zh": "主流多语言大语言模型 (LLM) 仍然对僧伽罗语等资源匮乏的语言提供有限的支持。我们提出了 SinhalaLM，这是一个 32.85M 参数的仅解码器语言模型，使用计算感知大小启发式方法在僧伽罗语料库上从头开始训练。我们在匹配的协议下将其与 SinLlama 进行比较，SinLlama 是针对僧伽罗语的持续预训练的 Llama-3-8B 改编版本，在原始 SinLlama 研究的三个文本分类基准（情感、新闻类别、写作风格）以及僧伽罗问答 (QA) 任务上进行了比较，我们还对其进行了微调。 Gemma-2-2B-Instruct 和 GPT-4o-mini 的零样本结果使 SinhalaLM 相对于广泛使用的现成模型而言。根据我们的协议，经过微调的 SinhalaLM 在所有三个分类基准上都优于评估的基线；与微调的 SinLlama 相比，其跨任务的未加权平均准确率和宏观 F1 高出 24.27 和 30.19 个百分点，并且在每项任务上都领先于 95% 置信区间之外。在 QA 方面，SinhalaLM 实现了比所有基线更高的平均语义相似度和 ROUGE-L，同时响应速度比我们硬件上经过微调的 SinLlama 快约 17 倍。由于系统的规模、适应方法和训练数据不同，因此结果比较了实际的部署选项，而不是孤立任何单一的设计选择。这些结果证明了紧凑的、从头开始的僧伽罗模型的可行性。",
+        "fallback_provider": "google_free",
+        "title_zh": "SinhalaLM：从头开始为僧伽罗语训练的计算高效语言模型"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.45263v1"
       ]
