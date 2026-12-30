@@ -22049,8 +22049,15 @@
       "content_hash": "896bc0b812f95907e3f184f8c04b6e75f1810fc9536370dfcf2c31b16c79412a",
       "created_at": "2026-12-30T01:56:12.114724+00:00",
       "day": "2026-12-30",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "79185778",
+        "status": "confirmed"
+      },
       "digest_id": "20261230T015612Z-b5c31342-896bc0b812f9",
       "empty": false,
+      "finished_at": "2026-12-30T02:00:28.054523+00:00",
       "items": [
         {
           "modules": [
@@ -22473,7 +22480,7 @@
       },
       "run_id": "20261230T015612Z-b5c31342",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -117097,7 +117104,6 @@
       ]
     },
     "2612.45263": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -117125,7 +117131,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -117150,7 +117156,6 @@
         "updated": "2026-12-28T17:58:45+00:00",
         "version_id": "2612.45263v1"
       },
-      "pending_digest": "20261230T015612Z-b5c31342-896bc0b812f9",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -117166,7 +117171,7 @@
       "rule_hits": [
         "llm_architecture"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "SinhalaLM：从头开始为僧伽罗语训练的计算高效语言模型",
       "translation": {
         "abstract_zh": "主流多语言大语言模型 (LLM) 仍然对僧伽罗语等资源匮乏的语言提供有限的支持。我们提出了 SinhalaLM，这是一个 32.85M 参数的仅解码器语言模型，使用计算感知大小启发式方法在僧伽罗语料库上从头开始训练。我们在匹配的协议下将其与 SinLlama 进行比较，SinLlama 是针对僧伽罗语的持续预训练的 Llama-3-8B 改编版本，在原始 SinLlama 研究的三个文本分类基准（情感、新闻类别、写作风格）以及僧伽罗问答 (QA) 任务上进行了比较，我们还对其进行了微调。 Gemma-2-2B-Instruct 和 GPT-4o-mini 的零样本结果使 SinhalaLM 相对于广泛使用的现成模型而言。根据我们的协议，经过微调的 SinhalaLM 在所有三个分类基准上都优于评估的基线；与微调的 SinLlama 相比，其跨任务的未加权平均准确率和宏观 F1 高出 24.27 和 30.19 个百分点，并且在每项任务上都领先于 95% 置信区间之外。在 QA 方面，SinhalaLM 实现了比所有基线更高的平均语义相似度和 ROUGE-L，同时响应速度比我们硬件上经过微调的 SinLlama 快约 17 倍。由于系统的规模、适应方法和训练数据不同，因此结果比较了实际的部署选项，而不是孤立任何单一的设计选择。这些结果证明了紧凑的、从头开始的僧伽罗模型的可行性。",
@@ -117180,7 +117185,6 @@
       ]
     },
     "2612.45266": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -117208,7 +117212,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -117233,7 +117237,6 @@
         "updated": "2026-12-28T17:59:54+00:00",
         "version_id": "2612.45266v1"
       },
-      "pending_digest": "20261230T015612Z-b5c31342-896bc0b812f9",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -117249,7 +117252,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "LARGE-TRE：通过大语言模型微调和遗传编程使用行为树进行机器人任务规划",
       "translation": {
         "abstract_zh": "在不可预测的环境中运行的自主机器人需要快速生成有效的任务计划。然而，自动为复杂任务生成高质量的计划仍然具有挑战性。本文提出了 LARGE-TRE，这是一个结合了大型语言模型 (LLM) 和遗传编程 (GP) 的框架，可根据自然语言指令生成基于行为树 (BT) 的机器人任务计划，并通过微调提高计划性能。该框架集成并自动化任务计划生成、评估、细化、高适应性任务计划的收集以及后续任务的 LLM 微调。 LARGE-TRE 在复杂性不断增加的模拟移动操作任务上进行评估，并与基线方法进行比较。结果表明，LARGE-TRE 在几秒钟内生成更高适应度的任务计划，而基线方法需要长达数百秒。微调 LLM 使该框架能够推广到更复杂、未见过的场景，并在各种不确定的条件下可靠地执行。 LARGE-TRE 生成的任务计划在基于物理的模拟中成功执行，完成了分配的任务。",
@@ -117263,7 +117266,6 @@
       ]
     },
     "2612.45269": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -117291,7 +117293,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -117316,7 +117318,6 @@
         "updated": "2026-12-28T18:00:38+00:00",
         "version_id": "2612.45269v1"
       },
-      "pending_digest": "20261230T015612Z-b5c31342-896bc0b812f9",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -117332,7 +117333,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "Decorum：多代理论坛中的规则演变",
       "translation": {
         "abstract_zh": "最近的研究发现，LLM 代理团队在广泛的任务中可以远远优于单个代理，但目前尚不清楚组织这些代理团队的最佳方式是什么。自动化多代理系统设计旨在通过搜索可能的组织结构和定义通信的代理角色来解决此类挑战。然而，当前定义可能配置的方法使搜索空间变得棘手，并且模糊了任何给定设计选择的效果。为了解决这些缺点，我们提出了 Decorum，它改进了代理通信的规则。我们应用此方法使用可执行运行时约束的规则手册来搜索基于论坛的拓扑。我们表明，在软件工程任务以及分布式算法求解任务上，没有进化的 Decorum 优于基线多智能体系统拓扑，而具有规则进化的 Decorum 击败了使用基于提示的进化的表现。这些结果表明，可执行的规则是设计代理如何协作的易于处理且可解释的空间。",
@@ -117346,7 +117347,6 @@
       ]
     },
     "2612.45276": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -117374,7 +117374,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -117402,7 +117402,6 @@
         "updated": "2026-12-28T18:04:44+00:00",
         "version_id": "2612.45276v1"
       },
-      "pending_digest": "20261230T015612Z-b5c31342-896bc0b812f9",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -117418,7 +117417,7 @@
       "rule_hits": [
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "从微尺度格式中提取更多内容",
       "translation": {
         "abstract_zh": "LLM 服务可以受益于低精度数据格式，从而减少内存需求并加速计算，但降低精度会降低模型质量。为了在保持模型质量的同时获得这些优势，我们引入了 MXpand(4,6)，这是一种权重格式，可以扩展码字的选择，同时保留紧凑的存储和本机低精度执行。该设计利用了两个机会：AMD Instinct$^{\\mathrm{TM}}$ MI355X GPU 为 MXFP4 和 MXFP6 算法提供相同的峰值吞吐量，并且 LLM 权重组仅使用 E8M0 比例范围的一部分。 MXpand 使用可用的缩放位在从 FP6 晶格提取的 4 位码本之间进行选择，保留 MXFP4 的 4.25 位每值 (BPV)。 4 位索引被解压缩为 FP6 操作数并使用本机 MXFP6 算术执行。我们通过格约束搜索构建码本，并使用离线量化方法（包括 GPTQ）评估分组码本和尺度选择。我们探索了两种解包策略：瓦片本地扩展在消耗权重瓦片时将其解包，解码一次扩展将 4 位码字解包为 MXFP6 操作数一次，以便在矩阵乘法中重复使用。在 MI355X GPU 上的服务实验中，MXpand 支持 Llama 3.1 405B 的单 GPU 执行，并且在并发 1 时提供的每 GPU 输出吞吐量是现有优化的双 GPU FP8 参考的 1.74 倍。包含权重解码的微基准测试在预填充方面比 MXFP8 提高了 1.05-1.41 倍，在评估的 Llama 3.1 405B 投影形状中的解码速度提高了 1.29-1.96 倍。最后，在使用 GPTQ 量化的六个 Llama3 和 Qwen3 模型中，在相同重量足迹和 FP6 激活精度下，相对于 MXFP4 权重，MXpand 将平均 BF16 准确率恢复从 97.6% 提高到 98.2%。这些结果在模型质量、模型驻留和服务效率之间建立了实际的权衡。",
@@ -117432,7 +117431,6 @@
       ]
     },
     "2612.45300": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -117460,7 +117458,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -117492,7 +117490,6 @@
         "updated": "2026-12-28T18:20:44+00:00",
         "version_id": "2612.45300v1"
       },
-      "pending_digest": "20261230T015612Z-b5c31342-896bc0b812f9",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -117510,7 +117507,7 @@
         "llm_architecture",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "FastRSI 技术报告：生产推理引擎的快速、非侵入式递归自我改进",
       "translation": {
         "abstract_zh": "在服务引擎上测试对调度程序、内存池或 GPU 内核的本地编辑需要花费几分钟的冷重启时间，因为工作人员会重新加载未更改的权重并重新捕获 CUDA 图表。如果没有排队模型，编码代理会浪费 GPU 试验，而串行主机工作会使 GPU 得不到充分利用；实时修补可能会导致图形重放过时，并且更换引擎会破坏上游兼容性。\n  我们推出了 FastRSI，这是一种可拆卸的闭环优化系统，用于在无分叉的五种方法适配器后面提供未经修改的生产推理引擎。首先，它的运行时取代了引擎生成（调度程序、内存池和捕获的图形）而不是工作进程：驻留工作人员、通信器和权重 (R2) 上的本机构造函数在 SGLang 压力套件上的 4.4-8.8 秒内重建生成代，在 511 GB MoE 上的 13.6-30.2 秒内重建生成，而不兼容的编辑使用具有预 CUDA 分段的工作组替换 (R3) 和重量库重复使用。其次，RevaFX（FastRSI 的内部性能模型）在虚拟时钟上重播引擎未经修改的 Python 调度程序，将 FX 容量检查与候选排名配对，而无需吞吐量否决。第三，新的上游流程证明升级的工件具有零 FastRSI 依赖性 (R4)。\n  在跨 RTX PRO 5000、H20 和 H800 集群（加上 SGLang/vLLM R2/R3 套件）的 SGLang 和 SGLang-Diffusion 上使用 DeepSeek-V4.1-Flash 进行评估时，FastRSI 在 8 个候选重放中达到了串行冷重启试验率的 2.26 倍，并且与冷重启搜索相比，认证在线吞吐量提高了 11.7%-42.9%跨越五个标准检查点消融（在线+6.6%，在 4 小时、511 GB MoE 运行中+47.7% obs/h）。升级后的工件可提供 1.59-3.89 倍的在线 LLM 加速（高达 5.30 倍 Batch-128）和 1.46 倍的速度，以精确的 RGB 帧生成 Wan2.2，在三个匹配组中在线比外部基线高出 +20.8%-119.4%，并在第四个匹配组中匹配在 +0.7%（-37.2% TPOT）内。",
@@ -117524,7 +117521,6 @@
       ]
     },
     "2612.45306": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -117552,7 +117548,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -117578,7 +117574,6 @@
         "updated": "2026-12-28T18:23:32+00:00",
         "version_id": "2612.45306v1"
       },
-      "pending_digest": "20261230T015612Z-b5c31342-896bc0b812f9",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -117594,7 +117589,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "不要让代理选择证据：用于防止超出范围的操作的 AgentBounds",
       "translation": {
         "abstract_zh": "LLM 代理可能会执行超出范围的操作：在功能级别允许的工具调用，但违反了特定于任务的授权约束，无论是由对抗性操纵还是自发的越权引起的。政策卫士可以依赖代理人自己选择的证据。当这些证据不完整或有选择地出现时，即使正确指定的执行逻辑也可能允许未经授权的操作。我们通过授权可观察性来调查这个问题：可用证据使监控者能够建立授权的程度。据我们所知，我们提供了第一个关于代理选择的授权证据如何影响运行时防护安全的实证测量。我们推出 AgentBounds，这是一种与模型无关、无需法学硕士的入侵检测和预防系统，结合了独立证据获取、任务条件授权和不确定性感知执行。在验证性研究中，诚实客户会话中 36% 的退款电话未经授权。在 286 个配对的第一意图中，依赖于代理选择的证据的 ToolGuard 式防护的不安全允许比例比 AgentBounds 高 13.3 个百分点 (95% CI 7.6-19.6)。在实时执行中，AgentBounds 将未经授权的退款执行会话从 ToolGuard 式防护下的 9/144 减少到主要政策解释下的 0/144（单边费舍尔 p=0.002），并在注册的非劣效范围内提供合法服务。给予相同的独立获取的证据的二元守卫与 AgentBounds 观察到的安全性相匹配，将证据访问视为改进的主要来源。在两个评估模型下的第二个敏感操作中，证据选择差距再次出现，但在 tau2 基准航空公司取消情况下却没有。这些发现强调授权可观察性是运行时执行安全性的关键因素。",
@@ -117608,7 +117603,6 @@
       ]
     },
     "2612.45335": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -117636,7 +117630,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -117663,7 +117657,6 @@
         "updated": "2026-12-28T18:35:53+00:00",
         "version_id": "2612.45335v1"
       },
-      "pending_digest": "20261230T015612Z-b5c31342-896bc0b812f9",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -117681,7 +117674,7 @@
         "llm_reasoning",
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "组合 VQA 的视觉证据的概率推理",
       "translation": {
         "abstract_zh": "免训练组合方法通过链接预先训练的视觉和语言模型来收集中间证据并组合答案来回答视觉问题。执行程序来回答问题的方法对每个感知做出艰难的决定，丢弃其不确定性，而保持感知不确定的方法遵循固定的证据收集策略。我们引入了 PROVE（基于视觉证据的概率推理），这是一种无需训练的神经符号框架，用于组合视觉问答，可自适应地收集不确定的视觉证据。 PROVE 使用定义贝叶斯网络的校准概率逻辑事实保留感知不确定性，然后通过 ProbLog 进行精确推理来回答查询。在五个基准的匹配组件下，PROVE 比六种免训练合成方法中最好的方法高出 21.2 分，并且比它所构建的非思考 VLM 提高了 34.6 分。将每个感知四舍五入为真或假的确定性消融表明，保留不确定性总计可达 6.8 分，而在具有最边缘感知的问题上，增益上升至 8.3 分。 PROVE还继承了LLM推理方面的收获，仅思维模式就加起来26.0分。",
@@ -117695,7 +117688,6 @@
       ]
     },
     "2612.45342": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -117723,7 +117715,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -117754,7 +117746,6 @@
         "updated": "2026-12-28T18:43:22+00:00",
         "version_id": "2612.45342v1"
       },
-      "pending_digest": "20261230T015612Z-b5c31342-896bc0b812f9",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -117772,7 +117763,7 @@
         "llm_training",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "RoPE-Filter：识别长上下文数据选择的长范围依赖性",
       "translation": {
         "abstract_zh": "长上下文建模是大型语言模型的核心能力。对长上下文数据的持续预训练是扩展模型上下文窗口的标准方法。有效的长上下文扩展需要具有强远程依赖性的数据，但简单地增加训练序列的长度并不能可靠地提高长上下文能力。在这项工作中，我们引入了频段选择增益 (FSG)，这是一种距离解析的度量，可量化各个 RoPE 频段如何有助于区分相同相对距离的有人值守的按键和其他按键。在多个 LLM 中，我们发现低频频段在长距离上始终表现出占主导地位的 FSG，并且可以从 RoPE 配置和距离尺度近似预测分隔活跃低频和高频区域的边界。基于这一观察，我们提出了 RoPE-Filter，它利用这种依赖于频率的远程行为来进行长上下文数据选择。具体来说，RoPE-Filter 仅在长程交互中削弱对注意力逻辑的低频贡献，并使用相对于原始模型产生的预测损伤来识别具有更强长程依赖性的文档。广泛使用的长上下文基准测试表明，根据 RoPE-Filter 选择的数据训练的模型比根据现有开源方法选择的数据训练的模型具有更好的性能。",
@@ -117786,7 +117777,6 @@
       ]
     },
     "2612.45349": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -117814,7 +117804,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -117842,7 +117832,6 @@
         "updated": "2026-12-28T18:46:47+00:00",
         "version_id": "2612.45349v1"
       },
-      "pending_digest": "20261230T015612Z-b5c31342-896bc0b812f9",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -117860,7 +117849,7 @@
         "llm_reasoning",
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "SWWC-BNF：中文词级形态学的可计算六书写形式主义，从情境学习到法学硕士的微调内化",
       "translation": {
         "abstract_zh": "大型语言模型 (LLM) 将中文复合词解读为子词标记，保留字符之间隐含的关系：“计算”和“算计”共享它们的字符，但不共享它们的结构。 SWWC-BNF（巴科斯-诺尔形式的六字词编码）使这种结构变得明确，将每个复合词写成一棵运算符树；与其字符级对应的 SWPC-BNF 一起，它为中文提供了可解释和可计算的递归表示。我们提出了完整的 v2.2 形式，其中四层有 29 个运算符。在早期的工作中，商业法学硕士应用了单个提示中的语法，并通过人工验证的管道用它注释了 3,000 个高频词。在这里，我们问一个小型开放模型是否可以将语法内化到其权重中。我们使用 LoRA 在 8,016 个三语示例上对 Gemma 4 E4B 进行微调，用 44 个专用标记编写符号。在经过人工验证的单词上，项目准确率从提示中的规则的 6.9% 和两个工作示例的 35.7% 上升到微调后的 64-67%。经过微调的模型几乎可以完美地学习符号并应用其实现规则。它仅部分学习运算符的语义选择：在分析任务中，它仅对 53-55% 未见过的单词是正确的。大多数错误都会让操作员家族感到困惑，就像未经训练的模型一样。除了种子变异之外，专用标记、语素原理和更长的训练不会改变这一点。接下来的步骤是语法约束解码、更好的词汇数据以及注释器间一致性的研究。",
@@ -117874,7 +117863,6 @@
       ]
     },
     "2612.45376": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -117902,7 +117890,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -117924,7 +117912,6 @@
         "updated": "2026-12-28T18:56:44+00:00",
         "version_id": "2612.45376v1"
       },
-      "pending_digest": "20261230T015612Z-b5c31342-896bc0b812f9",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -117940,7 +117927,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "RL 可以解读：LLM 检查点显示真正获得的奖励是什么",
       "translation": {
         "abstract_zh": "开发者说出他们的语言模型获得了什么奖励，而外人必须相信它；甚至日志也可能丢失、不完整或错误。强化学习过程中保存的副本保留了第二条记录，并且可以被解读。在两个副本之间，训练将数千种反应混合到一个体重变化中。每个经过训练的响应如果得分高于平均水平，则将其单词推高，如果低于平均水平，则将其单词推低，因此我们可以再次将它们分开，看看真正奖励的是什么。\n  最清楚的案例：我们在一根日志上训练了 4 个 30B 模型，声称有 12 个惩罚，并且真正应用了全部、没有或一半。日志无法区分它们；权重正确无误，48 个中的 48 个。该检查在 AdamW、混合 Muon、平均检查点和 PPO 上进行 8B 数学全面微调，并在 Pure Muon 直接更新输出矩阵时崩溃。在公开跑步中，权重泄露了所有 479 个隐藏步骤，并且盲读，命名了 94% 的配对中的奖励响应（相对于模仿模型的机会）。在未开封的 120B 运行的密封测试中，当被告知去哪里查看时，权重暴露了 200 个伪造日志中的 194 个，随后文本判断调整暴露了 192 个，而保持权重私有的 25 kB 位摘要仍然暴露了 193 个。在没有任何提示的情况下，120B 搜索失败了，但在 12 次在线运行中，一个单独的语言模型读取权重残差，将隐藏的行为规则与干净的运行分开，并用简单的英语陈述了六个中的三个，没有干净的错误警报。使用 LoRA，不会显示缺失的步骤，但会通过中点副本或一次遍历日志来显示奖励。权重可能与对数相矛盾，但不能证明它。",
