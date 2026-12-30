@@ -116832,11 +116832,14 @@
         "llm_agent"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-30T01:56:12.114724+00:00",
-        "run_id": "20261230T015612Z-b5c31342",
-        "stage": "translation"
+      "title_zh": "Decorum：多代理论坛中的规则演变",
+      "translation": {
+        "abstract_zh": "最近的研究发现，LLM 代理团队在广泛的任务中可以远远优于单个代理，但目前尚不清楚组织这些代理团队的最佳方式是什么。自动化多代理系统设计旨在通过搜索可能的组织结构和定义通信的代理角色来解决此类挑战。然而，当前定义可能配置的方法使搜索空间变得棘手，并且模糊了任何给定设计选择的效果。为了解决这些缺点，我们提出了 Decorum，它改进了代理通信的规则。我们应用此方法使用可执行运行时约束的规则手册来搜索基于论坛的拓扑。我们表明，在软件工程任务以及分布式算法求解任务上，没有进化的 Decorum 优于基线多智能体系统拓扑，而具有规则进化的 Decorum 击败了使用基于提示的进化的表现。这些结果表明，可执行的规则是设计代理如何协作的易于处理且可解释的空间。",
+        "fallback_provider": "google_free",
+        "title_zh": "Decorum：多代理论坛中的规则演变"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "google_free",
       "versions": [
         "2612.45269v1"
       ]
