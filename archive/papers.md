@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-31 | Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models | 待翻译 | [arXiv 2612.47121v1](https://arxiv.org/abs/2612.47121v1) |
+| 2026-12-31 | EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots | 待翻译 | [arXiv 2612.47105v1](https://arxiv.org/abs/2612.47105v1) |
+| 2026-12-31 | Rethinking Evaluation Awareness in LLMs: What are we Measuring? | 待翻译 | [arXiv 2612.47083v1](https://arxiv.org/abs/2612.47083v1) |
+| 2026-12-31 | Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding | 待翻译 | [arXiv 2612.47059v1](https://arxiv.org/abs/2612.47059v1) |
+| 2026-12-31 | DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker | 待翻译 | [arXiv 2612.47046v1](https://arxiv.org/abs/2612.47046v1) |
+| 2026-12-31 | TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision | 待翻译 | [arXiv 2612.46920v1](https://arxiv.org/abs/2612.46920v1) |
+| 2026-12-31 | Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems | 待翻译 | [arXiv 2612.46899v1](https://arxiv.org/abs/2612.46899v1) |
+| 2026-12-31 | Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations | 待翻译 | [arXiv 2612.46852v1](https://arxiv.org/abs/2612.46852v1) |
+| 2026-12-31 | The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs | 待翻译 | [arXiv 2612.46851v1](https://arxiv.org/abs/2612.46851v1) |
+| 2026-12-31 | Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective | 待翻译 | [arXiv 2612.46804v1](https://arxiv.org/abs/2612.46804v1) |
 | 2026-12-30 | RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded | RL 可以解读：LLM 检查点显示真正获得的奖励是什么（谷歌备用翻译） | [arXiv 2612.45376v1](https://arxiv.org/abs/2612.45376v1) |
 | 2026-12-30 | SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs | SWWC-BNF：中文词级形态学的可计算六书写形式主义，从情境学习到法学硕士的微调内化（谷歌备用翻译） | [arXiv 2612.45349v1](https://arxiv.org/abs/2612.45349v1) |
 | 2026-12-30 | RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection | RoPE-Filter：识别长上下文数据选择的长范围依赖性（谷歌备用翻译） | [arXiv 2612.45342v1](https://arxiv.org/abs/2612.45342v1) |
