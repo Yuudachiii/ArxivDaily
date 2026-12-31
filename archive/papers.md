@@ -10,7 +10,7 @@
 | 2026-12-31 | Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding | 双焦点：用于长上下文推测解码的近端私有与远端共享 KV 草稿分离 | [arXiv 2612.47059v1](https://arxiv.org/abs/2612.47059v1) |
 | 2026-12-31 | DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker | DyBenchEval：用于衡量动态基准测试器的大语言模型的综合评估套件 | [arXiv 2612.47046v1](https://arxiv.org/abs/2612.47046v1) |
 | 2026-12-31 | TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision | TAVOS：自我中心视觉中的任务感知视频对象分割 | [arXiv 2612.46920v1](https://arxiv.org/abs/2612.46920v1) |
-| 2026-12-31 | Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems | 待翻译 | [arXiv 2612.46899v1](https://arxiv.org/abs/2612.46899v1) |
+| 2026-12-31 | Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems | 言辞上安全，行为上不然：衡量自主系统中声明与实际安全的差距 | [arXiv 2612.46899v1](https://arxiv.org/abs/2612.46899v1) |
 | 2026-12-31 | Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations | 待翻译 | [arXiv 2612.46852v1](https://arxiv.org/abs/2612.46852v1) |
 | 2026-12-31 | The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs | 待翻译 | [arXiv 2612.46851v1](https://arxiv.org/abs/2612.46851v1) |
 | 2026-12-31 | Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective | 待翻译 | [arXiv 2612.46804v1](https://arxiv.org/abs/2612.46804v1) |
