@@ -118090,7 +118090,9 @@
       ]
     },
     "2612.46920": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-31T01:56:06.061857+00:00",
@@ -118115,6 +118117,11 @@
         "llm_multimodal"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-31T01:56:06.061857+00:00",
+        "run_id": "20261231T015606Z-1c2626b6",
+        "stage": "selection"
+      },
       "versions": [
         "2612.46920v1"
       ]
