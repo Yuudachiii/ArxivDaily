@@ -118538,11 +118538,13 @@
         "llm_multimodal"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-31T01:56:06.061857+00:00",
-        "run_id": "20261231T015606Z-1c2626b6",
-        "stage": "translation"
+      "title_zh": "EchoCUA：通过对令牌和截图的无损猜测加速计算机使用代理",
+      "translation": {
+        "abstract_zh": "计算机使用代理（CUAs）在多模态大语言模型调用与等待图形界面更新的动作后期之间交替进行。现有的CUAs在解码过程中会生成重复输出，并依赖固定的动作后延迟，这使它们效率低下且导致GPU利用率不足。为了解决这些瓶颈，我们引入了EchoCUA，一种无损加速系统，通过重用早期响应来加速解码，并将动作后等待重新用于推测性早期推理。在解码过程中，EchoCUA将从早期响应中检索到的候选续写与轻量草稿模型的输出合并到一个推测树中，并在单次前向传递中进行验证。在每次动作之后，EchoCUA使用自适应视觉稳定来及时释放截图，同时并行预填充共享上下文并对候选截图启动推测性推理。在OSWorld和MobileWorld上的实验表明，EchoCUA实现了1.55倍至3.09倍的解码加速，并减少了端到端任务在保持任务成功率的同时，比自回归基线节省了 39.7% 到 53.8% 的时间。",
+        "title_zh": "EchoCUA：通过对令牌和截图的无损猜测加速计算机使用代理"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.47105v1"
       ]
