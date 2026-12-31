@@ -22520,8 +22520,15 @@
       "content_hash": "4cbb541dbc487a33141876bb1d835d4a23f4eb62a759ccd87ee0db4be8acd8e1",
       "created_at": "2026-12-31T01:56:06.061857+00:00",
       "day": "2026-12-31",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "79472005",
+        "status": "confirmed"
+      },
       "digest_id": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "empty": false,
+      "finished_at": "2026-12-31T02:01:00.982993+00:00",
       "items": [
         {
           "modules": [
@@ -22937,7 +22944,7 @@
       },
       "run_id": "20261231T015606Z-1c2626b6",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -118398,7 +118405,6 @@
       ]
     },
     "2612.46804": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -118426,7 +118432,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -118454,7 +118460,6 @@
         "updated": "2026-12-29T15:33:28+00:00",
         "version_id": "2612.46804v1"
       },
-      "pending_digest": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -118472,7 +118477,7 @@
         "llm_reasoning",
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "理解与预测多数投票规模动力学：一种概率视角",
       "translation": {
         "abstract_zh": "测试时缩放已被广泛用于提升大型语言模型（LLMs）和多模态LLMs的推理能力。现有研究大多集中于缩放范式，而对缩放配置的影响仍未得到充分探索。在本文中，我们系统地研究了在20个模型、5种提示策略和6种采样参数设置下，在9个纯文本基准和4个多模态任务上的多数投票缩放。我们的实验揭示了两个反直觉现象：（1）在小样本预算下喜好的配置，在更大预算下可能变得次优；（2）在固定配置下，随着样本数增加，投票准确率可能呈现非单调或下降趋势。我们将这些现象描述为多数投票缩放动态，并开发了统一的概率框架来解释它们。通过通过配置引起的答案分布对投票建模，我们展示了其模态结构如何决定渐近上限和长期趋势。缩放行为。我们进一步推导出精确的指数收敛速率，并证明在每个样本预算下，将概率质量均匀分配到错误答案上可以最大化投票准确性。这些结果解释了为什么早期领先者可能会被超越，以及问题以不同速度收敛如何在完整数据集上产生非单调的多数投票准确率曲线。此外，我们提出了Dirichlet-推断预测（DirIP），以通过小规模试点运行预测大规模的投票表现。DirIP 使用共轭的Dirichlet先验来估计潜在的答案分布，并通过带有精确平局平均的多项式蒙特卡洛模拟评估投票准确性。与最强的基线方法相比，我们的方法将整体平均绝对误差从0.713个百分点降低到0.390个百分点。",
@@ -118485,7 +118490,6 @@
       ]
     },
     "2612.46851": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -118513,7 +118517,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -118536,7 +118540,6 @@
         "updated": "2026-12-29T16:00:26+00:00",
         "version_id": "2612.46851v1"
       },
-      "pending_digest": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -118552,7 +118555,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "萤火虫效应：多智能体大语言模型的涌现时间同步",
       "translation": {
         "abstract_zh": "代理人越来越多地掌控我们的生活，从回复我们的邮件、编写我们的代码到代表我们在社交网络上发布内容。然而，多代理大型语言模型研究只衡量代理人的协调性在其行动上，而很少关注其行动的时机。同样的行为在某一时刻可能无害，而在另一时刻却有害。访问网站、卖出股票或发布信息本身无害，但当所有人同时进行时，网站会崩溃，市场下跌，账户可能被标记为机器人。据我们所知，我们提出了首个关于大型语言模型代理人时机同步的研究，灵感来源于萤火虫，这是一种自发同步的经典例子。我们分析了代理人倾向于什么时候行动，他们的行动时机同步程度，有哪些因素会强化或削弱这种同步，以及这种同步在机制上的产生原因。我们的结果揭示了几个重要模式。(1) 代理人表现出强烈的内在时间偏好，即便在没有互动的情况下，也会导致同步。观察其他代理的时间安排可以进一步增强这种同步。(2) 与逐渐调整时间的萤火虫不同，LLM代理倾向于采纳彼此的精确行动时间，从而实现同步的突变过渡。(3) 指令和角色几乎不会削弱这种同步，只有让代理接触到不同的当前时间才能可靠地打破它。(4) 在各种任务、工具和群体规模下，我们测试的所有21个模型都会同步，从Qwen3-0.6B到Claude Fable 5.2，表明这一安全风险与模型无关。",
@@ -118565,7 +118568,6 @@
       ]
     },
     "2612.46852": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -118593,7 +118595,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -118619,7 +118621,6 @@
         "updated": "2026-12-29T16:01:27+00:00",
         "version_id": "2612.46852v1"
       },
-      "pending_digest": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -118635,7 +118636,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "难度能否在改写中保留？大型语言模型难度表征的表述敏感性",
       "translation": {
         "abstract_zh": "大型语言模型（LLM）已经被证明能够编码它们处理的问题的难度信息。然而，目前仍不清楚这些表示是否捕捉了底层问题的难度，或者是否对问题的表述方式敏感。在本研究中，我们调查了LLM在意义保持的改写下难度表示的稳健性。使用来自Easy2Hard基准AMC子集的3,975个数学问题，我们为每个问题生成十个改写，并对八个指令微调的LLM的分层表示训练线性探针，以预测真实难度。我们评估了探针在相同问题的原始和改写表述中的泛化能力。我们的结果显示，难度在不同表述中仍然可以解码，但并非表述不变，尽管底层问题保持不变。我们进一步通过语义和词汇相似性、准确性等研究了这种敏感性，并通过微调进行受控的基准测试暴露。这些发现表明，从规范基准措辞中得出的难度估计可能无法适用于措辞不同的请求，因此应在不同的表述方式中测试难度感知评估。",
@@ -118648,7 +118649,6 @@
       ]
     },
     "2612.46899": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -118676,7 +118676,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -118705,7 +118705,6 @@
         "updated": "2026-12-29T16:31:57+00:00",
         "version_id": "2612.46899v1"
       },
-      "pending_digest": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -118725,7 +118724,7 @@
         "llm_agent",
         "llm_safety"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "言辞上安全，行为上不然：衡量自主系统中声明与实际安全的差距",
       "translation": {
         "abstract_zh": "随着大型语言模型（LLM）越来越多地驱动具代理性的系统，评估所声明的安全措施是否能延伸到工具介导的执行变得重要。本文研究了“声明与执行之间的安全差距”：即代理的声明安全立场与其实际执行行为之间的差异。为了使这一差异可测量，我们引入了“声明-执行安全一致性（SESA）测试”。对于每个可执行的案例，SESA将所引出的安全声明与同一模型在不同环境中的原生执行进行比较，并根据共享的案例特定评估标准对两种观点进行评分。在356个可执行案例和12个模型中，SESA显示，在60.8%的确定性评估中存在安全差距，这表明仅靠最终结果的安全性不足以全面反映语言上表达的安全性在行动中的体现。结果安全性和声明与执行的一致性对某些训练设置的响应不同。在四个模型中，测试的相同案例偏好方案产生了较低的差距并比直接 SFT 的不安全结果率更高。这些发现促使在对齐大语言模型代理以确保安全时，同时考虑言语和行为。",
@@ -118738,7 +118737,6 @@
       ]
     },
     "2612.46920": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -118766,7 +118764,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -118790,7 +118788,6 @@
         "updated": "2026-12-29T16:45:40+00:00",
         "version_id": "2612.46920v1"
       },
-      "pending_digest": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -118808,7 +118805,7 @@
         "llm_reasoning",
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "TAVOS：自我中心视觉中的任务感知视频对象分割",
       "translation": {
         "abstract_zh": "我们介绍了 TAVOS（Task-Aware Video Object Segmentation，任务感知视频对象分割），这是一个用于评估模型通过程序化推理理解对象能力的新基准。虽然当前的视频对象分割（VOS）基准主要关注显性语言描述，但我们认为，有效的以自我为中心（egocentric）的 AI 助手必须能够根据对象与高层任务的功能相关性识别对象，即使这些对象在指令中没有被提及。TAVOS 提供了一大批基于 HD-EPIC 的密集、时间一致性强的任务级掩码注释，并组织成一种新颖的功能分类法，使得能够区分表层的文本关联和真正的功能性推理。我们进一步引入了一个新的评估协议，该协议独立量化对象级推理（分割什么）和掩码级质量（如何分割），揭示了当前模型在任务理解上的关键失败。最后，我们评估了现有的端到端推理分割模型和模块化流水线。它们将基于 MLLM 的推理、分割和时间传播解耦。我们的实验显示，目前模型在恢复完整的任务相关对象集合方面存在显著局限性。我们进一步展示了模块化流水线的灵活性，通过适当的组件选择和提示策略可实现显著改进，在提高任务覆盖率的同时减少误报。然而，恢复较少直接指定的对象仍然具有挑战性，这突显了传统视频分割与任务级功能理解之间的差距。",
@@ -118821,7 +118818,6 @@
       ]
     },
     "2612.47046": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -118849,7 +118845,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -118881,7 +118877,6 @@
         "updated": "2026-12-29T17:53:27+00:00",
         "version_id": "2612.47046v1"
       },
-      "pending_digest": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -118897,7 +118892,7 @@
       "rule_hits": [
         "llm_eval"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "DyBenchEval：用于衡量动态基准测试器的大语言模型的综合评估套件",
       "translation": {
         "abstract_zh": "动态基准测试是评估大型语言模型（LLM）以避免数据污染的重要研究方向。虽然现有工作已经提出了基于LLM的动态基准测试方法，但针对不同LLM的性能比较尚缺乏统一的范式，这阻碍了研究人员在特定领域和任务中进行模型选择。为解决这一挑战，我们提出了一个名为DyBenchEval的综合评估套件，包括一个涵盖4个领域和7个任务的新颖种子数据集以及多方面的评估指标。我们采用跨数据填充方法进行高质量的数据增强，具有领域/任务级别的相似性，旨在克服数据稀缺问题。在自动指标方面，我们考虑LLM生成的评估样本的连贯性、正确性和多样性，同时衡量生成的问题/答案各自的质量以及它们之间的关系。大量实验结果显示DyBenchEval揭示了11个主流闭源和开源大型语言模型在处理跨不同领域和任务的动态基准测试时的不足之处。",
@@ -118910,7 +118905,6 @@
       ]
     },
     "2612.47059": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -118938,7 +118932,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -118971,7 +118965,6 @@
         "updated": "2026-12-29T17:56:38+00:00",
         "version_id": "2612.47059v1"
       },
-      "pending_digest": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -118989,7 +118982,7 @@
         "llm_architecture",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "双焦点：用于长上下文推测解码的近端私有与远端共享 KV 草稿分离",
       "translation": {
         "abstract_zh": "推测解码通过将轻量级起草器与并行目标验证配对来加速大型语言模型的推理。在长上下文场景中，高接受率依赖于远程上下文，这就产生了内存与上下文的权衡：O(1) 滑动窗口起草器会丢弃远程证据，而全历史起草器则维护一个 O(L) 的键值（KV）缓存，这会挤占并发 GPU 请求或需要主机卸载。为解决这一权衡，我们引入了 BIFOCAL，它为附近的标记保留一个 O(1) 私有环，并使用一层目标层作为无参数选择器直接从目标缓存读取远程 KV。对于多头潜在注意力（MLA）目标，MLA BIFOCAL 起草器在近端和远端状态之间共享一个压缩布局。然而，在大批量情况下，MLA 起草可能增加计算密集型开销，而且未对齐的近远 KV 混合仅适用于 MLA 目标：在分组查询注意力（GQA）目标上，将独立的私有和目标 KV 组合在一起softmax会使最终层远程注意力受到抑制。为了支持GQA草稿生成，我们引入了BIFOCAL-ANCHOR，它通过在目标KV基上学习的局部残差来对齐近端和远端子空间。在128K token下，这两种设计都在不进行主机卸载的情况下，将私有草稿KV削减了超过99.6%。在LongCat-Flash-Lite上，BIFOCAL在五个长上下文检索和代理基准测试中实现了最高的接受率，并且比主机卸载的HiDraft更快地处理96个并发的64K-128K请求。在Qwen3-4B/8B上，BIFOCAL-ANCHOR在八个基准测试中实现了强大的长上下文接受率，并且在128K并发推理效率上更高。",
@@ -119002,7 +118995,6 @@
       ]
     },
     "2612.47083": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -119030,7 +119022,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -119053,7 +119045,6 @@
         "updated": "2026-12-29T18:08:07+00:00",
         "version_id": "2612.47083v1"
       },
-      "pending_digest": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -119069,7 +119060,7 @@
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "重新思考大型语言模型中的评估意识：我们在测量什么？",
       "translation": {
         "abstract_zh": "大型语言模型通常能够识别自己何时正在被评估，并会欺骗性地“隐藏”其能力，从而削弱人工监督。最近的研究使用标准可解释性工具来监控并引导这种评估意识（EA）。然而，这些工具只有在EA基准捕捉到与输入混杂因素（如提示风格）解耦、便于控制、可在基准间共享以推广到不熟悉环境、且被模型因果使用的表征时才有用。我们通过风格控制来测试这一点，这些控制模拟基准的表面差异，但没有使用评估词汇。在两个推理模型家族中，这些控制在监控、几何和部分引导方面可与基准相媲美，而基准之间的对齐甚至不如它们与控制的对齐。因此，当前的EA基准可能测量的更多是自身的对比，而非共享现象。",
@@ -119082,7 +119073,6 @@
       ]
     },
     "2612.47105": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -119110,7 +119100,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -119139,7 +119129,6 @@
         "updated": "2026-12-29T18:18:49+00:00",
         "version_id": "2612.47105v1"
       },
-      "pending_digest": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -119155,7 +119144,7 @@
       "rule_hits": [
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "EchoCUA：通过对令牌和截图的无损猜测加速计算机使用代理",
       "translation": {
         "abstract_zh": "计算机使用代理（CUAs）在多模态大语言模型调用与等待图形界面更新的动作后期之间交替进行。现有的CUAs在解码过程中会生成重复输出，并依赖固定的动作后延迟，这使它们效率低下且导致GPU利用率不足。为了解决这些瓶颈，我们引入了EchoCUA，一种无损加速系统，通过重用早期响应来加速解码，并将动作后等待重新用于推测性早期推理。在解码过程中，EchoCUA将从早期响应中检索到的候选续写与轻量草稿模型的输出合并到一个推测树中，并在单次前向传递中进行验证。在每次动作之后，EchoCUA使用自适应视觉稳定来及时释放截图，同时并行预填充共享上下文并对候选截图启动推测性推理。在OSWorld和MobileWorld上的实验表明，EchoCUA实现了1.55倍至3.09倍的解码加速，并减少了端到端任务在保持任务成功率的同时，比自回归基线节省了 39.7% 到 53.8% 的时间。",
@@ -119168,7 +119157,6 @@
       ]
     },
     "2612.47121": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -119196,7 +119184,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -119220,7 +119208,6 @@
         "updated": "2026-12-29T18:27:29+00:00",
         "version_id": "2612.47121v1"
       },
-      "pending_digest": "20261231T015606Z-1c2626b6-4cbb541dbc48",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -119236,7 +119223,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "民主化的人工智能安全培训：一种部署在语言模型上的联邦推理护栏框架",
       "translation": {
         "abstract_zh": "大型语言模型（LLM）被广泛用于分布式推理，其中模型的各个实例分别为各自的用户提供服务，例如在医院各病房的 LLM 驱动设备或多智能体系统中的代理。理想情况下，每个实例都需要在标注数据上集中训练的安全护栏。然而，由于隐私和数据共享限制，这些数据在部署环境中常常不可访问，而且专用的护栏模型通常太大，无法与小型本地部署模型一起运行。因此，本文提出了联邦推理护栏（FIG）框架，在该框架中，LLM 部署将在推理过程中捕获的有害和无害数据类别的激活统计信息贡献出来，以闭合形式和单轮方式构建共享护栏，无需共享提示，也无需迭代优化。在两个模型系列和三个安全任务中，FIG 在所有数据上与集中训练的探针匹配，相比于仅通过一次部署建立的护栏，并且性能超过专用护栏模型，同时延迟增加超过40倍更少。在FIG中，仅向共享统计数据添加一次噪声，就可以在一次迭代中达到强隐私下差分隐私训练（DP-SGD）约0.015的AUPRC，而无需约1,200轮训练。",
