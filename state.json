@@ -117982,6 +117982,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-31T01:56:06.061857+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "Test-time scaling has been widely used to improve reasoning in large language models (LLMs) and multimodal LLMs. Existing studies mostly focus on scaling paradigms, whereas the effect of scaling configurations remains underexplored. In this paper, we systematically investigate majority voting scaling across 20 models, 5 prompting strategies, and 6 sampling parameter settings on 9 text-only benchmarks and 4 multimodal tasks. Our experiments reveal two counterintuitive phenomena: (1) configurations favored at small sample budgets can become suboptimal at larger budgets, and (2) under a fixed configuration, voting accuracy can exhibit non-monotonic or declining trends as the number of samples increases. We characterize these phenomena as Majority Voting Scaling Dynamics and develop a unified probabilistic framework to explain them. By modeling voting through the configuration-induced answer distribution, we show how its modal structure determines the asymptotic ceiling and long-run scaling behavior. We further derive exact exponential convergence rates and prove that uniformly distributing probability mass among erroneous answers maximizes voting accuracy at every sample budget. These results explain why early leaders can be overtaken and how questions converging at different speeds produce the non-monotonic majority voting accuracy curve on the full dataset. Furthermore, we propose Dirichlet-Inferred Prediction (DirIP) to forecast voting performance at scale from a small pilot run. DirIP estimates the underlying answer distribution using a conjugate Dirichlet prior and evaluates voting accuracy via multinomial Monte Carlo simulation with exact tie averaging. Our method reduces the overall mean absolute error from 0.713 to 0.390 percentage points compared with the strongest baseline.",
@@ -118003,12 +118004,24 @@
         "updated": "2026-12-29T15:33:28+00:00",
         "version_id": "2612.46804v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_reasoning",
+        "llm_multimodal"
+      ],
       "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_reasoning",
         "llm_multimodal"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.46804v1"
       ]
