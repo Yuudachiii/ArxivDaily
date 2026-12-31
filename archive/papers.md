@@ -12,7 +12,7 @@
 | 2026-12-31 | TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision | TAVOS：自我中心视觉中的任务感知视频对象分割 | [arXiv 2612.46920v1](https://arxiv.org/abs/2612.46920v1) |
 | 2026-12-31 | Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems | 言辞上安全，行为上不然：衡量自主系统中声明与实际安全的差距 | [arXiv 2612.46899v1](https://arxiv.org/abs/2612.46899v1) |
 | 2026-12-31 | Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations | 难度能否在改写中保留？大型语言模型难度表征的表述敏感性 | [arXiv 2612.46852v1](https://arxiv.org/abs/2612.46852v1) |
-| 2026-12-31 | The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs | 待翻译 | [arXiv 2612.46851v1](https://arxiv.org/abs/2612.46851v1) |
+| 2026-12-31 | The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs | 萤火虫效应：多智能体大语言模型的涌现时间同步 | [arXiv 2612.46851v1](https://arxiv.org/abs/2612.46851v1) |
 | 2026-12-31 | Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective | 待翻译 | [arXiv 2612.46804v1](https://arxiv.org/abs/2612.46804v1) |
 | 2026-12-30 | RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded | RL 可以解读：LLM 检查点显示真正获得的奖励是什么（谷歌备用翻译） | [arXiv 2612.45376v1](https://arxiv.org/abs/2612.45376v1) |
 | 2026-12-30 | SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs | SWWC-BNF：中文词级形态学的可计算六书写形式主义，从情境学习到法学硕士的微调内化（谷歌备用翻译） | [arXiv 2612.45349v1](https://arxiv.org/abs/2612.45349v1) |
