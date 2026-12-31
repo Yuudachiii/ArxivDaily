@@ -8,7 +8,7 @@
 | 2026-12-31 | EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots | EchoCUA：通过对令牌和截图的无损猜测加速计算机使用代理 | [arXiv 2612.47105v1](https://arxiv.org/abs/2612.47105v1) |
 | 2026-12-31 | Rethinking Evaluation Awareness in LLMs: What are we Measuring? | 重新思考大型语言模型中的评估意识：我们在测量什么？ | [arXiv 2612.47083v1](https://arxiv.org/abs/2612.47083v1) |
 | 2026-12-31 | Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding | 双焦点：用于长上下文推测解码的近端私有与远端共享 KV 草稿分离 | [arXiv 2612.47059v1](https://arxiv.org/abs/2612.47059v1) |
-| 2026-12-31 | DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker | 待翻译 | [arXiv 2612.47046v1](https://arxiv.org/abs/2612.47046v1) |
+| 2026-12-31 | DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker | DyBenchEval：用于衡量动态基准测试器的大语言模型的综合评估套件 | [arXiv 2612.47046v1](https://arxiv.org/abs/2612.47046v1) |
 | 2026-12-31 | TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision | 待翻译 | [arXiv 2612.46920v1](https://arxiv.org/abs/2612.46920v1) |
 | 2026-12-31 | Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems | 待翻译 | [arXiv 2612.46899v1](https://arxiv.org/abs/2612.46899v1) |
 | 2026-12-31 | Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations | 待翻译 | [arXiv 2612.46852v1](https://arxiv.org/abs/2612.46852v1) |
