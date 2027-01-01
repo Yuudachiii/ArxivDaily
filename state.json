@@ -22984,8 +22984,15 @@
       "content_hash": "0818fb2f606a0595ffad92e07718bad0e4e7be0cd84b2c7e8cfb7e0fce6e7492",
       "created_at": "2027-01-01T01:56:06.686128+00:00",
       "day": "2027-01-01",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "79731989",
+        "status": "confirmed"
+      },
       "digest_id": "20270101T015606Z-14b671a8-0818fb2f606a",
       "empty": false,
+      "finished_at": "2027-01-01T02:00:19.555163+00:00",
       "items": [
         {
           "modules": [
@@ -23401,7 +23408,7 @@
       },
       "run_id": "20270101T015606Z-14b671a8",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -119693,7 +119700,6 @@
       ]
     },
     "2612.48925": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -119721,7 +119727,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -119746,7 +119752,6 @@
         "updated": "2026-12-30T17:30:08+00:00",
         "version_id": "2612.48925v1"
       },
-      "pending_digest": "20270101T015606Z-14b671a8-0818fb2f606a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -119762,7 +119767,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "学习保留什么：面向长时间跨度 LLM 上下文的在线语义保留",
       "translation": {
         "abstract_zh": "长期视野的大型语言模型（LLM）代理会持续积累互动历史，但活动上下文是有限的：为了继续操作，代理必须在上下文被压缩之前，决定保留哪些信息，因为此时还不知道未来任务需要什么。我们将这一决策研究为有限在线语义保留（bounded online semantic retention），其中每条到达的记忆必须在固定预算 B 下拒绝或通过驱逐现有记忆来接纳。我们引入了 SAVOR，一种在线保留策略的清单感知估值（Slate-Aware Valuation for Online Retention），它对所有 B+1 个潜在移除目标进行联合评分。在对话轨迹结束后，一步回顾评价每次移除的效果，即剩余记忆仍能支持多少未来任务，从而产生成对监督，同时保持推理的因果性。在 LoCoMo、PersonaMem-v2 和 PerLTQA 上，最佳固定启发式规则随数据流而变化，没有任何固定规则在三者之间都可靠。经过联合训练，SAVOR 分别在测试轨迹上关闭了随机与理想之间 37.8%、39.3% 和 59.4% 的差距。在表现上超过最佳启发式方法19.3、1.6和23.2分，超过最佳Gemini评估器14.1、2.9和79.6分。当大多数到达是噪声时，SAVOR会执行门控，当几乎每条记忆都是证据时，它会进行策划，同时在CPU上8-12毫秒内做出决策。",
@@ -119775,7 +119780,6 @@
       ]
     },
     "2612.48936": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -119803,7 +119807,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -119831,7 +119835,6 @@
         "updated": "2026-12-30T17:33:06+00:00",
         "version_id": "2612.48936v1"
       },
-      "pending_digest": "20270101T015606Z-14b671a8-0818fb2f606a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -119847,7 +119850,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "ProtoGuard：通过正式协议实现安全且代币高效的LLM代理交互",
       "translation": {
         "abstract_zh": "大型语言模型（LLM）代理团队通常通过工作流图进行协调，然而结构和输入/输出类型检查并不能保证交互安全：代理可能出现死锁、无法传递决策，或过早行动。即使有合理的交互计划，运行时偏差仍然可能发生。我们引入了ProtoGuard，这是一个将多代理交互规范为正式协议并将静态验证与运行时治理连接的框架。基于多方会话类型（MPST），它提供通信安全性和进展性的严格保证，ProtoGuard 使用 LLM 草拟全局协议，检查并修正其正式有效性，并推导出特定角色的合同。这些合同通过代理提示、确定性监控、交付前控制以及协议感知的调度来管理执行。运行时强制执行通过构建保留已验证协议的保证，而不限制任务特定的代理决策。我们评估了协议管理的执行多样化的多智能体基准和大语言模型（LLM）。在各个基准-模型设置下，宏观平均目标完成率（GCR）从仅使用技能的基线（仅包含角色特定指令，无协议支持）的 4.1% 提升至完整配置下的 98.9%，同时运行时执行消除了已出现的协议违规。平均执行时间从 249.6 秒下降到 47.6 秒，每次试运行的运行时令牌成本下降了 91.5%。三个外部工作流基线的 GCR 最多达到 22.6%。这些结果表明，经过验证和执行的交互协议能够提高 LLM-智能体协调的正确性、安全性和效率，表明正式验证的规范可以作为随机 LLM 智能体的原则性执行层。",
@@ -119860,7 +119863,6 @@
       ]
     },
     "2612.48956": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -119888,7 +119890,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -119912,7 +119914,6 @@
         "updated": "2026-12-30T17:42:54+00:00",
         "version_id": "2612.48956v1"
       },
-      "pending_digest": "20270101T015606Z-14b671a8-0818fb2f606a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -119928,7 +119929,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "用于目标条件控制的行为语言模型的预训练与微调",
       "translation": {
         "abstract_zh": "大型语言模型通过下一步预测进行预训练，并通过强化学习进行优化，这一过程不要求数据必须是语言。我们将其应用于代理的行为，并探问由此生成的模型是否能够控制代理。数据来源于一个专门设计的合成制作世界，在这个世界中，每一个动作和行为都是一个单独的标记，任何一段情节都可以被重放和精确验证。一个拥有2.9亿参数的解码器从零开始在由规划者构建的两百万个目标条件化情节上进行预训练，没有探索、奖励或对世界的观测。在给定一系列目标的提示下，该模型在一次尝试中完成了19.5%的保留任务，每个任务大约包含十七个目标和两千个标记，且没有违反任何规则。在64次尝试内，它解决了其中的99%。代理的位置，尽管从未提供给模型，但可以从其激活中线性读取。使用Group进行微调相对策略优化（Relative Policy Optimization），在世界回放检查器的奖励下，使单次尝试成功率提高到50％（在三次预训练运行中从41％到53％），而其中大约一半的增益也可以通过在完整的情节上继续预训练获得。在更大的目标池上，微调可使所有五个独立生成的世界的成功率平均提高8.9个百分点。它的主要作用是让单次尝试更加可靠，而对奖励形式没有可测量的依赖，而模仿模型自身的成功带来的增益则小得多。包含在训练中被保留的目标对的任务的解决率低40%至45%，这一缺陷在微调后仍然存在。结果表明，语言模型的训练过程能够迁移到已知确定性世界中对智能体的开环控制上。",
@@ -119941,7 +119942,6 @@
       ]
     },
     "2612.49018": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -119969,7 +119969,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -120004,7 +120004,6 @@
         "updated": "2026-12-30T18:11:20+00:00",
         "version_id": "2612.49018v1"
       },
-      "pending_digest": "20270101T015606Z-14b671a8-0818fb2f606a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -120020,7 +120019,7 @@
       "rule_hits": [
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "StreamSearch：流媒体视频中何时以及搜索什么内容进行回答",
       "translation": {
         "abstract_zh": "从移动摄像头辅助到可穿戴伙伴，用户在实时音视频流中进行交互时，经常在寻找视频本身不存在的开放世界事实的同时，询问流内实体。由于识别目标的视觉或语言提示可能出现在过去历史中、查询时刻出现，或仅在未来帧中出现，助手必须同时决定何时搜索以及何时回答。然而，现有的流式系统和基准假设答案包含在视频中，而视频搜索基准在完整视频上离线运行，没有在线时间限制。我们提出了 StreamSearch，涵盖 495 个视频中的 821 个开放式问题，跨向后、即时和未来三种阶段构建，通过四阶段问答生成与工具重放验证流程构建，并在严格响应窗口下，在因果流检查和网络搜索环境中进行评估。在 12 个通用和流式专用的大型多模态语言模型（MLLMs）（21 次直接回答和零样本代理运行）中进行评测，启用工具及其使用说明能够使模型在九组配对比较中的总体平均分提升15.56分，但表现最强的系统仅达到60.63/100，这暴露了在工具启用提示下的家庭不对称增益，以及在线响应时间与基于事实的多步检索之间持续存在的脱节。代码和数据将发布在 https://fawnliu.github.io/project/streamsearch。",
@@ -120033,7 +120032,6 @@
       ]
     },
     "2612.49041": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -120061,7 +120059,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -120090,7 +120088,6 @@
         "updated": "2026-12-30T18:24:22+00:00",
         "version_id": "2612.49041v1"
       },
-      "pending_digest": "20270101T015606Z-14b671a8-0818fb2f606a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -120106,7 +120103,7 @@
       "rule_hits": [
         "llm_eval"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "针对大型语言模型评审的重新校准路由：在预算内优化分类指标",
       "translation": {
         "abstract_zh": "路由在作为裁判的大型语言模型（LLM）研究中非常重要，因为它以具有成本效益的方式结合具有不同比较优势的模型。在实践中，这类路由器的性能通常使用可解释的分类指标来衡量，如精确度、召回率和F1分数；然而，现有方法通常优化的是平均代理质量形式的目标，这不一定与这些部署指标一致。在本文中，我们提出了ReCal-Route，这是一种预算感知框架，可以直接优化用户指定的分类指标。具体而言，我们使用准线性表示将路由表述为带有干扰参数的混合整数线性规划。此外，我们引入了一种后调用重新校准方法，使用返回的预测进一步改进决策，而无需额外的模型调用。在理论保证方面，我们推导了以概率和截止估计误差表示的遗憾界限。我们将该方法应用于真实世界的安全违规情况。在一家科技公司进行检测问题，并发现 ReCal-Route 在 F1 上优于竞争方法。",
@@ -120119,7 +120116,6 @@
       ]
     },
     "2612.49042": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -120147,7 +120143,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -120175,7 +120171,6 @@
         "updated": "2026-12-30T18:24:34+00:00",
         "version_id": "2612.49042v1"
       },
-      "pending_digest": "20270101T015606Z-14b671a8-0818fb2f606a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -120191,7 +120186,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "询问还是确认？人类和模拟用户如何回答人工智能代理的澄清问题",
       "translation": {
         "abstract_zh": "基于大型语言模型（LLM）构建的 AI 代理在请求信息不明确时，会停下来提出澄清问题。通常，这些问题是多项选择菜单。代理自己撰写选项，通常将自己最喜欢的放在第一位，并可能标记为推荐。那么，代理是在提问还是在确认？我们研究了两个公开日志（SWE-chat 和 Agent Arena）中，代理向超过 3,000 人提出的 21,289 个此类问题的答案。与编码代理一起工作的开发者在 59% 的问题中选择代理的第一个选项。他们在 31% 的问题中选择其他答案，并在 10% 的问题中未作选择。对于普通用户，这三者的比例分别为 33%、46% 和 21%。然后，我们将相同问题的示例提供给基于 LLM 的用户模拟器。人们经常跳过菜单：他们输入自己的答案或不给答案。在抽样问题中，开发者这样做的比例为 17%，普通用户为 34%。三个作为用户的 Claude 模型即使被告知人们的操作频率，也最多只这样做 4%。这就解释了他们大部分的剩余情况。首选项。一旦出现在菜单上，Claude Opus 5.6 选择首选项的频率差不多与人类一样。模拟用户的助手偏向看起来像是站在代理一边，但它主要是一个从不离开的用户。当请求概率而不是答案时，Opus 关于人类会选择哪个选项的预测比固定答案率更准确。当代理一次问多个问题时，人们大多要么离开，要么保留所有问题的菜单。因此，用户模拟器应首先决定菜单，通常一次就为所有一起提出的问题做决定，然后再选择选项。概率还可以按不同答案的可能性对代理的打断进行排名。跳过排名最低的四分之一能保留 91%（开发者）和 85%（普通用户）可能提供不同答案的人。使用模拟用户进行评估时，应报告两个不需要模型的基准：首选项规则和固定答案率。",
@@ -120204,7 +120199,6 @@
       ]
     },
     "2612.49043": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -120232,7 +120226,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -120258,7 +120252,6 @@
         "updated": "2026-12-30T18:25:05+00:00",
         "version_id": "2612.49043v1"
       },
-      "pending_digest": "20270101T015606Z-14b671a8-0818fb2f606a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -120274,7 +120267,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "AGAM：深度学习优化的对齐门控动量",
       "translation": {
         "abstract_zh": "基于动量的优化器是现代深度学习训练的基础，它依赖累积的过去梯度来提供可靠的下降方向。然而，在实际操作中，局部损失几何形状的变化和小批量噪声会经常违反这一假设，导致优化器提出的更新方向与当前梯度不一致。我们提出了AGAM，一种用于基于动量优化器的状态保存型、可即插即用的门控机制，通过两行代码修改实现，计算开销极小且无需额外超参数。AGAM通过张量级的、对齐自适应的门控系数暂时减弱历史动量的贡献。我们在SGDM、AdamW和Lion上实现了AGAM，刻画了它们与准双曲优化的精确关系，并为AGAM-SGD建立了明确的下降证书。在ResNet图像分类、MAE ViT预训练和大语言模型微调的实证评估中，AGAM增强的优化器表明了其效果始终优于它们的基础优化器和对齐感知的基准。",
@@ -120287,7 +120280,6 @@
       ]
     },
     "2612.49083": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -120315,7 +120307,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -120343,7 +120335,6 @@
         "updated": "2026-12-30T18:41:28+00:00",
         "version_id": "2612.49083v1"
       },
-      "pending_digest": "20270101T015606Z-14b671a8-0818fb2f606a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -120361,7 +120352,7 @@
         "llm_reasoning",
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "元评分标准：在部署时学习发现评分标准以实现高效任务适应",
       "translation": {
         "abstract_zh": "大型语言模型（LLM）代理越来越多地被部署在任务目标未明确定义且没有特定任务评估器的开放式环境中。强化学习（RL）和推理时搜索在数学和编码等可验证领域推动了重大进展，但这些进展依赖于验证-生成（VG）差距：检查一个解比生成一个解更容易。然而，在开放式任务中，这种差距不能被假定，因为验证者必须首先推断出什么构成成功。这引出了一个核心问题：代理能否在部署时通过少量环境交互构建或拓宽这种差距，并利用这种差距来辅助策略适应？我们将其形式化为奖励发现设置，并提出了一个框架Meta-Rubrics，它推断一个奖励函数，用自然语言评分标准表示，可以在部署时准确地分配奖励以指导策略行为。在该框架中，评分标准生成器推断任务特定的评估标准，LLM评审应用这些标准来为候选轨迹生成标量评分和标准级反馈。生成器和评审器通过RL在分支展开的回合中共同优化，以便诱导的评分在未使用轨迹上恢复预言奖励排序。在部署时，这种推断的奖励可以对候选响应进行排序，或为轻量级策略优化提供信号。我们在Human-LM的用户模拟以及在固定微调预算下为未见任务的语言模型策划数据时评估Meta-Rubrics。在这两种情况下，Meta-Rubrics的表现都优于最高的非预言适应方法，例如上下文学习、进化搜索和基于评分标准的微调基线。",
@@ -120374,7 +120365,6 @@
       ]
     },
     "2612.49102": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -120402,7 +120392,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -120427,7 +120417,6 @@
         "updated": "2026-12-30T18:47:00+00:00",
         "version_id": "2612.49102v1"
       },
-      "pending_digest": "20270101T015606Z-14b671a8-0818fb2f606a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -120443,7 +120432,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "理解多智能体大型语言模型中潜在通信的隐藏状态结构",
       "translation": {
         "abstract_zh": "多智能体大语言模型的潜在通信方法通常将隐藏状态分为共享和私有部分，但智能体的内部表征如何不同、共享上下文如何重塑它们，以及私有标记特征是否捕捉了特定智能体的信息仍不清楚。我们在 GSM8K 和 MATH 上研究了三个同模型智能体。在独立作答后，每个智能体在阅读自身先前答案（自身历史）、一个共享答案或三条答案后再次作答。我们通过问题内差异和共享线性子空间之外的方差比例比较它们的最终层、最后一个标记的状态。首先，相较于自身历史，阅读所有三个答案会显著拉近状态，并大幅减少共享子空间之外的方差，这主要是因为智能体共享了更多线性方向（当子空间维度固定时，差异仍有轻微下降）。其次，对齐既不需要更长的上下文，也不需要更改答案：一个相似的共享答案即可。长度使状态之间的对齐更强，即使在所有最终答案已经一致的情况下，状态仍然会更接近。第三，标记为私有的稀疏字典特征并不一致地遵循这些变化，而是随初始化和阈值而变化，并且几乎同等地影响所有三个智能体；在合成数据上，即使字典能够准确恢复真实因子，在绝对阈值下仍会错误标记大多数因子，而在相对规则下则能够正确标记所有因子。因此，单独的私有标签并不能表明某个特征携带特定于智能体的信息。",
@@ -120456,7 +120445,6 @@
       ]
     },
     "2612.49105": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -120484,7 +120472,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -120510,7 +120498,6 @@
         "updated": "2026-12-30T18:47:31+00:00",
         "version_id": "2612.49105v1"
       },
-      "pending_digest": "20270101T015606Z-14b671a8-0818fb2f606a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -120528,7 +120515,7 @@
         "llm_architecture",
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "当负载均衡损失奖励无效专家时：交换路由的尖锐全局几何",
       "translation": {
         "abstract_zh": "顶级专家混合路由器通常由交换机辅助损耗$L_{\\rm sw}=N\\sum_i f_iP_i$来规范化，该缺陷将硬专家频率$f$与平均软路由概率$P$耦合。普遍认为，在均匀路由下，损失达到最小值1。我们证明这一说法是错误的。我们证明了锐利的下确界 $\\inf L_{\\rm sw}=\\frac{N}{\\lfloor（N+1）^2/4\\rfloor}=\\frac{4+o（1）}{N}\\quad（N\\geq3）$$。通过将所有令牌平均分配给大约一半的专家，其余不使用，从而接近该界限。对于每个代币，路由概率在其分配的专家和所有未使用的专家之间趋近于均匀分布，而分配的专家仍然是唯一的前1选择。我们对所有极端硬载荷进行了表征，并证明当损失接近下确界时，硬载矢量必须接近这一半死族。我们还构建了在专家分配和路由输出保持不变的情况下损失下降的情形$k使用带后选择重规范化的路由。我们明确观察到，在已发布的 Switch Transformer、Qwen、DeepSeek、LLM-jp、Trinity 和 Marco 模型的各层中，归一化损失低于 1。在 Switch Transformer、Qwen 和 Marco 中，这些值与未使用的专家共存，这些未使用的专家仍保持高于均匀分布的软质量。受控语言模型训练实验也产生了低于 1 的损失，同时存在未使用的专家，并且表明 Switch 正则化可以引起负的硬软相关。这些结果表明，最小化辅助损失并不一定能够平衡专家的使用。所有定理在 Lean 4 中都进行了形式验证。",
