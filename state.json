@@ -119313,11 +119313,13 @@
         "llm_agent"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2027-01-01T01:56:06.686128+00:00",
-        "run_id": "20270101T015606Z-14b671a8",
-        "stage": "translation"
+      "title_zh": "学习保留什么：面向长时间跨度 LLM 上下文的在线语义保留",
+      "translation": {
+        "abstract_zh": "长期视野的大型语言模型（LLM）代理会持续积累互动历史，但活动上下文是有限的：为了继续操作，代理必须在上下文被压缩之前，决定保留哪些信息，因为此时还不知道未来任务需要什么。我们将这一决策研究为有限在线语义保留（bounded online semantic retention），其中每条到达的记忆必须在固定预算 B 下拒绝或通过驱逐现有记忆来接纳。我们引入了 SAVOR，一种在线保留策略的清单感知估值（Slate-Aware Valuation for Online Retention），它对所有 B+1 个潜在移除目标进行联合评分。在对话轨迹结束后，一步回顾评价每次移除的效果，即剩余记忆仍能支持多少未来任务，从而产生成对监督，同时保持推理的因果性。在 LoCoMo、PersonaMem-v2 和 PerLTQA 上，最佳固定启发式规则随数据流而变化，没有任何固定规则在三者之间都可靠。经过联合训练，SAVOR 分别在测试轨迹上关闭了随机与理想之间 37.8%、39.3% 和 59.4% 的差距。在表现上超过最佳启发式方法19.3、1.6和23.2分，超过最佳Gemini评估器14.1、2.9和79.6分。当大多数到达是噪声时，SAVOR会执行门控，当几乎每条记忆都是证据时，它会进行策划，同时在CPU上8-12毫秒内做出决策。",
+        "title_zh": "学习保留什么：面向长时间跨度 LLM 上下文的在线语义保留"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.48925v1"
       ]

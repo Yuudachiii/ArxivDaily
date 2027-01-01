@@ -13,7 +13,7 @@
 | 2027-01-01 | StreamSearch:What to Search and When to Answer in Streaming Video | StreamSearch：流媒体视频中何时以及搜索什么内容进行回答 | [arXiv 2612.49018v1](https://arxiv.org/abs/2612.49018v1) |
 | 2027-01-01 | Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control | 用于目标条件控制的行为语言模型的预训练与微调 | [arXiv 2612.48956v1](https://arxiv.org/abs/2612.48956v1) |
 | 2027-01-01 | ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols | ProtoGuard：通过正式协议实现安全且代币高效的LLM代理交互 | [arXiv 2612.48936v1](https://arxiv.org/abs/2612.48936v1) |
-| 2027-01-01 | Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts | 待翻译 | [arXiv 2612.48925v1](https://arxiv.org/abs/2612.48925v1) |
+| 2027-01-01 | Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts | 学习保留什么：面向长时间跨度 LLM 上下文的在线语义保留 | [arXiv 2612.48925v1](https://arxiv.org/abs/2612.48925v1) |
 | 2026-12-31 | Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models | 民主化的人工智能安全培训：一种部署在语言模型上的联邦推理护栏框架 | [arXiv 2612.47121v1](https://arxiv.org/abs/2612.47121v1) |
 | 2026-12-31 | EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots | EchoCUA：通过对令牌和截图的无损猜测加速计算机使用代理 | [arXiv 2612.47105v1](https://arxiv.org/abs/2612.47105v1) |
 | 2026-12-31 | Rethinking Evaluation Awareness in LLMs: What are we Measuring? | 重新思考大型语言模型中的评估意识：我们在测量什么？ | [arXiv 2612.47083v1](https://arxiv.org/abs/2612.47083v1) |
