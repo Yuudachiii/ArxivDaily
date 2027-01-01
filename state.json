@@ -119319,7 +119319,9 @@
       ]
     },
     "2612.48956": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2027-01-01T01:56:06.686128+00:00",
@@ -119343,6 +119345,11 @@
         "llm_training"
       ],
       "stage": "candidate",
+      "stage_started": {
+        "at": "2027-01-01T01:56:06.686128+00:00",
+        "run_id": "20270101T015606Z-14b671a8",
+        "stage": "selection"
+      },
       "versions": [
         "2612.48956v1"
       ]
