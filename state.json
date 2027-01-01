@@ -119890,11 +119890,13 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2027-01-01T01:56:06.686128+00:00",
-        "run_id": "20270101T015606Z-14b671a8",
-        "stage": "translation"
+      "title_zh": "当负载均衡损失奖励无效专家时：交换路由的尖锐全局几何",
+      "translation": {
+        "abstract_zh": "顶级专家混合路由器通常由交换机辅助损耗$L_{\\rm sw}=N\\sum_i f_iP_i$来规范化，该缺陷将硬专家频率$f$与平均软路由概率$P$耦合。普遍认为，在均匀路由下，损失达到最小值1。我们证明这一说法是错误的。我们证明了锐利的下确界 $\\inf L_{\\rm sw}=\\frac{N}{\\lfloor（N+1）^2/4\\rfloor}=\\frac{4+o（1）}{N}\\quad（N\\geq3）$$。通过将所有令牌平均分配给大约一半的专家，其余不使用，从而接近该界限。对于每个代币，路由概率在其分配的专家和所有未使用的专家之间趋近于均匀分布，而分配的专家仍然是唯一的前1选择。我们对所有极端硬载荷进行了表征，并证明当损失接近下确界时，硬载矢量必须接近这一半死族。我们还构建了在专家分配和路由输出保持不变的情况下损失下降的情形$k使用带后选择重规范化的路由。我们明确观察到，在已发布的 Switch Transformer、Qwen、DeepSeek、LLM-jp、Trinity 和 Marco 模型的各层中，归一化损失低于 1。在 Switch Transformer、Qwen 和 Marco 中，这些值与未使用的专家共存，这些未使用的专家仍保持高于均匀分布的软质量。受控语言模型训练实验也产生了低于 1 的损失，同时存在未使用的专家，并且表明 Switch 正则化可以引起负的硬软相关。这些结果表明，最小化辅助损失并不一定能够平衡专家的使用。所有定理在 Lean 4 中都进行了形式验证。",
+        "title_zh": "当负载均衡损失奖励无效专家时：交换路由的尖锐全局几何"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.49105v1"
       ]
