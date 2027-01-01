@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2027-01-01 | When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing | 待翻译 | [arXiv 2612.49105v1](https://arxiv.org/abs/2612.49105v1) |
+| 2027-01-01 | Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs | 待翻译 | [arXiv 2612.49102v1](https://arxiv.org/abs/2612.49102v1) |
+| 2027-01-01 | Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation | 待翻译 | [arXiv 2612.49083v1](https://arxiv.org/abs/2612.49083v1) |
+| 2027-01-01 | AGAM: Alignment-Gated Momentum For Deep Learning Optimization | 待翻译 | [arXiv 2612.49043v1](https://arxiv.org/abs/2612.49043v1) |
+| 2027-01-01 | Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions | 待翻译 | [arXiv 2612.49042v1](https://arxiv.org/abs/2612.49042v1) |
+| 2027-01-01 | Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget | 待翻译 | [arXiv 2612.49041v1](https://arxiv.org/abs/2612.49041v1) |
+| 2027-01-01 | StreamSearch:What to Search and When to Answer in Streaming Video | 待翻译 | [arXiv 2612.49018v1](https://arxiv.org/abs/2612.49018v1) |
+| 2027-01-01 | Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control | 待翻译 | [arXiv 2612.48956v1](https://arxiv.org/abs/2612.48956v1) |
+| 2027-01-01 | ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols | 待翻译 | [arXiv 2612.48936v1](https://arxiv.org/abs/2612.48936v1) |
+| 2027-01-01 | Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts | 待翻译 | [arXiv 2612.48925v1](https://arxiv.org/abs/2612.48925v1) |
 | 2026-12-31 | Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models | 民主化的人工智能安全培训：一种部署在语言模型上的联邦推理护栏框架 | [arXiv 2612.47121v1](https://arxiv.org/abs/2612.47121v1) |
 | 2026-12-31 | EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots | EchoCUA：通过对令牌和截图的无损猜测加速计算机使用代理 | [arXiv 2612.47105v1](https://arxiv.org/abs/2612.47105v1) |
 | 2026-12-31 | Rethinking Evaluation Awareness in LLMs: What are we Measuring? | 重新思考大型语言模型中的评估意识：我们在测量什么？ | [arXiv 2612.47083v1](https://arxiv.org/abs/2612.47083v1) |
