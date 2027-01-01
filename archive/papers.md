@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2027-01-01 | When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing | 当负载均衡损失奖励无效专家时：交换路由的尖锐全局几何 | [arXiv 2612.49105v1](https://arxiv.org/abs/2612.49105v1) |
-| 2027-01-01 | Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs | 待翻译 | [arXiv 2612.49102v1](https://arxiv.org/abs/2612.49102v1) |
+| 2027-01-01 | Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs | 理解多智能体大型语言模型中潜在通信的隐藏状态结构 | [arXiv 2612.49102v1](https://arxiv.org/abs/2612.49102v1) |
 | 2027-01-01 | Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation | 待翻译 | [arXiv 2612.49083v1](https://arxiv.org/abs/2612.49083v1) |
 | 2027-01-01 | AGAM: Alignment-Gated Momentum For Deep Learning Optimization | 待翻译 | [arXiv 2612.49043v1](https://arxiv.org/abs/2612.49043v1) |
 | 2027-01-01 | Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions | 待翻译 | [arXiv 2612.49042v1](https://arxiv.org/abs/2612.49042v1) |
