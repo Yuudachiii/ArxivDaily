@@ -9,7 +9,7 @@
 | 2027-01-01 | Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation | 元评分标准：在部署时学习发现评分标准以实现高效任务适应 | [arXiv 2612.49083v1](https://arxiv.org/abs/2612.49083v1) |
 | 2027-01-01 | AGAM: Alignment-Gated Momentum For Deep Learning Optimization | AGAM：深度学习优化的对齐门控动量 | [arXiv 2612.49043v1](https://arxiv.org/abs/2612.49043v1) |
 | 2027-01-01 | Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions | 询问还是确认？人类和模拟用户如何回答人工智能代理的澄清问题 | [arXiv 2612.49042v1](https://arxiv.org/abs/2612.49042v1) |
-| 2027-01-01 | Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget | 待翻译 | [arXiv 2612.49041v1](https://arxiv.org/abs/2612.49041v1) |
+| 2027-01-01 | Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget | 针对大型语言模型评审的重新校准路由：在预算内优化分类指标 | [arXiv 2612.49041v1](https://arxiv.org/abs/2612.49041v1) |
 | 2027-01-01 | StreamSearch:What to Search and When to Answer in Streaming Video | 待翻译 | [arXiv 2612.49018v1](https://arxiv.org/abs/2612.49018v1) |
 | 2027-01-01 | Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control | 待翻译 | [arXiv 2612.48956v1](https://arxiv.org/abs/2612.48956v1) |
 | 2027-01-01 | ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols | 待翻译 | [arXiv 2612.48936v1](https://arxiv.org/abs/2612.48936v1) |
