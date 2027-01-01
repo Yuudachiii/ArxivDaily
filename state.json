@@ -119426,6 +119426,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2027-01-01T01:56:06.686128+00:00",
+      "intended_tier": "translation",
       "model": "rules",
       "paper": {
         "abstract": "From mobile camera assistance to wearable companions, users interacting over live audiovisual streams often ask about in-stream entities while seeking open-world facts absent from the video itself. Because the visual or spoken cue identifying the target may lie in past history, appear at query time, or emerge only in future frames, an assistant must jointly decide what to search and when to answer. Yet existing streaming systems and benchmarks assume answers are contained in the video, while video search benchmarks operate offline on complete videos without online timing constraints. We present StreamSearch, spanning 821 open-ended questions across Backward, Instant, and Future regimes over 495 videos, built via a four-stage QA generation and tool-replay verification pipeline and evaluated in a causal stream-inspection and web-search environment under strict response windows. Across 12 general-purpose and streaming-specialized MLLMs (21 Direct Answer and Zero-shot Agentic runs), enabling tools and their instructions improves models by 15.56 Overall points on average across nine paired comparisons, yet the strongest system reaches only 60.63/100, exposing family-asymmetric gains under tool-enabled prompting and a persistent decoupling between online response timing and grounded multi-step retrieval. Code and data will be released at https://fawnliu.github.io/project/streamsearch.",
@@ -119454,11 +119455,22 @@
         "updated": "2026-12-30T18:11:20+00:00",
         "version_id": "2612.49018v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "llm_multimodal"
+      ],
       "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_multimodal"
       ],
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.49018v1"
       ]
