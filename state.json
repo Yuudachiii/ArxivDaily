@@ -119699,11 +119699,13 @@
         "llm_training"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2027-01-01T01:56:06.686128+00:00",
-        "run_id": "20270101T015606Z-14b671a8",
-        "stage": "translation"
+      "title_zh": "AGAM：深度学习优化的对齐门控动量",
+      "translation": {
+        "abstract_zh": "基于动量的优化器是现代深度学习训练的基础，它依赖累积的过去梯度来提供可靠的下降方向。然而，在实际操作中，局部损失几何形状的变化和小批量噪声会经常违反这一假设，导致优化器提出的更新方向与当前梯度不一致。我们提出了AGAM，一种用于基于动量优化器的状态保存型、可即插即用的门控机制，通过两行代码修改实现，计算开销极小且无需额外超参数。AGAM通过张量级的、对齐自适应的门控系数暂时减弱历史动量的贡献。我们在SGDM、AdamW和Lion上实现了AGAM，刻画了它们与准双曲优化的精确关系，并为AGAM-SGD建立了明确的下降证书。在ResNet图像分类、MAE ViT预训练和大语言模型微调的实证评估中，AGAM增强的优化器表明了其效果始终优于它们的基础优化器和对齐感知的基准。",
+        "title_zh": "AGAM：深度学习优化的对齐门控动量"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.49043v1"
       ]
