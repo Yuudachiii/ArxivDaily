@@ -120585,9 +120585,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_agent",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_agent",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under epistemic uncertainty requires users to mentally simulate how they may unfold and what alternatives might achieve, potentially encouraging deference to imperfect agents. To address this gap, we introduce Forescape (https://github.com/RichardHGL/Forescape_CHI2027), a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making. An empirical study (N=281) compared actions alone with four foresight presentations varying the presence of utility and rationale information. Foresight significantly improved human-agent team performance and reliance calibration, with utility information improving correct override in exploratory analyses. By operationalizing calibrated reliance within agentic workflows, our study informs the design and evaluation of effective oversight in human-agent collaboration.",
         "authors": [
@@ -120607,15 +120623,11 @@
         "updated": "2026-12-31T17:06:29+00:00",
         "version_id": "2612.50913v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2027-01-02T01:56:03.511281+00:00",
-        "run_id": "20270102T015603Z-4a478c15",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.50913v1"
       ]
