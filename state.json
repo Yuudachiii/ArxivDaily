@@ -23448,8 +23448,15 @@
       "content_hash": "afeeda6abb13402639f30cf171825857604f8745c28c1f93271feb9536ae3e9f",
       "created_at": "2027-01-02T01:56:03.511281+00:00",
       "day": "2027-01-02",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "79934317",
+        "status": "confirmed"
+      },
       "digest_id": "20270102T015603Z-4a478c15-afeeda6abb13",
       "empty": false,
+      "finished_at": "2027-01-02T02:00:46.341867+00:00",
       "items": [
         {
           "modules": [
@@ -23857,7 +23864,7 @@
       },
       "run_id": "20270102T015603Z-4a478c15",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "papers": {
@@ -120977,7 +120984,6 @@
       ]
     },
     "2612.50908": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -121005,7 +121011,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -121034,7 +121040,6 @@
         "updated": "2026-12-31T17:05:00+00:00",
         "version_id": "2612.50908v1"
       },
-      "pending_digest": "20270102T015603Z-4a478c15-afeeda6abb13",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -121050,7 +121055,7 @@
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "不止于表面：超越单一准确性的逻辑推理测量",
       "translation": {
         "abstract_zh": "越来越多的大型语言模型（LLM）在现有的逻辑推理基准上取得了高准确性，展示了令人印象深刻的性能。然而，得出正确答案并不一定意味着模型能够可靠地识别并应对问题背后的逻辑关系。最近的研究强调了将整体准确率作为逻辑推理能力主要衡量标准的局限性，并转而考察模型的推理行为。在本研究中，我们提出了ReliLogic，一种基于命题逻辑蕴含问题的行为可靠性评估框架。该框架包含一个表示集（Representation Set），包含四种逻辑等价形式，以及一个干预集（Intervention Set），通过保持逻辑或改变逻辑的干预构建。除了最终准确率外，ReliLogic还评估跨表示可靠性、选择性逻辑响应性和实例级预测稳定性，提供了更从模型行为的角度对逻辑推理能力进行全面表征。我们在74种语言模型配置上进行了系列评估，并发现多种仅通过准确率无法反映的失败模式。",
@@ -121063,7 +121068,6 @@
       ]
     },
     "2612.50913": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -121091,7 +121095,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -121118,7 +121122,6 @@
         "updated": "2026-12-31T17:06:29+00:00",
         "version_id": "2612.50913v1"
       },
-      "pending_digest": "20270102T015603Z-4a478c15-afeeda6abb13",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -121134,7 +121137,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "来自未来：基于模拟的前瞻性在使用大型语言模型代理进行重大决策中的应用",
       "translation": {
         "abstract_zh": "大型语言模型（LLM）代理正在将人工智能从为人提供建议转变为通过多步骤工作流程代表人类执行操作。具备工具使用能力的代理体现了这一转变，但涉及重大或不可逆操作时仍需人类批准。仅有批准并不能确保有意义的监督：用户通常在不了解下游后果的情况下查看代理的提议。在认知不确定性下评估这些提议需要用户在头脑中模拟其可能的发展及可实现的替代方案，这可能会鼓励对不完善代理的依赖。为解决这一问题，我们引入了Forescape (https://github.com/RichardHGL/Forescape_CHI2027)，一个可插拔的决策支持层，提供基于模拟的前瞻性洞察，以实现对后果知情的决策。经验研究（N=281）比较了仅采取行动与四种不同前瞻展示（信息中包含或不包含效用与理由）的效果。前瞻显著提升了人机团队的表现和依赖性。校准，通过实用信息提高在探索性分析中的正确覆盖。通过在代理工作流中操作化校准依赖，我们的研究为人类-代理协作中有效监督的设计和评估提供了参考。",
@@ -121147,7 +121150,6 @@
       ]
     },
     "2612.50938": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -121175,7 +121177,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -121201,7 +121203,6 @@
         "updated": "2026-12-31T17:18:35+00:00",
         "version_id": "2612.50938v1"
       },
-      "pending_digest": "20270102T015603Z-4a478c15-afeeda6abb13",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -121217,7 +121218,7 @@
       "rule_hits": [
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "LoFaR：理解 RoPE 并高效地将模型扩展至远超训练长度",
       "translation": {
         "abstract_zh": "旋转位置编码（Rotary Position Embedding，RoPE）以跨越多个数量级的频率旋转查询和键的嵌入。在本工作中，我们探讨了 RoPE 中的所有频段是否总是必要的。对于每个频段和上下文距离，我们分析模型是否利用它来跟踪位置或内容，或者根本不使用它。我们发现，对于远距离的令牌，高频和中频频段可以省略，而对于近距离的令牌，它们主要在注意力中提供静态距离偏置。基于这些发现，我们提出了 LoFaR（Low-Frequency Far-field RoPE，低频远场 RoPE），这是一种位置编码方法，它为远距离令牌移除可有可无的频段，以沉积令牌为参考校准注意力，并假设远距离令牌具有固定距离。LoFaR 可以在无需任何训练的情况下扩展基于 RoPE 的大语言模型的上下文窗口，同时减少内存和计算消耗。我们在六个具有不同训练上下文长度和架构的模型上评估了我们的方法，包括全注意力和混合模型。模型。面对七种无需训练的上下文扩展方法，LoFaR 在六个模型中有五个模型在七个长上下文基准上实现了最佳平均排名。它在四个模型的最长长度下达到了最高的多针通过率，并在密码检索中将 Llama-3-8B 扩展到 4M 令牌，是其训练窗口的 512 倍。",
@@ -121230,7 +121231,6 @@
       ]
     },
     "2612.50984": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -121258,7 +121258,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -121282,7 +121282,6 @@
         "updated": "2026-12-31T17:42:53+00:00",
         "version_id": "2612.50984v1"
       },
-      "pending_digest": "20270102T015603Z-4a478c15-afeeda6abb13",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -121298,7 +121297,7 @@
       "rule_hits": [
         "llm_eval"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "在宣布大型语言模型评估赢家之前：两个综合得分的能力限制",
       "translation": {
         "abstract_zh": "当对两个语言模型在相同的基准子集上进行评估时，它们的得分通常无法揭示恰好只有一个模型成功的频率。我们量化了忽略这一不一致计数如何限制识别全基准获胜者的概率。对于在不放回抽样的均匀样本上评估的预设模型对，我们推导出了使用仅两个成功总数且在每个方向上控制虚假声明概率为2.5%的任何检验的有限样本上界。在局部备择假设下，配对检验与两分数检验之间的严格功效差异可以随着基准的增大而持续存在。在三个档案中，精确McNemar检验的平均功效均超过了两分数上界。在74对非平局SWE-bench Verified配对中，要在160个任务上匹配我们单调配对检验（Mono）的平均功效，仅使用总数至少需要287个任务。我们建议针对每个计划配对报告一项不一致计数。",
@@ -121311,7 +121310,6 @@
       ]
     },
     "2612.51000": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -121339,7 +121337,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -121367,7 +121365,6 @@
         "updated": "2026-12-31T17:52:14+00:00",
         "version_id": "2612.51000v1"
       },
-      "pending_digest": "20270102T015603Z-4a478c15-afeeda6abb13",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -121383,7 +121380,7 @@
       "rule_hits": [
         "llm_agent"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "SuperMem：用于大型语言模型代理的全原生超图记忆",
       "translation": {
         "abstract_zh": "长期记忆使冻结的大型语言模型（LLM）代理能够从超出其上下文窗口的经验中回答问题，这些经验越来越是全模态的：文本、图像、音频和视频。代理记忆已经从平面存储发展到超图，从文本扩展到所有模态，但超图记忆仅索引文本，而全模态记忆仍然是平面或成对的。这带来了三个挑战：存储中的模态崩塌、回忆中的模态差距，以及更新中的重复和修订。为了解决这些问题，我们提出了 SuperMem，一种全原生超超图记忆，将每个单元的文本和原生媒体绑定在一个一级超边中，并将单元嵌套到二级情节超边中，无需额外的 LLM 调用。其联合跨模态回忆仅当每种模态高于其自身每次查询的中位数时才计入，并提供带有原始媒体的完整单元，而保守整合会合并重复项并覆盖修订，而不删除任何单元。在九个文本、多模态和全模态基准测试中，SuperMem 已经在三个冻结的骨干网络上，对13个记忆基线的平均表现最佳，平均领先最强基线9.5点。我们的软件和数据可在 https://github.com/LHRLAB/SuperMem 公开获取。",
@@ -121396,7 +121393,6 @@
       ]
     },
     "2612.51084": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -121424,7 +121420,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -121448,7 +121444,6 @@
         "updated": "2026-12-31T18:28:11+00:00",
         "version_id": "2612.51084v1"
       },
-      "pending_digest": "20270102T015603Z-4a478c15-afeeda6abb13",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -121464,7 +121459,7 @@
       "rule_hits": [
         "llm_efficiency"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "理解高效大型语言模型推理的原理与技术",
       "translation": {
         "abstract_zh": "在同一部手机上，语言模型可以在 GPU 上更快地处理提示，并在 CPU 上更快地生成后续的标记。在服务器上，批量大小提供了一种平衡整体吞吐量与单个用户响应性的方式。我们分析了计算和内存流量如何影响 CPU、GPU 以及异构系统上的大语言模型（LLM）推理。我们的分析建立了一个交接阈值，在该阈值以下，在预填充和解码之间切换处理器可以降低端到端延迟。对于固定的输出长度和随提示长度线性增长的交接延迟，我们确定了有利于切换的提示长度范围。我们进一步界定了输出长度预测错误导致的额外延迟，并描述了所选执行策略何时仍然是最优的。为了评估这些决策对吞吐量不确定性的敏感性，我们推导了在有限变化下的最坏情况交接阈值。将此分析应用于跨 20 个发布的测量数据。模型--设备配置，我们发现19个在名义条件下具有正的切换阈值，其中16个在假设的吞吐量变化±5%的情况下仍保持正阈值。我们将这些分析见解与推理技术联系起来，包括权重表示、计算内核、内存管理、推测解码和调度。已发表研究中的比较说明了数值精度在处理器选择中的作用、内核设计对键值(KV)缓存压缩收益的影响，以及分块预填充在平衡首个令牌和令牌间延迟中的能力。",
@@ -121477,7 +121472,6 @@
       ]
     },
     "2612.51092": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -121505,7 +121499,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -121529,7 +121523,6 @@
         "updated": "2026-12-31T18:31:18+00:00",
         "version_id": "2612.51092v1"
       },
-      "pending_digest": "20270102T015603Z-4a478c15-afeeda6abb13",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -121545,7 +121538,7 @@
       "rule_hits": [
         "llm_reasoning"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "相同的程序，不同的规则：跨情境的持续错误驱动适应",
       "translation": {
         "abstract_zh": "部署在各个组织中的智能体面临结构化的稳定性-可塑性问题。它们必须重复使用通用的操作流程，同时保持策略例外的局部性，因为在一个组织中有效的修复可能会违反另一个组织的规则。我们提出了作用域错误修复图（SERG），这是一种纠错层，使用两个知识图谱来在不更新模型权重的情况下调整智能体。工作流图表示可执行步骤、转换和策略规则。错误修复图记录类型化的失败、验证过的修复及其上下文，使智能体能够评估某个修复是否适用于新任务。我们还引入了OrgWorld，这是两个企业基准（OrgWorld-AdOps和OrgWorld-Ledger），其中合成组织在不同策略下执行常见工作流。在两个OrgWorld基准测试中，SERG在三个大型语言模型（LLM）骨干模型上，比普通和少量样本基线中的较强模型高出4.2-15.0个百分点。当局部规则覆盖标准操作流程时OrgWorld-Ledger，SERG在少量提示下提高了合规性。SERG在外部基准上也具有良好的泛化能力，提高了AppWorld测试挑战的任务成功率和SpreadsheetBench 2的全任务通过率。随着纠正经验的积累，SERG在不更新模型权重的情况下提高了两个OrgWorld基准的保留性能，为持续学习提供了证据。",
@@ -121558,7 +121551,6 @@
       ]
     },
     "2612.51117": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -121586,7 +121578,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -121614,7 +121606,6 @@
         "updated": "2026-12-31T18:41:19+00:00",
         "version_id": "2612.51117v1"
       },
-      "pending_digest": "20270102T015603Z-4a478c15-afeeda6abb13",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -121632,7 +121623,7 @@
         "llm_reasoning",
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "理解多模态大模型中的状态跟踪：图推理中最终状态充分性的研究",
       "translation": {
         "abstract_zh": "状态跟踪要求模型回答关于一系列更新所产生状态的问题。一个多模态大型语言模型即使在对相同更新的两种顺序下正确回答该问题，也可能在正确答案的相对可能性上有所不同，而这种差异准确率无法反映。我们引入最终状态充足性作为状态跟踪的要求：一旦达到最终状态，答案分布仅取决于该状态。我们还引入了使用匹配历史的受控测试，这些历史向图中以相反的顺序添加相同的两条边，同时保持最终图、问题、候选答案和输入模态不变。我们测量正确答案边际，即正确答案相对于最强其他候选答案的对数似然优势。根据更新被反转时的变化，再减去匹配控制的问题变化，该控制问题属于同类型，关于更新不会改变的属性。当更新历史在四节点的完全图中，我们测试的所有七个模型都违反了终态充分性，因为它们的差值依赖于更新顺序。对于详细分析的两个模型 Qwen3-VL-8B 和 Gemma-4-12B，在模型、问题类型和输入模态的八种组合中，有四种组合在两种顺序下的准确率都是完美的。在其中三种组合中，正确答案的边距仍然依赖于顺序。对于 Gemma-4-12B，这种依赖扩展到四个非完全图家族中的较大图。在对两个模型进行可解释性分析中，激活修补将最终提示令牌的隐藏状态替换为来自另一历史的隐藏状态。它将一个历史的顺序效应转移了 80% 到 96% 给另一个历史。因此，对状态跟踪的评估应比较达到相同状态的不同顺序下的正确答案边距，即使准确率是完美的。",
@@ -121645,7 +121636,6 @@
       ]
     },
     "2612.51139": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -121673,7 +121663,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -121700,7 +121690,6 @@
         "updated": "2026-12-31T18:49:35+00:00",
         "version_id": "2612.51139v1"
       },
-      "pending_digest": "20270102T015603Z-4a478c15-afeeda6abb13",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -121716,7 +121705,7 @@
       "rule_hits": [
         "llm_multimodal"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "LEGO SAM：通过拆解链段分任何乐高模型",
       "translation": {
         "abstract_zh": "本文介绍了 LEGO SAM，这是第一个用于将 LEGO 模型划分为语义部分的三维分割框架。首先，我们使用通用的 LEGO-Atomizer 在原子级别上制定 LEGO 分割，以绕过积木级语义的模糊性。然后，我们设计了一种无需训练的拆解链（Chain-of-Disassembly, CoD）方法来对原子化的 LEGO 组件进行分割。我们的方法联合利用来自 2D MLLM 的视觉证据和来自基础三维分割模型的结构先验，并根据多视图一致性迭代提取分割良好的部分，以减少遮挡并简化部分关系。此外，我们将 CoD 作为数据引擎生成 LEGO 注释（186 万个原子和 6.7 万个语义部分），并将其用作监督来训练 LEGO SAM Flash，这是一种快速的原生端到端 LEGO 分割器，配有残差适配器和原子级分割头。进一步地，我们构建了 LEGO SAM Bench，这是第一个用于定量评估的 LEGO 分割基准，提供 34.7 万个原子和 6400 个适用于各种 LEGO 模型的零件，例如室内房间、动物、建筑等。实验表明，LEGO SAM 实现了领先的性能，超越最强基线 31.18%，并且还促进了各种面向组装的下游应用，例如语义感知的指令生成、文本引导的定位以及物体/零件检索。我们的代码和数据集将公开提供。",
@@ -121729,7 +121718,6 @@
       ]
     },
     "2612.51184": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -121757,7 +121745,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -121787,7 +121775,6 @@
         "updated": "2026-12-31T18:57:20+00:00",
         "version_id": "2612.51184v1"
       },
-      "pending_digest": "20270102T015603Z-4a478c15-afeeda6abb13",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -121803,7 +121790,7 @@
       "rule_hits": [
         "llm_training"
       ],
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "无声的影响：最小的代理间上下文如何塑造大语言模型行为",
       "translation": {
         "abstract_zh": "语言模型越来越多地被部署为与其他代理交互的代理，这提高了先前交互信息可能影响后续行为的可能性。我们研究了最少量的代理间上下文是否足以产生这种效果。我们使用评估作为受控行为探针：由一个7B指令微调模型生成的响应保持不变，并由四个开源权重评分模型（参数范围从8B到32B）进行评估。在各个条件下，我们仅改变一句话，说明在之前的交流中，当前被评估的模型给评分者的评级是低还是高。我们发现，这种最小的操作就会产生显著的行为变化。当被告知之前收到低评分时，评分者在匹配任务中平均降低94%的评分；较高的之前评级则产生相反方向的变化。尽管评估的是相同内容，评分者在同一方面可能会进行批评或表扬。根据先前的评分而产生的响应，而98.4%的理由没有承认提供了先前的评分。我们将这种模式称为“静默影响”，即代理间的上下文改变了后续行为，但在解释中未体现出来。机械干预，包括逐层分析、激活修补和雅可比透镜，确定了Llama-3.1-8B第24层附近表征的部分因果贡献。这些发现强调了在可扩展监督中机械监控模型评估者的必要性，因为单凭解释可能无法揭示由交互驱动的行为影响。",
