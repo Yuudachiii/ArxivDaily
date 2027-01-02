@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2027-01-02 | Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior | 待翻译 | [arXiv 2612.51184v1](https://arxiv.org/abs/2612.51184v1) |
+| 2027-01-02 | Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior | 无声的影响：最小的代理间上下文如何塑造大语言模型行为 | [arXiv 2612.51184v1](https://arxiv.org/abs/2612.51184v1) |
 | 2027-01-02 | LEGO SAM: Segment Any LEGO Model through Chain of Disassembly | 待翻译 | [arXiv 2612.51139v1](https://arxiv.org/abs/2612.51139v1) |
 | 2027-01-02 | Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning | 待翻译 | [arXiv 2612.51117v1](https://arxiv.org/abs/2612.51117v1) |
 | 2027-01-02 | Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts | 待翻译 | [arXiv 2612.51092v1](https://arxiv.org/abs/2612.51092v1) |
