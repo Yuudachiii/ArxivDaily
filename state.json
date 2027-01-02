@@ -120648,9 +120648,25 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
+      "decision": {
+        "abstract_evidence": [],
+        "dpo_is_method": false,
+        "reason": "确定性规则命中：llm_eval",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "llm_eval",
+        "score": 0.0,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "translation",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "model": "rules",
       "paper": {
         "abstract": "When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn without replacement, we derive a finite-sample upper bound on the power of any test that uses only the two success totals and controls the probability of a false declaration at 2.5% in each direction. Under local alternatives, a strict power gap between paired and two-score tests can persist as the benchmark grows. In each of three archives, the mean power of the exact McNemar test exceeds the two-score upper bound. Across 74 non-tied SWE-bench Verified pairs, matching the mean power of our monotone paired test (Mono) on 160 tasks requires at least 287 tasks with the totals alone. We recommend reporting one disagreement count per planned pair.",
         "authors": [
@@ -120667,15 +120683,11 @@
         "updated": "2026-12-31T17:42:53+00:00",
         "version_id": "2612.50984v1"
       },
+      "prompt_fingerprint": "89c154707e81d0baff150b3ca1cee801e6971f9b197be7ed8a880e3aa7231a9f",
       "rule_hits": [
         "llm_eval"
       ],
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2027-01-02T01:56:03.511281+00:00",
-        "run_id": "20270102T015603Z-4a478c15",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.50984v1"
       ]
