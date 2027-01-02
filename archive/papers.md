@@ -7,7 +7,7 @@
 | 2027-01-02 | Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior | 无声的影响：最小的代理间上下文如何塑造大语言模型行为 | [arXiv 2612.51184v1](https://arxiv.org/abs/2612.51184v1) |
 | 2027-01-02 | LEGO SAM: Segment Any LEGO Model through Chain of Disassembly | LEGO SAM：通过拆解链段分任何乐高模型 | [arXiv 2612.51139v1](https://arxiv.org/abs/2612.51139v1) |
 | 2027-01-02 | Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning | 理解多模态大模型中的状态跟踪：图推理中最终状态充分性的研究 | [arXiv 2612.51117v1](https://arxiv.org/abs/2612.51117v1) |
-| 2027-01-02 | Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts | 待翻译 | [arXiv 2612.51092v1](https://arxiv.org/abs/2612.51092v1) |
+| 2027-01-02 | Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts | 相同的程序，不同的规则：跨情境的持续错误驱动适应 | [arXiv 2612.51092v1](https://arxiv.org/abs/2612.51092v1) |
 | 2027-01-02 | Understanding the Principles and Techniques of Efficient LLM Inference | 待翻译 | [arXiv 2612.51084v1](https://arxiv.org/abs/2612.51084v1) |
 | 2027-01-02 | SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents | 待翻译 | [arXiv 2612.51000v1](https://arxiv.org/abs/2612.51000v1) |
 | 2027-01-02 | Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores | 待翻译 | [arXiv 2612.50984v1](https://arxiv.org/abs/2612.50984v1) |

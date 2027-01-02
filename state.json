@@ -120978,11 +120978,13 @@
         "llm_reasoning"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2027-01-02T01:56:03.511281+00:00",
-        "run_id": "20270102T015603Z-4a478c15",
-        "stage": "translation"
+      "title_zh": "相同的程序，不同的规则：跨情境的持续错误驱动适应",
+      "translation": {
+        "abstract_zh": "部署在各个组织中的智能体面临结构化的稳定性-可塑性问题。它们必须重复使用通用的操作流程，同时保持策略例外的局部性，因为在一个组织中有效的修复可能会违反另一个组织的规则。我们提出了作用域错误修复图（SERG），这是一种纠错层，使用两个知识图谱来在不更新模型权重的情况下调整智能体。工作流图表示可执行步骤、转换和策略规则。错误修复图记录类型化的失败、验证过的修复及其上下文，使智能体能够评估某个修复是否适用于新任务。我们还引入了OrgWorld，这是两个企业基准（OrgWorld-AdOps和OrgWorld-Ledger），其中合成组织在不同策略下执行常见工作流。在两个OrgWorld基准测试中，SERG在三个大型语言模型（LLM）骨干模型上，比普通和少量样本基线中的较强模型高出4.2-15.0个百分点。当局部规则覆盖标准操作流程时OrgWorld-Ledger，SERG在少量提示下提高了合规性。SERG在外部基准上也具有良好的泛化能力，提高了AppWorld测试挑战的任务成功率和SpreadsheetBench 2的全任务通过率。随着纠正经验的积累，SERG在不更新模型权重的情况下提高了两个OrgWorld基准的保留性能，为持续学习提供了证据。",
+        "title_zh": "相同的程序，不同的规则：跨情境的持续错误驱动适应"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.51092v1"
       ]
