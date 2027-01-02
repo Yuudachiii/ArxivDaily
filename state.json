@@ -227,7 +227,7 @@
   },
   "collection": {
     "initial_floor": "2026-11-02T02:42:00.481953+00:00",
-    "last_complete_end": "2027-01-01T01:56:06.686128+00:00"
+    "last_complete_end": "2027-01-02T01:56:03.511281+00:00"
   },
   "daily": {
     "2026-11-03": {
@@ -1392,6 +1392,15 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2027-01-02": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "paper_ids": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -120526,6 +120535,324 @@
       "versions": [
         "2612.49105v1"
       ]
+    },
+    "2612.50908": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "paper": {
+        "abstract": "An increasing number of large language models (LLMs) have achieved high accuracy on existing logical reasoning benchmarks, demonstrating impressive performance. However, producing the correct answer does not necessarily imply that a model can reliably identify and respond to the logical relations underlying a problem. Recent studies have highlighted the limitations of using overall accuracy as the primary measure of logical reasoning ability and have turned to examining models' reasoning behavior. In this work, we introduce ReliLogic, a behavioral reliability evaluation framework based on propositional-logic entailment questions. The framework consists of a Representation Set containing four logically equivalent forms and an Intervention Set constructed through logic-preserving and logic-altering interventions. Beyond final accuracy, ReliLogic evaluates cross-representation reliability, selective logical responsiveness, and instance-level prediction stability, providing a more comprehensive characterization of logical reasoning ability from the perspective of model behavior. We conduct a series of evaluations across 74 language-model configurations and uncover multiple failure modes that are not reflected by accuracy alone.",
+        "authors": [
+          "Xingyi Li",
+          "MarkX Qian",
+          "Yiran Wang",
+          "Junfeng Yan",
+          "Biao Wu",
+          "Yiheng Li",
+          "Jin Jiang",
+          "Wenhao Wang"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.50908v1",
+        "published": "2026-12-31T17:05:00+00:00",
+        "title": "More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy",
+        "updated": "2026-12-31T17:05:00+00:00",
+        "version_id": "2612.50908v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.50908v1"
+      ]
+    },
+    "2612.50913": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "paper": {
+        "abstract": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under epistemic uncertainty requires users to mentally simulate how they may unfold and what alternatives might achieve, potentially encouraging deference to imperfect agents. To address this gap, we introduce Forescape (https://github.com/RichardHGL/Forescape_CHI2027), a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making. An empirical study (N=281) compared actions alone with four foresight presentations varying the presence of utility and rationale information. Foresight significantly improved human-agent team performance and reliance calibration, with utility information improving correct override in exploratory analyses. By operationalizing calibrated reliance within agentic workflows, our study informs the design and evaluation of effective oversight in human-agent collaboration.",
+        "authors": [
+          "Gaole He",
+          "Yifan Zhang",
+          "Tianle Ren",
+          "Ying Huang",
+          "Brian Y. Lim"
+        ],
+        "categories": [
+          "cs.HC",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.50913v1",
+        "published": "2026-12-31T17:06:29+00:00",
+        "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+        "updated": "2026-12-31T17:06:29+00:00",
+        "version_id": "2612.50913v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.50913v1"
+      ]
+    },
+    "2612.50938": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "paper": {
+        "abstract": "Rotary position embedding (RoPE) rotates bands of query and key embeddings at frequencies spanning several orders of magnitude. In this work, we ask whether all bands in RoPE are always necessary. For each band and context distance, we analyze whether a model uses it to keep track of position or content, or does not use it at all. We find that for distant tokens, high- and mid-frequency bands can be omitted, and for near tokens, they mainly provide a static distance bias in attention. Building on these findings, we propose LoFaR (Low-Frequency Far-field RoPE), a position encoding that removes the disposable bands for distant tokens, calibrates attention with the sink tokens as a reference, and assumes a fixed distance for distant tokens. LoFaR can extend the context window of RoPE-based LLMs without any training, while reducing memory and compute. We evaluate our approach on six models with different training context lengths and architectures, including full-attention and hybrid models. Against seven training-free context-extension methods, LoFaR achieves the best average rank over seven long-context benchmarks for five of the six models. It achieves the highest multi-needle pass rate at the longest lengths for four models, and extends Llama-3-8B to 4M tokens on passkey retrieval, 512x its training window.",
+        "authors": [
+          "Yintao Tai",
+          "Weixian Waylon Li",
+          "Antonio Vergari",
+          "Frank Keller"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.50938v1",
+        "published": "2026-12-31T17:18:35+00:00",
+        "title": "LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently",
+        "updated": "2026-12-31T17:18:35+00:00",
+        "version_id": "2612.50938v1"
+      },
+      "rule_hits": [
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.50938v1"
+      ]
+    },
+    "2612.50984": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "paper": {
+        "abstract": "When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn without replacement, we derive a finite-sample upper bound on the power of any test that uses only the two success totals and controls the probability of a false declaration at 2.5% in each direction. Under local alternatives, a strict power gap between paired and two-score tests can persist as the benchmark grows. In each of three archives, the mean power of the exact McNemar test exceeds the two-score upper bound. Across 74 non-tied SWE-bench Verified pairs, matching the mean power of our monotone paired test (Mono) on 160 tasks requires at least 287 tasks with the totals alone. We recommend reporting one disagreement count per planned pair.",
+        "authors": [
+          "Hongwei Zhang",
+          "Xixin Wu",
+          "Helen Meng"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.50984v1",
+        "published": "2026-12-31T17:42:53+00:00",
+        "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+        "updated": "2026-12-31T17:42:53+00:00",
+        "version_id": "2612.50984v1"
+      },
+      "rule_hits": [
+        "llm_eval"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.50984v1"
+      ]
+    },
+    "2612.51000": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "paper": {
+        "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
+        "authors": [
+          "Haoran Luo",
+          "Yifan Zhu",
+          "Mohan Zhu",
+          "Kaiwen Xue",
+          "Fangyu Hao",
+          "Yu Feng",
+          "Luu Anh Tuan"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.51000v1",
+        "published": "2026-12-31T17:52:14+00:00",
+        "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+        "updated": "2026-12-31T17:52:14+00:00",
+        "version_id": "2612.51000v1"
+      },
+      "rule_hits": [
+        "llm_agent"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.51000v1"
+      ]
+    },
+    "2612.51084": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "paper": {
+        "abstract": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify the range of prompt lengths that favor switching. We further bound the additional latency due to output length prediction errors and characterize when the selected execution strategy remains optimal. To assess the sensitivity of these decisions to throughput uncertainty, we derive a worst-case handoff threshold under bounded variations. Applying this analysis to published measurements across 20 model--device configurations, we find that 19 have a positive handoff threshold under nominal conditions, with 16 retaining a positive threshold under hypothetical throughput variations of $\\pm 5\\%$. We connect these analytical insights to inference techniques including weight representation, compute kernels, memory management, speculative decoding, and scheduling. Comparisons within published studies illustrate the role of numerical precision in processor selection, the influence of kernel design on the benefits of key--value (KV) cache compression, and the ability of chunked prefill to balance first-token and inter-token latency.",
+        "authors": [
+          "Zhenyu Wang",
+          "Shahriar Nirjon"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.51084v1",
+        "published": "2026-12-31T18:28:11+00:00",
+        "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+        "updated": "2026-12-31T18:28:11+00:00",
+        "version_id": "2612.51084v1"
+      },
+      "rule_hits": [
+        "llm_efficiency"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.51084v1"
+      ]
+    },
+    "2612.51092": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "paper": {
+        "abstract": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents executable steps, transitions, and policy rules. An error-fix graph records typed failures, validated repairs, and their contexts so the agent can assess whether a repair applies to a new task. We also introduce OrgWorld, two enterprise benchmarks (OrgWorld-AdOps and OrgWorld-Ledger) in which synthetic organizations execute common workflows under distinct policies. On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones. When local rules override standard procedures on OrgWorld-Ledger, SERG improves compliance over few-shot prompting. SERG also generalizes well to external benchmarks, improving task success on AppWorld Test-Challenge and full-task pass rates on SpreadsheetBench 2. As correction experience accumulates, SERG improves held-out performance across both OrgWorld benchmarks without updating model weights, providing evidence of continual learning.",
+        "authors": [
+          "Haozheng Du",
+          "Emily Lu",
+          "Hangfeng He"
+        ],
+        "categories": [
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.51092v1",
+        "published": "2026-12-31T18:31:18+00:00",
+        "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+        "updated": "2026-12-31T18:31:18+00:00",
+        "version_id": "2612.51092v1"
+      },
+      "rule_hits": [
+        "llm_reasoning"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.51092v1"
+      ]
+    },
+    "2612.51117": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "paper": {
+        "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order. For Qwen3-VL-8B and Gemma-4-12B, the two models analyzed in detail, accuracy is perfect under both orders in four of the eight combinations of model, question type, and input modality. In three of the four, the correct-answer margin still depends on the order. For Gemma-4-12B, this dependence extends to larger graphs across four non-complete graph families. In an interpretability analysis of both models, activation patching replaces the hidden state at the final prompt token with that from the other history. It transfers 80 to 96 percent of the order effect from one history to the other. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect.",
+        "authors": [
+          "Zixiang Xu",
+          "Yuyang Peng",
+          "Chenxiao Yu",
+          "Jiate Li",
+          "Yue Zhao"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.51117v1",
+        "published": "2026-12-31T18:41:19+00:00",
+        "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+        "updated": "2026-12-31T18:41:19+00:00",
+        "version_id": "2612.51117v1"
+      },
+      "rule_hits": [
+        "llm_reasoning",
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.51117v1"
+      ]
+    },
+    "2612.51139": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "paper": {
+        "abstract": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out well-segmented parts iteratively based on multi-view consistency to reduce occlusion and simplify part relations. Also, we take CoD as a data engine to generate LEGO annotations (1.86M atoms and 67K semantic parts) and take them as supervision to train LEGO SAM Flash, a fast native end-to-end LEGO segmentor, with residual adapters and an atom-level segmentation head. Further, we build LEGO SAM Bench, the first LEGO segmentation benchmark for quantitative evaluation, providing 347K atoms and 6.4K parts for a wide variety of LEGO models, e.g., indoor rooms, animals, buildings, etc. Experiments show that LEGO SAM achieves leading performance, outperforming the strongest baseline by 31.18%, and also facilitates various assembly-aware downstream applications such as semantic-aware instruction generation, text-guided grounding, and object/part retrieval. Our code and dataset will be publicly available.",
+        "authors": [
+          "Jiahao Ge",
+          "Hanyou Zheng",
+          "Runsong Zhu",
+          "Hao Xu",
+          "Chi-Wing Fu"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.GR"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.51139v1",
+        "published": "2026-12-31T18:49:35+00:00",
+        "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+        "updated": "2026-12-31T18:49:35+00:00",
+        "version_id": "2612.51139v1"
+      },
+      "rule_hits": [
+        "llm_multimodal"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.51139v1"
+      ]
+    },
+    "2612.51184": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-02T01:56:03.511281+00:00",
+      "paper": {
+        "abstract": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces substantial behavioral shifts. When told it had previously received a low rating, the scorer assigns lower scores on 94% of matched tasks on average; high prior ratings produce shifts in the opposite direction. Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided. We call this pattern, in which inter-agent context changes subsequent behavior without being reflected in the explanation, silent influence. Mechanistic interventions, including layerwise analysis, activation patching, and Jacobian Lens, identify a partial causal contribution from representations around layer 24 in Llama-3.1-8B. These findings highlight the need to mechanistically monitor model evaluators in scalable oversight, where explanations alone may fail to reveal interaction-driven influences on behavior.",
+        "authors": [
+          "Samarth Raina",
+          "Vidhi Bhutani",
+          "Raj Milind Taware",
+          "Kartik Garg",
+          "Amit Dhanda",
+          "Vinija Jain",
+          "Aman Chadha",
+          "Amitava Das"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.51184v1",
+        "published": "2026-12-31T18:57:20+00:00",
+        "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+        "updated": "2026-12-31T18:57:20+00:00",
+        "version_id": "2612.51184v1"
+      },
+      "rule_hits": [
+        "llm_training"
+      ],
+      "stage": "candidate",
+      "versions": [
+        "2612.51184v1"
+      ]
     }
   },
   "runs": [
@@ -123085,10 +123412,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2027-01-02",
+      "discovered_candidates": 10,
+      "discovered_papers": 10,
       "run_id": "20270102T015603Z-4a478c15",
+      "shards": [
+        {
+          "categories": [
+            "cs.CL",
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "end": "2027-01-02T01:56:00+00:00",
+          "seen": 67,
+          "start": "2026-12-26T01:56:00+00:00",
+          "status": "limit_reached"
+        }
+      ],
       "started_at": "2027-01-02T01:56:03.511281+00:00",
       "window": {
         "end": "2027-01-02T01:56:03.511281+00:00",

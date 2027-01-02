@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2027-01-02 | Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior | 待翻译 | [arXiv 2612.51184v1](https://arxiv.org/abs/2612.51184v1) |
+| 2027-01-02 | LEGO SAM: Segment Any LEGO Model through Chain of Disassembly | 待翻译 | [arXiv 2612.51139v1](https://arxiv.org/abs/2612.51139v1) |
+| 2027-01-02 | Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning | 待翻译 | [arXiv 2612.51117v1](https://arxiv.org/abs/2612.51117v1) |
+| 2027-01-02 | Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts | 待翻译 | [arXiv 2612.51092v1](https://arxiv.org/abs/2612.51092v1) |
+| 2027-01-02 | Understanding the Principles and Techniques of Efficient LLM Inference | 待翻译 | [arXiv 2612.51084v1](https://arxiv.org/abs/2612.51084v1) |
+| 2027-01-02 | SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents | 待翻译 | [arXiv 2612.51000v1](https://arxiv.org/abs/2612.51000v1) |
+| 2027-01-02 | Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores | 待翻译 | [arXiv 2612.50984v1](https://arxiv.org/abs/2612.50984v1) |
+| 2027-01-02 | LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently | 待翻译 | [arXiv 2612.50938v1](https://arxiv.org/abs/2612.50938v1) |
+| 2027-01-02 | Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents | 待翻译 | [arXiv 2612.50913v1](https://arxiv.org/abs/2612.50913v1) |
+| 2027-01-02 | More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy | 待翻译 | [arXiv 2612.50908v1](https://arxiv.org/abs/2612.50908v1) |
 | 2027-01-01 | When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing | 当负载均衡损失奖励无效专家时：交换路由的尖锐全局几何 | [arXiv 2612.49105v1](https://arxiv.org/abs/2612.49105v1) |
 | 2027-01-01 | Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs | 理解多智能体大型语言模型中潜在通信的隐藏状态结构 | [arXiv 2612.49102v1](https://arxiv.org/abs/2612.49102v1) |
 | 2027-01-01 | Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation | 元评分标准：在部署时学习发现评分标准以实现高效任务适应 | [arXiv 2612.49083v1](https://arxiv.org/abs/2612.49083v1) |
