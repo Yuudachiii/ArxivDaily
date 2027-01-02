@@ -120983,7 +120983,8 @@
     },
     "2612.51117": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "b90e6c4c0aa6cb9bf3879eeeb2ba902983995c7c1cdb4fd389a31ec912d0fd8d",
       "decision": {
@@ -121043,6 +121044,11 @@
         "llm_multimodal"
       ],
       "stage": "ready",
+      "stage_started": {
+        "at": "2027-01-02T01:56:03.511281+00:00",
+        "run_id": "20270102T015603Z-4a478c15",
+        "stage": "translation"
+      },
       "versions": [
         "2612.51117v1"
       ]
