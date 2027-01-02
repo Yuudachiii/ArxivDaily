@@ -11,7 +11,7 @@
 | 2027-01-02 | Understanding the Principles and Techniques of Efficient LLM Inference | 理解高效大型语言模型推理的原理与技术 | [arXiv 2612.51084v1](https://arxiv.org/abs/2612.51084v1) |
 | 2027-01-02 | SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents | SuperMem：用于大型语言模型代理的全原生超图记忆 | [arXiv 2612.51000v1](https://arxiv.org/abs/2612.51000v1) |
 | 2027-01-02 | Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores | 在宣布大型语言模型评估赢家之前：两个综合得分的能力限制 | [arXiv 2612.50984v1](https://arxiv.org/abs/2612.50984v1) |
-| 2027-01-02 | LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently | 待翻译 | [arXiv 2612.50938v1](https://arxiv.org/abs/2612.50938v1) |
+| 2027-01-02 | LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently | LoFaR：理解 RoPE 并高效地将模型扩展至远超训练长度 | [arXiv 2612.50938v1](https://arxiv.org/abs/2612.50938v1) |
 | 2027-01-02 | Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents | 待翻译 | [arXiv 2612.50913v1](https://arxiv.org/abs/2612.50913v1) |
 | 2027-01-02 | More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy | 待翻译 | [arXiv 2612.50908v1](https://arxiv.org/abs/2612.50908v1) |
 | 2027-01-01 | When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing | 当负载均衡损失奖励无效专家时：交换路由的尖锐全局几何 | [arXiv 2612.49105v1](https://arxiv.org/abs/2612.49105v1) |

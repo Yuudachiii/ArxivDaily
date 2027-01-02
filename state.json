@@ -120734,11 +120734,13 @@
         "llm_efficiency"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2027-01-02T01:56:03.511281+00:00",
-        "run_id": "20270102T015603Z-4a478c15",
-        "stage": "translation"
+      "title_zh": "LoFaR：理解 RoPE 并高效地将模型扩展至远超训练长度",
+      "translation": {
+        "abstract_zh": "旋转位置编码（Rotary Position Embedding，RoPE）以跨越多个数量级的频率旋转查询和键的嵌入。在本工作中，我们探讨了 RoPE 中的所有频段是否总是必要的。对于每个频段和上下文距离，我们分析模型是否利用它来跟踪位置或内容，或者根本不使用它。我们发现，对于远距离的令牌，高频和中频频段可以省略，而对于近距离的令牌，它们主要在注意力中提供静态距离偏置。基于这些发现，我们提出了 LoFaR（Low-Frequency Far-field RoPE，低频远场 RoPE），这是一种位置编码方法，它为远距离令牌移除可有可无的频段，以沉积令牌为参考校准注意力，并假设远距离令牌具有固定距离。LoFaR 可以在无需任何训练的情况下扩展基于 RoPE 的大语言模型的上下文窗口，同时减少内存和计算消耗。我们在六个具有不同训练上下文长度和架构的模型上评估了我们的方法，包括全注意力和混合模型。模型。面对七种无需训练的上下文扩展方法，LoFaR 在六个模型中有五个模型在七个长上下文基准上实现了最佳平均排名。它在四个模型的最长长度下达到了最高的多针通过率，并在密码检索中将 Llama-3-8B 扩展到 4M 令牌，是其训练窗口的 512 倍。",
+        "title_zh": "LoFaR：理解 RoPE 并高效地将模型扩展至远超训练长度"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.50938v1"
       ]
