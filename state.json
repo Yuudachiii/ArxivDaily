@@ -121107,11 +121107,13 @@
         "llm_multimodal"
       ],
       "stage": "ready",
-      "stage_started": {
-        "at": "2027-01-02T01:56:03.511281+00:00",
-        "run_id": "20270102T015603Z-4a478c15",
-        "stage": "translation"
+      "title_zh": "LEGO SAM：通过拆解链段分任何乐高模型",
+      "translation": {
+        "abstract_zh": "本文介绍了 LEGO SAM，这是第一个用于将 LEGO 模型划分为语义部分的三维分割框架。首先，我们使用通用的 LEGO-Atomizer 在原子级别上制定 LEGO 分割，以绕过积木级语义的模糊性。然后，我们设计了一种无需训练的拆解链（Chain-of-Disassembly, CoD）方法来对原子化的 LEGO 组件进行分割。我们的方法联合利用来自 2D MLLM 的视觉证据和来自基础三维分割模型的结构先验，并根据多视图一致性迭代提取分割良好的部分，以减少遮挡并简化部分关系。此外，我们将 CoD 作为数据引擎生成 LEGO 注释（186 万个原子和 6.7 万个语义部分），并将其用作监督来训练 LEGO SAM Flash，这是一种快速的原生端到端 LEGO 分割器，配有残差适配器和原子级分割头。进一步地，我们构建了 LEGO SAM Bench，这是第一个用于定量评估的 LEGO 分割基准，提供 34.7 万个原子和 6400 个适用于各种 LEGO 模型的零件，例如室内房间、动物、建筑等。实验表明，LEGO SAM 实现了领先的性能，超越最强基线 31.18%，并且还促进了各种面向组装的下游应用，例如语义感知的指令生成、文本引导的定位以及物体/零件检索。我们的代码和数据集将公开提供。",
+        "title_zh": "LEGO SAM：通过拆解链段分任何乐高模型"
       },
+      "translation_prompt_fingerprint": "microsoft_free",
+      "translation_provider": "microsoft_free",
       "versions": [
         "2612.51139v1"
       ]
