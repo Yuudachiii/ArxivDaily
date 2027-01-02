@@ -9,7 +9,7 @@
 | 2027-01-02 | Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning | 理解多模态大模型中的状态跟踪：图推理中最终状态充分性的研究 | [arXiv 2612.51117v1](https://arxiv.org/abs/2612.51117v1) |
 | 2027-01-02 | Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts | 相同的程序，不同的规则：跨情境的持续错误驱动适应 | [arXiv 2612.51092v1](https://arxiv.org/abs/2612.51092v1) |
 | 2027-01-02 | Understanding the Principles and Techniques of Efficient LLM Inference | 理解高效大型语言模型推理的原理与技术 | [arXiv 2612.51084v1](https://arxiv.org/abs/2612.51084v1) |
-| 2027-01-02 | SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents | 待翻译 | [arXiv 2612.51000v1](https://arxiv.org/abs/2612.51000v1) |
+| 2027-01-02 | SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents | SuperMem：用于大型语言模型代理的全原生超图记忆 | [arXiv 2612.51000v1](https://arxiv.org/abs/2612.51000v1) |
 | 2027-01-02 | Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores | 待翻译 | [arXiv 2612.50984v1](https://arxiv.org/abs/2612.50984v1) |
 | 2027-01-02 | LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently | 待翻译 | [arXiv 2612.50938v1](https://arxiv.org/abs/2612.50938v1) |
 | 2027-01-02 | Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents | 待翻译 | [arXiv 2612.50913v1](https://arxiv.org/abs/2612.50913v1) |
